@@ -1800,12 +1800,12 @@
   ]
  },
  "podcast": {
-  "name": "Sean's Weekly Podcast",
+  "name": "Sean's Podcast",
   "tagline": "Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from the Sunday edition. Fact based, no conjecture.",
-  "rss": "https://muse.ai/podcasts/feed/1335272126337461/54a34599-7ebf-463c-b59c-5794c0ef6082",
-  "latestTitle": "Episode 1: Markets, AI, and Could Life Exist on Titan?",
+  "rss": "https://tv.seiver.me/seans-podcast.xml",
+  "latestTitle": "Sean's Podcast 2026-11-28",
   "latestDate": "Saturday, November 28, 2026",
-  "latestUrl": "https://muse.ai/podcasts/media/1335272126337461/54a34599-7ebf-463c-b59c-5794c0ef6082/ep-d38f482e-2367-4c17-881c-b1fdad6ed836.mp3",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3",
   "duration": "32 minutes"
  }
 }
