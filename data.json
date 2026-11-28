@@ -13,7 +13,7 @@
   {
    "tag": "US",
    "headline": "Supreme Court to hear AR-15 ban cases on Wednesday",
-   "fact": "The justices hear arguments Dec. 2 on state and local bans on AR-15-style rifles in Illinois and Connecticut \u2014 a case that could reshape gun restrictions nationwide, with a decision expected by the end of the term in June 2027.",
+   "fact": "The justices hear arguments Dec. 2 on state and local bans on AR-15-style rifles in Illinois and Connecticut — a case that could reshape gun restrictions nationwide, with a decision expected by the end of the term in June 2027.",
    "source": "USA Today",
    "url": "https://www.usatoday.com/story/news/politics/2026/11/28/supreme-court-to-decide-whether-states-can-ban-ar-15s/92994450007/"
   }
@@ -303,7 +303,7 @@
    "price": "$210.33",
    "change": "+0.86%",
    "dir": "up",
-   "blurb": "Air Liquide closed at \u20ac191.96 in Paris on Friday, up 0.9% from Thursday's \u20ac190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of \u20ac194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.",
+   "blurb": "Air Liquide closed at €191.96 in Paris on Friday, up 0.9% from Thursday's €190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of €194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.",
    "spark": [
     187.58,
     187.66,
@@ -313,7 +313,7 @@
     192.06,
     191.96
    ],
-   "subTag": "\u20ac191.96 \u00d7 1.0957 (ECB Nov 27)",
+   "subTag": "€191.96 × 1.0957 (ECB Nov 27)",
    "yieldTag": null,
    "pct": "+0.86%"
   },
@@ -325,7 +325,7 @@
    "price": "$91.88",
    "change": "+10.98%",
    "dir": "up",
-   "blurb": "Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased \u2014 watch for that proof to land or fade.",
+   "blurb": "Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased — watch for that proof to land or fade.",
    "spark": [
     97.17,
     88.91,
@@ -346,7 +346,7 @@
    "price": "$91.67",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor \u2014 no drama by design \u2014 while AI names swing several percent a day.",
+   "blurb": "BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor — no drama by design — while AI names swing several percent a day.",
    "spark": [
     91.57,
     91.59,
@@ -430,7 +430,7 @@
    "price": "$150.49",
    "change": "+0.80%",
    "dir": "up",
-   "blurb": "Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out \u2014 updates only on smoking guns, not noise.",
+   "blurb": "Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out — updates only on smoking guns, not noise.",
    "spark": [
     145.98,
     125.53,
@@ -661,7 +661,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "flat",
-   "blurb": "SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it \u2014 the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.",
+   "blurb": "SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it — the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.",
    "spark": null,
    "subTag": "Yield published Nov 25 (Schwab)",
    "yieldTag": "7-day yield 3.79%"
@@ -683,17 +683,17 @@
  "weekInBrief": [
   {
    "headline": "Argentina bars its central bank from printing money",
-   "body": "Congress voted 141-0 on Thursday to bar the central bank from lending to the government or financing the Treasury, enshrining in law President Milei's fight against inflation \u2014 cut from nearly 300% in early 2024 to 33% last month \u2014 even as figures showed the economy likely slipped into recession.",
+   "body": "Congress voted 141-0 on Thursday to bar the central bank from lending to the government or financing the Treasury, enshrining in law President Milei's fight against inflation — cut from nearly 300% in early 2024 to 33% last month — even as figures showed the economy likely slipped into recession.",
    "stamp": "Nov 26, 2026"
   },
   {
    "headline": "Spain votes Sunday with the right ahead in the polls",
-   "body": "Spaniards vote Sunday in a snap election called after parliament rejected Prime Minister S\u00e1nchez's housing decrees; final polls put the conservative People's Party near 31% and Vox near 18%, together past the 176 seats needed for a majority, with the Socialists close behind near 30%.",
+   "body": "Spaniards vote Sunday in a snap election called after parliament rejected Prime Minister Sánchez's housing decrees; final polls put the conservative People's Party near 31% and Vox near 18%, together past the 176 seats needed for a majority, with the Socialists close behind near 30%.",
    "stamp": "Nov 26, 2026"
   },
   {
-   "headline": "Germany passes a record \u20ac556 billion budget for 2027",
-   "body": "The Bundestag approved the \u20ac556 billion 2027 budget Friday by 317 votes to 260, with defence spending rising to \u20ac109.7 billion and new borrowing of \u20ac210.4 billion \u2014 the second-highest since World War II \u2014 plus \u20ac11.6 billion in aid for Ukraine.",
+   "headline": "Germany passes a record €556 billion budget for 2027",
+   "body": "The Bundestag approved the €556 billion 2027 budget Friday by 317 votes to 260, with defence spending rising to €109.7 billion and new borrowing of €210.4 billion — the second-highest since World War II — plus €11.6 billion in aid for Ukraine.",
    "stamp": "Nov 27, 2026"
   },
   {
@@ -705,8 +705,8 @@
  "weekendStories": [
   {
    "tag": "Animals",
-   "headline": "76 pets find homes in a week \u2014 including a dog who waited a decade",
-   "body": "The Richmond SPCA found homes for 76 pets in the week of Nov. 16\u201322, including Woofgang, a 3-year-old who finally met his person after months in and out of care, and Ulsan, a 10-year-old rescued from a South Korean meat farm as a puppy in 2016 who waited a decade for the right match. The shelter's Thankful for a Home special covered adoption fees for dogs six months and up through Nov. 25.",
+   "headline": "76 pets find homes in a week — including a dog who waited a decade",
+   "body": "The Richmond SPCA found homes for 76 pets in the week of Nov. 16–22, including Woofgang, a 3-year-old who finally met his person after months in and out of care, and Ulsan, a 10-year-old rescued from a South Korean meat farm as a puppy in 2016 who waited a decade for the right match. The shelter's Thankful for a Home special covered adoption fees for dogs six months and up through Nov. 25.",
    "source": "Richmond SPCA",
    "url": "https://richmondspca.org/we-were-adopted-november-16-22-2026/"
   },
@@ -774,32 +774,32 @@
   "image": "https://imgs.xkcd.com/comics/cesium_atom.png",
   "alt": "We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.",
   "url": "https://xkcd.com/3329/",
-  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
   "note": "We've all chipped in to buy the retiring committee chair a gold-plated cesium atom."
  },
  "space": [
   {
    "tag": "Space",
    "headline": "Starship Flight 16 moves back to Texas for mid-December; Florida debut slips to Flight 17",
-   "body": "After Flight 15's booster catch was aborted, SpaceX has moved Flight 16 \u2014 Booster 23 and Ship 43 \u2014 back to Starbase in Texas, targeting a mid-December launch on a profile mirroring Flight 15, while the Florida debut at LC-39A now waits for Flight 17 at the earliest; Pad 2 is undergoing chopstick and quick-disconnect maintenance in the meantime. No launch date has been announced by SpaceX.",
+   "body": "After Flight 15's booster catch was aborted, SpaceX has moved Flight 16 — Booster 23 and Ship 43 — back to Starbase in Texas, targeting a mid-December launch on a profile mirroring Flight 15, while the Florida debut at LC-39A now waits for Flight 17 at the earliest; Pad 2 is undergoing chopstick and quick-disconnect maintenance in the meantime. No launch date has been announced by SpaceX.",
    "url": "https://www.youtube.com/watch?v=h3QsgTYVJiE"
   },
   {
    "tag": "Science",
    "headline": "How mammals zigzagged their way to modern posture",
-   "body": "Harvard researchers using the most advanced computer simulations yet of extinct animals found the shift from sprawled to upright limbs took more than 100 million years of small, sometimes contradictory changes \u2014 including a temporary reversal to reptile-like stances in the age of dinosaurs. The Science Advances study examined four fossil synapsids, the ancestors of modern mammals.",
+   "body": "Harvard researchers using the most advanced computer simulations yet of extinct animals found the shift from sprawled to upright limbs took more than 100 million years of small, sometimes contradictory changes — including a temporary reversal to reptile-like stances in the age of dinosaurs. The Science Advances study examined four fossil synapsids, the ancestors of modern mammals.",
    "url": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html"
   },
   {
    "tag": "Science",
    "headline": "Cannabis high dates back 2,800 years, tomb evidence suggests",
-   "body": "Archaeologists digging a monumental Scythian tomb in Siberia found cannabis seeds and preserved hair pointing to the earliest known psychoactive use of cannabis \u2014 at least 300 years earlier than previously known use in China. The team, from Germany, Russia, Sweden and Switzerland, published the findings in Science.",
+   "body": "Archaeologists digging a monumental Scythian tomb in Siberia found cannabis seeds and preserved hair pointing to the earliest known psychoactive use of cannabis — at least 300 years earlier than previously known use in China. The team, from Germany, Russia, Sweden and Switzerland, published the findings in Science.",
    "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html"
   },
   {
    "tag": "Science",
    "headline": "Gut bacterium's RNA switch helps it thrive in intestinal mucus",
-   "body": "Researchers in W\u00fcrzburg and at Vanderbilt found a small RNA, named IroR, that lets the gut bacterium Bacteroides thetaiotaomicron adapt to iron scarcity and life in the gut's mucus layer. The Nature Communications finding opens new possibilities for microbiome-based therapies.",
+   "body": "Researchers in Würzburg and at Vanderbilt found a small RNA, named IroR, that lets the gut bacterium Bacteroides thetaiotaomicron adapt to iron scarcity and life in the gut's mucus layer. The Nature Communications finding opens new possibilities for microbiome-based therapies.",
    "url": "https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html"
   }
  ],
@@ -852,7 +852,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Thu, Nov 19, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
@@ -862,52 +862,52 @@
    "conditions": "Clear",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 75% \u00b7 Wind S 10 mph",
-   "today": "Clear, high 72\u00b0F",
-   "tonight": "Clear, low 46\u00b0F",
-   "tomorrow": "Light Drizzle, high 67\u00b0F"
+   "extra": "Humidity 75% · Wind S 10 mph",
+   "today": "Clear, high 72°F",
+   "tonight": "Clear, low 46°F",
+   "tomorrow": "Light Drizzle, high 67°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "Sanders County",
    "tempF": 44,
    "conditions": "Overcast",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 63% \u00b7 Wind SSW 3 mph",
-   "today": "Overcast, high 46\u00b0F",
-   "tonight": "Overcast, low 31\u00b0F",
-   "tomorrow": "Overcast, high 44\u00b0F"
+   "extra": "Humidity 63% · Wind SSW 3 mph",
+   "today": "Overcast, high 46°F",
+   "tonight": "Overcast, low 31°F",
+   "tomorrow": "Overcast, high 44°F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "Pierce County",
    "tempF": 34,
    "conditions": "Overcast",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 74% \u00b7 Wind NW 18 mph",
-   "today": "Overcast, high 39\u00b0F",
-   "tonight": "Overcast, low 16\u00b0F",
-   "tomorrow": "Overcast, high 31\u00b0F"
+   "extra": "Humidity 74% · Wind NW 18 mph",
+   "today": "Overcast, high 39°F",
+   "tonight": "Overcast, low 16°F",
+   "tomorrow": "Overcast, high 31°F"
   },
   {
-   "name": "Seiver Lodge \u2014 L'Anse, MI",
+   "name": "Seiver Lodge — L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 39,
    "conditions": "Mostly Clear",
    "icon": "partly",
    "alerts": "",
-   "extra": "Humidity 82% \u00b7 Wind SSW 6 mph",
-   "today": "Mostly Clear, high 45\u00b0F",
-   "tonight": "Snow Showers, low 32\u00b0F",
-   "tomorrow": "Snow Showers, high 39\u00b0F"
+   "extra": "Humidity 82% · Wind SSW 6 mph",
+   "today": "Mostly Clear, high 45°F",
+   "tonight": "Snow Showers, low 32°F",
+   "tomorrow": "Snow Showers, high 39°F"
   }
  ],
  "apod": {
   "date": "November 7, 2026",
   "title": "De Gerlache-Kocher Massif",
-  "credit": "Alejandro Sanz \u2014 NASA Astronomy Picture of the Day, Nov. 7, 2026",
+  "credit": "Alejandro Sanz — NASA Astronomy Picture of the Day, Nov. 7, 2026",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/GerlacheKocherMassif_Sans.jpg?w=1500&h=1022&fit=clip",
   "explanation": "De Gerlache-Kocher massif looms on the visible horizon in this close-up of the edge of the Moon. The mountainous formation rises about 4 kilometers above its surroundings and is located very close to the lunar south pole. Boasting permanently shadowed crater floors that likely contain deposits of water ice and peaks that receive almost continuous sunlight for solar power generation, the south polar region is considered a prime location for the first human settlement on the Moon. In fact, De Gerlache-Kocher massif itself has been considered as a potential landing site for future crewed Artemis missions to the Moon. The remarkable telescopic image of the massif at the lunar limb was captured on October 31. Then, a favorable libration angle or lunar wobble enhanced this oblique view across the Moon's south pole.",
   "pageUrl": "https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/"
@@ -923,9 +923,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) \u00b7 ~24GB",
+   "size": "74B (9B active) · ~24GB",
    "speed": "~84"
   },
   {
@@ -937,20 +937,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) \u00b7 ~20GB",
-   "speed": "~40\u201376"
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "size": "120B (12B active) · ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "hw": "NVIDIA GPU — DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -959,14 +959,14 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "size": "117B (5.1B active) · ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   }
@@ -988,7 +988,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -1000,7 +1000,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -1012,21 +1012,21 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99 (list $4,799.99)",
-   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 76,
-  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
  },
  "buildStack": {
   "pieces": [
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "\u2605 Frontrunner \u2014 watching price",
+    "status": "★ Frontrunner — watching price",
     "cost": "$5,999"
    },
    {
@@ -1055,7 +1055,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -1803,10 +1803,10 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from the Sunday edition. Fact based, no conjecture.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-11-28 14:29",
+  "latestTitle": "Sean's Podcast 2026-11-28 17:27",
   "latestDate": "Saturday, November 28, 2026",
   "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3",
-  "duration": "28 minutes",
+  "duration": "26 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg"
  }
 }
