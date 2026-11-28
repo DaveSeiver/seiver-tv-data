@@ -1132,7 +1132,7 @@
          the APOD page in a new tab. */
       (function(){
         var a = D.apod; if (!a) return;
-        document.getElementById("h-apod").textContent = "Picture of the Day — " + a.date;
+        document.getElementById("h-apod").textContent = "PICTURE OF THE DAY — " + (a.date || "").toUpperCase();
         var card = document.getElementById("apodCard");
         var fig = el('<figure></figure>');
         var link = el('<a target="_blank" rel="noopener"></a>');
