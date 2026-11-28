@@ -271,6 +271,13 @@
       .aimx td.piece{font-weight:700;}
       .aimx td.cost{font-weight:700; white-space:nowrap;}
       .bsx-foot{margin-top:8px; font-size:13px; font-weight:700;}
+      .dd-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:14px 16px;}
+      .dd-title{font-size:20px; font-weight:800; margin-bottom:8px;}
+      .dd-body p{margin:0 0 10px; line-height:1.6; font-size:15px;}
+      .dd-body p:last-child{margin-bottom:0;}
+      .dd-src{margin-top:10px; font-size:12px; color:var(--muted);}
+      .dd-src:empty{display:none;}
+      .dd-src a{color:var(--accent-ink);}
       .ready-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:12px 14px;}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
@@ -441,6 +448,18 @@
         </div>
       </section>
 
+      <!-- Sunday editions only: the weekly science deep dive, just
+           before Weather. Shown only when the build carries
+           deepDive data. -->
+      <section id="sec-deepdive" aria-labelledby="h-deepdive" hidden>
+        <h2 class="sec" id="h-deepdive">SCIENCE DEEP DIVE</h2>
+        <div class="dd-card">
+          <div class="dd-title" id="ddTitle"></div>
+          <div class="dd-body" id="ddBody"></div>
+          <div class="dd-src" id="ddSources"></div>
+        </div>
+      </section>
+
       <section aria-labelledby="h-wx">
         <h2 class="sec" id="h-wx">WEATHER</h2>
         <div class="wx" id="wxGrid"></div>
@@ -498,6 +517,8 @@
       if (bsSec) bsSec.hidden = !(weekend && D.buildStack && D.buildStack.pieces && D.buildStack.pieces.length);
       var rdSec = document.getElementById("sec-ready");
       if (rdSec) rdSec.hidden = !(weekend && D.readiness && typeof D.readiness.score === "number");
+      var ddSec = document.getElementById("sec-deepdive");
+      if (ddSec) ddSec.hidden = !(D.deepDive && D.deepDive.paragraphs && D.deepDive.paragraphs.length);
       var pfSec = document.getElementById("sec-portfolio");
       if (pfSec) pfSec.hidden = !(D.portfolio && D.portfolio.cells && D.portfolio.cells.length);
 
@@ -1008,6 +1029,33 @@
         document.getElementById("readyHead").textContent = r.headline || "";
         document.getElementById("readyLacking").textContent = r.lacking || "";
         document.getElementById("readyToday").textContent = r.today || "";
+      })();
+
+      /* Sunday — Science Deep Dive: the week's long-form science
+         article, rendered just before Weather. Paragraphs and the
+         source list are built with createElement/textContent. */
+      (function(){
+        var dd = D.deepDive; if (!dd || !dd.paragraphs || !dd.paragraphs.length) return;
+        document.getElementById("ddTitle").textContent = dd.title || "";
+        var host = document.getElementById("ddBody");
+        dd.paragraphs.forEach(function(p){
+          var para = document.createElement("p");
+          para.textContent = p;
+          host.appendChild(para);
+        });
+        var src = document.getElementById("ddSources");
+        if (src && dd.sources && dd.sources.length) {
+          src.appendChild(document.createTextNode("Sources: "));
+          dd.sources.forEach(function(s, i){
+            if (i) src.appendChild(document.createTextNode(" \u00b7 "));
+            var a = document.createElement("a");
+            a.setAttribute("href", s.url);
+            a.setAttribute("target", "_blank");
+            a.setAttribute("rel", "noopener");
+            a.textContent = s.label;
+            src.appendChild(a);
+          });
+        }
       })();
 
       /* Weather */
