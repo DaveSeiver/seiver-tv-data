@@ -280,6 +280,9 @@
       .dd-src a{color:var(--accent-ink);}
       /* Podcast (always last, below Picture of the Day; shown when the build carries podcast data) */
       .pc-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:14px 16px;}
+      .pc-flex{display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap;}
+      .pc-cover{width:132px; height:132px; flex:0 0 auto; border:1px solid var(--line); box-shadow:var(--shadow);}
+      .pc-main{flex:1; min-width:240px;}
       .pc-name{font-size:20px; font-weight:800; margin-bottom:4px;}
       .pc-tag{font-size:14px; line-height:1.55;}
       .pc-latest{margin-top:10px; font-size:14.5px;}
@@ -497,6 +500,9 @@
       <section id="sec-podcast" aria-labelledby="h-podcast" hidden>
         <h2 class="sec" id="h-podcast">SEAN'S PODCAST</h2>
         <div class="pc-card">
+         <div class="pc-flex">
+          <img class="pc-cover" id="pcCover" src="podcast/cover.jpg" alt="Sean's Podcast cover art: the Seiver Ranch brand wearing vintage headphones">
+          <div class="pc-main">
           <div class="pc-name" id="pcName"></div>
           <div class="pc-tag" id="pcTag"></div>
           <div class="pc-latest" id="pcLatest"></div>
@@ -509,6 +515,8 @@
             <a id="pcListen" href="#" target="_blank" rel="noopener">Listen in browser</a>
             <a id="pcSubscribe" href="#" target="_blank" rel="noopener">Open RSS feed</a>
           </div>
+          </div>
+         </div>
         </div>
       </section>
     </div>
@@ -1163,6 +1171,7 @@
         if (pc.latestUrl) { dl.setAttribute("href", pc.latestUrl); li.setAttribute("href", pc.latestUrl); }
         else { dl.style.display = "none"; li.style.display = "none"; }
         document.getElementById("pcSubscribe").setAttribute("href", pc.rss);
+        var cov = document.getElementById("pcCover"); if (cov && pc.cover) cov.setAttribute("src", pc.cover);
       })();
     }
 
