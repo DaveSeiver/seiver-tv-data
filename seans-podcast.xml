@@ -6,7 +6,7 @@
     <atom:link href="https://tv.seiver.me/seans-podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from Seiver TV's Sunday edition. New episode every Monday at 10 AM CT. Content mirrors Seiver TV (tv.seiver.me) and is fact based, no conjecture.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:36:00 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://tv.seiver.me/podcast/cover.jpg"/>
@@ -20,8 +20,8 @@
       <description>Markets as of the Friday Nov 27, 2026 close, watchlist and portfolio movers, the week in brief, Hormuz oil flows, CD rates, a quick AI and local-agent update, weather at Houston, Plains, Rugby and L'Anse, and the full Science Deep Dive from Seiver TV's Sunday edition, Could Life Exist on Titan?</description>
       <pubDate>Sat, 28 Nov 2026 19:17:53 GMT</pubDate>
       <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3</guid>
-      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3" length="15449406" type="audio/mpeg"/>
-      <itunes:duration>32:08</itunes:duration>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3" length="14832126" type="audio/mpeg"/>
+      <itunes:duration>30:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
