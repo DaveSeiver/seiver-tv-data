@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from Seiver TV's Sunday edition. New episode every Monday at 10 AM CT. Content mirrors Seiver TV (tv.seiver.me) and is fact based, no conjecture.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:31:00 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -20,12 +20,12 @@
       <link>https://tv.seiver.me/</link>
     </image>
     <item>
-      <title>Sean's Podcast 2026-11-28 13:54</title>
-      <description>Sean's weekly catch-up for his walk, read by Aisha: markets as of the Friday Nov 27, 2026 close, watchlist and portfolio movers, the week in brief, Hormuz oil flows, the top CD yields at Schwab and eTrade, an AI and local-agent build update, last week's and next week's weather for Houston, Plains, Rugby and L'Anse, and the full Science Deep Dive from Seiver TV's Sunday edition, Could Life Exist on Titan?</description>
+      <title>Sean's Podcast 2026-11-28 14:29</title>
+      <description>Sean's weekly catch-up for his walk, read by Aisha: markets as of the Friday Nov 27, 2026 close, watchlist and portfolio movers, the week in brief, Hormuz oil flows, the top CD yields at Schwab and eTrade, an AI and local-agent build update, the week-ahead weather for Houston, Plains, Rugby and L'Anse, and the full Science Deep Dive, Could Life Exist on Titan?</description>
       <pubDate>Sat, 28 Nov 2026 19:17:53 GMT</pubDate>
       <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3</guid>
-      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3" length="13809342" type="audio/mpeg"/>
-      <itunes:duration>28:43</itunes:duration>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3" length="13592958" type="audio/mpeg"/>
+      <itunes:duration>28:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
