@@ -278,6 +278,17 @@
       .dd-src{margin-top:10px; font-size:12px; color:var(--muted);}
       .dd-src:empty{display:none;}
       .dd-src a{color:var(--accent-ink);}
+      /* Podcast (always last, below Picture of the Day; shown when the build carries podcast data) */
+      .pc-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:14px 16px;}
+      .pc-name{font-size:20px; font-weight:800; margin-bottom:4px;}
+      .pc-tag{font-size:14px; line-height:1.55;}
+      .pc-latest{margin-top:10px; font-size:14.5px;}
+      .pc-meta{font-size:12.5px; color:var(--muted); margin-top:2px;}
+      .pc-rss{margin-top:12px; font-size:12.5px; color:var(--muted);}
+      .pc-rss code{display:block; margin-top:4px; padding:8px 10px; background:var(--panel2, rgba(127,127,127,.08)); border:1px solid var(--line); font-size:12.5px; word-break:break-all; user-select:all;}
+      .pc-links{margin-top:12px; display:flex; flex-wrap:wrap; gap:10px;}
+      .pc-links a{display:inline-block; padding:9px 14px; border:1px solid var(--line); background:var(--panel); color:var(--accent-ink); font-weight:700; font-size:14px; text-decoration:none;}
+      .pc-links a:hover{text-decoration:underline;}
       .ready-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:12px 14px;}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
@@ -475,10 +486,30 @@
         </div>
       </section>
 
-      <!-- NASA APOD (always last) -->
+      <!-- NASA APOD -->
       <section aria-labelledby="h-apod">
         <h2 class="sec" id="h-apod">PICTURE OF THE DAY</h2>
         <div class="apod" id="apodCard"></div>
+      </section>
+
+      <!-- Sean's Weekly Podcast (always last; shown when the build
+           carries podcast data, in both editions). -->
+      <section id="sec-podcast" aria-labelledby="h-podcast" hidden>
+        <h2 class="sec" id="h-podcast">SEAN'S WEEKLY PODCAST</h2>
+        <div class="pc-card">
+          <div class="pc-name" id="pcName"></div>
+          <div class="pc-tag" id="pcTag"></div>
+          <div class="pc-latest" id="pcLatest"></div>
+          <div class="pc-meta" id="pcMeta"></div>
+          <div class="pc-rss">Subscribe in Podcast Addict (or any podcast app) — paste this RSS feed URL:
+            <code id="pcRss"></code>
+          </div>
+          <div class="pc-links">
+            <a id="pcDownload" href="#" download>Download latest episode</a>
+            <a id="pcListen" href="#" target="_blank" rel="noopener">Listen in browser</a>
+            <a id="pcSubscribe" href="#" target="_blank" rel="noopener">Open RSS feed</a>
+          </div>
+        </div>
       </section>
     </div>
 
@@ -519,6 +550,8 @@
       if (rdSec) rdSec.hidden = !(weekend && D.readiness && typeof D.readiness.score === "number");
       var ddSec = document.getElementById("sec-deepdive");
       if (ddSec) ddSec.hidden = !(D.deepDive && D.deepDive.paragraphs && D.deepDive.paragraphs.length);
+      var pcSec = document.getElementById("sec-podcast");
+      if (pcSec) pcSec.hidden = !(D.podcast && D.podcast.rss);
       var pfSec = document.getElementById("sec-portfolio");
       if (pfSec) pfSec.hidden = !(D.portfolio && D.portfolio.cells && D.portfolio.cells.length);
 
@@ -1108,6 +1141,28 @@
         cap.appendChild(el('<p class="desc">'+esc(a.explanation)+'</p>'));
         fig.appendChild(cap);
         card.appendChild(fig);
+      })();
+
+      /* Sean's Weekly Podcast — always the last section. Renders the
+         show name and tagline, the latest episode, the RSS feed URL
+         (copy into Podcast Addict to subscribe) and download / listen
+         links for the latest episode. Shown only when the build
+         carries podcast data. */
+      (function(){
+        var pc = D.podcast; if (!pc || !pc.rss) return;
+        document.getElementById("pcName").textContent = pc.name || "Sean's Weekly Podcast";
+        document.getElementById("pcTag").textContent = pc.tagline || "";
+        document.getElementById("pcLatest").textContent = pc.latestTitle ? ("Latest episode: " + pc.latestTitle) : "";
+        var meta = "";
+        if (pc.latestDate) meta = pc.latestDate;
+        if (pc.duration) meta += (meta ? " \u00b7 " : "") + pc.duration;
+        document.getElementById("pcMeta").textContent = meta;
+        document.getElementById("pcRss").textContent = pc.rss;
+        var dl = document.getElementById("pcDownload");
+        var li = document.getElementById("pcListen");
+        if (pc.latestUrl) { dl.setAttribute("href", pc.latestUrl); li.setAttribute("href", pc.latestUrl); }
+        else { dl.style.display = "none"; li.style.display = "none"; }
+        document.getElementById("pcSubscribe").setAttribute("href", pc.rss);
       })();
     }
 
