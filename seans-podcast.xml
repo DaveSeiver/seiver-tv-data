@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from Seiver TV's Sunday edition. New episode every Monday at 10 AM CT. Content mirrors Seiver TV (tv.seiver.me) and is fact based, no conjecture.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:06:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:22:22 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,31 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-11-29 09:16</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-11-29.jpg"/>
+      <description><![CDATA[<p>Sean's weekly catch-up for his walk, read by Aisha: markets as of the Friday Nov 27, 2026 close, including the gasoline and diesel crack spreads; his top ten holdings with the week's top news for each; the Week in Brief; breaking news from Spain and a U.S. bank failure; the Strait of Hormuz; the top CD yields at Schwab and eTrade; an AI and local-agent build update; space and science highlights; and the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar outlook for Plains. No deep dive this week — the Titan deep dive already aired in the November 28 episode.</p>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.marketbeat.com/instant-alerts/analyst-valero-energy-nyse-vlo-stock-dropped-to-hold-by-zacks-research-2026-11-28/">Valero cut to Hold by Zacks Research — MarketBeat</a></li>
+<li><a href="https://simplywall.st/stocks/us/energy/nyse-lng/cheniere-energy/news/cheniere-energy-lng-after-its-12b-notes-deal-still-looks-und">Cheniere closes $1.2B notes offering — Simply Wall St</a></li>
+<li><a href="https://www.ad-hoc-news.de/boerse/corporate-news/energy-transfer-stock-j-p-morgan-keeps-buy-sets-25-target/70562633">J.P. Morgan keeps Buy on Energy Transfer — AD HOC NEWS</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/">Google partners with Blue Origin on Project Suncatcher — Google blog</a></li>
+<li><a href="https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/">SpaceX scrubs USSF-380 launch — Spaceflight Now</a></li>
+<li><a href="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/">Cygnus cargo launch to the space station — Spaceflight Now</a></li>
+<li><a href="https://foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule">Spain votes in snap election — Fox News</a></li>
+<li><a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes">United Fidelity Bank seized — FDIC</a></li>
+<li><a href="https://thegist.space/space-news-for-saturday-november-28-2026.html">Red giant devours its companion — The Gist</a></li>
+<li><a href="https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine">Uganda launches mRNA Ebola vaccine trial — CNBC Africa</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3" length="4686846" type="audio/mpeg"/>
+      <itunes:duration>9:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-11-28 21:01</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-11-28.jpg"/>
