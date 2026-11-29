@@ -279,6 +279,7 @@
       .dd-src:empty{display:none;}
       .dd-src a{color:var(--accent-ink);}
       /* Podcast (always last, below Picture of the Day; shown when the build carries podcast data) */
+      .pc-sched{float:right;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--muted);text-transform:none}
       .pc-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:14px 16px;}
       .pc-flex{display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap;}
       .pc-cover{width:132px; height:132px; flex:0 0 auto; border:1px solid var(--line); box-shadow:var(--shadow);}
@@ -498,7 +499,7 @@
       <!-- Sean's Weekly Podcast (always last; shown when the build
            carries podcast data, in both editions). -->
       <section id="sec-podcast" aria-labelledby="h-podcast" hidden>
-        <h2 class="sec" id="h-podcast">SEAN'S PODCAST</h2>
+        <h2 class="sec" id="h-podcast">SEAN'S PODCAST<span class="pc-sched">New episodes Mondays, Wednesdays, Fridays and Sundays at 9 AM Central</span></h2>
         <div class="pc-card">
          <div class="pc-flex">
           <img class="pc-cover" id="pcCover" src="podcast/cover.jpg" alt="Sean's Podcast cover art: the Seiver Ranch brand wearing vintage headphones">
