@@ -1144,16 +1144,30 @@
     "lead": true
    },
    {
-    "symbol": "SILVER",
-    "price": 43.167,
+    "symbol": "GASOLINE CRACK",
+    "price": 19.5638,
     "spark": [
-     44.999,
-     44.318,
-     41.035,
-     43.147,
-     40.76,
-     40.052,
-     43.167
+     20.9798,
+     21.5842,
+     21.1334,
+     20.8568,
+     21.0306,
+     18.8966,
+     19.5638
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "DIESEL CRACK",
+    "price": 72.929,
+    "spark": [
+     83.5766,
+     82.7488,
+     80.7272,
+     75.125,
+     73.476,
+     71.825,
+     72.929
     ],
     "lead": true
    },
@@ -1174,7 +1188,7 @@
    },
    {
     "symbol": "BITCOIN",
-    "price": 59040.0117,
+    "price": 59344.4492,
     "spark": [
      61161.9102,
      61210.9844,
@@ -1182,7 +1196,7 @@
      60378.1992,
      60494.7109,
      59866.3711,
-     59040.0117
+     59344.4492
     ],
     "lead": true
    },
@@ -1803,7 +1817,7 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from the Sunday edition. Fact based, no conjecture.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-11-28 21:01",
+  "latestTitle": "Sean's Podcast 2026-11-28 17:27",
   "latestDate": "Saturday, November 28, 2026",
   "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3",
   "duration": "26 minutes",
