@@ -526,7 +526,6 @@
           <div class="pc-links">
             <a id="pcDownload" href="#" download>Download latest episode</a>
             <a id="pcListen" href="#" target="_blank" rel="noopener">Listen in browser</a>
-            <a id="pcSubscribe" href="#" target="_blank" rel="noopener">Open RSS feed</a>
           </div>
           </div>
           </div>
@@ -1182,7 +1181,6 @@
         var li = document.getElementById("pcListen");
         if (pc.latestUrl) { dl.setAttribute("href", pc.latestUrl); li.setAttribute("href", pc.latestUrl); }
         else { dl.style.display = "none"; li.style.display = "none"; }
-        document.getElementById("pcSubscribe").setAttribute("href", pc.rss);
         var cov = document.getElementById("pcCover"); if (cov && pc.cover) cov.setAttribute("src", pc.cover);
         var rec = document.getElementById("pcRecent");
         var rrow = document.getElementById("pcRecentRow");
