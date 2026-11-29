@@ -1,21 +1,19 @@
 {
- "version": 115,
- "asOf": "Sun Nov 29, 2026, 1:28 PM CT",
+ "version": 116,
+ "asOf": "Sun Nov 29, 2026, 5:08 PM CT",
  "edition": "weekend",
  "breaking": [
   {
    "tag": "World",
-   "headline": "Spain votes in snap election with far right in reach of power",
-   "fact": "Spaniards are voting today in a snap election called after parliament rejected housing reforms; polls close at 8 PM local time, with first results expected about an hour later. Final polls put the conservative People's Party first at about 31-32%, the Socialists at 29-31% and the far-right Vox at 17-19%, with the PP and Vox together projected at roughly 190 seats - above the 176 needed for a majority - which would put the far right in national government for the first time since Franco's death in 1975.",
-   "source": "Fox News",
-   "url": "https://foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule"
+   "headline": "Sánchez concedes as Spain's right wins a majority",
+   "fact": "Prime Minister Pedro Sánchez conceded defeat on Sunday after the conservative People's Party won 134 seats and the far-right Vox 53 — a combined majority in the 350-seat parliament that ends eight years of Socialist rule, with Vox set to enter national government for the first time since Spain's return to democracy.",
+   "url": "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/"
   },
   {
-   "tag": "US",
-   "headline": "Regulators seize United Fidelity Bank in biggest U.S. bank failure since 2024",
-   "fact": "The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday, Nov. 27, and the FDIC named First-Citizens Bank & Trust to assume substantially all of its $5.4 billion in deposits and purchase substantially all assets. The bank held about $5.9 billion in assets; the FDIC estimates a $1.83 billion hit to the Deposit Insurance Fund. Its 22 branches reopen as First Citizens branches; depositors keep all funds and coverage. It is the seventh U.S. bank failure of 2026 and the largest since Republic First in April 2024.",
-   "source": "FDIC",
-   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+   "tag": "World",
+   "headline": "Swiss voters narrowly back easing arms-export rules",
+   "fact": "Swiss voters approved easing the country's arms-export rules on Sunday, 54.3% to 45.7%, allowing sales to 36 partner countries even during conflicts — but exports to Ukraine remain barred under neutrality law, and the new rules take effect in the first half of 2027.",
+   "url": "https://www.devdiscourse.com/article/international/4013640-neutral-switzerland-votes-to-ease-weapons-exports"
   }
  ],
  "markets": [
@@ -303,7 +301,7 @@
    "price": "$210.33",
    "change": "+0.86%",
    "dir": "up",
-   "blurb": "Air Liquide closed at \u20ac191.96 in Paris on Friday, up 0.9% from Thursday's \u20ac190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of \u20ac194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.",
+   "blurb": "Air Liquide closed at €191.96 in Paris on Friday, up 0.9% from Thursday's €190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of €194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.",
    "spark": [
     187.58,
     187.66,
@@ -313,7 +311,7 @@
     192.06,
     191.96
    ],
-   "subTag": "\u20ac191.96 \u00d7 1.0957 (ECB Nov 27)",
+   "subTag": "€191.96 × 1.0957 (ECB Nov 27)",
    "yieldTag": null,
    "pct": "+0.86%"
   },
@@ -325,7 +323,7 @@
    "price": "$91.88",
    "change": "+10.98%",
    "dir": "up",
-   "blurb": "Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased \u2014 watch for that proof to land or fade.",
+   "blurb": "Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased — watch for that proof to land or fade.",
    "spark": [
     97.17,
     88.91,
@@ -346,7 +344,7 @@
    "price": "$91.67",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor \u2014 no drama by design \u2014 while AI names swing several percent a day.",
+   "blurb": "BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor — no drama by design — while AI names swing several percent a day.",
    "spark": [
     91.57,
     91.59,
@@ -430,7 +428,7 @@
    "price": "$150.49",
    "change": "+0.80%",
    "dir": "up",
-   "blurb": "Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out \u2014 updates only on smoking guns, not noise.",
+   "blurb": "Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out — updates only on smoking guns, not noise.",
    "spark": [
     145.98,
     125.53,
@@ -661,7 +659,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "flat",
-   "blurb": "SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it \u2014 the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.",
+   "blurb": "SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it — the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.",
    "spark": null,
    "subTag": "Yield published Nov 25 (Schwab)",
    "yieldTag": "7-day yield 3.79%"
@@ -682,68 +680,82 @@
  ],
  "weekInBrief": [
   {
-   "headline": "Tribunal rejects Argentina's bid to halt Falklands oil drilling",
-   "body": "The International Tribunal for the Law of the Sea ruled 18-3 on Saturday that it cannot hear Argentina's bid to suspend the Sea Lion oil project off the Falkland Islands, saying the case turns on sovereignty, which falls outside the sea-law convention. Drilling can proceed - the UK says not before March 2027, with first oil in early 2028 from a field holding an estimated 1.7 billion barrels - while a separate arbitration gets under way.",
-   "stamp": "Nov 28, 2026"
-  },
-  {
-   "headline": "Duterte's ICC trial opens Monday in The Hague",
-   "body": "Former Philippine president Rodrigo Duterte, 81, goes on trial Monday, Nov. 30, at the International Criminal Court on three counts of crimes against humanity - murder and attempted murder tied to his anti-drugs campaign between 2011 and 2019. Prosecutors say the charges cover a sample of 84 murders from as many as 30,000 killings; more than 500 victims are represented. He denies the charges, and the trial is expected to run well into 2027.",
-   "stamp": "Nov 29, 2026"
-  },
-  {
-   "headline": "OpenAI countersues Apple in trade-secrets fight",
-   "body": "OpenAI filed counterclaims against Apple on Friday, accusing the iPhone maker of stealing trade secrets about its unreleased AI devices and pressuring suppliers not to work on them, and of using employment practices designed to trap workers. Apple, which sued OpenAI in July, called the filing a distraction and says OpenAI employees deliberately stole its confidential hardware information. A jury trial is set for July 19, 2027.",
+   "headline": "Global equity funds log biggest weekly outflow in 14 months",
+   "body": "Investors pulled a net $22.73 billion from global equity funds in the week to November 25, the largest weekly outflow since September 2025, LSEG Lipper data showed — with worries over returns on AI spending and hawkish Federal Reserve comments damping risk appetite even as stocks rallied into the weekend.",
    "stamp": "Nov 27, 2026"
   },
   {
-   "headline": "College Board hit by AI-powered cyberattack; financial-aid form paused",
-   "body": "The College Board said Friday that hackers used sophisticated AI tools to breach the systems students use to create accounts and submit CSS Profile financial-aid applications, exposing basic account information for a small subset of users and triggering unauthorized password resets. New account creation and CSS Profile are temporarily suspended in the middle of application season; the College Board says there is no evidence test scores or content were accessed.",
-   "stamp": "Nov 28, 2026"
+   "headline": "Black Friday retail sales rise 5.8% as shoppers buy tech",
+   "body": "U.S. retail sales excluding gas and autos rose 5.8% on Black Friday from a year earlier, Mastercard SpendingPulse said, with online spending up 13.4% and in-store sales up 3.8% — the strongest in-store Black Friday since 2022 — led by electronics and software, up 7.9%.",
+   "stamp": "Nov 29, 2026"
+  },
+  {
+   "headline": "Over 90% of the Dells' 25 million funded child accounts sit unclaimed",
+   "body": "Michael Dell said Saturday that more than 90% of the 25 million Trump Accounts he and his wife Susan funded with $250 each — a $6.25 billion gift — remain unclaimed, urging parents to activate the accounts, which are already invested but cannot be managed until claimed.",
+   "stamp": "Nov 29, 2026"
+  },
+  {
+   "headline": "OPEC+ fails to agree on 2027 output plan as rifts emerge",
+   "body": "OPEC+ kept oil output targets unchanged for the first quarter of 2027 at Sunday's meeting but failed to agree on 2027 quotas after Iraq held up a production-capacity assessment, pushing the decision to June 2027 and leaving little clarity on next year's output policy.",
+   "stamp": "Nov 29, 2026"
   }
  ],
  "weekendStories": [
   {
-   "tag": "Animals",
-   "headline": "23 Texas rescue dogs get a fresh start in Minnesota",
-   "body": "A Thanksgiving-season transport dubbed the Great Gobble Getaway carried 23 rescue dogs and puppies from BARK Rescue in Clifton, Texas, on a two-day journey to Minnesota, where partner rescue Sota Saves will help them find forever homes. Among the passengers: Gauge, a young German Shepherd found with six broken ribs who recovered into a gentle companion, and Padme, a devoted mother who hid under a house to care for her seven puppies before her own turn came.",
-   "source": "iHeartDogs",
-   "url": "https://iheartdogs.com/success-story-great-gobble-getaway/"
+   "tag": "Houston",
+   "headline": "Houston crews rebuild Third Ward homes for mothers and seniors",
+   "body": "A Republic Services team and Rebuilding Together Houston spruced up two Third Ward landmarks — the Madge Bush Transitional Living Center for formerly homeless mothers and the Audrey Hoffman Lawson Senior Residences — with new roofs, HVAC and electrical upgrades, accessibility work and a volunteer-built playground, benches, tables and planter boxes, backed by a Neighborhood Promise grant.",
+   "source": "Waste & Recycling Workers Week",
+   "url": "https://wasterecyclingworkersweek.org/republic-services-houston-third-ward-neighborhood-promise/"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Kalispell diner serves its free Thanksgiving meal for the 40th year running",
+   "body": "Sykes Diner in Kalispell opened its doors again this Thanksgiving for a free community meal, a tradition now more than 40 years old. Volunteers served about 300 pounds each of turkey, green beans and potatoes to neighbors with nowhere else to go, many of them first-timers who called the gathering a huge blessing.",
+   "source": "Montana Express",
+   "url": "https://montana-express.com/local-news/kalispell-sykes-diner-serves-free-thanksgiving-meal-to-community"
   },
   {
    "tag": "Animals",
-   "headline": "Shelter pets across the U.S. get their own Thanksgiving feast",
-   "body": "Animal shelters across the country made sure their residents got a holiday meal of their own. The Humane Society for Tacoma & Pierce County hosted its Pawsgiving celebration on Nov. 24, serving dogs plates of chicken and vegetables topped with whipped cream and cats their own charcuterie boards, while Best Friends Animal Sanctuary in Kanab, Utah, prepared about 700 pounds of dog-friendly ingredients for its Dogsgiving feast.",
-   "source": "Paw Nation",
-   "url": "https://pawnation.com/news/shelter-dogs-thanksgiving-feast-pawsgiving-2026"
+   "headline": "9-year-old turns 700 leftover pumpkins into food for farm animals",
+   "body": "Jack Prescott of Norfolk, Virginia, collected 700 pumpkins from his neighbors on Saturday and hauled them in U-Haul vans to Northwest Pines Farm Animal Sanctuary in Chesapeake, where the pumpkins become nutritious treats for the animals — and keep food waste out of the landfill. He is still collecting, aiming for more than 1,000.",
+   "source": "Parade",
+   "url": "https://parade.com/news/9-year-old-turns-700-pumpkins-into-food-for-farm-animals"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Rescue flight beats the storm — and a rainbow greets the runway",
+   "body": "Volunteers in Merced County, California, loaded 100 dogs and 55 cats onto a transport plane in heavy rain, and a rainbow appeared over the runway just as the last animals boarded. The flight carried the animals to rescue partners, with community members sponsoring the travel crates and fundraising past its goal.",
+   "source": "Parade",
+   "url": "https://parade.com/news/merced-county-155-shelter-dogs-cats-flown-rescue-partners-rainbow-over-runway"
+  },
+  {
+   "tag": "Science",
+   "headline": "Riemann proof rewritten in 300,000 lines — and it still checks out",
+   "body": "The AI-assisted proof of the Riemann hypothesis cracked on November 20 by Anthropic mathematician Levent Alpöge working with Claude has now been rewritten in far leaner form: researcher Luke Sernau released a 300,000-line version on November 25, and a compact rewrite of about 76,000 lines has since passed independent kernel checks at MIT and Waterloo. The original 17-million-line Lean formalization was verified on November 21, but no human-readable account exists yet — mathematicians say it may take years to understand why it works.",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/?itm_source=related-content&itm_medium=parsely-api"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Zurich Zoo welcomes a baby gorilla named Asakana",
+   "body": "A male western lowland gorilla was born at Zurich Zoo on Sunday, November 22, the zoo's second baby gorilla since late July. First-time mother Haiba gave birth smoothly with the whole gorilla group gathered close, and the newborn has been named Asakana — a Lingala name, like his troop-mate Amata, born in July.",
+   "source": "Swiss Observer",
+   "url": "https://swissobserver.com/news/zurich-zoo-welcomes-second-baby-gorilla/"
   },
   {
    "tag": "Good News",
-   "headline": "A dying boy's wish becomes the world's first museum inside a children's hospital",
-   "body": "Walker Beery was nine when he died of brain cancer in 2021, after two years of surgeries and chemotherapy during which he longed for somewhere to play beyond his hospital room. Last week his family celebrated the opening of Walker's Imaginarium, a 15,000-square-foot children's museum inside Manning Family Children's in New Orleans - the first museum built inside a hospital - with Cajun dancing, a bayou, a Mardi Gras parade and wheelchair-accessible mini-golf, funded entirely by donations.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/"
+   "headline": "Purina's Thanksgiving push fills bowls for pets and veterans",
+   "body": "Purina is shipping more than 600,000 pounds of dog and cat food to 18 animal welfare organizations for the Thanksgiving holiday, while its Dog Chow brand marks 100 years with a float in the Macy's parade spotlighting PTSD service dogs for veterans — a program that has donated more than $2 million to train and place the dogs.",
+   "source": "Morningstar",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261123cg04981/purina-delivers-millions-of-meals-brings-people-and-pets-together-this-thanksgiving"
   },
   {
-   "tag": "Animals",
-   "headline": "Senior Golden Retriever gently welcomes his new rescue puppy sister",
-   "body": "Bruce, a senior Golden Retriever, wasn't sure about a new puppy - until he met Denali, a rescue pup found in Muncie, Indiana, with her six siblings and their underweight mother. In their first meeting, captured on video, Denali licked her big brother's paw while Bruce gently sniffed her, taking his time to get acquainted. His family says the calm, affectionate introduction has them convinced Bruce will be the best big brother.",
-   "source": "DogTime",
-   "url": "https://dogtime.com/news/240984-senior-golden-retriever-welcomes-rescue-puppy-family"
-  },
-  {
-   "tag": "Animals",
-   "headline": "The world's largest sea turtle is finding new nesting beaches in Ecuador",
-   "body": "Researchers documented a record number of eastern Pacific leatherback nests along Ecuador's beaches during the 2025-26 season, more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. One female, Bella, laid 146 eggs at Playa de Crucita and 134 hatched - a 91.8% success rate. The critically endangered population, down more than 90% since the 1980s, may be adapting to warming oceans by seeking cooler coastlines.",
-   "source": "ScienceDaily",
-   "url": "https://sciencedaily.com/releases/2026/11/261127203623.htm"
-  },
-  {
-   "tag": "North Dakota",
-   "headline": "Native foods are coming back to school lunch trays across the Plains",
-   "body": "Schools and tribes across the country are putting bison, wild rice, blue Hopi corn and other traditional foods back on lunch trays, reversing more than a century of federal policy that worked to erase them. In Wyoming, the Buffalo Youth Nation Project's first harvest this year is supplying blue Hopi corn and fresh produce to schools and food lodges on the Wind River Reservation, while its buffalo herd feeds students on Standing Rock - food sovereignty, served one lunch at a time.",
-   "source": "The 74",
-   "url": "https://www.the74million.org/article/hopi-corn-chokecherry-gravy-feeding-students-taste-for-native-foods-culture/"
+   "tag": "Good News",
+   "headline": "Strangers give a shuttered taco shop owner $107,000 to start over",
+   "body": "Adam Randall's Tio's Tacos in Roseville, Minnesota, was doing well until the mall closed its food court in October and he had to shut down. After an influencer shared his story while Randall and his son were hauling out the kitchen equipment, strangers donated more than $107,000 to help him start over.",
+   "source": "Substack",
+   "url": "https://aaronparnas.substack.com/p/important-sunday-update-major-good-651"
   }
  ],
  "hormuz": {
@@ -756,37 +768,37 @@
   "stats": ""
  },
  "comic": {
-  "title": "Python",
-  "image": "https://imgs.xkcd.com/comics/python.png",
-  "alt": "I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you.",
-  "url": "https://xkcd.com/353/",
-  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
-  "note": "I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you."
+  "title": "Ivory Tower Elites",
+  "image": "https://imgs.xkcd.com/comics/ivory_tower_elites.png",
+  "alt": "These ivory tower elites are flouting both CITES and municipal building codes.",
+  "url": "https://xkcd.com/3328/",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "note": "These ivory tower elites are flouting both CITES and municipal building codes."
  },
  "space": [
   {
    "tag": "Space",
-   "headline": "Red giant devours its stellar 'Bao bun' companion",
-   "body": "Astronomers watched a red giant in the Andromeda galaxy - nicknamed Big Bao - devour its smaller companion, Little Bao, in a stellar merger dubbed AT2025abao. Over two years the pair brightened, and in October 2025 the collision ejected material at 1.8 million miles per hour, producing a luminous flash captured by ZTF, WINTER, JWST and other observatories. The observations give astronomers a rare front-row seat to how binary stars merge.",
-   "url": "https://thegist.space/space-news-for-saturday-november-28-2026.html"
+   "headline": "Amateur astronomers and AI spot a potential dwarf planet",
+   "body": "Amateur astronomers working with AI found a candidate dwarf planet in early data from the Vera C. Rubin Observatory in Chile, Scientific American reported. The object, about 590 km across, was spotted in commissioning images from April and May 2025 and confirmed by matching roughly 50 billion potential orbits against archived telescope images — the second such candidate found in the same crowded patch of sky in weeks.",
+   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+  },
+  {
+   "tag": "Space",
+   "headline": "ESO warns million-satellite approval would alter the night sky for everyone",
+   "body": "The European Southern Observatory said on November 26 that the FCC's approval of SpaceX's plan to deploy one million satellites as orbital data centres would fundamentally alter the night sky for everyone, not just astronomers. Its peer-reviewed analysis found satellite trails would become pervasive in long exposures, alongside radio noise, launch pollution and collision risk in low-Earth orbit.",
+   "url": "https://messenger.eso.org/public/news/eso2614/"
   },
   {
    "tag": "Science",
-   "headline": "Uganda launches Africa's first mRNA Ebola vaccine trial",
-   "body": "Uganda said Friday it has launched Africa's first clinical trial of an mRNA vaccine against the Bundibugyo species of Ebola, the strain behind the outbreak in Congo that is now the second-largest on record. Run with Moderna, the Phase I trial will enroll about 224 volunteers aged 1 to 65 - the first time the candidate is tested in children - and follows a first human trial that began in Canada in August.",
-   "url": "https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"
+   "headline": "Quantum measurement record set with 500-photon probes",
+   "body": "Researchers from Tsinghua University and partners reported a quantum precision measurement scheme using focused states of up to 500 photons, published in Nature on November 25. A 400-photon probe measured tiny displacements about nine times more precisely than the standard quantum limit, with readout efficiency above 90 percent.",
+   "url": "https://thequbitreport.com/sensing-metrology/2026/11/29/tsinghua-team-sets-quantum-precision-measurement-record-with-500-photon-probes/"
   },
   {
    "tag": "Science",
-   "headline": "Ancient rocks pinpoint when Earth's tectonic engine switched on",
-   "body": "A chemical fingerprint preserved in rocks from around the world vanishes abruptly about 2.5 billion years ago, Curtin University researchers report in Proceedings of the Royal Society A. Rocks older than that carry the signature of ancient crust formed about 4 billion years ago, melted and remelted in place; younger rocks do not. The team reads the disappearance as the moment Earth shifted to modern-style plate tectonics, recycling crust on a planetary scale.",
-   "url": "https://sciencedaily.com/releases/2026/11/261128193114.htm"
-  },
-  {
-   "tag": "Science",
-   "headline": "Blackbirds know which snakes are too dangerous to attack",
-   "body": "Red-winged blackbirds defending their nests in western Oregon struck harmless gopher snake models more than 80 times but hit rattlesnake models just once, Oregon State researchers report in Behavioral Ecology. Rattlesnakes vanished from the area west of the Cascades in the 1800s, so today's blackbirds have likely never met one - yet they held back from contact with the venomous species, suggesting an inborn ability to read danger cues such as the viper's shape or rattle.",
-   "url": "https://sciencedaily.com/releases/2026/11/261126063328.htm"
+   "headline": "Lab experiment catches electrons gaining energy in magnetic reconnection",
+   "body": "Time-resolved measurements in the PHASMA experiment at West Virginia University revealed how plasma waves energize electrons during magnetic reconnection, the process that releases stored magnetic energy across the universe, in a study published in Physical Review Letters on November 25.",
+   "url": "https://risolnet.com/science-technology-news-review-november-29-2026/"
   }
  ],
  "cdRates": {
@@ -838,65 +850,65 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Thu, Nov 19, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
    "name": "Houston Winter Condo",
    "detail": "ZIP 77056",
-   "tempF": 68,
-   "conditions": "Partly Cloudy",
+   "tempF": 61,
+   "conditions": "Partly Sunny",
    "icon": "partly",
    "alerts": "Wind Advisory until 6:00 PM CST",
-   "extra": "Humidity 83% \u00b7 Wind WNW 16 mph, gusts 28 mph",
-   "today": "Partly Cloudy, high 69\u00b0F",
-   "tonight": "Partly Cloudy, low 44\u00b0F",
-   "tomorrow": "Sunny, high 65\u00b0F"
+   "extra": "Humidity 38% · Wind NW 15 mph, gusts 25 mph",
+   "today": "Partly Sunny, high 68°F",
+   "tonight": "Mostly Cloudy, low 45°F",
+   "tomorrow": "Sunny, high 64°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "Sanders County",
-   "tempF": 26,
-   "conditions": "Fog",
-   "icon": "fog",
+   "tempF": 36,
+   "conditions": "Chance of Rain and Snow",
+   "icon": "rain",
    "alerts": "",
-   "extra": "Humidity 100% \u00b7 Wind calm",
-   "today": "Cloudy, high 37\u00b0F",
-   "tonight": "Cloudy, low 34\u00b0F",
-   "tomorrow": "Showers, high 41\u00b0F"
+   "extra": "Humidity 81% · Wind ENE 1 mph",
+   "today": "Chance of Rain and Snow, high 38°F",
+   "tonight": "Chance of Rain and Snow, low 31°F",
+   "tomorrow": "Light Rain Likely, high 44°F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "Pierce County",
-   "tempF": 26,
-   "conditions": "Cloudy",
-   "icon": "clouds",
+   "tempF": 23,
+   "conditions": "Partly Sunny",
+   "icon": "partly",
    "alerts": "",
-   "extra": "Humidity 80% \u00b7 Wind NNW 11 mph, gusts 18 mph",
-   "today": "Partly Cloudy, high 29\u00b0F",
-   "tonight": "Partly Cloudy, low 16\u00b0F",
-   "tomorrow": "Mostly Cloudy, high 36\u00b0F"
+   "extra": "Humidity 74% · Wind NW 7 mph",
+   "today": "Partly Sunny, high 30°F",
+   "tonight": "Mostly Cloudy, low 15°F",
+   "tomorrow": "Mostly Cloudy, high 34°F"
   },
   {
-   "name": "Seiver Lodge \u2014 L'Anse, MI",
+   "name": "Seiver Lodge — L'Anse, MI",
    "detail": "Baraga County",
-   "tempF": 35,
-   "conditions": "Cloudy",
-   "icon": "clouds",
-   "alerts": "Small Craft Advisory until Mon 8:00 AM EST",
-   "extra": "Humidity 83% \u00b7 Wind W 7 mph",
-   "today": "Cloudy, high 36\u00b0F",
-   "tonight": "Cloudy, low 29\u00b0F",
-   "tomorrow": "AM Clouds/PM Sun, high 33\u00b0F"
+   "tempF": 32,
+   "conditions": "Scattered Snow Showers",
+   "icon": "snow",
+   "alerts": "",
+   "extra": "Humidity 88% · Wind NW 5 mph",
+   "today": "Scattered Snow Showers, high 32°F",
+   "tonight": "Scattered Snow Showers, low 28°F",
+   "tomorrow": "Snow Showers then Partly Sunny, high 33°F"
   }
  ],
  "apod": {
   "date": "November 29, 2026",
-  "title": "Barnard 68: Dark Molecular Cloud",
-  "credit": "FORS Team, 8.2-meter VLT Antu, ESO \u2014 NASA Astronomy Picture of the Day, Nov. 29, 2026",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
-  "explanation": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.",
-  "pageUrl": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  "title": "Webb Reveals New Details in Supernova Remnant",
+  "credit": "NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI) — NASA Image of the Day, Nov. 24, 2026",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/11/STScI-01M6PRXJ9A7S81CH1C9SJP1MB0.jpg?w=900&h=900&fit=clip",
+  "explanation": "NASA's James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A in this high-resolution, mid-infrared image released on Nov. 23, 2026. The remnant is the cloud of gas and dust left after a massive star exploded, and it will eventually seed a new generation of stars and planets. By mapping the dust's composition, Webb found evidence that layers inside the original star merged just hours before it went supernova — a shell merger that changed the star's structure and the elements its explosion scattered into the galaxy.",
+  "pageUrl": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/"
  },
  "aiModels": [
   {
@@ -909,9 +921,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) \u00b7 ~24GB",
+   "size": "74B (9B active) · ~24GB",
    "speed": "~84"
   },
   {
@@ -923,20 +935,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) \u00b7 ~20GB",
-   "speed": "~40\u201376"
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "size": "120B (12B active) · ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "hw": "NVIDIA GPU — DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -945,21 +957,21 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "size": "117B (5.1B active) · ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   }
  ],
  "aqiMap": {
   "image": "aqi-map.jpg",
-  "stamp": "Sun Nov 29, 2026, 1:00 PM CT",
+  "stamp": "Sun Nov 29, 2026, 4:00 PM CT",
   "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"
  },
  "aiHardware": [
@@ -974,7 +986,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -986,7 +998,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -998,21 +1010,21 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99 (list $4,799.99)",
-   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 76,
-  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
  },
  "buildStack": {
   "pieces": [
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "\u2605 Frontrunner \u2014 watching price",
+    "status": "★ Frontrunner — watching price",
     "cost": "$5,999"
    },
    {
@@ -1041,7 +1053,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -1821,17 +1833,17 @@
  "deepDive": {
   "title": "Could Life Exist on Titan?",
   "paragraphs": [
-   "Titan, Saturn's largest moon, is the only world besides Earth known to have stable liquid on its surface. It has rain, rivers, lakes and seas \u2014 but they are made of liquid methane and ethane, at a surface temperature of about 94 kelvin (\u2212179 \u00b0C), cold enough that water ice forms the bedrock and behaves like rock. Deep below that frozen crust there is probably a second, entirely different body of liquid: water, kept from freezing by dissolved ammonia and salts. So the question \"could life exist on Titan?\" is really two questions. Could anything live in the hydrocarbon lakes? And could anything live in the buried water ocean? The honest answer, as of late 2026, is that neither has any evidence behind it \u2014 but the two possibilities are in very different shape, and the last two years of research have moved both.",
-   "Start with the setting. Titan's atmosphere is about 1.5 times as thick as Earth's at the surface and is mostly nitrogen with roughly 5 percent methane. Sunlight and energetic particles from Saturn's magnetosphere continually break methane and nitrogen apart, and the fragments recombine into a rich inventory of organic molecules \u2014 ethane, acetylene, hydrogen cyanide, benzene and many more \u2014 plus a haze of complex organic particles called tholins that slowly settles onto the surface. Titan's equatorial dunes are, in effect, sand made of organic material. The methane also runs a weather cycle much like Earth's water cycle: it evaporates, forms clouds and falls as rain. In 2025, observations with the James Webb Space Telescope and the Keck II telescope, published in Nature Astronomy, caught methane clouds convecting \u2014 rising to higher altitudes \u2014 over the northern lakes region, and Webb made the first definitive detection of the methyl radical, a short-lived molecule that is the first step in methane's conversion into heavier organics. The chemistry factory is still running today.",
-   "The surface liquids are real and increasingly well characterized. The largest sea, Kraken Mare, covers an area comparable to the Caspian Sea. A 2024 analysis of Cassini's bistatic radar experiments, published in Nature Communications, found that the seas' composition varies from place to place: the rivers feeding them appear to be nearly pure methane, flowing into seas richer in ethane \u2014 a cryogenic echo of fresh river water meeting a salty ocean. The open seas were remarkably calm when Cassini observed them, with surface roughness of no more than a few millimetres.",
-   "Could life swim in those seas? It would face a fundamental problem: compartments. Every Earth cell is wrapped in a membrane of molecules that assemble in water. In liquid methane, a membrane would have to work inside-out. In 2015, researchers at Cornell proposed a candidate: a small nitrogen-bearing molecule called vinyl cyanide (acrylonitrile), which their simulations suggested could self-assemble in liquid methane into hollow spheres dubbed \"azotosomes.\" The idea gained ground in 2017 when radio astronomers using ALMA confirmed that vinyl cyanide is genuinely present in Titan's atmosphere; one estimate held that Ligeia Mare contains enough of it to build membranes for some ten million cells per cubic centimetre \u2014 a statement about ingredients, not about cells. In July 2025, a paper in the International Journal of Astrobiology by Christian Mayer and Conor Nixon proposed a different, purely theoretical route to cell-like structures: methane rain splashing on a lake coated with a film of amphiphile molecules could throw up coated droplets that, landing back on the surface, pick up a second layer and become stable double-walled vesicles.",
-   "Then came the first actual laboratory test of the azotosome idea, and it failed. In March 2026, Tuan Vu and Robert Hodyss at NASA's Jet Propulsion Laboratory reported in Science Advances that when they sprinkled solid vinyl cyanide onto supercold liquid ethane, the two formed a stable co-crystal \u2014 an ordered solid \u2014 rather than membranes; in liquid methane, no azotosomes formed either. The result matched quantum-mechanical calculations published in 2020 that had predicted crystallization instead of self-assembly. This does not disprove lake life: the vesicle mechanism of Mayer and Nixon does not depend on azotosomes, and a separate 2025 result, published in PNAS by a Chalmers\u2013JPL team, showed that hydrogen cyanide \u2014 a strongly polar molecule central to prebiotic chemistry \u2014 can insert itself into crystals with methane and ethane, breaking the usual \"like dissolves like\" rule and suggesting polar ingredients may be more available in Titan's lakes than assumed. But the leading membrane candidate did not survive contact with a laboratory, and most specialists now treat hydrocarbon-lake life as a long shot. A 2026 review of Titan's habitability in Frontiers in Astronomy and Space Sciences states the mainstream view plainly: hydrocarbon-based life is considered unlikely under Titan's surface conditions, partly because at 94 K chemical reactions run extremely slowly, leaving little energy throughput to sustain anything like metabolism.",
-   "The lakes do at least offer food, in principle. In 2005, Chris McKay and Heather Smith proposed that methane-based organisms could make a living by reacting hydrogen with acetylene to produce methane \u2014 acetylene being the most energy-rich food the atmosphere delivers. Cassini data published in 2010 fit the prediction in an intriguing way: hydrogen produced high in the atmosphere flows downward and disappears at the surface, and acetylene is unexpectedly scarce in surface spectra. But both observations also have non-biological explanations, such as mineral surfaces catalyzing the same reaction, and the scientists involved said at the time that this was a long way from evidence of life. It still is.",
-   "The second habitat is the deep one. In 2012, Cassini's gravity measurements, reported in Science, showed that Titan flexes under Saturn's tides far too much to be solid ice and rock: the tidal Love number of about 0.6 implied a global ocean of liquid water beneath an ice shell, probably laced with ammonia, which acts as antifreeze. For a decade that made Titan an \"ocean world\" like Europa and Enceladus. The picture has since been revised twice. A 2024 reanalysis in Nature Astronomy obtained a lower Love number, around 0.375, implying a less dense \u2014 more nearly fresh or ammonia-bearing \u2014 ocean, one that might sit in closer contact with the rocky core, which would help habitability by letting minerals leach into the water. Then, in December 2025, a Jet Propulsion Laboratory team led by Flavio Petricca published a reanalysis in Nature arguing that the way Titan dissipates tidal energy fits a \"mushy\" interior better than an ocean: roughly 170 kilometres of ordinary ice over several hundred kilometres of high-pressure ice, with slush layers and pockets of meltwater rather than one connected sea. The authors stress that warm, organic-bearing water pockets could still be habitable \u2014 but they would be smaller, isolated habitats, and the result is new and contested, not a settled replacement for the ocean model.",
-   "Even if the ocean exists in full, feeding anything in it is a problem. Organic material must travel from the surface, through a thick ice shell, or be released from Titan's organic-rich rocky core. A 2025 bioenergetic study in The Planetary Science Journal, led by Antonin Affholder, modeled microbes in the ocean fermenting the amino acid glycine and found that the supply of usable organics is so thin that the whole ocean might support only a few kilograms of biomass \u2014 on average, less than one cell per litre of water. An environment can be habitable and still be essentially empty, and a biosphere that sparse would be almost impossible to detect from outside.",
-   "Between the lakes and the deep water sit temporary habitats that may matter most for origins. When an impact blasts a crater into Titan's ice, it melts a pool of liquid water that mixes with the organic material carpeting the surface. Modeling of Selk crater \u2014 an impact structure about 80 kilometres wide \u2014 suggests such pools can stay liquid for thousands of years, in some models tens of thousands, especially if the crust contains insulating methane clathrates. Laboratory experiments mixing Titan-like organics with water produce amino acids and nucleobases, the building blocks of proteins and DNA. A December 2025 thermodynamics study in The Planetary Science Journal found that in a Selk-like pool, ammonia is the swing ingredient: without it, only a few amino acids are readily accessible; with even a small amount, nearly the full set becomes thermodynamically plausible. Cryovolcanic flows \u2014 ammonia-water melts erupting from inside \u2014 offer the same water-meets-organics chemistry but freeze much faster. These are places where life could conceivably start, not necessarily where it could persist.",
-   "The next evidence will come from Dragonfly, NASA's rotorcraft mission, built by the Johns Hopkins Applied Physics Laboratory. It is scheduled to launch in July 2028 on a Falcon Heavy and arrive at Titan in 2034, landing in the equatorial Shangri-La dune fields and hopping over several years toward Selk crater, drilling into the surface and analyzing samples with a mass spectrometer. Its principal investigator, Elizabeth Turtle, is explicit about its limits: Dragonfly is not a life-detection mission. It is designed to inventory Titan's organic chemistry and to test whether the water-and-organics chemistry at Selk actually produced complex molecules such as amino acids \u2014 in other words, to measure how far prebiotic chemistry got. It will not visit the polar lakes, and it cannot reach the deep ocean. Those questions await some future mission.",
-   "So: could life exist on Titan? The ingredients are not in doubt \u2014 abundant organics, two kinds of liquid, and real if modest energy sources. What is in doubt is whether all three ever coincide, at strength, for long enough. The current verdict of the field is something like this: life in the methane lakes looks unlikely after the azotosome's laboratory failure, though the vesicle question is not fully closed; a sparse water-based biosphere deep underground remains possible, but the ocean itself is now in question and any biosphere there would likely be vanishingly small; and prebiotic chemistry in melt pools like Selk's very likely did run \u2014 which Dragonfly can test directly. What would change the picture is specific: membrane-like structures actually observed in a lake, a strong imbalance of left- and right-handed molecules in Selk's deposits, or chemistry in the deep interior that no abiotic process can explain. Until a mission brings back something like that, Titan remains what the evidence says it is: the most chemically promising moon we know, with no confirmed biology at all."
+   "Titan, Saturn's largest moon, is the only world besides Earth known to have stable liquid on its surface. It has rain, rivers, lakes and seas — but they are made of liquid methane and ethane, at a surface temperature of about 94 kelvin (−179 °C), cold enough that water ice forms the bedrock and behaves like rock. Deep below that frozen crust there is probably a second, entirely different body of liquid: water, kept from freezing by dissolved ammonia and salts. So the question \"could life exist on Titan?\" is really two questions. Could anything live in the hydrocarbon lakes? And could anything live in the buried water ocean? The honest answer, as of late 2026, is that neither has any evidence behind it — but the two possibilities are in very different shape, and the last two years of research have moved both.",
+   "Start with the setting. Titan's atmosphere is about 1.5 times as thick as Earth's at the surface and is mostly nitrogen with roughly 5 percent methane. Sunlight and energetic particles from Saturn's magnetosphere continually break methane and nitrogen apart, and the fragments recombine into a rich inventory of organic molecules — ethane, acetylene, hydrogen cyanide, benzene and many more — plus a haze of complex organic particles called tholins that slowly settles onto the surface. Titan's equatorial dunes are, in effect, sand made of organic material. The methane also runs a weather cycle much like Earth's water cycle: it evaporates, forms clouds and falls as rain. In 2025, observations with the James Webb Space Telescope and the Keck II telescope, published in Nature Astronomy, caught methane clouds convecting — rising to higher altitudes — over the northern lakes region, and Webb made the first definitive detection of the methyl radical, a short-lived molecule that is the first step in methane's conversion into heavier organics. The chemistry factory is still running today.",
+   "The surface liquids are real and increasingly well characterized. The largest sea, Kraken Mare, covers an area comparable to the Caspian Sea. A 2024 analysis of Cassini's bistatic radar experiments, published in Nature Communications, found that the seas' composition varies from place to place: the rivers feeding them appear to be nearly pure methane, flowing into seas richer in ethane — a cryogenic echo of fresh river water meeting a salty ocean. The open seas were remarkably calm when Cassini observed them, with surface roughness of no more than a few millimetres.",
+   "Could life swim in those seas? It would face a fundamental problem: compartments. Every Earth cell is wrapped in a membrane of molecules that assemble in water. In liquid methane, a membrane would have to work inside-out. In 2015, researchers at Cornell proposed a candidate: a small nitrogen-bearing molecule called vinyl cyanide (acrylonitrile), which their simulations suggested could self-assemble in liquid methane into hollow spheres dubbed \"azotosomes.\" The idea gained ground in 2017 when radio astronomers using ALMA confirmed that vinyl cyanide is genuinely present in Titan's atmosphere; one estimate held that Ligeia Mare contains enough of it to build membranes for some ten million cells per cubic centimetre — a statement about ingredients, not about cells. In July 2025, a paper in the International Journal of Astrobiology by Christian Mayer and Conor Nixon proposed a different, purely theoretical route to cell-like structures: methane rain splashing on a lake coated with a film of amphiphile molecules could throw up coated droplets that, landing back on the surface, pick up a second layer and become stable double-walled vesicles.",
+   "Then came the first actual laboratory test of the azotosome idea, and it failed. In March 2026, Tuan Vu and Robert Hodyss at NASA's Jet Propulsion Laboratory reported in Science Advances that when they sprinkled solid vinyl cyanide onto supercold liquid ethane, the two formed a stable co-crystal — an ordered solid — rather than membranes; in liquid methane, no azotosomes formed either. The result matched quantum-mechanical calculations published in 2020 that had predicted crystallization instead of self-assembly. This does not disprove lake life: the vesicle mechanism of Mayer and Nixon does not depend on azotosomes, and a separate 2025 result, published in PNAS by a Chalmers–JPL team, showed that hydrogen cyanide — a strongly polar molecule central to prebiotic chemistry — can insert itself into crystals with methane and ethane, breaking the usual \"like dissolves like\" rule and suggesting polar ingredients may be more available in Titan's lakes than assumed. But the leading membrane candidate did not survive contact with a laboratory, and most specialists now treat hydrocarbon-lake life as a long shot. A 2026 review of Titan's habitability in Frontiers in Astronomy and Space Sciences states the mainstream view plainly: hydrocarbon-based life is considered unlikely under Titan's surface conditions, partly because at 94 K chemical reactions run extremely slowly, leaving little energy throughput to sustain anything like metabolism.",
+   "The lakes do at least offer food, in principle. In 2005, Chris McKay and Heather Smith proposed that methane-based organisms could make a living by reacting hydrogen with acetylene to produce methane — acetylene being the most energy-rich food the atmosphere delivers. Cassini data published in 2010 fit the prediction in an intriguing way: hydrogen produced high in the atmosphere flows downward and disappears at the surface, and acetylene is unexpectedly scarce in surface spectra. But both observations also have non-biological explanations, such as mineral surfaces catalyzing the same reaction, and the scientists involved said at the time that this was a long way from evidence of life. It still is.",
+   "The second habitat is the deep one. In 2012, Cassini's gravity measurements, reported in Science, showed that Titan flexes under Saturn's tides far too much to be solid ice and rock: the tidal Love number of about 0.6 implied a global ocean of liquid water beneath an ice shell, probably laced with ammonia, which acts as antifreeze. For a decade that made Titan an \"ocean world\" like Europa and Enceladus. The picture has since been revised twice. A 2024 reanalysis in Nature Astronomy obtained a lower Love number, around 0.375, implying a less dense — more nearly fresh or ammonia-bearing — ocean, one that might sit in closer contact with the rocky core, which would help habitability by letting minerals leach into the water. Then, in December 2025, a Jet Propulsion Laboratory team led by Flavio Petricca published a reanalysis in Nature arguing that the way Titan dissipates tidal energy fits a \"mushy\" interior better than an ocean: roughly 170 kilometres of ordinary ice over several hundred kilometres of high-pressure ice, with slush layers and pockets of meltwater rather than one connected sea. The authors stress that warm, organic-bearing water pockets could still be habitable — but they would be smaller, isolated habitats, and the result is new and contested, not a settled replacement for the ocean model.",
+   "Even if the ocean exists in full, feeding anything in it is a problem. Organic material must travel from the surface, through a thick ice shell, or be released from Titan's organic-rich rocky core. A 2025 bioenergetic study in The Planetary Science Journal, led by Antonin Affholder, modeled microbes in the ocean fermenting the amino acid glycine and found that the supply of usable organics is so thin that the whole ocean might support only a few kilograms of biomass — on average, less than one cell per litre of water. An environment can be habitable and still be essentially empty, and a biosphere that sparse would be almost impossible to detect from outside.",
+   "Between the lakes and the deep water sit temporary habitats that may matter most for origins. When an impact blasts a crater into Titan's ice, it melts a pool of liquid water that mixes with the organic material carpeting the surface. Modeling of Selk crater — an impact structure about 80 kilometres wide — suggests such pools can stay liquid for thousands of years, in some models tens of thousands, especially if the crust contains insulating methane clathrates. Laboratory experiments mixing Titan-like organics with water produce amino acids and nucleobases, the building blocks of proteins and DNA. A December 2025 thermodynamics study in The Planetary Science Journal found that in a Selk-like pool, ammonia is the swing ingredient: without it, only a few amino acids are readily accessible; with even a small amount, nearly the full set becomes thermodynamically plausible. Cryovolcanic flows — ammonia-water melts erupting from inside — offer the same water-meets-organics chemistry but freeze much faster. These are places where life could conceivably start, not necessarily where it could persist.",
+   "The next evidence will come from Dragonfly, NASA's rotorcraft mission, built by the Johns Hopkins Applied Physics Laboratory. It is scheduled to launch in July 2028 on a Falcon Heavy and arrive at Titan in 2034, landing in the equatorial Shangri-La dune fields and hopping over several years toward Selk crater, drilling into the surface and analyzing samples with a mass spectrometer. Its principal investigator, Elizabeth Turtle, is explicit about its limits: Dragonfly is not a life-detection mission. It is designed to inventory Titan's organic chemistry and to test whether the water-and-organics chemistry at Selk actually produced complex molecules such as amino acids — in other words, to measure how far prebiotic chemistry got. It will not visit the polar lakes, and it cannot reach the deep ocean. Those questions await some future mission.",
+   "So: could life exist on Titan? The ingredients are not in doubt — abundant organics, two kinds of liquid, and real if modest energy sources. What is in doubt is whether all three ever coincide, at strength, for long enough. The current verdict of the field is something like this: life in the methane lakes looks unlikely after the azotosome's laboratory failure, though the vesicle question is not fully closed; a sparse water-based biosphere deep underground remains possible, but the ocean itself is now in question and any biosphere there would likely be vanishingly small; and prebiotic chemistry in melt pools like Selk's very likely did run — which Dragonfly can test directly. What would change the picture is specific: membrane-like structures actually observed in a lake, a strong imbalance of left- and right-handed molecules in Selk's deposits, or chemistry in the deep interior that no abiotic process can explain. Until a mission brings back something like that, Titan remains what the evidence says it is: the most chemically promising moon we know, with no confirmed biology at all."
   ],
   "sources": [
    {
@@ -1855,7 +1867,7 @@
     "url": "https://science.nasa.gov/missions/webb/webbs-titan-forecast-partly-cloudy-with-occasional-methane-showers/"
    },
    {
-    "label": "NASA \u2014 the Dragonfly mission",
+    "label": "NASA — the Dragonfly mission",
     "url": "https://science.nasa.gov/solar-system/nasas-dragonfly-mission-sets-sights-on-titans-mysteries/"
    }
   ]
