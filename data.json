@@ -1,1 +1,1863 @@
-{"version":113,"asOf":"Sun Nov 29, 2026, 8:14 AM CT","edition":"weekend","breaking":[{"tag":"World","headline":"Spain votes in snap election with far right in reach of power","fact":"Spaniards are voting today in a snap election called after parliament rejected housing reforms; polls close at 8 PM local time, with first results expected about an hour later. Final polls put the conservative People's Party first at about 31-32%, the Socialists at 29-31% and the far-right Vox at 17-19%, with the PP and Vox together projected at roughly 190 seats - above the 176 needed for a majority - which would put the far right in national government for the first time since Franco's death in 1975.","source":"Fox News","url":"https://foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule"},{"tag":"US","headline":"Regulators seize United Fidelity Bank in biggest U.S. bank failure since 2024","fact":"The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday, Nov. 27, and the FDIC named First-Citizens Bank & Trust to assume substantially all of its $5.4 billion in deposits and purchase substantially all assets. The bank held about $5.9 billion in assets; the FDIC estimates a $1.83 billion hit to the Deposit Insurance Fund. Its 22 branches reopen as First Citizens branches; depositors keep all funds and coverage. It is the seventh U.S. bank failure of 2026 and the largest since Republic First in April 2024.","source":"FDIC","url":"https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"}],"markets":[{"label":"S&P 500","value":"7,297.49","change":"+114.71","pct":"+1.60%","dir":"up","spark":[7690.73,7712.57,7757.17,7663.43,7623.68,7676.77,7722.6,7743.98,7720.39,7580.07,7541.4,7568.92,7688.62,7353.73,7376.86,7549.94,7520.93,7619.38,7592.4,7561.67,7416.59,7340.53,7323.63,7175.83,6910.39,7237.17,7201.09,7182.78,7263.69,7297.49]},{"label":"NASDAQ","value":"24,129.50","change":"+543.70","pct":"+2.31%","dir":"up","spark":[26430.89,26424.82,26702.86,26008.86,25955.34,26169.38,26477.81,26549.85,26184.72,25437.0,25164.31,25372.01,25736.51,24315.0,24579.43,25253.14,25065.87,25466.19,25366.09,25136.27,24509.76,24328.38,24429.88,23879.2,22617.73,24089.56,23733.54,23585.8,23953.69,24129.5]},{"label":"DOW","value":"50,774.94","change":"+591.99","pct":"+1.18%","dir":"up","spark":[51966.03,52495.88,52856.09,52867.98,52215.16,52361.58,52377.57,52475.1,52342.56,51770.31,51983.98,51786.72,53356.12,51523.06,51285.73,52389.75,52231.89,52486.49,52297.09,52347.55,51608.17,50759.42,50198.17,49097.06,48147.33,49595.31,50018.7,50182.95,50651.12,50774.94]},{"label":"VIX","value":"23.81","change":"-2.99","pct":"-11.16%","dir":"down","spark":[17.31,16.68,19.03,19.45,18.39,17.52,16.91,17.2,19.42,21.15,20.83,16.61,28.18,25.64,19.92,19.46,17.49,18.7,19.3,22.91,25.46,24.56,28.44,35.89,26.62,26.36,28.29,25.24,25.34,23.81]},{"label":"10-YR","value":"4.94%","change":"","pct":"","dir":"up","spark":[5.14,5.12,5.15,4.95,4.99,4.99,4.99,5.05,4.99,4.93,4.89,4.95,4.89,4.84,4.86,4.86,4.98,5.0,5.1,5.15,5.12,5.1,5.07,5.05,4.91,4.92,4.9,4.85,4.91,4.94]},{"label":"WTI","value":"$83.08","change":"-0.60","pct":"-0.72%","dir":"down","spark":[99.47,103.27,101.76,99.9,102.78,102.0,104.12,96.46,96.09,88.12,90.52,90.83,86.85,86.04,86.53,88.74,88.56,85.72,86.01,83.26,83.21,83.98,80.17,82.05,83.68,84.71,84.84,85.85,84.09,83.08]},{"label":"BRENT","value":"$94.22","change":"-2.35","pct":"-2.43%","dir":"down","spark":[113.17,116.72,115.81,113.88,115.32,114.88,117.64,104.77,103.6,94.62,98.29,98.32,92.57,91.49,92.76,95.82,95.84,92.44,93.14,91.95,91.98,92.57,89.37,91.4,94.61,96.48,96.57,97.3,95.42,94.22]}],"marketsNote":"","watchlist":[{"ticker":"AIL.F","name":"Air Liquide","link":"https://finance.yahoo.com/quote/AI.PA","risk":2,"price":"$210.33","change":"+0.86%","dir":"up","blurb":"Air Liquide closed at €191.96 in Paris on Friday, up 0.9% from Thursday's €190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of €194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.","spark":[187.58,187.66,188.12,188.46,190.32,192.06,191.96],"subTag":"€191.96 × 1.0957 (ECB Nov 27)","yieldTag":null,"pct":"+0.86%"},{"ticker":"ANT","name":"Anthropic","link":"https://finance.yahoo.com/quote/ANT","risk":4,"price":"$91.88","change":"+10.98%","dir":"up","blurb":"Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased — watch for that proof to land or fade.","spark":[97.17,88.91,87.64,81.91,82.79,90.34,91.88],"subTag":"$82.79 Wed close","yieldTag":null},{"ticker":"BIL","name":"SPDR Bloomberg 1-3 Mo T-Bill","link":"https://finance.yahoo.com/quote/BIL","risk":0,"price":"$91.67","change":"+0.03%","dir":"up","blurb":"BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor — no drama by design — while AI names swing several percent a day.","spark":[91.57,91.59,91.6,91.61,91.64,91.67,91.67],"subTag":"$0.30849 dist., ex Nov 2, paid Nov 5","yieldTag":"Dist. yield 4.04%"},{"ticker":"GOOGL","name":"Alphabet","link":"https://finance.yahoo.com/quote/GOOGL","risk":3,"price":"$274.96","change":"+0.68%","dir":"up","blurb":"Alphabet gained 0.7% to $274.96 in Friday's rebound, a modest rise after Wednesday's AI selloff knocked the Nasdaq lower. The stock sits well below its autumn highs while investors weigh new tariff proposals aimed at Asian tech supply chains. Cloud and AI momentum still underpin the story; Monday's full session will show whether the bounce extends or tariff worries take charge again.","spark":[272.66,265.29,282.1,279.05,273.1,272.98,274.96],"subTag":null,"yieldTag":null},{"ticker":"LLY","name":"Eli Lilly","link":"https://finance.yahoo.com/quote/LLY","risk":3,"price":"$1,392.38","change":"+0.01%","dir":"up","blurb":"Eli Lilly was nearly flat at $1,392.38, up a fraction in Friday's broad rally while holding near record territory. The weight-loss and diabetes franchises keep driving the valuation, with investors watching prescription trends and pipeline news. Lilly has been among the steadier big-cap names through the week's AI-driven swings; the next catalyst is likely a clinical readout or pricing news.","spark":[1351.12,1347.11,1364.6,1407.59,1392.22,1390.07,1392.38],"subTag":null,"yieldTag":null},{"ticker":"LNG","name":"Cheniere Energy","link":"https://finance.yahoo.com/quote/LNG","risk":3,"price":"$305.04","change":"+1.01%","dir":"up","blurb":"Cheniere gained 1.0% to $305.04 as energy names joined Friday's rally and natural gas stayed firm heading into winter. LNG export demand remains the long-term driver, with Gulf Coast terminals running hard and new capacity on the way. The stock sits near its highs; watch Henry Hub prices and fresh contracting news for the next leg, and how the Strait of Hormuz disruption ripples through global gas flows.","spark":[295.37,294.84,295.46,296.01,301.99,306.12,305.04],"subTag":null,"yieldTag":null},{"ticker":"NVDA","name":"Nvidia","link":"https://finance.yahoo.com/quote/NVDA","risk":3,"price":"$150.49","change":"+0.80%","dir":"up","blurb":"Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out — updates only on smoking guns, not noise.","spark":[145.98,125.53,165.05,155.38,149.3,148.1,150.49],"subTag":null,"yieldTag":null},{"ticker":"PFE","name":"Pfizer","link":"https://finance.yahoo.com/quote/PFE","risk":2,"price":"$28.52","change":"+0.21%","dir":"up","blurb":"Pfizer ticked up 0.2% to $28.52, barely moving in Friday's broad rally as the drugmaker continues its slow grind. The dividend remains the main attraction while investors wait for pipeline readouts to revive growth. Pfizer has lagged the market's AI-led swings in both directions; the next move likely needs a clinical win or a capital-return announcement rather than tape momentum.","spark":[27.54,27.4,27.4,28.46,28.46,28.46,28.52],"subTag":null,"yieldTag":null},{"ticker":"RKLB","name":"Rocket Lab","link":"https://finance.yahoo.com/quote/RKLB","risk":4,"price":"$50.88","change":"+8.21%","dir":"up","blurb":"Rocket Lab jumped 8.2% to $50.88, leading Friday's rebound as space names rallied with the broader market. The move extends a strong run for the small launcher, with investors focused on launch cadence and the Neutron program's progress. SpaceX's Flight 16 is targeted no earlier than December, keeping space in the headlines; watch for fresh launch or contract news to sustain the momentum.","spark":[50.99,45.42,49.63,45.98,47.02,49.88,50.88],"subTag":null,"yieldTag":null},{"ticker":"RITM","name":"Rithm Capital","link":"https://finance.yahoo.com/quote/RITM","risk":4,"price":"$9.00","change":"+0.90%","dir":"up","blurb":"Rithm Capital rose 0.9% to $9.00 in Friday's rally, continuing its steady climb toward the $9 level. The mortgage REIT's double-digit dividend yield keeps income buyers interested while rates stay high, and a near-certain December Fed hike could reshape the mortgage market for originators and servicers alike. Watch the Fed's Dec 9 decision and any update on Rithm's origination and servicing volumes.","spark":[8.24,8.05,8.16,8.67,8.92,9.02,9.0],"subTag":null,"yieldTag":null},{"ticker":"SPCX","name":"SpaceX","link":"https://finance.yahoo.com/quote/SPCX","risk":4,"price":"$133.59","change":"+4.83%","dir":"up","blurb":"SpaceX climbed 4.8% to $133.59 as space and AI names rebounded on Black Friday. Starship's Flight 15 wrapped up Nov 14, when Ship 42 was caught by the Starbase tower after a 22-hour orbital flight, though Booster 22 was lost in the Gulf. Next is Flight 16, targeted no earlier than December with Booster 23 and Ship 43, possibly the first Starship launch from Florida's LC-39A. Watch for a firm date.","spark":[138.43,127.79,133.35,125.81,127.44,131.38,133.59],"subTag":null,"yieldTag":null},{"ticker":"TFC","name":"Truist Financial","link":"https://finance.yahoo.com/quote/TFC","risk":3,"price":"$48.50","change":"+1.27%","dir":"up","blurb":"Truist gained 1.3% to $48.50 in Friday's broad rally, tracking the banks higher as the market recovered. The lender benefits from a steepening curve and steady credit, though a December Fed hike is now nearly fully priced. Watch Monday's full session and any fresh economic data for direction; Truist's next company-specific catalyst is likely its investor day or quarterly update.","spark":[46.67,45.81,46.89,47.48,47.89,48.46,48.5],"subTag":null,"yieldTag":null},{"ticker":"UAMY","name":"U.S. Antimony","link":"https://finance.yahoo.com/quote/UAMY","risk":5,"price":"$2.26","change":"+2.26%","dir":"up","blurb":"U.S. Antimony rose 2.3% to $2.26 in Friday's rebound, bouncing with the small-cap miners after Wednesday's selloff. Antimony remains a critical-mineral story tied to defense demand and China export curbs, with UAMY's domestic supply position the long-term bull case. The stock is still near its lows; watch for fresh DOD or critical-mineral policy news to spark the next leg.","spark":[2.38,2.23,2.39,2.18,2.21,2.24,2.26],"subTag":null,"yieldTag":null},{"ticker":"UEC","name":"Uranium Energy","link":"https://finance.yahoo.com/quote/UEC","risk":5,"price":"$5.98","change":"+5.10%","dir":"up","blurb":"Uranium Energy jumped 5.1% to $5.98 as uranium names joined Friday's rally, with the sector still drawing buyers on the nuclear-expansion story. Term uranium prices sit near record levels and U.S. reactor restarts keep the demand case alive. UEC remains a long-term holding at these levels; watch for fresh utility contracting announcements or government uranium-buying news.","spark":[5.76,5.3,5.84,5.57,5.69,5.92,5.98],"subTag":null,"yieldTag":null},{"ticker":"VI5TC","name":"VI5TC (est.)","link":null,"risk":3,"price":"$150.00 (est.)","change":"+1.60%","dir":"up","blurb":"VI5TC's estimate climbed 1.6% to $150.00, tracking the S&P 500's Black Friday rally to 7,297.49 in the shortened session. The S&P-anchored estimate moves with the index, and Friday's gain capped the market's best week since April 2025. The estimate refreshes with each index close; Monday's full session will show whether the rally holds into December after the holiday-shortened week.","spark":[147.5,142.04,148.76,148.02,147.64,149.31,150.0],"subTag":"S&P 500-anchored estimate","yieldTag":null},{"ticker":"VLO","name":"Valero Energy","link":"https://finance.yahoo.com/quote/VLO","risk":3,"price":"$329.39","change":"+1.98%","dir":"up","blurb":"Valero rose 2.0% to $329.39 as refiners rallied with oil's weekly gain, though Brent eased Friday to $94.22. The Jazan refinery attack and the Hormuz tanker incidents keep a risk premium in crude, supporting refining margins. Valero sits near its highs; watch OPEC+'s Sunday meeting on 2027 output targets and any fresh Gulf disruption for the next move, with Monday's full session the next test.","spark":[338.46,334.18,329.4,324.67,323.0,328.12,329.39],"subTag":null,"yieldTag":null},{"ticker":"VTTHX","name":"Vanguard Target 2035","link":"https://finance.yahoo.com/quote/VTTHX","risk":3,"price":"$28.45","change":"+0.07%","dir":"up","blurb":"Vanguard Target 2035 held at $28.45, its Nov 25 net asset value, with Friday's NAV still unpublished at the 5 PM build. The target-date fund stays on its glide path toward a 2035 retirement, blending stocks and bonds that grow more conservative each year. It barely notices single-day tape swings; the next print comes with Monday's close, and the fund's mix does the work quietly.","spark":[28.68000030517578,28.34000015258789,27.75,28.510000228881836,28.43,28.45,28.45],"subTag":"NAV as of Nov 25","yieldTag":null},{"ticker":"SWVXX","name":"Schwab Value Advantage MF","link":"https://finance.yahoo.com/quote/SWVXX","risk":1,"price":"$1.00","change":"","dir":"flat","blurb":"SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it — the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.","spark":null,"subTag":"Yield published Nov 25 (Schwab)","yieldTag":"7-day yield 3.79%"},{"ticker":"VUSXX","name":"Vanguard Treasury MMF","link":"https://finance.yahoo.com/quote/VUSXX","risk":0,"price":"$1.00","change":"","dir":"flat","blurb":"VUSXX holds its $1.00 NAV, with Vanguard's 7-day SEC yield at 4.01% as published Nov 25, unchanged from the prior reading. The Treasury money fund remains the eTrade cash vehicle, earning more than Schwab's SWVXX while the Fed looks set to hike again on Dec 9, lifting money-market yields further. It is the parking spot for sale proceeds, including the eventual Seiver Slough and Lodge sales.","spark":null,"subTag":"Yield published Nov 25 (Vanguard)","yieldTag":"7-day yield 4.01%"}],"weekInBrief":[{"headline":"Tribunal rejects Argentina's bid to halt Falklands oil drilling","body":"The International Tribunal for the Law of the Sea ruled 18-3 on Saturday that it cannot hear Argentina's bid to suspend the Sea Lion oil project off the Falkland Islands, saying the case turns on sovereignty, which falls outside the sea-law convention. Drilling can proceed - the UK says not before March 2027, with first oil in early 2028 from a field holding an estimated 1.7 billion barrels - while a separate arbitration gets under way.","stamp":"Nov 28, 2026"},{"headline":"Duterte's ICC trial opens Monday in The Hague","body":"Former Philippine president Rodrigo Duterte, 81, goes on trial Monday, Nov. 30, at the International Criminal Court on three counts of crimes against humanity - murder and attempted murder tied to his anti-drugs campaign between 2011 and 2019. Prosecutors say the charges cover a sample of 84 murders from as many as 30,000 killings; more than 500 victims are represented. He denies the charges, and the trial is expected to run well into 2027.","stamp":"Nov 29, 2026"},{"headline":"OpenAI countersues Apple in trade-secrets fight","body":"OpenAI filed counterclaims against Apple on Friday, accusing the iPhone maker of stealing trade secrets about its unreleased AI devices and pressuring suppliers not to work on them, and of using employment practices designed to trap workers. Apple, which sued OpenAI in July, called the filing a distraction and says OpenAI employees deliberately stole its confidential hardware information. A jury trial is set for July 19, 2027.","stamp":"Nov 27, 2026"},{"headline":"College Board hit by AI-powered cyberattack; financial-aid form paused","body":"The College Board said Friday that hackers used sophisticated AI tools to breach the systems students use to create accounts and submit CSS Profile financial-aid applications, exposing basic account information for a small subset of users and triggering unauthorized password resets. New account creation and CSS Profile are temporarily suspended in the middle of application season; the College Board says there is no evidence test scores or content were accessed.","stamp":"Nov 28, 2026"}],"weekendStories":[{"tag":"Animals","headline":"23 Texas rescue dogs get a fresh start in Minnesota","body":"A Thanksgiving-season transport dubbed the Great Gobble Getaway carried 23 rescue dogs and puppies from BARK Rescue in Clifton, Texas, on a two-day journey to Minnesota, where partner rescue Sota Saves will help them find forever homes. Among the passengers: Gauge, a young German Shepherd found with six broken ribs who recovered into a gentle companion, and Padme, a devoted mother who hid under a house to care for her seven puppies before her own turn came.","source":"iHeartDogs","url":"https://iheartdogs.com/success-story-great-gobble-getaway/"},{"tag":"Animals","headline":"Shelter pets across the U.S. get their own Thanksgiving feast","body":"Animal shelters across the country made sure their residents got a holiday meal of their own. The Humane Society for Tacoma & Pierce County hosted its Pawsgiving celebration on Nov. 24, serving dogs plates of chicken and vegetables topped with whipped cream and cats their own charcuterie boards, while Best Friends Animal Sanctuary in Kanab, Utah, prepared about 700 pounds of dog-friendly ingredients for its Dogsgiving feast.","source":"Paw Nation","url":"https://pawnation.com/news/shelter-dogs-thanksgiving-feast-pawsgiving-2026"},{"tag":"Good News","headline":"A dying boy's wish becomes the world's first museum inside a children's hospital","body":"Walker Beery was nine when he died of brain cancer in 2021, after two years of surgeries and chemotherapy during which he longed for somewhere to play beyond his hospital room. Last week his family celebrated the opening of Walker's Imaginarium, a 15,000-square-foot children's museum inside Manning Family Children's in New Orleans - the first museum built inside a hospital - with Cajun dancing, a bayou, a Mardi Gras parade and wheelchair-accessible mini-golf, funded entirely by donations.","source":"Good News Network","url":"https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/"},{"tag":"Animals","headline":"Senior Golden Retriever gently welcomes his new rescue puppy sister","body":"Bruce, a senior Golden Retriever, wasn't sure about a new puppy - until he met Denali, a rescue pup found in Muncie, Indiana, with her six siblings and their underweight mother. In their first meeting, captured on video, Denali licked her big brother's paw while Bruce gently sniffed her, taking his time to get acquainted. His family says the calm, affectionate introduction has them convinced Bruce will be the best big brother.","source":"DogTime","url":"https://dogtime.com/news/240984-senior-golden-retriever-welcomes-rescue-puppy-family"},{"tag":"Animals","headline":"The world's largest sea turtle is finding new nesting beaches in Ecuador","body":"Researchers documented a record number of eastern Pacific leatherback nests along Ecuador's beaches during the 2025-26 season, more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. One female, Bella, laid 146 eggs at Playa de Crucita and 134 hatched - a 91.8% success rate. The critically endangered population, down more than 90% since the 1980s, may be adapting to warming oceans by seeking cooler coastlines.","source":"ScienceDaily","url":"https://sciencedaily.com/releases/2026/11/261127203623.htm"},{"tag":"North Dakota","headline":"Native foods are coming back to school lunch trays across the Plains","body":"Schools and tribes across the country are putting bison, wild rice, blue Hopi corn and other traditional foods back on lunch trays, reversing more than a century of federal policy that worked to erase them. In Wyoming, the Buffalo Youth Nation Project's first harvest this year is supplying blue Hopi corn and fresh produce to schools and food lodges on the Wind River Reservation, while its buffalo herd feeds students on Standing Rock - food sovereignty, served one lunch at a time.","source":"The 74","url":"https://www.the74million.org/article/hopi-corn-chokecherry-gravy-feeding-students-taste-for-native-foods-culture/"}],"hormuz":{"items":[{"headline":"Latest from the Strait","body":"U.S. Central Command said Friday it disabled the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman, after the ship left Bandar Abbas on Thursday in an attempt to run the blockade; an aircraft struck the stern, knocking out propulsion with the civilian crew unharmed, and CENTCOM says its forces have now redirected 158 ships and disabled six that refused to comply. Mohammad Mokhber, an adviser to Iran's supreme leader, vowed Friday that Tehran will keep the Strait shut while breaking the embargo. Treasury Secretary Scott Bessent said Wednesday that Iran has no oil left at sea to sell outside the blockade, pointing to a Treasury count that fell from about 52.7 million barrels on Aug. 24 to zero by Oct. 22. No Iranian oil is getting past the blockade: Kpler still counts zero Iranian crude loadings since Aug. 24, with about 44 million barrels stuck on tankers inside the Gulf, while roughly 10 to 12 million barrels a day of non-Iranian oil keeps moving through the strait."}],"stats":""},"comic":{"title":"Python","image":"https://imgs.xkcd.com/comics/python.png","alt":"I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you.","url":"https://xkcd.com/353/","credit":"xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com","note":"I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you."},"space":[{"tag":"Space","headline":"Red giant devours its stellar 'Bao bun' companion","body":"Astronomers watched a red giant in the Andromeda galaxy - nicknamed Big Bao - devour its smaller companion, Little Bao, in a stellar merger dubbed AT2025abao. Over two years the pair brightened, and in October 2025 the collision ejected material at 1.8 million miles per hour, producing a luminous flash captured by ZTF, WINTER, JWST and other observatories. The observations give astronomers a rare front-row seat to how binary stars merge.","url":"https://thegist.space/space-news-for-saturday-november-28-2026.html"},{"tag":"Science","headline":"Uganda launches Africa's first mRNA Ebola vaccine trial","body":"Uganda said Friday it has launched Africa's first clinical trial of an mRNA vaccine against the Bundibugyo species of Ebola, the strain behind the outbreak in Congo that is now the second-largest on record. Run with Moderna, the Phase I trial will enroll about 224 volunteers aged 1 to 65 - the first time the candidate is tested in children - and follows a first human trial that began in Canada in August.","url":"https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"},{"tag":"Science","headline":"Ancient rocks pinpoint when Earth's tectonic engine switched on","body":"A chemical fingerprint preserved in rocks from around the world vanishes abruptly about 2.5 billion years ago, Curtin University researchers report in Proceedings of the Royal Society A. Rocks older than that carry the signature of ancient crust formed about 4 billion years ago, melted and remelted in place; younger rocks do not. The team reads the disappearance as the moment Earth shifted to modern-style plate tectonics, recycling crust on a planetary scale.","url":"https://sciencedaily.com/releases/2026/11/261128193114.htm"},{"tag":"Science","headline":"Blackbirds know which snakes are too dangerous to attack","body":"Red-winged blackbirds defending their nests in western Oregon struck harmless gopher snake models more than 80 times but hit rattlesnake models just once, Oregon State researchers report in Behavioral Ecology. Rattlesnakes vanished from the area west of the Cascades in the 1800s, so today's blackbirds have likely never met one - yet they held back from contact with the venomous species, suggesting an inborn ability to read danger cues such as the viper's shape or rattle.","url":"https://sciencedaily.com/releases/2026/11/261126063328.htm"}],"cdRates":{"boxes":[{"callable":{"etrade":"5.05% Central Bk Little Rock","fdicNote":null,"green":"schwab","schwab":"5.20%* Morgan Stanley (semi-annual)"},"noncall":{"etrade":"5.00% Wells Fargo","fdicNote":null,"green":"schwab","schwab":"5.00% Wells Fargo"},"term":"3-Year CDs"},{"callable":{"etrade":"5.25% First Natl Bk Williamson","fdicNote":null,"green":"schwab","schwab":"5.40%* Morgan Stanley (semi-annual)"},"noncall":{"etrade":"5.05% Wells Fargo","fdicNote":null,"green":"schwab","schwab":"5.05% Wells Fargo"},"term":"5-Year CDs"},{"callable":{"etrade":null,"fdicNote":null,"green":"schwab","schwab":"5.50% Jonesboro State Bk"},"noncall":{"etrade":null,"fdicNote":null,"green":"schwab","schwab":null},"term":"10-Year CDs"}],"footnote":"","ratesAsOf":"Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"},"weather":[{"name":"Houston Winter Condo","detail":"ZIP 77056","tempF":68,"conditions":"Partly Cloudy","icon":"partly","alerts":"Wind Advisory until 6:00 PM CST","extra":"Humidity 83% · Wind WNW 16 mph, gusts 28 mph","today":"Partly Cloudy, high 69°F","tonight":"Partly Cloudy, low 44°F","tomorrow":"Sunny, high 65°F"},{"name":"Seiver Ranch — Plains, MT","detail":"Sanders County","tempF":26,"conditions":"Fog","icon":"fog","alerts":"","extra":"Humidity 100% · Wind calm","today":"Cloudy, high 37°F","tonight":"Cloudy, low 34°F","tomorrow":"Showers, high 41°F"},{"name":"Seiver Slough — Rugby, ND","detail":"Pierce County","tempF":26,"conditions":"Cloudy","icon":"clouds","alerts":"","extra":"Humidity 80% · Wind NNW 11 mph, gusts 18 mph","today":"Partly Cloudy, high 29°F","tonight":"Partly Cloudy, low 16°F","tomorrow":"Mostly Cloudy, high 36°F"},{"name":"Seiver Lodge — L'Anse, MI","detail":"Baraga County","tempF":35,"conditions":"Cloudy","icon":"clouds","alerts":"Small Craft Advisory until Mon 8:00 AM EST","extra":"Humidity 83% · Wind W 7 mph","today":"Cloudy, high 36°F","tonight":"Cloudy, low 29°F","tomorrow":"AM Clouds/PM Sun, high 33°F"}],"apod":{"date":"November 29, 2026","title":"Barnard 68: Dark Molecular Cloud","credit":"FORS Team, 8.2-meter VLT Antu, ESO — NASA Astronomy Picture of the Day, Nov. 29, 2026","image":"https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip","explanation":"Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.","pageUrl":"https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"},"aiModels":[{"model":"Nemotron 3.5 Bolt 74B","maker":"NVIDIA","fav":true,"score":8.4,"context":"Up to 256K","release":"2026-10-15","license":"OpenMDW-1.1","hw":"NVIDIA GPU (Spark-class)","run":"llama.cpp (GGUF) / vLLM","notes":"The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.","url":"https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB","size":"74B (9B active) · ~24GB","speed":"~84"},{"model":"Inkling 2 Mini","maker":"Thinking Machines Lab","score":8.1,"context":"Up to 1M (advertised)","release":"2026-11-20","license":"Apache 2.0","hw":"GPU / unified memory, 32GB+ class","run":"vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch","notes":"Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.","url":"https://huggingface.co/thinkingmachines/Inkling-2-Mini","size":"26.4B (3.4B active) · ~20GB","speed":"~40–76"},{"model":"Nemotron 3 Super 120B","maker":"NVIDIA","size":"120B (12B active) · ~80GB NVFP4","score":7.8,"context":"Up to 1M (256K default)","release":"2026-03-11","license":"NVIDIA Nemotron Open Model License","hw":"NVIDIA GPU — DGX Spark documented","run":"vLLM / SGLang (WSL2 on Windows); community GGUF","notes":"The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.","url":"https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4","speed":"~33"},{"model":"gpt-oss-120b","maker":"OpenAI","size":"117B (5.1B active) · ~65GB","score":7.4,"context":"128K","release":"2025-08-05","license":"Apache 2.0","hw":"GPU / unified memory, 80GB class","run":"Ollama / LM Studio / vLLM","notes":"The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.","url":"https://huggingface.co/openai/gpt-oss-120b","speed":"~60"}],"aqiMap":{"image":"aqi-map.jpg","stamp":"Sat Nov 28, 2026, 4:00 PM CT","credit":"AQI & wind data: Open-Meteo (CAMS / NOAA)"},"aiHardware":[{"box":"Surface RTX Spark Dev Box","maker":"Microsoft","fav":true,"score":8.6,"chip":"NVIDIA N1X (RTX Spark)","memory":"128GB unified","bandwidth":"~300 GB/s","storage":"2TB","os":"Windows 11 Pro","price":"$5,999","notes":"The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."},{"box":"Framework Desktop 192GB","maker":"Framework","score":7.9,"chip":"AMD Ryzen AI Max+ PRO 495","memory":"192GB unified","bandwidth":"~273 GB/s","storage":"Configurable","os":"Windows 11 (DIY install)","price":"$6,799 DIY","notes":"Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."},{"box":"AI Workstation 300","maker":"Corsair","score":7.0,"chip":"AMD Ryzen AI Max+ 395","memory":"128GB (96GB to GPU)","bandwidth":"256 GB/s","storage":"1TB","os":"Windows 11 Home","price":"$3,999.99 (list $4,799.99)","notes":"Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."}],"readiness":{"score":76,"headline":"Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028","lacking":"A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on","today":"$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."},"buildStack":{"pieces":[{"piece":"Hardware","pick":"Surface RTX Spark Dev Box (Microsoft)","status":"★ Frontrunner — watching price","cost":"$5,999"},{"piece":"Operating system","pick":"Windows 11 Pro","status":"Comes with the box","cost":"Included"},{"piece":"Brain, always-on","pick":"Nemotron 3.5 Bolt 74B","status":"Running favorite","cost":"$0"},{"piece":"Brain, deep think","pick":"Nemotron 3 Super 120B","status":"Chosen","cost":"$0"},{"piece":"Model serving","pick":"Ollama to start, llama.cpp beneath","status":"Learning route","cost":"$0"},{"piece":"Math engine","pick":"Wolfram 15 — Personal Plus perpetual, via official MCP","status":"Confirmed Nov 24, 2026","cost":"~$400 once"},{"piece":"Agent harness","pick":"OpenClaw / Hermes class","status":"To build & learn","cost":"$0"},{"piece":"Memory","pick":"Local files + local search","status":"To build","cost":"$0"},{"piece":"Safeguards","pick":"Approval gates + sandboxed tools","status":"To build","cost":"$0"}],"footer":"Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."},"portfolio":{"mode":"7d","asOf":"Fri, Nov 27, 2026 close","cells":[{"symbol":"S&P 500","price":7297.4902,"spark":[7323.6299,7175.8301,6910.3901,7237.1699,7201.0898,7182.7798,7297.4902],"index":true,"lead":true},{"symbol":"DOW","price":50774.9414,"spark":[50198.1719,49097.0586,48147.3281,49595.3086,50018.6992,50182.9492,50774.9414],"index":true,"lead":true},{"symbol":"NASDAQ","price":24129.5,"spark":[24429.8809,23879.1992,22617.7305,24089.5605,23733.5391,23585.8008,24129.5],"index":true,"lead":true},{"symbol":"GOLD","price":3639.6001,"spark":[3741.8999,3685.5,3515.3999,3651.3999,3561.8999,3535.8,3639.6001],"lead":true},{"symbol":"GASOLINE CRACK","price":19.5638,"spark":[20.9798,21.5842,21.1334,20.8568,21.0306,18.8966,19.5638],"lead":true},{"symbol":"DIESEL CRACK","price":72.929,"spark":[83.5766,82.7488,80.7272,75.125,73.476,71.825,72.929],"lead":true},{"symbol":"EUR/USD","price":1.0972,"spark":[1.0972,1.097,1.0972,1.0908,1.0962,1.097,1.0972],"fx":true,"lead":true},{"symbol":"BITCOIN","price":59344.4492,"spark":[61161.9102,61210.9844,59747.7656,60378.1992,60494.7109,59866.3711,59344.4492],"lead":true},{"symbol":"AAPL","price":358.54,"spark":[352.45,349.21,342.56,349.08,354.07,355.58,358.54]},{"symbol":"AIL.F","price":210.3306,"spark":[207.2407,205.5314,205.6191,206.1231,206.4956,208.5336,210.3306]},{"symbol":"AMGN","price":474.08,"spark":[443.89,438.82,435.64,449.04,473.94,469.24,474.08]},{"symbol":"AMZN","price":254.12,"spark":[267.74,257.37,246.82,255.39,252.29,244.43,254.12]},{"symbol":"ANT","price":91.88,"spark":[97.17,88.91,87.64,81.91,82.79,91.88]},{"symbol":"ARGT","price":69.83,"spark":[69.17,66.56,64.56,67.36,66.31,67.46,69.83]},{"symbol":"AUGO","price":68.09,"spark":[64.3,61.02,57.05,63.15,60.67,62.94,68.09]},{"symbol":"BEP","price":31.35,"spark":[30.54,30.01,29.12,29.66,30.25,30.45,31.35]},{"symbol":"CEG","price":238.1,"spark":[262.74,252.03,237.41,251.72,244.84,235.28,238.1]},{"symbol":"CHKR","price":0.342,"spark":[0.38,0.377,0.341,0.341,0.343,0.341,0.342]},{"symbol":"CVX","price":212.45,"spark":[205.88,206.5,208.37,206.17,208.73,210.95,212.45]},{"symbol":"ET","price":18.96,"spark":[19.03,19.11,18.61,18.39,18.68,18.81,18.96]},{"symbol":"FSLR","price":149.77,"spark":[150.98,151.95,137.59,146.53,148.0,147.88,149.77]},{"symbol":"GE","price":323.94,"spark":[328.1,318.88,309.62,321.26,318.03,316.98,323.94]},{"symbol":"GEV","price":735.31,"spark":[772.22,756.28,699.33,756.71,720.65,715.0,735.31]},{"symbol":"GOOGL","price":274.96,"spark":[282.44,272.66,265.29,282.1,279.05,273.1,274.96]},{"symbol":"GOOGM","price":40.81,"spark":[41.47,40.47,39.67,41.51,41.38,40.66,40.81]},{"symbol":"GOOW","price":42.59,"spark":[44.6,42.682,41.335,43.981,43.362,42.18,42.59]},{"symbol":"JAAA","price":50.69,"spark":[50.61,50.62,50.61,50.64,50.63,50.65,50.69]},{"symbol":"JEPI","price":56.73,"spark":[56.58,55.54,54.25,55.9,56.03,56.07,56.73]},{"symbol":"JEPQ","price":53.95,"spark":[54.68,53.63,50.84,54.03,53.06,52.72,53.95]},{"symbol":"LLY","price":1392.38,"spark":[1382.75,1351.12,1347.11,1364.6,1407.59,1392.22,1392.38]},{"symbol":"LNG","price":305.04,"spark":[296.49,295.37,294.84,295.46,296.01,301.99,305.04]},{"symbol":"MINT","price":100.66,"spark":[100.6,100.61,100.6,100.6,100.61,100.65,100.66]},{"symbol":"MP","price":35.81,"spark":[35.95,36.66,33.95,35.54,35.91,35.3,35.81]},{"symbol":"MRNA","price":228.64,"spark":[196.79,199.33,195.0,212.08,227.38,220.84,228.64]},{"symbol":"MU","price":646.95,"spark":[705.27,690.44,594.51,707.7,629.79,601.25,646.95]},{"symbol":"NVDA","price":150.49,"spark":[150.96,145.98,125.53,165.05,155.38,149.3,150.49]},{"symbol":"PFE","price":28.52,"spark":[28.06,27.54,27.4,27.4,28.46,28.46,28.52]},{"symbol":"QQQI","price":48.59,"spark":[49.19,48.14,45.58,48.59,47.67,47.36,48.59]},{"symbol":"QQQY","price":18.85,"spark":[19.33,18.8,17.78,18.95,18.63,18.506,18.85]},{"symbol":"RITM","price":9.0,"spark":[8.31,8.24,8.05,8.16,8.67,8.92,9.0]},{"symbol":"RKLB","price":50.88,"spark":[53.07,50.99,45.42,49.63,45.98,47.02,50.88]},{"symbol":"SPCX","price":133.59,"spark":[143.5,138.43,127.79,133.35,125.81,127.44,133.59]},{"symbol":"SPYI","price":50.42,"spark":[50.53,49.55,47.83,50.01,49.77,49.62,50.42]},{"symbol":"SUN","price":62.81,"spark":[63.78,63.25,62.55,61.74,63.44,62.5,62.81]},{"symbol":"SWDSX","price":19.83,"spark":[19.72,19.38,19.09,19.4,19.53,19.64,19.83]},{"symbol":"SWSSX","price":44.61,"spark":[44.01,43.05,41.86,43.29,43.54,43.86,44.61]},{"symbol":"TFC","price":48.5,"spark":[47.74,46.67,45.81,46.89,47.48,47.89,48.5]},{"symbol":"UAMY","price":2.26,"spark":[2.52,2.38,2.23,2.39,2.18,2.21,2.26]},{"symbol":"UEC","price":5.98,"spark":[5.92,5.76,5.3,5.84,5.57,5.69,5.98]},{"symbol":"UUUU","price":5.71,"spark":[5.64,5.48,4.96,5.22,5.13,5.21,5.71]},{"symbol":"VI5TC","price":150.0007,"spark":[150.538,147.5,142.0438,148.7608,148.0192,147.6428,150.0007],"est":true},{"symbol":"VLO","price":329.39,"spark":[343.7,338.46,334.18,329.4,324.67,323.0,329.39]},{"symbol":"VRTX","price":534.57,"spark":[536.45,520.66,515.02,538.54,563.92,564.12,534.57]},{"symbol":"VTTHX","price":28.75,"spark":[28.68,28.34,27.75,28.51,28.43,28.45,28.75]},{"symbol":"XOM","price":160.18,"spark":[160.58,158.93,159.99,156.9,158.23,158.08,160.18]}]},"podcast":{"name":"Sean's Podcast","tagline":"Sean's weekly catch-up for his walk, read by Aisha in a calm, friendly voice: markets and his watchlist with as-of dates, the week in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather at his four places, and the Science Deep Dive from the Sunday edition. Fact based, no conjecture.","rss":"https://tv.seiver.me/seans-podcast.xml","latestTitle":"Sean's Podcast 2026-11-29 10:34","latestDate":"Sunday, November 29, 2026","latestUrl":"https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3","duration":"19 minutes","cover":"https://tv.seiver.me/podcast/cover.jpg","recent":[{"title":"Sean's Podcast 2026-11-28 21:01","date":"Saturday, November 28, 2026","url":"https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3","art":"https://tv.seiver.me/podcast/ep-art-2026-11-28.jpg","duration":"26 minutes"}]},"deepDive":{"title":"Could Life Exist on Titan?","paragraphs":["Titan, Saturn's largest moon, is the only world besides Earth known to have stable liquid on its surface. It has rain, rivers, lakes and seas — but they are made of liquid methane and ethane, at a surface temperature of about 94 kelvin (−179 °C), cold enough that water ice forms the bedrock and behaves like rock. Deep below that frozen crust there is probably a second, entirely different body of liquid: water, kept from freezing by dissolved ammonia and salts. So the question \"could life exist on Titan?\" is really two questions. Could anything live in the hydrocarbon lakes? And could anything live in the buried water ocean? The honest answer, as of late 2026, is that neither has any evidence behind it — but the two possibilities are in very different shape, and the last two years of research have moved both.","Start with the setting. Titan's atmosphere is about 1.5 times as thick as Earth's at the surface and is mostly nitrogen with roughly 5 percent methane. Sunlight and energetic particles from Saturn's magnetosphere continually break methane and nitrogen apart, and the fragments recombine into a rich inventory of organic molecules — ethane, acetylene, hydrogen cyanide, benzene and many more — plus a haze of complex organic particles called tholins that slowly settles onto the surface. Titan's equatorial dunes are, in effect, sand made of organic material. The methane also runs a weather cycle much like Earth's water cycle: it evaporates, forms clouds and falls as rain. In 2025, observations with the James Webb Space Telescope and the Keck II telescope, published in Nature Astronomy, caught methane clouds convecting — rising to higher altitudes — over the northern lakes region, and Webb made the first definitive detection of the methyl radical, a short-lived molecule that is the first step in methane's conversion into heavier organics. The chemistry factory is still running today.","The surface liquids are real and increasingly well characterized. The largest sea, Kraken Mare, covers an area comparable to the Caspian Sea. A 2024 analysis of Cassini's bistatic radar experiments, published in Nature Communications, found that the seas' composition varies from place to place: the rivers feeding them appear to be nearly pure methane, flowing into seas richer in ethane — a cryogenic echo of fresh river water meeting a salty ocean. The open seas were remarkably calm when Cassini observed them, with surface roughness of no more than a few millimetres.","Could life swim in those seas? It would face a fundamental problem: compartments. Every Earth cell is wrapped in a membrane of molecules that assemble in water. In liquid methane, a membrane would have to work inside-out. In 2015, researchers at Cornell proposed a candidate: a small nitrogen-bearing molecule called vinyl cyanide (acrylonitrile), which their simulations suggested could self-assemble in liquid methane into hollow spheres dubbed \"azotosomes.\" The idea gained ground in 2017 when radio astronomers using ALMA confirmed that vinyl cyanide is genuinely present in Titan's atmosphere; one estimate held that Ligeia Mare contains enough of it to build membranes for some ten million cells per cubic centimetre — a statement about ingredients, not about cells. In July 2025, a paper in the International Journal of Astrobiology by Christian Mayer and Conor Nixon proposed a different, purely theoretical route to cell-like structures: methane rain splashing on a lake coated with a film of amphiphile molecules could throw up coated droplets that, landing back on the surface, pick up a second layer and become stable double-walled vesicles.","Then came the first actual laboratory test of the azotosome idea, and it failed. In March 2026, Tuan Vu and Robert Hodyss at NASA's Jet Propulsion Laboratory reported in Science Advances that when they sprinkled solid vinyl cyanide onto supercold liquid ethane, the two formed a stable co-crystal — an ordered solid — rather than membranes; in liquid methane, no azotosomes formed either. The result matched quantum-mechanical calculations published in 2020 that had predicted crystallization instead of self-assembly. This does not disprove lake life: the vesicle mechanism of Mayer and Nixon does not depend on azotosomes, and a separate 2025 result, published in PNAS by a Chalmers–JPL team, showed that hydrogen cyanide — a strongly polar molecule central to prebiotic chemistry — can insert itself into crystals with methane and ethane, breaking the usual \"like dissolves like\" rule and suggesting polar ingredients may be more available in Titan's lakes than assumed. But the leading membrane candidate did not survive contact with a laboratory, and most specialists now treat hydrocarbon-lake life as a long shot. A 2026 review of Titan's habitability in Frontiers in Astronomy and Space Sciences states the mainstream view plainly: hydrocarbon-based life is considered unlikely under Titan's surface conditions, partly because at 94 K chemical reactions run extremely slowly, leaving little energy throughput to sustain anything like metabolism.","The lakes do at least offer food, in principle. In 2005, Chris McKay and Heather Smith proposed that methane-based organisms could make a living by reacting hydrogen with acetylene to produce methane — acetylene being the most energy-rich food the atmosphere delivers. Cassini data published in 2010 fit the prediction in an intriguing way: hydrogen produced high in the atmosphere flows downward and disappears at the surface, and acetylene is unexpectedly scarce in surface spectra. But both observations also have non-biological explanations, such as mineral surfaces catalyzing the same reaction, and the scientists involved said at the time that this was a long way from evidence of life. It still is.","The second habitat is the deep one. In 2012, Cassini's gravity measurements, reported in Science, showed that Titan flexes under Saturn's tides far too much to be solid ice and rock: the tidal Love number of about 0.6 implied a global ocean of liquid water beneath an ice shell, probably laced with ammonia, which acts as antifreeze. For a decade that made Titan an \"ocean world\" like Europa and Enceladus. The picture has since been revised twice. A 2024 reanalysis in Nature Astronomy obtained a lower Love number, around 0.375, implying a less dense — more nearly fresh or ammonia-bearing — ocean, one that might sit in closer contact with the rocky core, which would help habitability by letting minerals leach into the water. Then, in December 2025, a Jet Propulsion Laboratory team led by Flavio Petricca published a reanalysis in Nature arguing that the way Titan dissipates tidal energy fits a \"mushy\" interior better than an ocean: roughly 170 kilometres of ordinary ice over several hundred kilometres of high-pressure ice, with slush layers and pockets of meltwater rather than one connected sea. The authors stress that warm, organic-bearing water pockets could still be habitable — but they would be smaller, isolated habitats, and the result is new and contested, not a settled replacement for the ocean model.","Even if the ocean exists in full, feeding anything in it is a problem. Organic material must travel from the surface, through a thick ice shell, or be released from Titan's organic-rich rocky core. A 2025 bioenergetic study in The Planetary Science Journal, led by Antonin Affholder, modeled microbes in the ocean fermenting the amino acid glycine and found that the supply of usable organics is so thin that the whole ocean might support only a few kilograms of biomass — on average, less than one cell per litre of water. An environment can be habitable and still be essentially empty, and a biosphere that sparse would be almost impossible to detect from outside.","Between the lakes and the deep water sit temporary habitats that may matter most for origins. When an impact blasts a crater into Titan's ice, it melts a pool of liquid water that mixes with the organic material carpeting the surface. Modeling of Selk crater — an impact structure about 80 kilometres wide — suggests such pools can stay liquid for thousands of years, in some models tens of thousands, especially if the crust contains insulating methane clathrates. Laboratory experiments mixing Titan-like organics with water produce amino acids and nucleobases, the building blocks of proteins and DNA. A December 2025 thermodynamics study in The Planetary Science Journal found that in a Selk-like pool, ammonia is the swing ingredient: without it, only a few amino acids are readily accessible; with even a small amount, nearly the full set becomes thermodynamically plausible. Cryovolcanic flows — ammonia-water melts erupting from inside — offer the same water-meets-organics chemistry but freeze much faster. These are places where life could conceivably start, not necessarily where it could persist.","The next evidence will come from Dragonfly, NASA's rotorcraft mission, built by the Johns Hopkins Applied Physics Laboratory. It is scheduled to launch in July 2028 on a Falcon Heavy and arrive at Titan in 2034, landing in the equatorial Shangri-La dune fields and hopping over several years toward Selk crater, drilling into the surface and analyzing samples with a mass spectrometer. Its principal investigator, Elizabeth Turtle, is explicit about its limits: Dragonfly is not a life-detection mission. It is designed to inventory Titan's organic chemistry and to test whether the water-and-organics chemistry at Selk actually produced complex molecules such as amino acids — in other words, to measure how far prebiotic chemistry got. It will not visit the polar lakes, and it cannot reach the deep ocean. Those questions await some future mission.","So: could life exist on Titan? The ingredients are not in doubt — abundant organics, two kinds of liquid, and real if modest energy sources. What is in doubt is whether all three ever coincide, at strength, for long enough. The current verdict of the field is something like this: life in the methane lakes looks unlikely after the azotosome's laboratory failure, though the vesicle question is not fully closed; a sparse water-based biosphere deep underground remains possible, but the ocean itself is now in question and any biosphere there would likely be vanishingly small; and prebiotic chemistry in melt pools like Selk's very likely did run — which Dragonfly can test directly. What would change the picture is specific: membrane-like structures actually observed in a lake, a strong imbalance of left- and right-handed molecules in Selk's deposits, or chemistry in the deep interior that no abiotic process can explain. Until a mission brings back something like that, Titan remains what the evidence says it is: the most chemically promising moon we know, with no confirmed biology at all."],"sources":[{"label":"Petricca et al., Nature (Dec 2025)","url":"https://www.nasa.gov/solar-system/planets/saturn/saturn-moons/titan/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean/"},{"label":"Vu & Hodyss, Science Advances (Mar 2026)","url":"https://www.sciencenews.org/article/azotosome-alien-life-titan-moon-saturn"},{"label":"Affholder et al., Planetary Science Journal (2025)","url":"https://phys.org/news/2025-04-saturn-moon-titan-harbor-life.html"},{"label":"Mayer & Nixon, Int. J. of Astrobiology (2025)","url":"https://science.nasa.gov/science-research/planetary-science/astrobiology/path-toward-protocells-on-titan/"},{"label":"Nixon et al., Nature Astronomy (2025)","url":"https://science.nasa.gov/missions/webb/webbs-titan-forecast-partly-cloudy-with-occasional-methane-showers/"},{"label":"NASA — the Dragonfly mission","url":"https://science.nasa.gov/solar-system/nasas-dragonfly-mission-sets-sights-on-titans-mysteries/"}]}}
+{
+ "version": 114,
+ "asOf": "Sun Nov 29, 2026, 8:14 AM CT",
+ "edition": "weekend",
+ "breaking": [
+  {
+   "tag": "World",
+   "headline": "Spain votes in snap election with far right in reach of power",
+   "fact": "Spaniards are voting today in a snap election called after parliament rejected housing reforms; polls close at 8 PM local time, with first results expected about an hour later. Final polls put the conservative People's Party first at about 31-32%, the Socialists at 29-31% and the far-right Vox at 17-19%, with the PP and Vox together projected at roughly 190 seats - above the 176 needed for a majority - which would put the far right in national government for the first time since Franco's death in 1975.",
+   "source": "Fox News",
+   "url": "https://foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule"
+  },
+  {
+   "tag": "US",
+   "headline": "Regulators seize United Fidelity Bank in biggest U.S. bank failure since 2024",
+   "fact": "The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday, Nov. 27, and the FDIC named First-Citizens Bank & Trust to assume substantially all of its $5.4 billion in deposits and purchase substantially all assets. The bank held about $5.9 billion in assets; the FDIC estimates a $1.83 billion hit to the Deposit Insurance Fund. Its 22 branches reopen as First Citizens branches; depositors keep all funds and coverage. It is the seventh U.S. bank failure of 2026 and the largest since Republic First in April 2024.",
+   "source": "FDIC",
+   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+  }
+ ],
+ "markets": [
+  {
+   "label": "S&P 500",
+   "value": "7,297.49",
+   "change": "+114.71",
+   "pct": "+1.60%",
+   "dir": "up",
+   "spark": [
+    7690.73,
+    7712.57,
+    7757.17,
+    7663.43,
+    7623.68,
+    7676.77,
+    7722.6,
+    7743.98,
+    7720.39,
+    7580.07,
+    7541.4,
+    7568.92,
+    7688.62,
+    7353.73,
+    7376.86,
+    7549.94,
+    7520.93,
+    7619.38,
+    7592.4,
+    7561.67,
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7263.69,
+    7297.49
+   ]
+  },
+  {
+   "label": "NASDAQ",
+   "value": "24,129.50",
+   "change": "+543.70",
+   "pct": "+2.31%",
+   "dir": "up",
+   "spark": [
+    26430.89,
+    26424.82,
+    26702.86,
+    26008.86,
+    25955.34,
+    26169.38,
+    26477.81,
+    26549.85,
+    26184.72,
+    25437.0,
+    25164.31,
+    25372.01,
+    25736.51,
+    24315.0,
+    24579.43,
+    25253.14,
+    25065.87,
+    25466.19,
+    25366.09,
+    25136.27,
+    24509.76,
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    23953.69,
+    24129.5
+   ]
+  },
+  {
+   "label": "DOW",
+   "value": "50,774.94",
+   "change": "+591.99",
+   "pct": "+1.18%",
+   "dir": "up",
+   "spark": [
+    51966.03,
+    52495.88,
+    52856.09,
+    52867.98,
+    52215.16,
+    52361.58,
+    52377.57,
+    52475.1,
+    52342.56,
+    51770.31,
+    51983.98,
+    51786.72,
+    53356.12,
+    51523.06,
+    51285.73,
+    52389.75,
+    52231.89,
+    52486.49,
+    52297.09,
+    52347.55,
+    51608.17,
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50651.12,
+    50774.94
+   ]
+  },
+  {
+   "label": "VIX",
+   "value": "23.81",
+   "change": "-2.99",
+   "pct": "-11.16%",
+   "dir": "down",
+   "spark": [
+    17.31,
+    16.68,
+    19.03,
+    19.45,
+    18.39,
+    17.52,
+    16.91,
+    17.2,
+    19.42,
+    21.15,
+    20.83,
+    16.61,
+    28.18,
+    25.64,
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    25.24,
+    25.34,
+    23.81
+   ]
+  },
+  {
+   "label": "10-YR",
+   "value": "4.94%",
+   "change": "",
+   "pct": "",
+   "dir": "up",
+   "spark": [
+    5.14,
+    5.12,
+    5.15,
+    4.95,
+    4.99,
+    4.99,
+    4.99,
+    5.05,
+    4.99,
+    4.93,
+    4.89,
+    4.95,
+    4.89,
+    4.84,
+    4.86,
+    4.86,
+    4.98,
+    5.0,
+    5.1,
+    5.15,
+    5.12,
+    5.1,
+    5.07,
+    5.05,
+    4.91,
+    4.92,
+    4.9,
+    4.85,
+    4.91,
+    4.94
+   ]
+  },
+  {
+   "label": "WTI",
+   "value": "$83.08",
+   "change": "-0.60",
+   "pct": "-0.72%",
+   "dir": "down",
+   "spark": [
+    99.47,
+    103.27,
+    101.76,
+    99.9,
+    102.78,
+    102.0,
+    104.12,
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    84.71,
+    84.84,
+    85.85,
+    84.09,
+    83.08
+   ]
+  },
+  {
+   "label": "BRENT",
+   "value": "$94.22",
+   "change": "-2.35",
+   "pct": "-2.43%",
+   "dir": "down",
+   "spark": [
+    113.17,
+    116.72,
+    115.81,
+    113.88,
+    115.32,
+    114.88,
+    117.64,
+    104.77,
+    103.6,
+    94.62,
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    96.48,
+    96.57,
+    97.3,
+    95.42,
+    94.22
+   ]
+  }
+ ],
+ "marketsNote": "",
+ "watchlist": [
+  {
+   "ticker": "AIL.F",
+   "name": "Air Liquide",
+   "link": "https://finance.yahoo.com/quote/AI.PA",
+   "risk": 2,
+   "price": "$210.33",
+   "change": "+0.86%",
+   "dir": "up",
+   "blurb": "Air Liquide closed at €191.96 in Paris on Friday, up 0.9% from Thursday's €190.32, as European shares rallied with Wall Street's Black Friday rebound. At the ECB's Nov 27 reference rate of 1.0957 the quote converts to $210.33, just under the year's high of €194.70. Industrial-gas demand stays steady and the CAC 40 is firm; Monday's Paris session sets the next print for the week.",
+   "spark": [
+    187.58,
+    187.66,
+    188.12,
+    188.46,
+    190.32,
+    192.06,
+    191.96
+   ],
+   "subTag": "€191.96 × 1.0957 (ECB Nov 27)",
+   "yieldTag": null,
+   "pct": "+0.86%"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "link": "https://finance.yahoo.com/quote/ANT",
+   "risk": 4,
+   "price": "$91.88",
+   "change": "+10.98%",
+   "dir": "up",
+   "blurb": "Anthropic surged 11.0% to $91.88 in Friday's short session, back above its $83 IPO price, as beaten-down AI names bounced after Wednesday's rout. The stock climbed from its $82.79 Wednesday close to lead the AI rebound, with index funds set to add it in December. The Nov 20 Navier-Stokes claim is still unverified, its numerical certificate unreleased — watch for that proof to land or fade.",
+   "spark": [
+    97.17,
+    88.91,
+    87.64,
+    81.91,
+    82.79,
+    90.34,
+    91.88
+   ],
+   "subTag": "$82.79 Wed close",
+   "yieldTag": null
+  },
+  {
+   "ticker": "BIL",
+   "name": "SPDR Bloomberg 1-3 Mo T-Bill",
+   "link": "https://finance.yahoo.com/quote/BIL",
+   "risk": 0,
+   "price": "$91.67",
+   "change": "+0.03%",
+   "dir": "up",
+   "blurb": "BIL ticked up to $91.67 in Friday's shortened session, its distribution yield steady at 4.04% after the $0.30849 payout that went ex Nov 2 and paid Nov 5. The T-bill fund keeps inching higher while a Dec 9 Fed hike looks all but certain, keeping short-term rates elevated. It is the portfolio's quiet cash anchor — no drama by design — while AI names swing several percent a day.",
+   "spark": [
+    91.57,
+    91.59,
+    91.6,
+    91.61,
+    91.64,
+    91.67,
+    91.67
+   ],
+   "subTag": "$0.30849 dist., ex Nov 2, paid Nov 5",
+   "yieldTag": "Dist. yield 4.04%"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "link": "https://finance.yahoo.com/quote/GOOGL",
+   "risk": 3,
+   "price": "$274.96",
+   "change": "+0.68%",
+   "dir": "up",
+   "blurb": "Alphabet gained 0.7% to $274.96 in Friday's rebound, a modest rise after Wednesday's AI selloff knocked the Nasdaq lower. The stock sits well below its autumn highs while investors weigh new tariff proposals aimed at Asian tech supply chains. Cloud and AI momentum still underpin the story; Monday's full session will show whether the bounce extends or tariff worries take charge again.",
+   "spark": [
+    272.66,
+    265.29,
+    282.1,
+    279.05,
+    273.1,
+    272.98,
+    274.96
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "link": "https://finance.yahoo.com/quote/LLY",
+   "risk": 3,
+   "price": "$1,392.38",
+   "change": "+0.01%",
+   "dir": "up",
+   "blurb": "Eli Lilly was nearly flat at $1,392.38, up a fraction in Friday's broad rally while holding near record territory. The weight-loss and diabetes franchises keep driving the valuation, with investors watching prescription trends and pipeline news. Lilly has been among the steadier big-cap names through the week's AI-driven swings; the next catalyst is likely a clinical readout or pricing news.",
+   "spark": [
+    1351.12,
+    1347.11,
+    1364.6,
+    1407.59,
+    1392.22,
+    1390.07,
+    1392.38
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "link": "https://finance.yahoo.com/quote/LNG",
+   "risk": 3,
+   "price": "$305.04",
+   "change": "+1.01%",
+   "dir": "up",
+   "blurb": "Cheniere gained 1.0% to $305.04 as energy names joined Friday's rally and natural gas stayed firm heading into winter. LNG export demand remains the long-term driver, with Gulf Coast terminals running hard and new capacity on the way. The stock sits near its highs; watch Henry Hub prices and fresh contracting news for the next leg, and how the Strait of Hormuz disruption ripples through global gas flows.",
+   "spark": [
+    295.37,
+    294.84,
+    295.46,
+    296.01,
+    301.99,
+    306.12,
+    305.04
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "link": "https://finance.yahoo.com/quote/NVDA",
+   "risk": 3,
+   "price": "$150.49",
+   "change": "+0.80%",
+   "dir": "up",
+   "blurb": "Nvidia rose 0.8% to $150.49 in Friday's AI rebound, a quieter session after Wednesday's rout and Monday's surge on Huang's reinstatement. The stock remains far below its highs while the board investigation and SEC probe continue; Huang faces a House appearance Dec 1 and a Senate Banking hearing Dec 3. Sean's call stands: long-term hold until the probes shake out — updates only on smoking guns, not noise.",
+   "spark": [
+    145.98,
+    125.53,
+    165.05,
+    155.38,
+    149.3,
+    148.1,
+    150.49
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "link": "https://finance.yahoo.com/quote/PFE",
+   "risk": 2,
+   "price": "$28.52",
+   "change": "+0.21%",
+   "dir": "up",
+   "blurb": "Pfizer ticked up 0.2% to $28.52, barely moving in Friday's broad rally as the drugmaker continues its slow grind. The dividend remains the main attraction while investors wait for pipeline readouts to revive growth. Pfizer has lagged the market's AI-led swings in both directions; the next move likely needs a clinical win or a capital-return announcement rather than tape momentum.",
+   "spark": [
+    27.54,
+    27.4,
+    27.4,
+    28.46,
+    28.46,
+    28.46,
+    28.52
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "link": "https://finance.yahoo.com/quote/RKLB",
+   "risk": 4,
+   "price": "$50.88",
+   "change": "+8.21%",
+   "dir": "up",
+   "blurb": "Rocket Lab jumped 8.2% to $50.88, leading Friday's rebound as space names rallied with the broader market. The move extends a strong run for the small launcher, with investors focused on launch cadence and the Neutron program's progress. SpaceX's Flight 16 is targeted no earlier than December, keeping space in the headlines; watch for fresh launch or contract news to sustain the momentum.",
+   "spark": [
+    50.99,
+    45.42,
+    49.63,
+    45.98,
+    47.02,
+    49.88,
+    50.88
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "RITM",
+   "name": "Rithm Capital",
+   "link": "https://finance.yahoo.com/quote/RITM",
+   "risk": 4,
+   "price": "$9.00",
+   "change": "+0.90%",
+   "dir": "up",
+   "blurb": "Rithm Capital rose 0.9% to $9.00 in Friday's rally, continuing its steady climb toward the $9 level. The mortgage REIT's double-digit dividend yield keeps income buyers interested while rates stay high, and a near-certain December Fed hike could reshape the mortgage market for originators and servicers alike. Watch the Fed's Dec 9 decision and any update on Rithm's origination and servicing volumes.",
+   "spark": [
+    8.24,
+    8.05,
+    8.16,
+    8.67,
+    8.92,
+    9.02,
+    9.0
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "link": "https://finance.yahoo.com/quote/SPCX",
+   "risk": 4,
+   "price": "$133.59",
+   "change": "+4.83%",
+   "dir": "up",
+   "blurb": "SpaceX climbed 4.8% to $133.59 as space and AI names rebounded on Black Friday. Starship's Flight 15 wrapped up Nov 14, when Ship 42 was caught by the Starbase tower after a 22-hour orbital flight, though Booster 22 was lost in the Gulf. Next is Flight 16, targeted no earlier than December with Booster 23 and Ship 43, possibly the first Starship launch from Florida's LC-39A. Watch for a firm date.",
+   "spark": [
+    138.43,
+    127.79,
+    133.35,
+    125.81,
+    127.44,
+    131.38,
+    133.59
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "link": "https://finance.yahoo.com/quote/TFC",
+   "risk": 3,
+   "price": "$48.50",
+   "change": "+1.27%",
+   "dir": "up",
+   "blurb": "Truist gained 1.3% to $48.50 in Friday's broad rally, tracking the banks higher as the market recovered. The lender benefits from a steepening curve and steady credit, though a December Fed hike is now nearly fully priced. Watch Monday's full session and any fresh economic data for direction; Truist's next company-specific catalyst is likely its investor day or quarterly update.",
+   "spark": [
+    46.67,
+    45.81,
+    46.89,
+    47.48,
+    47.89,
+    48.46,
+    48.5
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "UAMY",
+   "name": "U.S. Antimony",
+   "link": "https://finance.yahoo.com/quote/UAMY",
+   "risk": 5,
+   "price": "$2.26",
+   "change": "+2.26%",
+   "dir": "up",
+   "blurb": "U.S. Antimony rose 2.3% to $2.26 in Friday's rebound, bouncing with the small-cap miners after Wednesday's selloff. Antimony remains a critical-mineral story tied to defense demand and China export curbs, with UAMY's domestic supply position the long-term bull case. The stock is still near its lows; watch for fresh DOD or critical-mineral policy news to spark the next leg.",
+   "spark": [
+    2.38,
+    2.23,
+    2.39,
+    2.18,
+    2.21,
+    2.24,
+    2.26
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "UEC",
+   "name": "Uranium Energy",
+   "link": "https://finance.yahoo.com/quote/UEC",
+   "risk": 5,
+   "price": "$5.98",
+   "change": "+5.10%",
+   "dir": "up",
+   "blurb": "Uranium Energy jumped 5.1% to $5.98 as uranium names joined Friday's rally, with the sector still drawing buyers on the nuclear-expansion story. Term uranium prices sit near record levels and U.S. reactor restarts keep the demand case alive. UEC remains a long-term holding at these levels; watch for fresh utility contracting announcements or government uranium-buying news.",
+   "spark": [
+    5.76,
+    5.3,
+    5.84,
+    5.57,
+    5.69,
+    5.92,
+    5.98
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "VI5TC",
+   "name": "VI5TC (est.)",
+   "link": null,
+   "risk": 3,
+   "price": "$150.00 (est.)",
+   "change": "+1.60%",
+   "dir": "up",
+   "blurb": "VI5TC's estimate climbed 1.6% to $150.00, tracking the S&P 500's Black Friday rally to 7,297.49 in the shortened session. The S&P-anchored estimate moves with the index, and Friday's gain capped the market's best week since April 2025. The estimate refreshes with each index close; Monday's full session will show whether the rally holds into December after the holiday-shortened week.",
+   "spark": [
+    147.5,
+    142.04,
+    148.76,
+    148.02,
+    147.64,
+    149.31,
+    150.0
+   ],
+   "subTag": "S&P 500-anchored estimate",
+   "yieldTag": null
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "link": "https://finance.yahoo.com/quote/VLO",
+   "risk": 3,
+   "price": "$329.39",
+   "change": "+1.98%",
+   "dir": "up",
+   "blurb": "Valero rose 2.0% to $329.39 as refiners rallied with oil's weekly gain, though Brent eased Friday to $94.22. The Jazan refinery attack and the Hormuz tanker incidents keep a risk premium in crude, supporting refining margins. Valero sits near its highs; watch OPEC+'s Sunday meeting on 2027 output targets and any fresh Gulf disruption for the next move, with Monday's full session the next test.",
+   "spark": [
+    338.46,
+    334.18,
+    329.4,
+    324.67,
+    323.0,
+    328.12,
+    329.39
+   ],
+   "subTag": null,
+   "yieldTag": null
+  },
+  {
+   "ticker": "VTTHX",
+   "name": "Vanguard Target 2035",
+   "link": "https://finance.yahoo.com/quote/VTTHX",
+   "risk": 3,
+   "price": "$28.45",
+   "change": "+0.07%",
+   "dir": "up",
+   "blurb": "Vanguard Target 2035 held at $28.45, its Nov 25 net asset value, with Friday's NAV still unpublished at the 5 PM build. The target-date fund stays on its glide path toward a 2035 retirement, blending stocks and bonds that grow more conservative each year. It barely notices single-day tape swings; the next print comes with Monday's close, and the fund's mix does the work quietly.",
+   "spark": [
+    28.68000030517578,
+    28.34000015258789,
+    27.75,
+    28.510000228881836,
+    28.43,
+    28.45,
+    28.45
+   ],
+   "subTag": "NAV as of Nov 25",
+   "yieldTag": null
+  },
+  {
+   "ticker": "SWVXX",
+   "name": "Schwab Value Advantage MF",
+   "link": "https://finance.yahoo.com/quote/SWVXX",
+   "risk": 1,
+   "price": "$1.00",
+   "change": "",
+   "dir": "flat",
+   "blurb": "SWVXX holds its $1.00 NAV, with Schwab's 7-day SEC yield at 3.79% as published Nov 25, unchanged from the prior reading. The sweep fund keeps doing its quiet job while the market whipsaws around it — the VIX closed at 23.81, down from 26.80 on Wednesday. Per the standing plan, balances above $1,000 get swept into CDs, so the position should keep shrinking steadily toward zero.",
+   "spark": null,
+   "subTag": "Yield published Nov 25 (Schwab)",
+   "yieldTag": "7-day yield 3.79%"
+  },
+  {
+   "ticker": "VUSXX",
+   "name": "Vanguard Treasury MMF",
+   "link": "https://finance.yahoo.com/quote/VUSXX",
+   "risk": 0,
+   "price": "$1.00",
+   "change": "",
+   "dir": "flat",
+   "blurb": "VUSXX holds its $1.00 NAV, with Vanguard's 7-day SEC yield at 4.01% as published Nov 25, unchanged from the prior reading. The Treasury money fund remains the eTrade cash vehicle, earning more than Schwab's SWVXX while the Fed looks set to hike again on Dec 9, lifting money-market yields further. It is the parking spot for sale proceeds, including the eventual Seiver Slough and Lodge sales.",
+   "spark": null,
+   "subTag": "Yield published Nov 25 (Vanguard)",
+   "yieldTag": "7-day yield 4.01%"
+  }
+ ],
+ "weekInBrief": [
+  {
+   "headline": "Tribunal rejects Argentina's bid to halt Falklands oil drilling",
+   "body": "The International Tribunal for the Law of the Sea ruled 18-3 on Saturday that it cannot hear Argentina's bid to suspend the Sea Lion oil project off the Falkland Islands, saying the case turns on sovereignty, which falls outside the sea-law convention. Drilling can proceed - the UK says not before March 2027, with first oil in early 2028 from a field holding an estimated 1.7 billion barrels - while a separate arbitration gets under way.",
+   "stamp": "Nov 28, 2026"
+  },
+  {
+   "headline": "Duterte's ICC trial opens Monday in The Hague",
+   "body": "Former Philippine president Rodrigo Duterte, 81, goes on trial Monday, Nov. 30, at the International Criminal Court on three counts of crimes against humanity - murder and attempted murder tied to his anti-drugs campaign between 2011 and 2019. Prosecutors say the charges cover a sample of 84 murders from as many as 30,000 killings; more than 500 victims are represented. He denies the charges, and the trial is expected to run well into 2027.",
+   "stamp": "Nov 29, 2026"
+  },
+  {
+   "headline": "OpenAI countersues Apple in trade-secrets fight",
+   "body": "OpenAI filed counterclaims against Apple on Friday, accusing the iPhone maker of stealing trade secrets about its unreleased AI devices and pressuring suppliers not to work on them, and of using employment practices designed to trap workers. Apple, which sued OpenAI in July, called the filing a distraction and says OpenAI employees deliberately stole its confidential hardware information. A jury trial is set for July 19, 2027.",
+   "stamp": "Nov 27, 2026"
+  },
+  {
+   "headline": "College Board hit by AI-powered cyberattack; financial-aid form paused",
+   "body": "The College Board said Friday that hackers used sophisticated AI tools to breach the systems students use to create accounts and submit CSS Profile financial-aid applications, exposing basic account information for a small subset of users and triggering unauthorized password resets. New account creation and CSS Profile are temporarily suspended in the middle of application season; the College Board says there is no evidence test scores or content were accessed.",
+   "stamp": "Nov 28, 2026"
+  }
+ ],
+ "weekendStories": [
+  {
+   "tag": "Animals",
+   "headline": "23 Texas rescue dogs get a fresh start in Minnesota",
+   "body": "A Thanksgiving-season transport dubbed the Great Gobble Getaway carried 23 rescue dogs and puppies from BARK Rescue in Clifton, Texas, on a two-day journey to Minnesota, where partner rescue Sota Saves will help them find forever homes. Among the passengers: Gauge, a young German Shepherd found with six broken ribs who recovered into a gentle companion, and Padme, a devoted mother who hid under a house to care for her seven puppies before her own turn came.",
+   "source": "iHeartDogs",
+   "url": "https://iheartdogs.com/success-story-great-gobble-getaway/"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Shelter pets across the U.S. get their own Thanksgiving feast",
+   "body": "Animal shelters across the country made sure their residents got a holiday meal of their own. The Humane Society for Tacoma & Pierce County hosted its Pawsgiving celebration on Nov. 24, serving dogs plates of chicken and vegetables topped with whipped cream and cats their own charcuterie boards, while Best Friends Animal Sanctuary in Kanab, Utah, prepared about 700 pounds of dog-friendly ingredients for its Dogsgiving feast.",
+   "source": "Paw Nation",
+   "url": "https://pawnation.com/news/shelter-dogs-thanksgiving-feast-pawsgiving-2026"
+  },
+  {
+   "tag": "Good News",
+   "headline": "A dying boy's wish becomes the world's first museum inside a children's hospital",
+   "body": "Walker Beery was nine when he died of brain cancer in 2021, after two years of surgeries and chemotherapy during which he longed for somewhere to play beyond his hospital room. Last week his family celebrated the opening of Walker's Imaginarium, a 15,000-square-foot children's museum inside Manning Family Children's in New Orleans - the first museum built inside a hospital - with Cajun dancing, a bayou, a Mardi Gras parade and wheelchair-accessible mini-golf, funded entirely by donations.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Senior Golden Retriever gently welcomes his new rescue puppy sister",
+   "body": "Bruce, a senior Golden Retriever, wasn't sure about a new puppy - until he met Denali, a rescue pup found in Muncie, Indiana, with her six siblings and their underweight mother. In their first meeting, captured on video, Denali licked her big brother's paw while Bruce gently sniffed her, taking his time to get acquainted. His family says the calm, affectionate introduction has them convinced Bruce will be the best big brother.",
+   "source": "DogTime",
+   "url": "https://dogtime.com/news/240984-senior-golden-retriever-welcomes-rescue-puppy-family"
+  },
+  {
+   "tag": "Animals",
+   "headline": "The world's largest sea turtle is finding new nesting beaches in Ecuador",
+   "body": "Researchers documented a record number of eastern Pacific leatherback nests along Ecuador's beaches during the 2025-26 season, more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. One female, Bella, laid 146 eggs at Playa de Crucita and 134 hatched - a 91.8% success rate. The critically endangered population, down more than 90% since the 1980s, may be adapting to warming oceans by seeking cooler coastlines.",
+   "source": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/11/261127203623.htm"
+  },
+  {
+   "tag": "North Dakota",
+   "headline": "Native foods are coming back to school lunch trays across the Plains",
+   "body": "Schools and tribes across the country are putting bison, wild rice, blue Hopi corn and other traditional foods back on lunch trays, reversing more than a century of federal policy that worked to erase them. In Wyoming, the Buffalo Youth Nation Project's first harvest this year is supplying blue Hopi corn and fresh produce to schools and food lodges on the Wind River Reservation, while its buffalo herd feeds students on Standing Rock - food sovereignty, served one lunch at a time.",
+   "source": "The 74",
+   "url": "https://www.the74million.org/article/hopi-corn-chokecherry-gravy-feeding-students-taste-for-native-foods-culture/"
+  }
+ ],
+ "hormuz": {
+  "items": [
+   {
+    "headline": "Latest from the Strait",
+    "body": "U.S. Central Command said Friday it disabled the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman, after the ship left Bandar Abbas on Thursday in an attempt to run the blockade; an aircraft struck the stern, knocking out propulsion with the civilian crew unharmed, and CENTCOM says its forces have now redirected 158 ships and disabled six that refused to comply. Mohammad Mokhber, an adviser to Iran's supreme leader, vowed Friday that Tehran will keep the Strait shut while breaking the embargo. Treasury Secretary Scott Bessent said Wednesday that Iran has no oil left at sea to sell outside the blockade, pointing to a Treasury count that fell from about 52.7 million barrels on Aug. 24 to zero by Oct. 22. No Iranian oil is getting past the blockade: Kpler still counts zero Iranian crude loadings since Aug. 24, with about 44 million barrels stuck on tankers inside the Gulf, while roughly 10 to 12 million barrels a day of non-Iranian oil keeps moving through the strait."
+   }
+  ],
+  "stats": ""
+ },
+ "comic": {
+  "title": "Python",
+  "image": "https://imgs.xkcd.com/comics/python.png",
+  "alt": "I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you.",
+  "url": "https://xkcd.com/353/",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "note": "I wrote 20 short programs in Python yesterday. It was wonderful. Perl, I'm leaving you."
+ },
+ "space": [
+  {
+   "tag": "Space",
+   "headline": "Red giant devours its stellar 'Bao bun' companion",
+   "body": "Astronomers watched a red giant in the Andromeda galaxy - nicknamed Big Bao - devour its smaller companion, Little Bao, in a stellar merger dubbed AT2025abao. Over two years the pair brightened, and in October 2025 the collision ejected material at 1.8 million miles per hour, producing a luminous flash captured by ZTF, WINTER, JWST and other observatories. The observations give astronomers a rare front-row seat to how binary stars merge.",
+   "url": "https://thegist.space/space-news-for-saturday-november-28-2026.html"
+  },
+  {
+   "tag": "Science",
+   "headline": "Uganda launches Africa's first mRNA Ebola vaccine trial",
+   "body": "Uganda said Friday it has launched Africa's first clinical trial of an mRNA vaccine against the Bundibugyo species of Ebola, the strain behind the outbreak in Congo that is now the second-largest on record. Run with Moderna, the Phase I trial will enroll about 224 volunteers aged 1 to 65 - the first time the candidate is tested in children - and follows a first human trial that began in Canada in August.",
+   "url": "https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"
+  },
+  {
+   "tag": "Science",
+   "headline": "Ancient rocks pinpoint when Earth's tectonic engine switched on",
+   "body": "A chemical fingerprint preserved in rocks from around the world vanishes abruptly about 2.5 billion years ago, Curtin University researchers report in Proceedings of the Royal Society A. Rocks older than that carry the signature of ancient crust formed about 4 billion years ago, melted and remelted in place; younger rocks do not. The team reads the disappearance as the moment Earth shifted to modern-style plate tectonics, recycling crust on a planetary scale.",
+   "url": "https://sciencedaily.com/releases/2026/11/261128193114.htm"
+  },
+  {
+   "tag": "Science",
+   "headline": "Blackbirds know which snakes are too dangerous to attack",
+   "body": "Red-winged blackbirds defending their nests in western Oregon struck harmless gopher snake models more than 80 times but hit rattlesnake models just once, Oregon State researchers report in Behavioral Ecology. Rattlesnakes vanished from the area west of the Cascades in the 1800s, so today's blackbirds have likely never met one - yet they held back from contact with the venomous species, suggesting an inborn ability to read danger cues such as the viper's shape or rattle.",
+   "url": "https://sciencedaily.com/releases/2026/11/261126063328.htm"
+  }
+ ],
+ "cdRates": {
+  "boxes": [
+   {
+    "callable": {
+     "etrade": "5.05% Central Bk Little Rock",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.20%* Morgan Stanley (semi-annual)"
+    },
+    "noncall": {
+     "etrade": "5.00% Wells Fargo",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.00% Wells Fargo"
+    },
+    "term": "3-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.25% First Natl Bk Williamson",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.40%* Morgan Stanley (semi-annual)"
+    },
+    "noncall": {
+     "etrade": "5.05% Wells Fargo",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.05% Wells Fargo"
+    },
+    "term": "5-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": null,
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.50% Jonesboro State Bk"
+    },
+    "noncall": {
+     "etrade": null,
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": null
+    },
+    "term": "10-Year CDs"
+   }
+  ],
+  "footnote": "",
+  "ratesAsOf": "Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"
+ },
+ "weather": [
+  {
+   "name": "Houston Winter Condo",
+   "detail": "ZIP 77056",
+   "tempF": 68,
+   "conditions": "Partly Cloudy",
+   "icon": "partly",
+   "alerts": "Wind Advisory until 6:00 PM CST",
+   "extra": "Humidity 83% · Wind WNW 16 mph, gusts 28 mph",
+   "today": "Partly Cloudy, high 69°F",
+   "tonight": "Partly Cloudy, low 44°F",
+   "tomorrow": "Sunny, high 65°F"
+  },
+  {
+   "name": "Seiver Ranch — Plains, MT",
+   "detail": "Sanders County",
+   "tempF": 26,
+   "conditions": "Fog",
+   "icon": "fog",
+   "alerts": "",
+   "extra": "Humidity 100% · Wind calm",
+   "today": "Cloudy, high 37°F",
+   "tonight": "Cloudy, low 34°F",
+   "tomorrow": "Showers, high 41°F"
+  },
+  {
+   "name": "Seiver Slough — Rugby, ND",
+   "detail": "Pierce County",
+   "tempF": 26,
+   "conditions": "Cloudy",
+   "icon": "clouds",
+   "alerts": "",
+   "extra": "Humidity 80% · Wind NNW 11 mph, gusts 18 mph",
+   "today": "Partly Cloudy, high 29°F",
+   "tonight": "Partly Cloudy, low 16°F",
+   "tomorrow": "Mostly Cloudy, high 36°F"
+  },
+  {
+   "name": "Seiver Lodge — L'Anse, MI",
+   "detail": "Baraga County",
+   "tempF": 35,
+   "conditions": "Cloudy",
+   "icon": "clouds",
+   "alerts": "Small Craft Advisory until Mon 8:00 AM EST",
+   "extra": "Humidity 83% · Wind W 7 mph",
+   "today": "Cloudy, high 36°F",
+   "tonight": "Cloudy, low 29°F",
+   "tomorrow": "AM Clouds/PM Sun, high 33°F"
+  }
+ ],
+ "apod": {
+  "date": "November 29, 2026",
+  "title": "Barnard 68: Dark Molecular Cloud",
+  "credit": "FORS Team, 8.2-meter VLT Antu, ESO — NASA Astronomy Picture of the Day, Nov. 29, 2026",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+  "explanation": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.",
+  "pageUrl": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+ },
+ "aiModels": [
+  {
+   "model": "Nemotron 3.5 Bolt 74B",
+   "maker": "NVIDIA",
+   "fav": true,
+   "score": 8.4,
+   "context": "Up to 256K",
+   "release": "2026-10-15",
+   "license": "OpenMDW-1.1",
+   "hw": "NVIDIA GPU (Spark-class)",
+   "run": "llama.cpp (GGUF) / vLLM",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+   "size": "74B (9B active) · ~24GB",
+   "speed": "~84"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "maker": "Thinking Machines Lab",
+   "score": 8.1,
+   "context": "Up to 1M (advertised)",
+   "release": "2026-11-20",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 32GB+ class",
+   "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
+  },
+  {
+   "model": "Nemotron 3 Super 120B",
+   "maker": "NVIDIA",
+   "size": "120B (12B active) · ~80GB NVFP4",
+   "score": 7.8,
+   "context": "Up to 1M (256K default)",
+   "release": "2026-03-11",
+   "license": "NVIDIA Nemotron Open Model License",
+   "hw": "NVIDIA GPU — DGX Spark documented",
+   "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
+   "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "speed": "~33"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "maker": "OpenAI",
+   "size": "117B (5.1B active) · ~65GB",
+   "score": 7.4,
+   "context": "128K",
+   "release": "2025-08-05",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 80GB class",
+   "run": "Ollama / LM Studio / vLLM",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "url": "https://huggingface.co/openai/gpt-oss-120b",
+   "speed": "~60"
+  }
+ ],
+ "aqiMap": {
+  "image": "aqi-map.jpg",
+  "stamp": "Sat Nov 28, 2026, 4:00 PM CT",
+  "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"
+ },
+ "aiHardware": [
+  {
+   "box": "Surface RTX Spark Dev Box",
+   "maker": "Microsoft",
+   "fav": true,
+   "score": 8.6,
+   "chip": "NVIDIA N1X (RTX Spark)",
+   "memory": "128GB unified",
+   "bandwidth": "~300 GB/s",
+   "storage": "2TB",
+   "os": "Windows 11 Pro",
+   "price": "$5,999",
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+  },
+  {
+   "box": "Framework Desktop 192GB",
+   "maker": "Framework",
+   "score": 7.9,
+   "chip": "AMD Ryzen AI Max+ PRO 495",
+   "memory": "192GB unified",
+   "bandwidth": "~273 GB/s",
+   "storage": "Configurable",
+   "os": "Windows 11 (DIY install)",
+   "price": "$6,799 DIY",
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+  },
+  {
+   "box": "AI Workstation 300",
+   "maker": "Corsair",
+   "score": 7.0,
+   "chip": "AMD Ryzen AI Max+ 395",
+   "memory": "128GB (96GB to GPU)",
+   "bandwidth": "256 GB/s",
+   "storage": "1TB",
+   "os": "Windows 11 Home",
+   "price": "$3,999.99 (list $4,799.99)",
+   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+  }
+ ],
+ "readiness": {
+  "score": 76,
+  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+ },
+ "buildStack": {
+  "pieces": [
+   {
+    "piece": "Hardware",
+    "pick": "Surface RTX Spark Dev Box (Microsoft)",
+    "status": "★ Frontrunner — watching price",
+    "cost": "$5,999"
+   },
+   {
+    "piece": "Operating system",
+    "pick": "Windows 11 Pro",
+    "status": "Comes with the box",
+    "cost": "Included"
+   },
+   {
+    "piece": "Brain, always-on",
+    "pick": "Nemotron 3.5 Bolt 74B",
+    "status": "Running favorite",
+    "cost": "$0"
+   },
+   {
+    "piece": "Brain, deep think",
+    "pick": "Nemotron 3 Super 120B",
+    "status": "Chosen",
+    "cost": "$0"
+   },
+   {
+    "piece": "Model serving",
+    "pick": "Ollama to start, llama.cpp beneath",
+    "status": "Learning route",
+    "cost": "$0"
+   },
+   {
+    "piece": "Math engine",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "status": "Confirmed Nov 24, 2026",
+    "cost": "~$400 once"
+   },
+   {
+    "piece": "Agent harness",
+    "pick": "OpenClaw / Hermes class",
+    "status": "To build & learn",
+    "cost": "$0"
+   },
+   {
+    "piece": "Memory",
+    "pick": "Local files + local search",
+    "status": "To build",
+    "cost": "$0"
+   },
+   {
+    "piece": "Safeguards",
+    "pick": "Approval gates + sandboxed tools",
+    "status": "To build",
+    "cost": "$0"
+   }
+  ],
+  "footer": "Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."
+ },
+ "portfolio": {
+  "mode": "7d",
+  "asOf": "Fri, Nov 27, 2026 close",
+  "cells": [
+   {
+    "symbol": "S&P 500",
+    "price": 7297.4902,
+    "spark": [
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "DOW",
+    "price": 50774.9414,
+    "spark": [
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "NASDAQ",
+    "price": 24129.5,
+    "spark": [
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "GOLD",
+    "price": 3639.6001,
+    "spark": [
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "GASOLINE CRACK",
+    "price": 19.5638,
+    "spark": [
+     20.9798,
+     21.5842,
+     21.1334,
+     20.8568,
+     21.0306,
+     18.8966,
+     19.5638
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "DIESEL CRACK",
+    "price": 72.929,
+    "spark": [
+     83.5766,
+     82.7488,
+     80.7272,
+     75.125,
+     73.476,
+     71.825,
+     72.929
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "EUR/USD",
+    "price": 1.0972,
+    "spark": [
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972
+    ],
+    "fx": true,
+    "lead": true
+   },
+   {
+    "symbol": "BITCOIN",
+    "price": 59344.4492,
+    "spark": [
+     61161.9102,
+     61210.9844,
+     59747.7656,
+     60378.1992,
+     60494.7109,
+     59866.3711,
+     59344.4492
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "AAPL",
+    "price": 358.54,
+    "spark": [
+     352.45,
+     349.21,
+     342.56,
+     349.08,
+     354.07,
+     355.58,
+     358.54
+    ]
+   },
+   {
+    "symbol": "AIL.F",
+    "price": 210.3306,
+    "spark": [
+     207.2407,
+     205.5314,
+     205.6191,
+     206.1231,
+     206.4956,
+     208.5336,
+     210.3306
+    ]
+   },
+   {
+    "symbol": "AMGN",
+    "price": 474.08,
+    "spark": [
+     443.89,
+     438.82,
+     435.64,
+     449.04,
+     473.94,
+     469.24,
+     474.08
+    ]
+   },
+   {
+    "symbol": "AMZN",
+    "price": 254.12,
+    "spark": [
+     267.74,
+     257.37,
+     246.82,
+     255.39,
+     252.29,
+     244.43,
+     254.12
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "price": 91.88,
+    "spark": [
+     97.17,
+     88.91,
+     87.64,
+     81.91,
+     82.79,
+     91.88
+    ]
+   },
+   {
+    "symbol": "ARGT",
+    "price": 69.83,
+    "spark": [
+     69.17,
+     66.56,
+     64.56,
+     67.36,
+     66.31,
+     67.46,
+     69.83
+    ]
+   },
+   {
+    "symbol": "AUGO",
+    "price": 68.09,
+    "spark": [
+     64.3,
+     61.02,
+     57.05,
+     63.15,
+     60.67,
+     62.94,
+     68.09
+    ]
+   },
+   {
+    "symbol": "BEP",
+    "price": 31.35,
+    "spark": [
+     30.54,
+     30.01,
+     29.12,
+     29.66,
+     30.25,
+     30.45,
+     31.35
+    ]
+   },
+   {
+    "symbol": "CEG",
+    "price": 238.1,
+    "spark": [
+     262.74,
+     252.03,
+     237.41,
+     251.72,
+     244.84,
+     235.28,
+     238.1
+    ]
+   },
+   {
+    "symbol": "CHKR",
+    "price": 0.342,
+    "spark": [
+     0.38,
+     0.377,
+     0.341,
+     0.341,
+     0.343,
+     0.341,
+     0.342
+    ]
+   },
+   {
+    "symbol": "CVX",
+    "price": 212.45,
+    "spark": [
+     205.88,
+     206.5,
+     208.37,
+     206.17,
+     208.73,
+     210.95,
+     212.45
+    ]
+   },
+   {
+    "symbol": "ET",
+    "price": 18.96,
+    "spark": [
+     19.03,
+     19.11,
+     18.61,
+     18.39,
+     18.68,
+     18.81,
+     18.96
+    ]
+   },
+   {
+    "symbol": "FSLR",
+    "price": 149.77,
+    "spark": [
+     150.98,
+     151.95,
+     137.59,
+     146.53,
+     148.0,
+     147.88,
+     149.77
+    ]
+   },
+   {
+    "symbol": "GE",
+    "price": 323.94,
+    "spark": [
+     328.1,
+     318.88,
+     309.62,
+     321.26,
+     318.03,
+     316.98,
+     323.94
+    ]
+   },
+   {
+    "symbol": "GEV",
+    "price": 735.31,
+    "spark": [
+     772.22,
+     756.28,
+     699.33,
+     756.71,
+     720.65,
+     715.0,
+     735.31
+    ]
+   },
+   {
+    "symbol": "GOOGL",
+    "price": 274.96,
+    "spark": [
+     282.44,
+     272.66,
+     265.29,
+     282.1,
+     279.05,
+     273.1,
+     274.96
+    ]
+   },
+   {
+    "symbol": "GOOGM",
+    "price": 40.81,
+    "spark": [
+     41.47,
+     40.47,
+     39.67,
+     41.51,
+     41.38,
+     40.66,
+     40.81
+    ]
+   },
+   {
+    "symbol": "GOOW",
+    "price": 42.59,
+    "spark": [
+     44.6,
+     42.682,
+     41.335,
+     43.981,
+     43.362,
+     42.18,
+     42.59
+    ]
+   },
+   {
+    "symbol": "JAAA",
+    "price": 50.69,
+    "spark": [
+     50.61,
+     50.62,
+     50.61,
+     50.64,
+     50.63,
+     50.65,
+     50.69
+    ]
+   },
+   {
+    "symbol": "JEPI",
+    "price": 56.73,
+    "spark": [
+     56.58,
+     55.54,
+     54.25,
+     55.9,
+     56.03,
+     56.07,
+     56.73
+    ]
+   },
+   {
+    "symbol": "JEPQ",
+    "price": 53.95,
+    "spark": [
+     54.68,
+     53.63,
+     50.84,
+     54.03,
+     53.06,
+     52.72,
+     53.95
+    ]
+   },
+   {
+    "symbol": "LLY",
+    "price": 1392.38,
+    "spark": [
+     1382.75,
+     1351.12,
+     1347.11,
+     1364.6,
+     1407.59,
+     1392.22,
+     1392.38
+    ]
+   },
+   {
+    "symbol": "LNG",
+    "price": 305.04,
+    "spark": [
+     296.49,
+     295.37,
+     294.84,
+     295.46,
+     296.01,
+     301.99,
+     305.04
+    ]
+   },
+   {
+    "symbol": "MINT",
+    "price": 100.66,
+    "spark": [
+     100.6,
+     100.61,
+     100.6,
+     100.6,
+     100.61,
+     100.65,
+     100.66
+    ]
+   },
+   {
+    "symbol": "MP",
+    "price": 35.81,
+    "spark": [
+     35.95,
+     36.66,
+     33.95,
+     35.54,
+     35.91,
+     35.3,
+     35.81
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "price": 228.64,
+    "spark": [
+     196.79,
+     199.33,
+     195.0,
+     212.08,
+     227.38,
+     220.84,
+     228.64
+    ]
+   },
+   {
+    "symbol": "MU",
+    "price": 646.95,
+    "spark": [
+     705.27,
+     690.44,
+     594.51,
+     707.7,
+     629.79,
+     601.25,
+     646.95
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "price": 150.49,
+    "spark": [
+     150.96,
+     145.98,
+     125.53,
+     165.05,
+     155.38,
+     149.3,
+     150.49
+    ]
+   },
+   {
+    "symbol": "PFE",
+    "price": 28.52,
+    "spark": [
+     28.06,
+     27.54,
+     27.4,
+     27.4,
+     28.46,
+     28.46,
+     28.52
+    ]
+   },
+   {
+    "symbol": "QQQI",
+    "price": 48.59,
+    "spark": [
+     49.19,
+     48.14,
+     45.58,
+     48.59,
+     47.67,
+     47.36,
+     48.59
+    ]
+   },
+   {
+    "symbol": "QQQY",
+    "price": 18.85,
+    "spark": [
+     19.33,
+     18.8,
+     17.78,
+     18.95,
+     18.63,
+     18.506,
+     18.85
+    ]
+   },
+   {
+    "symbol": "RITM",
+    "price": 9.0,
+    "spark": [
+     8.31,
+     8.24,
+     8.05,
+     8.16,
+     8.67,
+     8.92,
+     9.0
+    ]
+   },
+   {
+    "symbol": "RKLB",
+    "price": 50.88,
+    "spark": [
+     53.07,
+     50.99,
+     45.42,
+     49.63,
+     45.98,
+     47.02,
+     50.88
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "price": 133.59,
+    "spark": [
+     143.5,
+     138.43,
+     127.79,
+     133.35,
+     125.81,
+     127.44,
+     133.59
+    ]
+   },
+   {
+    "symbol": "SPYI",
+    "price": 50.42,
+    "spark": [
+     50.53,
+     49.55,
+     47.83,
+     50.01,
+     49.77,
+     49.62,
+     50.42
+    ]
+   },
+   {
+    "symbol": "SUN",
+    "price": 62.81,
+    "spark": [
+     63.78,
+     63.25,
+     62.55,
+     61.74,
+     63.44,
+     62.5,
+     62.81
+    ]
+   },
+   {
+    "symbol": "SWDSX",
+    "price": 19.83,
+    "spark": [
+     19.72,
+     19.38,
+     19.09,
+     19.4,
+     19.53,
+     19.64,
+     19.83
+    ]
+   },
+   {
+    "symbol": "SWSSX",
+    "price": 44.61,
+    "spark": [
+     44.01,
+     43.05,
+     41.86,
+     43.29,
+     43.54,
+     43.86,
+     44.61
+    ]
+   },
+   {
+    "symbol": "TFC",
+    "price": 48.5,
+    "spark": [
+     47.74,
+     46.67,
+     45.81,
+     46.89,
+     47.48,
+     47.89,
+     48.5
+    ]
+   },
+   {
+    "symbol": "UAMY",
+    "price": 2.26,
+    "spark": [
+     2.52,
+     2.38,
+     2.23,
+     2.39,
+     2.18,
+     2.21,
+     2.26
+    ]
+   },
+   {
+    "symbol": "UEC",
+    "price": 5.98,
+    "spark": [
+     5.92,
+     5.76,
+     5.3,
+     5.84,
+     5.57,
+     5.69,
+     5.98
+    ]
+   },
+   {
+    "symbol": "UUUU",
+    "price": 5.71,
+    "spark": [
+     5.64,
+     5.48,
+     4.96,
+     5.22,
+     5.13,
+     5.21,
+     5.71
+    ]
+   },
+   {
+    "symbol": "VI5TC",
+    "price": 150.0007,
+    "spark": [
+     150.538,
+     147.5,
+     142.0438,
+     148.7608,
+     148.0192,
+     147.6428,
+     150.0007
+    ],
+    "est": true
+   },
+   {
+    "symbol": "VLO",
+    "price": 329.39,
+    "spark": [
+     343.7,
+     338.46,
+     334.18,
+     329.4,
+     324.67,
+     323.0,
+     329.39
+    ]
+   },
+   {
+    "symbol": "VRTX",
+    "price": 534.57,
+    "spark": [
+     536.45,
+     520.66,
+     515.02,
+     538.54,
+     563.92,
+     564.12,
+     534.57
+    ]
+   },
+   {
+    "symbol": "VTTHX",
+    "price": 28.75,
+    "spark": [
+     28.68,
+     28.34,
+     27.75,
+     28.51,
+     28.43,
+     28.45,
+     28.75
+    ]
+   },
+   {
+    "symbol": "XOM",
+    "price": 160.18,
+    "spark": [
+     160.58,
+     158.93,
+     159.99,
+     156.9,
+     158.23,
+     158.08,
+     160.18
+    ]
+   }
+  ]
+ },
+ "podcast": {
+  "name": "Sean's Podcast",
+  "tagline": "Sean's catch-up audio podcast for his walk, read by Aisha: Markets and Equities of Interest, the news in brief, oil and the Strait of Hormuz, CD rates, a quick AI update, weather, Garden Minute, and the Science Deep Dive from the Sunday edition. Fact based, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
+  "rss": "https://tv.seiver.me/seans-podcast.xml",
+  "latestTitle": "Sean's Podcast 2026-11-29 10:34",
+  "latestDate": "Sunday, November 29, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3",
+  "duration": "19 minutes",
+  "cover": "https://tv.seiver.me/podcast/cover.jpg",
+  "recent": [
+   {
+    "title": "Sean's Podcast 2026-11-28 21:01",
+    "date": "Saturday, November 28, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-11-28.jpg",
+    "duration": "26 minutes"
+   }
+  ]
+ },
+ "deepDive": {
+  "title": "Could Life Exist on Titan?",
+  "paragraphs": [
+   "Titan, Saturn's largest moon, is the only world besides Earth known to have stable liquid on its surface. It has rain, rivers, lakes and seas — but they are made of liquid methane and ethane, at a surface temperature of about 94 kelvin (−179 °C), cold enough that water ice forms the bedrock and behaves like rock. Deep below that frozen crust there is probably a second, entirely different body of liquid: water, kept from freezing by dissolved ammonia and salts. So the question \"could life exist on Titan?\" is really two questions. Could anything live in the hydrocarbon lakes? And could anything live in the buried water ocean? The honest answer, as of late 2026, is that neither has any evidence behind it — but the two possibilities are in very different shape, and the last two years of research have moved both.",
+   "Start with the setting. Titan's atmosphere is about 1.5 times as thick as Earth's at the surface and is mostly nitrogen with roughly 5 percent methane. Sunlight and energetic particles from Saturn's magnetosphere continually break methane and nitrogen apart, and the fragments recombine into a rich inventory of organic molecules — ethane, acetylene, hydrogen cyanide, benzene and many more — plus a haze of complex organic particles called tholins that slowly settles onto the surface. Titan's equatorial dunes are, in effect, sand made of organic material. The methane also runs a weather cycle much like Earth's water cycle: it evaporates, forms clouds and falls as rain. In 2025, observations with the James Webb Space Telescope and the Keck II telescope, published in Nature Astronomy, caught methane clouds convecting — rising to higher altitudes — over the northern lakes region, and Webb made the first definitive detection of the methyl radical, a short-lived molecule that is the first step in methane's conversion into heavier organics. The chemistry factory is still running today.",
+   "The surface liquids are real and increasingly well characterized. The largest sea, Kraken Mare, covers an area comparable to the Caspian Sea. A 2024 analysis of Cassini's bistatic radar experiments, published in Nature Communications, found that the seas' composition varies from place to place: the rivers feeding them appear to be nearly pure methane, flowing into seas richer in ethane — a cryogenic echo of fresh river water meeting a salty ocean. The open seas were remarkably calm when Cassini observed them, with surface roughness of no more than a few millimetres.",
+   "Could life swim in those seas? It would face a fundamental problem: compartments. Every Earth cell is wrapped in a membrane of molecules that assemble in water. In liquid methane, a membrane would have to work inside-out. In 2015, researchers at Cornell proposed a candidate: a small nitrogen-bearing molecule called vinyl cyanide (acrylonitrile), which their simulations suggested could self-assemble in liquid methane into hollow spheres dubbed \"azotosomes.\" The idea gained ground in 2017 when radio astronomers using ALMA confirmed that vinyl cyanide is genuinely present in Titan's atmosphere; one estimate held that Ligeia Mare contains enough of it to build membranes for some ten million cells per cubic centimetre — a statement about ingredients, not about cells. In July 2025, a paper in the International Journal of Astrobiology by Christian Mayer and Conor Nixon proposed a different, purely theoretical route to cell-like structures: methane rain splashing on a lake coated with a film of amphiphile molecules could throw up coated droplets that, landing back on the surface, pick up a second layer and become stable double-walled vesicles.",
+   "Then came the first actual laboratory test of the azotosome idea, and it failed. In March 2026, Tuan Vu and Robert Hodyss at NASA's Jet Propulsion Laboratory reported in Science Advances that when they sprinkled solid vinyl cyanide onto supercold liquid ethane, the two formed a stable co-crystal — an ordered solid — rather than membranes; in liquid methane, no azotosomes formed either. The result matched quantum-mechanical calculations published in 2020 that had predicted crystallization instead of self-assembly. This does not disprove lake life: the vesicle mechanism of Mayer and Nixon does not depend on azotosomes, and a separate 2025 result, published in PNAS by a Chalmers–JPL team, showed that hydrogen cyanide — a strongly polar molecule central to prebiotic chemistry — can insert itself into crystals with methane and ethane, breaking the usual \"like dissolves like\" rule and suggesting polar ingredients may be more available in Titan's lakes than assumed. But the leading membrane candidate did not survive contact with a laboratory, and most specialists now treat hydrocarbon-lake life as a long shot. A 2026 review of Titan's habitability in Frontiers in Astronomy and Space Sciences states the mainstream view plainly: hydrocarbon-based life is considered unlikely under Titan's surface conditions, partly because at 94 K chemical reactions run extremely slowly, leaving little energy throughput to sustain anything like metabolism.",
+   "The lakes do at least offer food, in principle. In 2005, Chris McKay and Heather Smith proposed that methane-based organisms could make a living by reacting hydrogen with acetylene to produce methane — acetylene being the most energy-rich food the atmosphere delivers. Cassini data published in 2010 fit the prediction in an intriguing way: hydrogen produced high in the atmosphere flows downward and disappears at the surface, and acetylene is unexpectedly scarce in surface spectra. But both observations also have non-biological explanations, such as mineral surfaces catalyzing the same reaction, and the scientists involved said at the time that this was a long way from evidence of life. It still is.",
+   "The second habitat is the deep one. In 2012, Cassini's gravity measurements, reported in Science, showed that Titan flexes under Saturn's tides far too much to be solid ice and rock: the tidal Love number of about 0.6 implied a global ocean of liquid water beneath an ice shell, probably laced with ammonia, which acts as antifreeze. For a decade that made Titan an \"ocean world\" like Europa and Enceladus. The picture has since been revised twice. A 2024 reanalysis in Nature Astronomy obtained a lower Love number, around 0.375, implying a less dense — more nearly fresh or ammonia-bearing — ocean, one that might sit in closer contact with the rocky core, which would help habitability by letting minerals leach into the water. Then, in December 2025, a Jet Propulsion Laboratory team led by Flavio Petricca published a reanalysis in Nature arguing that the way Titan dissipates tidal energy fits a \"mushy\" interior better than an ocean: roughly 170 kilometres of ordinary ice over several hundred kilometres of high-pressure ice, with slush layers and pockets of meltwater rather than one connected sea. The authors stress that warm, organic-bearing water pockets could still be habitable — but they would be smaller, isolated habitats, and the result is new and contested, not a settled replacement for the ocean model.",
+   "Even if the ocean exists in full, feeding anything in it is a problem. Organic material must travel from the surface, through a thick ice shell, or be released from Titan's organic-rich rocky core. A 2025 bioenergetic study in The Planetary Science Journal, led by Antonin Affholder, modeled microbes in the ocean fermenting the amino acid glycine and found that the supply of usable organics is so thin that the whole ocean might support only a few kilograms of biomass — on average, less than one cell per litre of water. An environment can be habitable and still be essentially empty, and a biosphere that sparse would be almost impossible to detect from outside.",
+   "Between the lakes and the deep water sit temporary habitats that may matter most for origins. When an impact blasts a crater into Titan's ice, it melts a pool of liquid water that mixes with the organic material carpeting the surface. Modeling of Selk crater — an impact structure about 80 kilometres wide — suggests such pools can stay liquid for thousands of years, in some models tens of thousands, especially if the crust contains insulating methane clathrates. Laboratory experiments mixing Titan-like organics with water produce amino acids and nucleobases, the building blocks of proteins and DNA. A December 2025 thermodynamics study in The Planetary Science Journal found that in a Selk-like pool, ammonia is the swing ingredient: without it, only a few amino acids are readily accessible; with even a small amount, nearly the full set becomes thermodynamically plausible. Cryovolcanic flows — ammonia-water melts erupting from inside — offer the same water-meets-organics chemistry but freeze much faster. These are places where life could conceivably start, not necessarily where it could persist.",
+   "The next evidence will come from Dragonfly, NASA's rotorcraft mission, built by the Johns Hopkins Applied Physics Laboratory. It is scheduled to launch in July 2028 on a Falcon Heavy and arrive at Titan in 2034, landing in the equatorial Shangri-La dune fields and hopping over several years toward Selk crater, drilling into the surface and analyzing samples with a mass spectrometer. Its principal investigator, Elizabeth Turtle, is explicit about its limits: Dragonfly is not a life-detection mission. It is designed to inventory Titan's organic chemistry and to test whether the water-and-organics chemistry at Selk actually produced complex molecules such as amino acids — in other words, to measure how far prebiotic chemistry got. It will not visit the polar lakes, and it cannot reach the deep ocean. Those questions await some future mission.",
+   "So: could life exist on Titan? The ingredients are not in doubt — abundant organics, two kinds of liquid, and real if modest energy sources. What is in doubt is whether all three ever coincide, at strength, for long enough. The current verdict of the field is something like this: life in the methane lakes looks unlikely after the azotosome's laboratory failure, though the vesicle question is not fully closed; a sparse water-based biosphere deep underground remains possible, but the ocean itself is now in question and any biosphere there would likely be vanishingly small; and prebiotic chemistry in melt pools like Selk's very likely did run — which Dragonfly can test directly. What would change the picture is specific: membrane-like structures actually observed in a lake, a strong imbalance of left- and right-handed molecules in Selk's deposits, or chemistry in the deep interior that no abiotic process can explain. Until a mission brings back something like that, Titan remains what the evidence says it is: the most chemically promising moon we know, with no confirmed biology at all."
+  ],
+  "sources": [
+   {
+    "label": "Petricca et al., Nature (Dec 2025)",
+    "url": "https://www.nasa.gov/solar-system/planets/saturn/saturn-moons/titan/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean/"
+   },
+   {
+    "label": "Vu & Hodyss, Science Advances (Mar 2026)",
+    "url": "https://www.sciencenews.org/article/azotosome-alien-life-titan-moon-saturn"
+   },
+   {
+    "label": "Affholder et al., Planetary Science Journal (2025)",
+    "url": "https://phys.org/news/2025-04-saturn-moon-titan-harbor-life.html"
+   },
+   {
+    "label": "Mayer & Nixon, Int. J. of Astrobiology (2025)",
+    "url": "https://science.nasa.gov/science-research/planetary-science/astrobiology/path-toward-protocells-on-titan/"
+   },
+   {
+    "label": "Nixon et al., Nature Astronomy (2025)",
+    "url": "https://science.nasa.gov/missions/webb/webbs-titan-forecast-partly-cloudy-with-occasional-methane-showers/"
+   },
+   {
+    "label": "NASA — the Dragonfly mission",
+    "url": "https://science.nasa.gov/solar-system/nasas-dragonfly-mission-sets-sights-on-titans-mysteries/"
+   }
+  ]
+ }
+}
