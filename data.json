@@ -1,5 +1,5 @@
 {
- "version": 118,
+ "version": 119,
  "asOf": "Mon Nov 30, 2026, 10:21 AM CT",
  "breaking": [
   {
@@ -785,8 +785,8 @@
     "callable": {
      "etrade": "5.25% First Natl Bk Williamson",
      "fdicNote": null,
-     "green": "schwab",
-     "schwab": "5.40%* Morgan Stanley (semi-annual)"
+     "green": "etrade",
+     "schwab": "5.20%* JPMorgan (annual)"
     },
     "noncall": {
      "etrade": "5.05% Wells Fargo",
@@ -801,7 +801,7 @@
      "etrade": null,
      "fdicNote": null,
      "green": "schwab",
-     "schwab": "5.50% Jonesboro State Bk"
+     "schwab": null
     },
     "noncall": {
      "etrade": null,
@@ -813,7 +813,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Mon, Nov 30, 2026 · eTrade Fri, Nov 27, 2026"
  },
  "podcast": {
   "name": "Sean's Podcast",
