@@ -312,7 +312,7 @@
    "price": "$210.33",
    "change": "+0.86%",
    "dir": "up",
-   "blurb": "Air Liquide ended the week at €191.96 in Paris on Friday, up 0.9% on the day as European shares joined Wall Street's Black Friday rebound. Converted at the ECB's Nov 27 reference rate of 1.0957, that is $210.33 — just below the year's high of €194.70. Industrial-gas demand remains steady and the CAC 40 is firm into December. Paris trades Monday while U.S. markets watch the jobs report and the Fed.",
+   "blurb": "Air Liquide ended the week at \u20ac191.96 in Paris on Friday, up 0.9% on the day as European shares joined Wall Street's Black Friday rebound. Converted at the ECB's Nov 27 reference rate of 1.0957, that is $210.33 \u2014 just below the year's high of \u20ac194.70. Industrial-gas demand remains steady and the CAC 40 is firm into December. Paris trades Monday while U.S. markets watch the jobs report and the Fed.",
    "spark": [
     187.58,
     187.66,
@@ -322,7 +322,7 @@
     192.06,
     191.96
    ],
-   "subTag": "€191.96 × 1.0957 (ECB Nov 27)",
+   "subTag": "\u20ac191.96 \u00d7 1.0957 (ECB Nov 27)",
    "yieldTag": null,
    "pct": "+0.86%"
   },
@@ -355,7 +355,7 @@
    "price": "$91.67",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "BIL edged to $91.67 in Friday's shortened session, with its distribution yield holding at 4.04% after the $0.30849 payout (ex Nov 2, paid Nov 5). The T-bill fund grinds a few cents higher each week while a Dec 9 Fed hike looks all but certain, keeping front-end rates elevated. It remains the portfolio's quiet cash anchor — steady by design — while AI names swing several percent a day.",
+   "blurb": "BIL edged to $91.67 in Friday's shortened session, with its distribution yield holding at 4.04% after the $0.30849 payout (ex Nov 2, paid Nov 5). The T-bill fund grinds a few cents higher each week while a Dec 9 Fed hike looks all but certain, keeping front-end rates elevated. It remains the portfolio's quiet cash anchor \u2014 steady by design \u2014 while AI names swing several percent a day.",
    "spark": [
     91.56,
     91.57,
@@ -443,7 +443,7 @@
    "price": "$150.49",
    "change": "+0.80%",
    "dir": "up",
-   "blurb": "Nvidia closed Friday at $150.49, up 0.8% in the rebound, but slipped about 2% premarket Monday ahead of a huge week in Washington. GTC opens today, CEO Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday on AI chip exports to China. The stock rallied 20% last week yet is still down 26% for November — the week's testimony sets the next move.",
+   "blurb": "Nvidia closed Friday at $150.49, up 0.8% in the rebound, but slipped about 2% premarket Monday ahead of a huge week in Washington. GTC opens today, CEO Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday on AI chip exports to China. The stock rallied 20% last week yet is still down 26% for November \u2014 the week's testimony sets the next move.",
    "spark": [
     150.96,
     145.98,
@@ -509,7 +509,7 @@
    "price": "$9.00",
    "change": "+0.90%",
    "dir": "up",
-   "blurb": "Rithm Capital closed Friday at $9.00, up 0.9% in the holiday rebound, still paying a dividend yield that dwarfs the market's. The mortgage REIT benefits from the same high-rate world that lifts its funding costs — the tension to watch as the Fed is expected to hike again Dec 9. Shares have drifted in a narrow band for weeks; the December Fed decision and Friday's jobs data are the near-term drivers.",
+   "blurb": "Rithm Capital closed Friday at $9.00, up 0.9% in the holiday rebound, still paying a dividend yield that dwarfs the market's. The mortgage REIT benefits from the same high-rate world that lifts its funding costs \u2014 the tension to watch as the Fed is expected to hike again Dec 9. Shares have drifted in a narrow band for weeks; the December Fed decision and Friday's jobs data are the near-term drivers.",
    "spark": [
     8.31,
     8.24,
@@ -553,7 +553,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's Value Advantage money fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 27 — up from 3.79% the prior week. Cash keeps earning while the Fed is expected to raise rates Dec 9, which should lift money-fund yields a touch more. It is the parking spot for dry powder, not a growth engine, and it does that job without drama while markets sort out November's selloff.",
+   "blurb": "Schwab's Value Advantage money fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 27 \u2014 up from 3.79% the prior week. Cash keeps earning while the Fed is expected to raise rates Dec 9, which should lift money-fund yields a touch more. It is the parking spot for dry powder, not a growth engine, and it does that job without drama while markets sort out November's selloff.",
    "spark": null,
    "subTag": "Yield published Nov 27 (Schwab)",
    "yieldTag": "7-day yield 3.81%",
@@ -567,7 +567,7 @@
    "price": "$48.50",
    "change": "+1.27%",
    "dir": "up",
-   "blurb": "Truist closed Friday at $48.50, up 1.3% in the Black Friday rally, tracking the regional banks higher after regulators seized United Fidelity Bank — the largest U.S. bank failure since 2024. First Citizens will assume the failed lender's deposits, and the FDIC put the cost at $1.83 billion. Truist itself is sound, but the failure is a reminder that credit quality is back on the market's mind into year-end.",
+   "blurb": "Truist closed Friday at $48.50, up 1.3% in the Black Friday rally, tracking the regional banks higher after regulators seized United Fidelity Bank \u2014 the largest U.S. bank failure since 2024. First Citizens will assume the failed lender's deposits, and the FDIC put the cost at $1.83 billion. Truist itself is sound, but the failure is a reminder that credit quality is back on the market's mind into year-end.",
    "spark": [
     47.74,
     46.67,
@@ -589,7 +589,7 @@
    "price": "$2.26",
    "change": "+2.26%",
    "dir": "up",
-   "blurb": "U.S. Antimony closed Friday at $2.26, up 2.3% in the holiday session, holding above its recent lows as critical-mineral policy stays in view. Antimony remains a strategic-metals story on China export curbs and U.S. defense demand, with the stock moving more on policy headlines than earnings. The shares are thin and volatile, so a few cents is a big percentage move — position size matters more than the tape.",
+   "blurb": "U.S. Antimony closed Friday at $2.26, up 2.3% in the holiday session, holding above its recent lows as critical-mineral policy stays in view. Antimony remains a strategic-metals story on China export curbs and U.S. defense demand, with the stock moving more on policy headlines than earnings. The shares are thin and volatile, so a few cents is a big percentage move \u2014 position size matters more than the tape.",
    "spark": [
     2.52,
     2.38,
@@ -633,7 +633,7 @@
    "price": "$150.00 (est.)",
    "change": "+1.60%",
    "dir": "up",
-   "blurb": "VI5TC is estimated at $150.00, up 1.6% with the S&P 500's Friday rebound to 7,297.49 — the anchor math is $155.58 when the index closed at 7,568.92 on Nov 3. The fund tracks the broad market by construction, so its week mirrors the index: a 5.6% weekly gain after a brutal November. Monday's futures point higher into a jobs-report week, with the Fed's Dec 9 hike decision the main event ahead.",
+   "blurb": "VI5TC is estimated at $150.00, up 1.6% with the S&P 500's Friday rebound to 7,297.49 \u2014 the anchor math is $155.58 when the index closed at 7,568.92 on Nov 3. The fund tracks the broad market by construction, so its week mirrors the index: a 5.6% weekly gain after a brutal November. Monday's futures point higher into a jobs-report week, with the Fed's Dec 9 hike decision the main event ahead.",
    "spark": [
     150.54,
     147.5,
@@ -677,7 +677,7 @@
    "price": "$28.75",
    "change": "+1.05%",
    "dir": "up",
-   "blurb": "Vanguard Target 2035 closed at a $28.75 NAV on Friday, up 1.1% from Wednesday's $28.45, riding the market's Black Friday rebound. The target-date fund's glide path keeps it mostly in stocks at this stage, so it moves with the broad tape — up 5.6% for the S&P 500 last week. It remains the set-and-forget sleeve of the portfolio, rebalancing itself while the speculative names do the swinging.",
+   "blurb": "Vanguard Target 2035 closed at a $28.75 NAV on Friday, up 1.1% from Wednesday's $28.45, riding the market's Black Friday rebound. The target-date fund's glide path keeps it mostly in stocks at this stage, so it moves with the broad tape \u2014 up 5.6% for the S&P 500 last week. It remains the set-and-forget sleeve of the portfolio, rebalancing itself while the speculative names do the swinging.",
    "spark": [
     28.68,
     28.34,
@@ -699,7 +699,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money fund holds its $1.00 NAV, with the 7-day SEC yield at 4.02% as published Nov 27 — up from 4.01% the prior week, still the highest-yielding cash on the page. Treasury-only holdings keep it the safest parking spot in the portfolio while the Fed is expected to hike Dec 9. Lodge parcel sale proceeds are earmarked here in 2038; for now it simply pays the best cash yield available.",
+   "blurb": "Vanguard's Treasury money fund holds its $1.00 NAV, with the 7-day SEC yield at 4.02% as published Nov 27 \u2014 up from 4.01% the prior week, still the highest-yielding cash on the page. Treasury-only holdings keep it the safest parking spot in the portfolio while the Fed is expected to hike Dec 9. Lodge parcel sale proceeds are earmarked here in 2038; for now it simply pays the best cash yield available.",
    "spark": null,
    "subTag": "Yield published Nov 27 (Vanguard)",
    "yieldTag": "7-day yield 4.02%",
@@ -709,12 +709,12 @@
  "weekInBrief": [
   {
    "headline": "Tesla and SpaceX close in on all-stock merger",
-   "body": "The Wall Street Journal reported Sunday that Tesla and SpaceX are closing in on an all-stock merger that would be the largest corporate tie-up ever, combining companies worth roughly $1.6 trillion and $1.8 trillion; a deal could come before year-end, though the exchange ratio — and a premium of 20% or more for Tesla holders — is still being negotiated.",
+   "body": "The Wall Street Journal reported Sunday that Tesla and SpaceX are closing in on an all-stock merger that would be the largest corporate tie-up ever, combining companies worth roughly $1.6 trillion and $1.8 trillion; a deal could come before year-end, though the exchange ratio \u2014 and a premium of 20% or more for Tesla holders \u2014 is still being negotiated.",
    "stamp": "Nov 30, 2026"
   },
   {
    "headline": "Fed hike next week looks near-certain as Friday jobs report looms",
-   "body": "Markets imply a 99% chance the Federal Reserve raises rates a quarter point at next week's meeting, with the November jobs report due Friday — forecast at 90,000 new jobs — the last big data point before the decision; the 10-year Treasury yield sits near 4.94%.",
+   "body": "Markets imply a 99% chance the Federal Reserve raises rates a quarter point at next week's meeting, with the November jobs report due Friday \u2014 forecast at 90,000 new jobs \u2014 the last big data point before the decision; the 10-year Treasury yield sits near 4.94%.",
    "stamp": "Nov 30, 2026"
   },
   {
@@ -747,7 +747,7 @@
   {
    "tag": "Space",
    "headline": "NASA's Terra satellite ends science data after 27 years",
-   "body": "NASA's Terra satellite stops collecting science data on Dec. 1, ending nearly 27 years of watching Earth's atmosphere, lands, oceans and biology — more than four times its designed six-year life. Aging systems and a drifting orbit are behind the call; the team will lower the orbit with remaining fuel and power the spacecraft off in January 2027, while its data archive stays free and public.",
+   "body": "NASA's Terra satellite stops collecting science data on Dec. 1, ending nearly 27 years of watching Earth's atmosphere, lands, oceans and biology \u2014 more than four times its designed six-year life. Aging systems and a drifting orbit are behind the call; the team will lower the orbit with remaining fuel and power the spacecraft off in January 2027, while its data archive stays free and public.",
    "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/"
   },
   {
@@ -812,7 +812,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Thu, Nov 19, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Thu, Nov 19, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
@@ -822,54 +822,54 @@
    "conditions": "Clear",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 67% · Wind NE 5 mph",
-   "today": "Sunny, high 65°F",
-   "tonight": "Clear, low 48°F",
-   "tomorrow": "Partly Cloudy, high 75°F"
+   "extra": "Humidity 67% \u00b7 Wind NE 5 mph",
+   "today": "Sunny, high 65\u00b0F",
+   "tonight": "Clear, low 48\u00b0F",
+   "tomorrow": "Partly Cloudy, high 75\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 33,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 100% · Wind S 1 mph",
-   "today": "PM Light Rain, high 42°F",
-   "tonight": "Cloudy, low 39°F",
-   "tomorrow": "Cloudy, high 44°F"
+   "extra": "Humidity 100% \u00b7 Wind S 1 mph",
+   "today": "PM Light Rain, high 42\u00b0F",
+   "tonight": "Cloudy, low 39\u00b0F",
+   "tomorrow": "Cloudy, high 44\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 19,
    "conditions": "Fair",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 86% · Wind S 6 mph",
-   "today": "Cloudy, high 32°F",
-   "tonight": "Cloudy, low 21°F",
-   "tomorrow": "Cloudy, high 36°F"
+   "extra": "Humidity 86% \u00b7 Wind S 6 mph",
+   "today": "Cloudy, high 32\u00b0F",
+   "tonight": "Cloudy, low 21\u00b0F",
+   "tomorrow": "Cloudy, high 36\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 30,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 73% · Wind NW 8 mph",
-   "today": "Cloudy, high 34°F",
-   "tonight": "Mostly Cloudy, low 23°F",
-   "tomorrow": "Mostly Cloudy, high 44°F"
+   "extra": "Humidity 73% \u00b7 Wind NW 8 mph",
+   "today": "Cloudy, high 34\u00b0F",
+   "tonight": "Mostly Cloudy, low 23\u00b0F",
+   "tomorrow": "Mostly Cloudy, high 44\u00b0F"
   }
  ],
  "apod": {
   "date": "November 30, 2026",
   "title": "Supermoon Before Star Cluster",
-  "credit": "Zubuyer Kaolin — NASA Astronomy Picture of the Day, Nov. 30, 2026",
+  "credit": "Zubuyer Kaolin \u2014 NASA Astronomy Picture of the Day, Nov. 30, 2026",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&h=2048&fit=clip",
-  "explanation": "The full Beaver Moon — slightly closer than usual, making it a supermoon — passes near the Pleiades star cluster in this composite taken from Dhaka, Bangladesh last week. The Moon's tilted, precessing orbit brings it in front of the Seven Sisters about once a month in the current epoch, which runs through 2029; after that the next occultation will not occur until 2042.",
+  "explanation": "The full Beaver Moon \u2014 slightly closer than usual, making it a supermoon \u2014 passes near the Pleiades star cluster in this composite taken from Dhaka, Bangladesh last week. The Moon's tilted, precessing orbit brings it in front of the Seven Sisters about once a month in the current epoch, which runs through 2029; after that the next occultation will not occur until 2042.",
   "pageUrl": "https://apod.nasa.gov/apod/ap261130.html"
  },
  "aqiMap": {
@@ -2338,12 +2338,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, read by Aisha: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-11-29 10:34",
-  "latestDate": "Sunday, November 29, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3",
-  "duration": "19 minutes",
+  "latestTitle": "Sean's Podcast 2026-11-30 09:26",
+  "latestDate": "Monday, November 30, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-30.mp3",
+  "duration": "12 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-11-29 10:34",
+    "date": "Sunday, November 29, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-11-29.jpg",
+    "duration": "19 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-11-28 21:01",
     "date": "Saturday, November 28, 2026",
