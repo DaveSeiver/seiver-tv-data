@@ -1,6 +1,6 @@
 {
- "version": 122,
- "asOf": "Mon Nov 30, 2026, 5:25 PM CT",
+ "version": 123,
+ "asOf": "Mon Nov 30, 2026, 5:32 PM CT",
  "breaking": [
   {
    "tag": "US",
@@ -10,8 +10,8 @@
   },
   {
    "tag": "World",
-   "headline": "Sánchez quits as Spain's Socialist leader after election defeat",
-   "fact": "Pedro Sánchez announced Monday he is stepping down as leader of Spain's Socialist Party, giving up his parliamentary seat and the presidency of Socialist International, a day after the conservative People's Party and far-right Vox won a parliamentary majority, ending his eight years as prime minister. (CNN)",
+   "headline": "S\u00e1nchez quits as Spain's Socialist leader after election defeat",
+   "fact": "Pedro S\u00e1nchez announced Monday he is stepping down as leader of Spain's Socialist Party, giving up his parliamentary seat and the presidency of Socialist International, a day after the conservative People's Party and far-right Vox won a parliamentary majority, ending his eight years as prime minister. (CNN)",
    "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl?cid=external-feeds_iluminar_meta"
   },
   {
@@ -312,7 +312,7 @@
    "price": "$209.47",
    "change": "+0.17%",
    "dir": "up",
-   "blurb": "Air Liquide closes Monday at €192.28 in Paris, up 0.2%, which converts to $209.47 at the ECB's Nov 30 reference rate of 1.0894. The Paris quote has climbed from €187.58 over the past week, and the shares sit just below the year's high of €194.70 as industrial-gas demand holds steady. The softer euro trims the dollar quote. Friday's jobs report and next week's Fed decision are the next markers to watch.",
+   "blurb": "Air Liquide closes Monday at \u20ac192.28 in Paris, up 0.2%, which converts to $209.47 at the ECB's Nov 30 reference rate of 1.0894. The Paris quote has climbed from \u20ac187.58 over the past week, and the shares sit just below the year's high of \u20ac194.70 as industrial-gas demand holds steady. The softer euro trims the dollar quote. Friday's jobs report and next week's Fed decision are the next markers to watch.",
    "spark": [
     187.58,
     187.66,
@@ -322,7 +322,7 @@
     191.96,
     192.28
    ],
-   "subTag": "€192.28 × 1.0894 (ECB Nov 30)",
+   "subTag": "\u20ac192.28 \u00d7 1.0894 (ECB Nov 30)",
    "yieldTag": null,
    "pct": "+0.17%"
   },
@@ -554,7 +554,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's SWVXX money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 27 — the latest Schwab figure. Short-term rates stay elevated with a Fed hike looking near-certain next week, keeping money-fund yields attractive. The fund remains the cash sleeve's workhorse while markets stay choppy. Yields move with the Fed, so next week's decision is the one to watch.",
+   "blurb": "Schwab's SWVXX money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 27 \u2014 the latest Schwab figure. Short-term rates stay elevated with a Fed hike looking near-certain next week, keeping money-fund yields attractive. The fund remains the cash sleeve's workhorse while markets stay choppy. Yields move with the Fed, so next week's decision is the one to watch.",
    "spark": null,
    "subTag": "Yield published Nov 27 (Schwab)",
    "yieldTag": "7-day yield 3.81%",
@@ -700,7 +700,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV into Monday, with the 7-day SEC yield at 4.02% as published Nov 27 — the highest of the cash options. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high for now. A hike next week would lift yields further. The fund stays the first stop for cash waiting to be deployed.",
+   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV into Monday, with the 7-day SEC yield at 4.02% as published Nov 27 \u2014 the highest of the cash options. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high for now. A hike next week would lift yields further. The fund stays the first stop for cash waiting to be deployed.",
    "spark": null,
    "subTag": "Yield published Nov 27 (Vanguard)",
    "yieldTag": "7-day yield 4.02%",
@@ -733,7 +733,7 @@
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "Iran's army chief, Maj. Gen. Amir Hatami, said Monday the strait will stay closed until the United States accepts Iran's conditions for a peace deal, calling the closure a “sacred and resolute mission.” U.S. Central Command said Sunday night its aircraft destroyed an Iranian unmanned surface vessel that was attempting to lay naval mines before a single mine entered the water, and that the primary transit routes remain clear; the command says more than 4,000 commercial vessels have safely crossed the strait since late August, carrying about 2 billion barrels of oil. No Iranian oil is getting past the blockade — Kpler reports loadings at Iran's Kharg terminal still at zero — while roughly 10 million barrels a day of non-Iranian crude keeps moving through the strait."
+    "body": "Iran's army chief, Maj. Gen. Amir Hatami, said Monday the strait will stay closed until the United States accepts Iran's conditions for a peace deal, calling the closure a \u201csacred and resolute mission.\u201d U.S. Central Command said Sunday night its aircraft destroyed an Iranian unmanned surface vessel that was attempting to lay naval mines before a single mine entered the water, and that the primary transit routes remain clear; the command says more than 4,000 commercial vessels have safely crossed the strait since late August, carrying about 2 billion barrels of oil. No Iranian oil is getting past the blockade \u2014 Kpler reports loadings at Iran's Kharg terminal still at zero \u2014 while roughly 10 million barrels a day of non-Iranian crude keeps moving through the strait."
    }
   ],
   "stats": ""
@@ -742,25 +742,25 @@
   {
    "tag": "Space",
    "headline": "Webb finds a near-pristine galaxy where the first stars may still be forming",
-   "body": "Two teams analyzing James Webb Space Telescope spectra of AMORE6, a tiny galaxy seen about a billion years after the Big Bang and magnified 70 to 80 times by a foreground cluster, found almost no oxygen — as little as 0.076% of the Sun's level — plus glowing ionized helium, a chemistry that fits metal-free first-generation stars just starting to pollute their own galaxy. The papers are preprints, not yet peer-reviewed, and a feeding black hole has not been fully ruled out. (Martin Cid)",
+   "body": "Two teams analyzing James Webb Space Telescope spectra of AMORE6, a tiny galaxy seen about a billion years after the Big Bang and magnified 70 to 80 times by a foreground cluster, found almost no oxygen \u2014 as little as 0.076% of the Sun's level \u2014 plus glowing ionized helium, a chemistry that fits metal-free first-generation stars just starting to pollute their own galaxy. The papers are preprints, not yet peer-reviewed, and a feeding black hole has not been fully ruled out. (Martin Cid)",
    "url": "https://www.martincid.com/science/amore6-webb-pristine-galaxy-population-iii-first-stars/"
   },
   {
    "tag": "Space",
    "headline": "ALMA weighs a 6.5-billion-solar-mass black hole in the early universe",
-   "body": "Astronomers using the ALMA array measured the mass of the black hole in the dust-shrouded galaxy W2246-0526, seen as it was when the universe was about 1.3 billion years old, by tracking gas motions near its center. At about 6.5 billion times the Sun's mass — roughly 1,500 times the Milky Way's central black hole — it is the first such dynamical measurement beyond redshift 2 in an unlensed galaxy with its sphere of influence resolved. The study is published in Science Advances. (phys.org)",
+   "body": "Astronomers using the ALMA array measured the mass of the black hole in the dust-shrouded galaxy W2246-0526, seen as it was when the universe was about 1.3 billion years old, by tracking gas motions near its center. At about 6.5 billion times the Sun's mass \u2014 roughly 1,500 times the Milky Way's central black hole \u2014 it is the first such dynamical measurement beyond redshift 2 in an unlensed galaxy with its sphere of influence resolved. The study is published in Science Advances. (phys.org)",
    "url": "https://phys.org/news/2026-11-alma-gravitational-black-hole-early.html?deviceType=mobile"
   },
   {
    "tag": "Science",
    "headline": "Uranus's rings and small moons look like Kuiper Belt debris after an ancient collision",
-   "body": "James Webb Space Telescope spectra of Uranus's rings and four small moons — Puck, Perdita, Portia and Juliet — show water ice and a composition resembling Kuiper Belt objects, researchers report in The Astrophysical Journal Letters. The team suggests the rings and inner moons formed after a water-rich Kuiper Belt object several hundred kilometers across was tidally disrupted, or an impactor threw up a disk of similar material. (phys.org)",
+   "body": "James Webb Space Telescope spectra of Uranus's rings and four small moons \u2014 Puck, Perdita, Portia and Juliet \u2014 show water ice and a composition resembling Kuiper Belt objects, researchers report in The Astrophysical Journal Letters. The team suggests the rings and inner moons formed after a water-rich Kuiper Belt object several hundred kilometers across was tidally disrupted, or an impactor threw up a disk of similar material. (phys.org)",
    "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html"
   },
   {
    "tag": "Science",
    "headline": "Mammogram letters could uncover hidden heart disease",
-   "body": "A Mount Sinai randomized trial of 277 women whose mammograms showed breast arterial calcification found that a results letter explaining the finding and urging a cardiology follow-up led 35.3% to see a provider within six months, versus 13.5% with a standard letter — and uncovered 11 previously undiagnosed cases of coronary artery disease, against one in the control group. The preliminary results were presented Sunday at the RSNA meeting in Chicago. (News-Medical)",
+   "body": "A Mount Sinai randomized trial of 277 women whose mammograms showed breast arterial calcification found that a results letter explaining the finding and urging a cardiology follow-up led 35.3% to see a provider within six months, versus 13.5% with a standard letter \u2014 and uncovered 11 previously undiagnosed cases of coronary artery disease, against one in the control group. The preliminary results were presented Sunday at the RSNA meeting in Chicago. (News-Medical)",
    "url": "https://www.news-medical.net/news/20261130/Routine-mammogram-letters-could-help-uncover-hidden-heart-disease.aspx"
   }
  ],
@@ -813,7 +813,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Nov 30, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Mon, Nov 30, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "podcast": {
   "name": "Sean's Podcast",
@@ -849,59 +849,59 @@
    "conditions": "Clear",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 55% · Wind ESE 10 mph",
-   "today": "Sunny, high 66°F",
-   "tonight": "Mostly Clear then Patchy Fog, low 50°F",
-   "tomorrow": "Patchy Fog then Sunny, high 75°F"
+   "extra": "Humidity 55% \u00b7 Wind ESE 10 mph",
+   "today": "Sunny, high 66\u00b0F",
+   "tonight": "Mostly Clear then Patchy Fog, low 50\u00b0F",
+   "tomorrow": "Patchy Fog then Sunny, high 75\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 42,
    "conditions": "Light Rain",
    "icon": "rain",
    "alerts": "",
-   "extra": "Humidity 78% · Wind SSE 2 mph",
-   "today": "Light Rain, high 44°F",
-   "tonight": "Light Rain Likely, low 35°F",
-   "tomorrow": "Slight Chance Light Rain then Partly Sunny, high 46°F"
+   "extra": "Humidity 78% \u00b7 Wind SSE 2 mph",
+   "today": "Light Rain, high 44\u00b0F",
+   "tonight": "Light Rain Likely, low 35\u00b0F",
+   "tomorrow": "Slight Chance Light Rain then Partly Sunny, high 46\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 30,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
    "extra": "Wind SE 14 mph",
-   "today": "Mostly Cloudy, high 34°F",
-   "tonight": "Mostly Cloudy then Patchy Fog, low 21°F",
-   "tomorrow": "Patchy Fog then Partly Sunny, high 37°F"
+   "today": "Mostly Cloudy, high 34\u00b0F",
+   "tonight": "Mostly Cloudy then Patchy Fog, low 21\u00b0F",
+   "tomorrow": "Patchy Fog then Partly Sunny, high 37\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 28,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 69% · Wind WSW 9 mph",
-   "today": "Mostly Cloudy, high 34°F",
-   "tonight": "Mostly Cloudy, low 22°F",
-   "tomorrow": "Mostly Cloudy, high 42°F"
+   "extra": "Humidity 69% \u00b7 Wind WSW 9 mph",
+   "today": "Mostly Cloudy, high 34\u00b0F",
+   "tonight": "Mostly Cloudy, low 22\u00b0F",
+   "tomorrow": "Mostly Cloudy, high 42\u00b0F"
   }
  ],
  "apod": {
   "date": "November 22, 2026",
   "title": "Swirls and Colors on Jupiter from Juno",
-  "credit": "NASA Astronomy Picture of the Day, Nov. 22, 2026 (NASA/Juno/SwRI/MSSS; processing: Matt Brealey, Seán Doran)",
+  "credit": "NASA Astronomy Picture of the Day, Nov. 22, 2026 (NASA/Juno/SwRI/MSSS; processing: Matt Brealey, Se\u00e1n Doran)",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/JupiterSwirls_JunoBrealey_3709.jpg?w=2048&h=2048&fit=clip",
   "explanation": "What creates the colors in Jupiter's clouds? No one is sure. The thick atmosphere of Jupiter is mostly hydrogen and helium, colorless at the low temperatures of the Jovian cloud tops. Lighter clouds are typically higher up than darker ones. The featured color-enhanced image was taken by NASA's Juno spacecraft in 2018 during its 14th low pass over Jupiter.",
   "pageUrl": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/"
  },
  "aqiMap": {
   "image": "aqi-map.jpg",
-  "stamp": "Mon Nov 30, 2026, 2:00 PM CT",
+  "stamp": "Mon Nov 30, 2026, 5:00 PM CT",
   "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"
  },
  "portfolio": {
