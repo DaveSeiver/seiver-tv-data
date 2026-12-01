@@ -11,7 +11,7 @@
   {
    "tag": "US",
    "headline": "Cyber Monday set to be the first $15 billion online shopping day",
-   "fact": "U.S. online spending on Cyber Monday is expected at $15.2–15.7 billion, up 7–10% and above Adobe Analytics' initial $15.1 billion forecast, making it the biggest online shopping day of 2026; Adobe expects $275.1 billion in total online holiday sales this season, up 6.7% year over year. (Reuters)",
+   "fact": "U.S. online spending on Cyber Monday is expected at $15.2\u201315.7 billion, up 7\u201310% and above Adobe Analytics' initial $15.1 billion forecast, making it the biggest online shopping day of 2026; Adobe expects $275.1 billion in total online holiday sales this season, up 6.7% year over year. (Reuters)",
    "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
   },
   {
@@ -23,7 +23,7 @@
   {
    "tag": "World",
    "headline": "South Korea's exports top $1 trillion for the first time as chip shipments surge",
-   "fact": "South Korea's exports passed $1 trillion for the first time this year, reaching $1.052 trillion in January–November, only the fourth country ever to do so; November exports nearly doubled year over year to a record $121.6 billion, with semiconductor shipments more than tripling to $62.98 billion on AI data-center demand. (AJU Press)",
+   "fact": "South Korea's exports passed $1 trillion for the first time this year, reaching $1.052 trillion in January\u2013November, only the fourth country ever to do so; November exports nearly doubled year over year to a record $121.6 billion, with semiconductor shipments more than tripling to $62.98 billion on AI data-center demand. (AJU Press)",
    "url": "https://www.ajupress.com/view/20261201090840975"
   }
  ],
@@ -312,7 +312,7 @@
    "price": "$209.47",
    "change": "+0.17%",
    "dir": "up",
-   "blurb": "Air Liquide closes Monday at €192.28 in Paris, up 0.2%, which converts to $209.47 at the ECB's Nov 30 reference rate of 1.0894. Deutsche Bank raised its price target to €212 from €203 on Monday, keeping a Buy rating, and the shares sit just below the year's high of €194.70 as industrial-gas demand holds steady. Friday's jobs report and the Fed's Dec 9 decision are the next markers to watch.",
+   "blurb": "Air Liquide closes Monday at \u20ac192.28 in Paris, up 0.2%, which converts to $209.47 at the ECB's Nov 30 reference rate of 1.0894. Deutsche Bank raised its price target to \u20ac212 from \u20ac203 on Monday, keeping a Buy rating, and the shares sit just below the year's high of \u20ac194.70 as industrial-gas demand holds steady. Friday's jobs report and the Fed's Dec 9 decision are the next markers to watch.",
    "spark": [
     187.58,
     187.66,
@@ -322,7 +322,7 @@
     191.96,
     192.28
    ],
-   "subTag": "€192.28 × 1.0894 (ECB Nov 30)",
+   "subTag": "\u20ac192.28 \u00d7 1.0894 (ECB Nov 30)",
    "yieldTag": null,
    "pct": "+0.17%"
   },
@@ -554,7 +554,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's SWVXX money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 30 — the latest Schwab figure. Short-term rates stay elevated with a Fed hike looking near-certain on Dec 9, keeping money-fund yields attractive. The fund remains the cash sleeve's workhorse while markets stay choppy. Yields move with the Fed, so the Dec 9 decision is the one to watch.",
+   "blurb": "Schwab's SWVXX money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 3.81% as published Nov 30 \u2014 the latest Schwab figure. Short-term rates stay elevated with a Fed hike looking near-certain on Dec 9, keeping money-fund yields attractive. The fund remains the cash sleeve's workhorse while markets stay choppy. Yields move with the Fed, so the Dec 9 decision is the one to watch.",
    "spark": null,
    "subTag": "Yield published Nov 30 (Schwab)",
    "yieldTag": "7-day yield 3.81%",
@@ -700,7 +700,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV into Tuesday, with the 7-day SEC yield at 4.02% as published Nov 30 — the highest of the cash options. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high for now. A hike on Dec 9 would lift yields further. The fund stays the first stop for cash waiting to be deployed.",
+   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV into Tuesday, with the 7-day SEC yield at 4.02% as published Nov 30 \u2014 the highest of the cash options. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high for now. A hike on Dec 9 would lift yields further. The fund stays the first stop for cash waiting to be deployed.",
    "spark": null,
    "subTag": "Yield published Nov 30 (Vanguard)",
    "yieldTag": "7-day yield 4.02%",
@@ -710,17 +710,17 @@
  "weekInBrief": [
   {
    "headline": "Eurozone inflation cools to 3.7% in November, below forecasts",
-   "body": "Euro-area annual inflation fell to 3.7% in November from 4.0% in October, Eurostat's flash estimate showed Tuesday, below the 3.8–3.9% economists expected; core inflation fell to 2.4% from 2.6%. The cooler print still leaves markets pricing a roughly 95% chance the ECB delivers another quarter-point hike to 2.75% at its Dec 17 meeting. (Eurostat)",
+   "body": "Euro-area annual inflation fell to 3.7% in November from 4.0% in October, Eurostat's flash estimate showed Tuesday, below the 3.8\u20133.9% economists expected; core inflation fell to 2.4% from 2.6%. The cooler print still leaves markets pricing a roughly 95% chance the ECB delivers another quarter-point hike to 2.75% at its Dec 17 meeting. (Eurostat)",
    "stamp": "Dec 1, 2026"
   },
   {
-   "headline": "India's central bank likely to hike Dec 4 — debate is 25 or 50 basis points",
-   "body": "The Reserve Bank of India's Monetary Policy Committee meets Dec 2–4 with the repo rate at 5.50%, and a hike is seen as near-certain after inflation breached the top of its 2–6% tolerance band and July–September GDP grew 7.9%. SBI Research, ICRA and Nomura now call for a 50-point rise to 6.00%, while a Business Standard poll has seven of ten economists expecting 25 points to 5.75%. (Upstox)",
+   "headline": "India's central bank likely to hike Dec 4 \u2014 debate is 25 or 50 basis points",
+   "body": "The Reserve Bank of India's Monetary Policy Committee meets Dec 2\u20134 with the repo rate at 5.50%, and a hike is seen as near-certain after inflation breached the top of its 2\u20136% tolerance band and July\u2013September GDP grew 7.9%. SBI Research, ICRA and Nomura now call for a 50-point rise to 6.00%, while a Business Standard poll has seven of ten economists expecting 25 points to 5.75%. (Upstox)",
    "stamp": "Dec 1, 2026"
   },
   {
    "headline": "China's private factory gauge stays in expansion at 51.6 in November",
-   "body": "China's RatingDog (Caixin) manufacturing PMI eased to 51.6 in November from 52.0 in October, still above the 50 expansion line and slightly better than the 51.5 forecast — a contrast with the official PMI, which stayed in contraction at 49.4. The private survey, focused on smaller manufacturers, points to steadier conditions than the state gauge suggests. (FXStreet)",
+   "body": "China's RatingDog (Caixin) manufacturing PMI eased to 51.6 in November from 52.0 in October, still above the 50 expansion line and slightly better than the 51.5 forecast \u2014 a contrast with the official PMI, which stayed in contraction at 49.4. The private survey, focused on smaller manufacturers, points to steadier conditions than the state gauge suggests. (FXStreet)",
    "stamp": "Dec 1, 2026"
   },
   {
@@ -733,7 +733,7 @@
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "Iran's top security official, Mohsen Rezaei, told CNN on Monday that Tehran is preparing to break the U.S. naval blockade, calling it an act of war, and warned that U.S.-owned AI data centers and other economic targets in the Gulf would be hit if fighting resumes. Iran's Revolutionary Guard said a third oil tanker exploded Sunday after hitting a naval mine off Oman's Ghanam Island, after two similar blasts earlier in the day, while Foreign Minister Araghchi said Tehran's two-day proposal to reopen the strait is still on the table if Washington meets its demands. Kpler's latest assessment counts about 44 million barrels of Iranian crude stranded aboard 37 tankers in the Gulf, with ship-to-ship transfers moving about 1.9 million barrels in mid-November — though its analysts say it is too early to call that a breakout attempt. No Iranian oil is getting past the blockade — Kpler reports Kharg loadings still at zero, with no export loadings since Aug 24 and only 4.5 million barrels of Iranian oil on water outside the blockade zone — while roughly 10 million barrels a day of non-Iranian crude keeps moving through the strait."
+    "body": "Iran's top security official, Mohsen Rezaei, told CNN on Monday that Tehran is preparing to break the U.S. naval blockade, calling it an act of war, and warned that U.S.-owned AI data centers and other economic targets in the Gulf would be hit if fighting resumes. Iran's Revolutionary Guard said a third oil tanker exploded Sunday after hitting a naval mine off Oman's Ghanam Island, after two similar blasts earlier in the day, while Foreign Minister Araghchi said Tehran's two-day proposal to reopen the strait is still on the table if Washington meets its demands. Kpler's latest assessment counts about 44 million barrels of Iranian crude stranded aboard 37 tankers in the Gulf, with ship-to-ship transfers moving about 1.9 million barrels in mid-November \u2014 though its analysts say it is too early to call that a breakout attempt. No Iranian oil is getting past the blockade \u2014 Kpler reports Kharg loadings still at zero, with no export loadings since Aug 24 and only 4.5 million barrels of Iranian oil on water outside the blockade zone \u2014 while roughly 10 million barrels a day of non-Iranian crude keeps moving through the strait."
    }
   ],
   "stats": ""
@@ -741,26 +741,26 @@
  "space": [
   {
    "tag": "Science",
-   "headline": "AI harness proves a 69-year-old math conjecture — eight copies cover any 3D shape",
-   "body": "A three-author team from Google and the University of Illinois posted a proof of Hadwiger's covering conjecture in three dimensions — that any convex body can be covered by eight smaller copies of itself — after an experimental harness on Google's Gemini 4 Carbon found the core ideas and a second agentic system formally verified them in Lean 4. The paper (arXiv:2611.32334, Nov 24) is a preprint, not yet peer-reviewed, and the conjecture in four dimensions and above remains open. (Interesting Engineering)",
+   "headline": "AI harness proves a 69-year-old math conjecture \u2014 eight copies cover any 3D shape",
+   "body": "A three-author team from Google and the University of Illinois posted a proof of Hadwiger's covering conjecture in three dimensions \u2014 that any convex body can be covered by eight smaller copies of itself \u2014 after an experimental harness on Google's Gemini 4 Carbon found the core ideas and a second agentic system formally verified them in Lean 4. The paper (arXiv:2611.32334, Nov 24) is a preprint, not yet peer-reviewed, and the conjecture in four dimensions and above remains open. (Interesting Engineering)",
    "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture"
   },
   {
    "tag": "Science",
-   "headline": "A single molecule that spins like an Archimedes' screw — and conducts 100× better",
-   "body": "An international team led by the Weizmann Institute built a single helical helicene molecule suspended between two gold electrodes that spins when an electric current passes through it — and as it rotates, its conductance jumps as much as a hundredfold. Reversing the current reverses the rotation, a first for a molecular machine. The work, published in Nature, ran at 4.2 kelvin in a vacuum, so it is a prototype for torque-driven molecular machines, not a working device. (earth.com)",
+   "headline": "A single molecule that spins like an Archimedes' screw \u2014 and conducts 100\u00d7 better",
+   "body": "An international team led by the Weizmann Institute built a single helical helicene molecule suspended between two gold electrodes that spins when an electric current passes through it \u2014 and as it rotates, its conductance jumps as much as a hundredfold. Reversing the current reverses the rotation, a first for a molecular machine. The work, published in Nature, ran at 4.2 kelvin in a vacuum, so it is a prototype for torque-driven molecular machines, not a working device. (earth.com)",
    "url": "https://www.earth.com/science/researchers-shrank-the-famous-archimedes-screw-down-to-a-single-molecule-allowing-100-times-more-current-to-pass-through/"
   },
   {
    "tag": "Science",
    "headline": "A 99-million-year-old snail with a rock-star 'hairdo'",
-   "body": "Researchers have described Archaeospirostoma flinti, a tiny land snail preserved in 99-million-year-old amber from Myanmar, whose shell is covered in flat fringes of equal-length hairs — a look that reminded paleontologists of the late Prodigy singer Keith Flint, for whom it is named. The fossil, published in Ecologica Montenegrina, also preserves a uniquely conical shell 'door' whose purpose remains unexplained. (SciTechDaily)",
+   "body": "Researchers have described Archaeospirostoma flinti, a tiny land snail preserved in 99-million-year-old amber from Myanmar, whose shell is covered in flat fringes of equal-length hairs \u2014 a look that reminded paleontologists of the late Prodigy singer Keith Flint, for whom it is named. The fossil, published in Ecologica Montenegrina, also preserves a uniquely conical shell 'door' whose purpose remains unexplained. (SciTechDaily)",
    "url": "https://scitechdaily.com/scientists-discover-99-million-year-old-snail-with-a-bizarre-hairdo/"
   },
   {
    "tag": "Space",
    "headline": "Cygnus XL cargo ship captured and installed at the space station",
-   "body": "NASA astronauts Jessica Watkins and Luke Delaney captured Northrop Grumman's Cygnus XL cargo spacecraft — the S.S. Jim Lovell — with the station's Canadarm2 robotic arm at 2:54 AM EST Tuesday, and ground controllers installed it on the Unity module's Earth-facing port at 5:37 AM EST. Launched Sunday on a SpaceX Falcon 9, it delivered about 11,000 pounds of science experiments, equipment and supplies, including holiday cookies and gingerbread house kits, and will stay berthed until May 2027. (NASA)",
+   "body": "NASA astronauts Jessica Watkins and Luke Delaney captured Northrop Grumman's Cygnus XL cargo spacecraft \u2014 the S.S. Jim Lovell \u2014 with the station's Canadarm2 robotic arm at 2:54 AM EST Tuesday, and ground controllers installed it on the Unity module's Earth-facing port at 5:37 AM EST. Launched Sunday on a SpaceX Falcon 9, it delivered about 11,000 pounds of science experiments, equipment and supplies, including holiday cookies and gingerbread house kits, and will stay berthed until May 2027. (NASA)",
    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
   }
  ],
@@ -813,18 +813,25 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Nov 30, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Mon, Nov 30, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "podcast": {
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, read by Aisha: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-11-30 09:26",
-  "latestDate": "Monday, November 30, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-11-30.mp3",
-  "duration": "12 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-01 09:28",
+  "latestDate": "Tuesday, December 1, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-01.mp3",
+  "duration": "13 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-11-30 09:26",
+    "date": "Monday, November 30, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-11-30.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-11-30.jpg",
+    "duration": "12 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-11-29 10:34",
     "date": "Sunday, November 29, 2026",
@@ -849,46 +856,46 @@
    "conditions": "Partly Cloudy",
    "icon": "partly",
    "alerts": "",
-   "extra": "Humidity 90% · Wind ESE 7 mph",
-   "today": "Mostly Sunny, high 75°F",
-   "tonight": "Mostly Cloudy, low 59°F",
-   "tomorrow": "Cloudy, high 76°F"
+   "extra": "Humidity 90% \u00b7 Wind ESE 7 mph",
+   "today": "Mostly Sunny, high 75\u00b0F",
+   "tonight": "Mostly Cloudy, low 59\u00b0F",
+   "tomorrow": "Cloudy, high 76\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 36,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 100% · Wind SSW 3 mph",
-   "today": "Cloudy, high 45°F",
-   "tonight": "Partly Cloudy, low 33°F",
-   "tomorrow": "Partly Cloudy, high 43°F"
+   "extra": "Humidity 100% \u00b7 Wind SSW 3 mph",
+   "today": "Cloudy, high 45\u00b0F",
+   "tonight": "Partly Cloudy, low 33\u00b0F",
+   "tomorrow": "Partly Cloudy, high 43\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 28,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 83% · Wind SE 5 mph",
-   "today": "AM Clouds/PM Sun, high 39°F",
-   "tonight": "Clouds Early/Clearing Late, low 27°F",
-   "tomorrow": "Partly Cloudy, high 41°F"
+   "extra": "Humidity 83% \u00b7 Wind SE 5 mph",
+   "today": "AM Clouds/PM Sun, high 39\u00b0F",
+   "tonight": "Clouds Early/Clearing Late, low 27\u00b0F",
+   "tomorrow": "Partly Cloudy, high 41\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 28,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 82% · Wind SSE 5 mph",
-   "today": "Cloudy, high 44°F",
-   "tonight": "Cloudy, low 33°F",
-   "tomorrow": "Mostly Cloudy, high 49°F"
+   "extra": "Humidity 82% \u00b7 Wind SSE 5 mph",
+   "today": "Cloudy, high 44\u00b0F",
+   "tonight": "Cloudy, low 33\u00b0F",
+   "tomorrow": "Mostly Cloudy, high 49\u00b0F"
   }
  ],
  "apod": {
@@ -896,7 +903,7 @@
   "title": "Asteroids Didymos and Dimorphos After Impact",
   "credit": "NASA Astronomy Picture of the Day, Dec. 1, 2026 (ESA, Hera mission)",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
-  "explanation": "What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense — to see if a potentially hazardous asteroid could be effectively deflected. ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to — but impacted Dimorphos, on the upper left, does not: it now has a new flattened region roughly the size of a stadium.",
+  "explanation": "What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense \u2014 to see if a potentially hazardous asteroid could be effectively deflected. ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to \u2014 but impacted Dimorphos, on the upper left, does not: it now has a new flattened region roughly the size of a stadium.",
   "pageUrl": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "aqiMap": {
