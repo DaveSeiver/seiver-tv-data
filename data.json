@@ -5,25 +5,25 @@
   {
    "tag": "US",
    "headline": "Warren Buffett dies at 96",
-   "fact": "Berkshire Hathaway confirmed Tuesday that Buffett, the “Oracle of Omaha,” died at 96. He stepped down as CEO at the end of 2025, handing the reins to Greg Abel, and retired as chairman in September, when his son Howard took the chair. (Reuters)",
+   "fact": "Berkshire Hathaway confirmed Tuesday that Buffett, the \u201cOracle of Omaha,\u201d died at 96. He stepped down as CEO at the end of 2025, handing the reins to Greg Abel, and retired as chairman in September, when his son Howard took the chair. (Reuters)",
    "url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/"
   },
   {
    "tag": "US",
    "headline": "Fed hike bets grow as 50-point move enters the frame",
-   "fact": "Strong October jobs data — 7.74 million openings, the most since May 2024, and ISM manufacturing at 55.4 — lifted the odds of a 50-basis-point Fed hike on Dec 9 to 11.6% from 4.7%, with a quarter-point move at 88.4%. ADP jobs land this morning and payrolls Friday. (TipRanks)",
+   "fact": "Strong October jobs data \u2014 7.74 million openings, the most since May 2024, and ISM manufacturing at 55.4 \u2014 lifted the odds of a 50-basis-point Fed hike on Dec 9 to 11.6% from 4.7%, with a quarter-point move at 88.4%. ADP jobs land this morning and payrolls Friday. (TipRanks)",
    "url": "https://www.tipranks.com/news/wall-street-awaits-adp-jobs-data-and-oil-inventories-as-10-year-treasury-yield-holds-above-5"
   },
   {
    "tag": "US",
    "headline": "Senate Democrats tie Iran war-funding curbs to Dec. 11 deadline",
-   "fact": "Sens. Duckworth, Kaine and Merkley unveiled an amendment barring Pentagon funds for force against Iran — including enforcing the naval blockade — without Congress's approval, attached to the stopgap funding bill due Dec 11. It would also require readiness reports every 45 days. (Breaking Defense)",
+   "fact": "Sens. Duckworth, Kaine and Merkley unveiled an amendment barring Pentagon funds for force against Iran \u2014 including enforcing the naval blockade \u2014 without Congress's approval, attached to the stopgap funding bill due Dec 11. It would also require readiness reports every 45 days. (Breaking Defense)",
    "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
   },
   {
    "tag": "US",
    "headline": "Yen slides past 160 as Japan warns of intervention",
-   "fact": "The dollar pushed past 160 yen, its weakest since July, on Fed hike repricing; Finance Minister Katayama said Japan will take “decisive action if the situation demands it.” The Bank of Japan is widely expected to hike rates at its Dec 18 meeting. (Finimize)",
+   "fact": "The dollar pushed past 160 yen, its weakest since July, on Fed hike repricing; Finance Minister Katayama said Japan will take \u201cdecisive action if the situation demands it.\u201d The Bank of Japan is widely expected to hike rates at its Dec 18 meeting. (Finimize)",
    "url": "https://finimize.com/content/the-boj-is-being-pushed-to-talk-tough-on-rates"
   }
  ],
@@ -312,7 +312,7 @@
    "price": "$209.46",
    "change": "-0.12%",
    "dir": "down",
-   "blurb": "Air Liquide was little changed in Paris, closing at €192.04 on Tuesday, down 0.1% — worth $209.46 at the ECB's Dec 1 rate of 1.0907. Deutsche Bank raised its price target to €212 from €203, keeping a Buy rating, with the shares just below the year's high near €194.70. Industrial-gas demand stays steady into year-end; Friday's jobs report and the Fed's Dec 9 decision are the next markers to watch.",
+   "blurb": "Air Liquide was little changed in Paris, closing at \u20ac192.04 on Tuesday, down 0.1% \u2014 worth $209.46 at the ECB's Dec 1 rate of 1.0907. Deutsche Bank raised its price target to \u20ac212 from \u20ac203, keeping a Buy rating, with the shares just below the year's high near \u20ac194.70. Industrial-gas demand stays steady into year-end; Friday's jobs report and the Fed's Dec 9 decision are the next markers to watch.",
    "spark": [
     187.66,
     188.12,
@@ -322,7 +322,7 @@
     192.28,
     192.04
    ],
-   "subTag": "€192.04 × 1.0907 (ECB Dec 1)",
+   "subTag": "\u20ac192.04 \u00d7 1.0907 (ECB Dec 1)",
    "yieldTag": null,
    "pct": "-0.12%"
   },
@@ -532,7 +532,7 @@
    "price": "$137.50",
    "change": "-0.30%",
    "dir": "down",
-   "blurb": "SPCX slipped 0.3% Tuesday to $137.50, a pause after Monday's 3.2% gain, while Tesla–SpaceX merger talks dominated the day's space news. The boards are said to be negotiating an all-stock deal that could be announced as soon as December, with Tesla holders likely needing a premium near 20%. The fund has swung between $125.81 and $137.92 in the past week. The merger talks now set the tone for the shares.",
+   "blurb": "SPCX slipped 0.3% Tuesday to $137.50, a pause after Monday's 3.2% gain, while Tesla\u2013SpaceX merger talks dominated the day's space news. The boards are said to be negotiating an all-stock deal that could be announced as soon as December, with Tesla holders likely needing a premium near 20%. The fund has swung between $125.81 and $137.92 in the past week. The merger talks now set the tone for the shares.",
    "spark": [
     127.79,
     133.35,
@@ -700,7 +700,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 4.02% as published Dec 1 — the highest of the cash options on this page. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high. A hike on Dec 9 would lift yields further, so the fund stays the first stop for cash waiting to be deployed.",
+   "blurb": "Vanguard's Treasury money-market fund holds its $1.00 NAV, with the 7-day SEC yield at 4.02% as published Dec 1 \u2014 the highest of the cash options on this page. Treasury-backed and state-tax-exempt, it keeps paying more than Schwab's SWVXX while the Fed holds rates high. A hike on Dec 9 would lift yields further, so the fund stays the first stop for cash waiting to be deployed.",
    "spark": [],
    "subTag": "Yield published Dec 1 (Vanguard)",
    "yieldTag": "7-day yield 4.02%",
@@ -715,17 +715,17 @@
   },
   {
    "headline": "Macy's beats on earnings and raises its full-year outlook",
-   "body": "Macy's reported an adjusted loss of $0.06 a share, better than the $0.18 loss analysts expected, on $4.7 billion in net sales, with comparable sales up 1.0% for a sixth straight quarter. Bloomingdale's led with 5.8% comparable growth, and management raised full-year comparable-sales guidance to 1.2%–1.6%. (Business Wire)",
+   "body": "Macy's reported an adjusted loss of $0.06 a share, better than the $0.18 loss analysts expected, on $4.7 billion in net sales, with comparable sales up 1.0% for a sixth straight quarter. Bloomingdale's led with 5.8% comparable growth, and management raised full-year comparable-sales guidance to 1.2%\u20131.6%. (Business Wire)",
    "stamp": "Dec 2, 2026"
   },
   {
    "headline": "OpenAI pins the matrix-multiplication speed limit at exactly 2.25",
-   "body": "OpenAI has proved that the matrix multiplication exponent — the number governing how fast two matrices can be multiplied, central to climate models, astrophysics and AI itself — is exactly 9/4, or 2.25. An October result capped it at 2.25 from above; a Nov 24 proof supplied the matching lower bound, closing a question open since the 1960s. (Scientific American)",
+   "body": "OpenAI has proved that the matrix multiplication exponent \u2014 the number governing how fast two matrices can be multiplied, central to climate models, astrophysics and AI itself \u2014 is exactly 9/4, or 2.25. An October result capped it at 2.25 from above; a Nov 24 proof supplied the matching lower bound, closing a question open since the 1960s. (Scientific American)",
    "stamp": "Dec 1, 2026"
   },
   {
    "headline": "Canada's big banks open earnings season with a beat on bad loans",
-   "body": "Bank of Montreal and Scotiabank both reported higher fourth-quarter profits, helped by setting aside less for bad loans than analysts expected — BMO booked C$718 million in provisions versus C$745 million forecast, Scotiabank C$991 million versus C$1.1 billion. Scotiabank's adjusted earnings rose to C$2.16 a share from C$1.93 a year ago. (Finimize)",
+   "body": "Bank of Montreal and Scotiabank both reported higher fourth-quarter profits, helped by setting aside less for bad loans than analysts expected \u2014 BMO booked C$718 million in provisions versus C$745 million forecast, Scotiabank C$991 million versus C$1.1 billion. Scotiabank's adjusted earnings rose to C$2.16 a share from C$1.93 a year ago. (Finimize)",
    "stamp": "Dec 2, 2026"
   }
  ],
@@ -733,7 +733,7 @@
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "President Trump said Tuesday the U.S. is “not looking” for a deal with Iran and the naval blockade will continue “as long as we need,” while parliament speaker Ghalibaf warned that if Iran cannot export oil, no Gulf country will either. Iran's Revolutionary Guard claimed a third tanker struck a mine Tuesday, then said two tankers exploded and caught fire Tuesday night near Oman's Khasab port — but a U.S. official told ABC News no ships have been struck in the last 24 hours and no vessel names or flags have surfaced, leaving the claims unverified. Saudi defenses intercepted two Houthi cruise missiles aimed at Riyadh and six drones over the Eastern Province early Tuesday, and a Houthi missile killed 60 Yemeni soldiers near the Saudi border. No Iranian crude is getting past the blockade — Kpler still counts no export loadings since Aug 24 — but a Wall Street Journal investigation published today found more than 180 cargoes of Iranian petroleum products worth about $1 billion slipped through since July, according to Kpler and Vortexa tracking, while about 12 million barrels a day of mostly non-Iranian oil kept flowing through the strait in November."
+    "body": "President Trump said Tuesday the U.S. is \u201cnot looking\u201d for a deal with Iran and the naval blockade will continue \u201cas long as we need,\u201d while parliament speaker Ghalibaf warned that if Iran cannot export oil, no Gulf country will either. Iran's Revolutionary Guard claimed a third tanker struck a mine Tuesday, then said two tankers exploded and caught fire Tuesday night near Oman's Khasab port \u2014 but a U.S. official told ABC News no ships have been struck in the last 24 hours and no vessel names or flags have surfaced, leaving the claims unverified. Saudi defenses intercepted two Houthi cruise missiles aimed at Riyadh and six drones over the Eastern Province early Tuesday, and a Houthi missile killed 60 Yemeni soldiers near the Saudi border. No Iranian crude is getting past the blockade \u2014 Kpler still counts no export loadings since Aug 24 \u2014 but a Wall Street Journal investigation published today found more than 180 cargoes of Iranian petroleum products worth about $1 billion slipped through since July, according to Kpler and Vortexa tracking, while about 12 million barrels a day of mostly non-Iranian oil kept flowing through the strait in November."
    }
   ],
   "stats": ""
@@ -753,14 +753,14 @@
   },
   {
    "tag": "Science",
-   "headline": "A ‘useless’ muscle turns out to matter — especially for women's health",
+   "headline": "A \u2018useless\u2019 muscle turns out to matter \u2014 especially for women's health",
    "body": "Researchers at the University of Adelaide found the pyramidalis, a small triangular muscle in the lower abdomen long thought redundant, actively regulates tension in the tissue running down the abdomen's center. Activating it raised tissue stiffness by more than 50%, a finding that could change how doctors understand abdominal separation after pregnancy and handle the muscle in cesarean sections. (Medical Xpress)",
    "url": "https://medicalxpress.com/news/2026-12-world-discovery-useless-muscle-women.html"
   },
   {
    "tag": "Science",
    "headline": "The brain's immune clock helps clear Alzheimer's plaque during rest",
-   "body": "Boston Children's researchers found that border-associated macrophages, immune cells at the brain's borders, clear amyloid-beta most actively during rest, driven by the circadian gene Bmal1 — and they eat toxic proteins 100 times faster than microglia. Disrupting the rhythm worsened early plaque buildup in a mouse model of Alzheimer's. (Medical Xpress)",
+   "body": "Boston Children's researchers found that border-associated macrophages, immune cells at the brain's borders, clear amyloid-beta most actively during rest, driven by the circadian gene Bmal1 \u2014 and they eat toxic proteins 100 times faster than microglia. Disrupting the rhythm worsened early plaque buildup in a mouse model of Alzheimer's. (Medical Xpress)",
    "url": "https://medicalxpress.com/news/2026-12-disrupting-immune-cell-clock-worsen.html"
   }
  ],
@@ -813,7 +813,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Nov 30, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Mon, Nov 30, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
@@ -823,46 +823,46 @@
    "conditions": "Partly Cloudy",
    "icon": "partly",
    "alerts": "",
-   "extra": "Humidity 95% · Wind NE 5 mph",
-   "today": "Overcast, high 76°F",
-   "tonight": "Overcast, low 65°F",
-   "tomorrow": "Partly Cloudy, high 79°F"
+   "extra": "Humidity 95% \u00b7 Wind NE 5 mph",
+   "today": "Overcast, high 76\u00b0F",
+   "tonight": "Overcast, low 65\u00b0F",
+   "tomorrow": "Partly Cloudy, high 79\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 35,
    "conditions": "Sunny",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 66% · Wind SSW 4 mph",
-   "today": "Sunny, high 47°F",
-   "tonight": "Overcast, low 33°F",
-   "tomorrow": "Overcast, high 46°F"
+   "extra": "Humidity 66% \u00b7 Wind SSW 4 mph",
+   "today": "Sunny, high 47\u00b0F",
+   "tonight": "Overcast, low 33\u00b0F",
+   "tomorrow": "Overcast, high 46\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 30,
    "conditions": "Sunny",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 78% · Wind W 8 mph",
-   "today": "Sunny, high 39°F",
-   "tonight": "Foggy, low 23°F",
-   "tomorrow": "Foggy, high 35°F"
+   "extra": "Humidity 78% \u00b7 Wind W 8 mph",
+   "today": "Sunny, high 39\u00b0F",
+   "tonight": "Foggy, low 23\u00b0F",
+   "tomorrow": "Foggy, high 35\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 36,
    "conditions": "Sunny",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 83% · Wind SSW 8 mph",
-   "today": "Overcast, high 48°F",
-   "tonight": "Overcast, low 39°F",
-   "tomorrow": "Sunny, high 43°F"
+   "extra": "Humidity 83% \u00b7 Wind SSW 8 mph",
+   "today": "Overcast, high 48\u00b0F",
+   "tonight": "Overcast, low 39\u00b0F",
+   "tomorrow": "Sunny, high 43\u00b0F"
   }
  ],
  "apod": {
@@ -870,7 +870,7 @@
   "title": "The Curious Case of Abell 35",
   "credit": "NASA Astronomy Picture of the Day, Dec. 2, 2026 (Aldo Zanetti)",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg?w=2048&h=2048&fit=clip",
-  "explanation": "Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today's image features Abell 35, entry #35 in George Abell's catalog of planetary nebulas — but it does not fit neatly with the others. Ultraviolet light from the central binary's white dwarf excites surrounding oxygen and hydrogen, making the gas glow blue and red, while the system's motion through interstellar gas may be shaping the oxygen into a bow-shock-like structure. The hydrogen emission is not shaped the same way, suggesting some of the glowing hydrogen could be interstellar in origin rather than ejected by the star. Abell 35's exact nature and classification is still an open case.",
+  "explanation": "Is it a planetary nebula? A bow shock? Or a Str\u00f6mgren sphere? Today's image features Abell 35, entry #35 in George Abell's catalog of planetary nebulas \u2014 but it does not fit neatly with the others. Ultraviolet light from the central binary's white dwarf excites surrounding oxygen and hydrogen, making the gas glow blue and red, while the system's motion through interstellar gas may be shaping the oxygen into a bow-shock-like structure. The hydrogen emission is not shaped the same way, suggesting some of the glowing hydrogen could be interstellar in origin rather than ejected by the star. Abell 35's exact nature and classification is still an open case.",
   "pageUrl": "https://apod.nasa.gov/apod/ap261202.html"
  },
  "aqiMap": {
@@ -882,12 +882,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-01 09:28",
-  "latestDate": "Tuesday, December 1, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-01.mp3",
-  "duration": "13 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-02 09:18",
+  "latestDate": "Wednesday, December 2, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3",
+  "duration": "21 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-01 09:28",
+    "date": "Tuesday, December 1, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-01.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-01.jpg",
+    "duration": "13 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-11-30 09:26",
     "date": "Monday, November 30, 2026",
