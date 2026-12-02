@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:29:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:18:49 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,50 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-02 09:18</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Wednesday, December 2, 2026: breaking news — Warren Buffett dies at 96, Fed hike bets grow, Senate Democrats tie Iran war-funding curbs to the December 11 deadline, and the yen slides past 160; the Strait of Hormuz; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on winter trunk protection; the Science &amp; Technology Deep Dive on wildlife cameras for the ranch; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the week's top news for each; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:45</li>
+<li>Strait of Hormuz — 1:46–3:11</li>
+<li>Space and Science — 3:12–4:59</li>
+<li>Weather — 5:00–6:42</li>
+<li>Garden Minute — 6:43–8:17</li>
+<li>Science and Technology Deep Dive — 8:18–15:47</li>
+<li>Markets — 15:48–17:35</li>
+<li>Top Equities — 17:36–20:09</li>
+<li>CD Rates — 20:10–20:27</li>
+<li>Sign-off — 20:28–20:39</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/">Warren Buffett dies at 96 — Reuters</a></li>
+<li><a href="https://www.tipranks.com/news/wall-street-awaits-adp-jobs-data-and-oil-inventories-as-10-year-treasury-yield-holds-above-5">Fed hike bets grow as 50-point move enters the frame — TipRanks</a></li>
+<li><a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Senate Democrats tie Iran war-funding curbs to Dec. 11 deadline — Breaking Defense</a></li>
+<li><a href="https://finimize.com/content/the-boj-is-being-pushed-to-talk-tough-on-rates">Yen slides past 160 as Japan warns of intervention — Finimize</a></li>
+<li><a href="https://www.marbro.uk/news/3474563_europa-clipper-prepares-for-earth-flyby-on-journey-to-jupiter-s-icy-moon">Europa Clipper swings past Earth Thursday on its way to Jupiter — MarBro</a></li>
+<li><a href="https://phys.org/news/2026-11-jurassic-fossils-reveal-early-mammals.html">Jurassic fossils show early mammals grew at strikingly different rates — Phys.org</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-world-discovery-useless-muscle-women.html">A 'useless' muscle turns out to matter — Medical Xpress</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-disrupting-immune-cell-clock-worsen.html">The brain's immune clock helps clear Alzheimer's plaque during rest — Medical Xpress</a></li>
+<li><a href="https://www.showmo365.com/product/mileflask-long-range-outdoor-security-camera-for-remote-monitoring/">MileFlask Wi-Fi HaLow camera kits — ShowMo</a></li>
+<li><a href="https://www.trailcamlab.com/best/best-cuddeback-trail-camera/">Cuddeback CuddeLink mesh and lineup — Trail Cam Lab</a></li>
+<li><a href="https://www.americanhunter.org/articles/2018/9/17/field-test-cuddeback-cuddelink-trail-camera-system/">Field test: Cuddeback CuddeLink trail camera system — American Hunter</a></li>
+<li><a href="https://www.advanced-television.com/2026/12/02/cantor-fitzgerald-backs-rocket-lab/">Cantor Fitzgerald backs Rocket Lab — Advanced Television</a></li>
+<li><a href="https://www.investors.com/news/technology/nvidia-stock-jensen-huang-testifies-capitol-hill/">Nvidia's Huang testifies on Capitol Hill — Investor's Business Daily</a></li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12012026-12291461">Markets news, Dec. 1, 2026: S&amp;P 500, Nasdaq surge as AI stocks rally — Investopedia</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts and Plains soil moisture — Open-Meteo</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>
+]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3" length="14898462" type="audio/mpeg"/>
+      <itunes:duration>20:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-01 09:28</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-01.jpg"/>
