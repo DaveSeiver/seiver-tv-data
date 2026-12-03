@@ -882,12 +882,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-02 09:18",
-  "latestDate": "Wednesday, December 2, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3",
-  "duration": "21 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-03 09:10",
+  "latestDate": "Thursday, December 3, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-03.mp3",
+  "duration": "12 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-02 09:18",
+    "date": "Wednesday, December 2, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg",
+    "duration": "21 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-01 09:28",
     "date": "Tuesday, December 1, 2026",
@@ -908,13 +915,6 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-11-29.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-11-29.jpg",
     "duration": "19 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-11-28 21:01",
-    "date": "Saturday, November 28, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-11-28.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-11-28.jpg",
-    "duration": "26 minutes"
    }
   ]
  },
