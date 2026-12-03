@@ -1,5 +1,5 @@
 {
- "version": 133,
+ "version": 134,
  "asOf": "Thu Dec 3, 2026, 10:12 AM CT",
  "breaking": [
   {
@@ -3066,6 +3066,29 @@
      161.64,
      161.75
     ]
+   }
+  ]
+ },
+ "accrualPick": {
+  "asOf": "Thu Dec 3, 2026, 10:12 AM CT",
+  "picks": [
+   {
+    "broker": "Schwab",
+    "symbol": "GOOGL",
+    "price": "$291.69",
+    "reason": "The standout setup in the Schwab pool: ~7% below its 50-day average and only ~10% off its 90-day low, RSI 46 — the buy zone behind the Dec 1 trigger is still open. The rest of the pool is extended (AMGN and BEP at their 90-day highs, BEP's RSI 82) or already bouncing (UAMY and UEC +23% off their lows)."
+   },
+   {
+    "broker": "eTrade",
+    "symbol": "PFE",
+    "price": "$28.15",
+    "reason": "Quietly basing just 13% off its 90-day low, RSI 41, still under its 50-day average — the freshest setup available at eTrade. UAMY and UEC already bounced ~23% off last week's lows and were bought Dec 1; ANT is extended after its post-IPO run to $120."
+   },
+   {
+    "broker": "Merrill Lynch",
+    "symbol": "GOOGL",
+    "price": "$291.69",
+    "reason": "Same setup as Schwab — under its 50-day average and ~10% off the 90-day low; Sean added here on Dec 1 and the zone hasn't closed. PFE (basing at $28.15, RSI 41) is the runner-up in the ML pool."
    }
   ]
  }
