@@ -305,6 +305,10 @@
       .pc-ritem .pc-rm{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
       .pc-ritem:hover .pc-rt{text-decoration:underline}
       .ready-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:12px 14px;}
+      .accr-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:10px 14px; margin:0 0 8px;}
+      .accr-head{font-weight:700;}
+      .accr-sym{color:var(--accent-ink); font-weight:800;}
+      .accr-reason{color:var(--muted); margin-top:2px;}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -395,6 +399,15 @@
         <div class="cdgrid" id="cdGrid"></div>
         <p class="sec-sub" id="cdAsOf"></p>
         <p class="sec-sub" id="cdNote" style="margin-top:-6px"></p>
+      </section>
+
+      <!-- CURRENT EQUITY TOP ACCRUAL PICK -- under CD Rates, BOTH
+           editions (never edition-hidden). Shown only when the build
+           carries accrualPick data. -->
+      <section id="sec-accrual" aria-labelledby="h-accrual" hidden>
+        <h2 class="sec" id="h-accrual">CURRENT EQUITY TOP ACCRUAL PICK</h2>
+        <div id="accrualPicks"></div>
+        <p class="sec-sub" id="accrualAsOf"></p>
       </section>
 
       <!-- WATCHLIST -->
@@ -579,6 +592,8 @@
       if (pcSec) pcSec.hidden = !(D.podcast && D.podcast.rss);
       var pfSec = document.getElementById("sec-portfolio");
       if (pfSec) pfSec.hidden = !(D.portfolio && D.portfolio.cells && D.portfolio.cells.length);
+      var acSec = document.getElementById("sec-accrual");
+      if (acSec) acSec.hidden = !(D.accrualPick && D.accrualPick.picks && D.accrualPick.picks.length);
 
       var aqiSec = document.getElementById("sec-aqimap");
       if (aqiSec && D.aqiMap && D.aqiMap.image) {
@@ -726,6 +741,34 @@
         });
         if (cd.ratesAsOf) document.getElementById("cdAsOf").textContent = "Rates as of " + cd.ratesAsOf + ".";
         if (cd.footnote) document.getElementById("cdNote").textContent = cd.footnote;
+      })();
+
+      /* Current equity top accrual pick -- one pick per brokerage from
+         the ACCRUE-marked rows of Sean's Portfolio sheet (column P),
+         eligibility by the accounts in column Q, refreshed by EVERY
+         build. A pick may be a "safe bet" parking vehicle (SWDSX /
+         VUSXX / BIL) when no equity is in a buy setup that day. */
+      (function(){
+        var host = document.getElementById("accrualPicks");
+        var ap = D.accrualPick;
+        if (!host || !ap || !ap.picks || !ap.picks.length) return;
+        ap.picks.forEach(function(pk){
+          var card = el('<div class="accr-card"></div>');
+          var head = el('<div class="accr-head"></div>');
+          head.appendChild(document.createTextNode("Current Top Equity Pick for " + pk.broker + ": "));
+          var sym = el('<span class="accr-sym"></span>');
+          sym.textContent = pk.symbol + (pk.price ? " \u2014 " + pk.price : "");
+          head.appendChild(sym);
+          card.appendChild(head);
+          if (pk.reason){
+            var r = el('<div class="accr-reason"></div>');
+            r.textContent = pk.reason;
+            card.appendChild(r);
+          }
+          host.appendChild(card);
+        });
+        var asOf = document.getElementById("accrualAsOf");
+        if (asOf && ap.asOf) asOf.textContent = "Picks as of " + ap.asOf + ". Candidates: the ACCRUE-marked rows of Sean's Portfolio sheet, ranked by setup \u2014 distance off the 90-day low, RSI, and position vs the 50-day average.";
       })();
 
       /* Equities Watchlist — 392px chips in data order, duplicated once
