@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:18:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:15:59 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,46 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-03 09:10</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-03.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Thursday, December 3, 2026: breaking news — Bitcoin crashes to a two-year low on post-quantum warnings, Jensen Huang testifies to the Senate, Salesforce sinks on a weak outlook, and Trump presses Congress for a $1.5 trillion defense budget; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on tool care and bare-root ordering; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:45</li>
+<li>Space and Science — 1:45–3:18</li>
+<li>Weather — 3:18–4:58</li>
+<li>Garden Minute — 4:58–6:27</li>
+<li>Markets — 6:27–8:13</li>
+<li>Top Equities — 8:13–11:33</li>
+<li>CD Rates — 11:33–11:54</li>
+<li>Sign-off — 11:54–12:08</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears">Bitcoin crashes to a two-year low — CoinDesk</a></li>
+<li><a href="https://traderbriefing.substack.com/p/quantum-jitters-hit-bitcoin-dec-3">Huang testifies to the Senate as Nvidia's China chips draw fire — Trader Briefing</a></li>
+<li><a href="https://vaultwealth.com/resources/daily-pour/03-december/">Salesforce sinks on a weak outlook — Vault</a></li>
+<li><a href="https://www.washingtonexaminer.com/policy/defense/4820655/trump-china-military-spending-package/">Trump presses Congress for a $1.5 trillion defense budget — Washington Examiner</a></li>
+<li><a href="https://scibeat.com/articles/interstellar-comet-3i-atlas-has-a-2-2-km-surprisingly-dark-nucleus">Interstellar comet 3I/ATLAS has a dark 2.2 km nucleus — SciBeat</a></li>
+<li><a href="http://scienceofficial.org/space/astronomers-detect-europium-and-tungsten-in-ultra-hot-exoplanet-atmosphere/">First europium and tungsten found in an exoplanet's atmosphere — ScienceOfficial</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-cancer-cells-dna-block-neighbors.html">Cancer cells share DNA building blocks to keep neighbours dividing — Medical Xpress</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-tb-drug-penetration-lesions-clinical.html">New model predicts TB drug success from lesion penetration — Medical Xpress</a></li>
+<li><a href="https://www.tipranks.com/news/why-micron-stock-is-rising-while-chip-stocks-nvidia-avgo-and-amd-are-falling-in-pre-market-today-december-3">Micron upgraded to Buy at Goldman Sachs — TipRanks</a></li>
+<li><a href="https://www.tradingview.com/news/stocktwits:942a88221094b:0-rklb-stock-slips-overnight-rocket-lab-cfo-files-to-sell-7-6m-in-shares-traders-weigh-upside-against-spacex/">Rocket Lab CFO files to sell $7.6M in shares — TradingView</a></li>
+<li><a href="https://stockrow.com/GOOG/news">Google signs Oracle and Crux AI to help sell its TPUs — Stockrow</a></li>
+<li><a href="https://www.zacks.com/stock/news/3039037/eli-lillys-neuroscience-portfolio-provides-growing-top-line-support">Eli Lilly's neuroscience portfolio provides growing top-line support — Zacks</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>
+]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-03.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-03.mp3" length="11643693" type="audio/mpeg"/>
+      <itunes:duration>12:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-02 09:18</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg"/>
