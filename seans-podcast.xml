@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, Garden Minute, the Science & Technology Deep Dive in the Wednesday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:15:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:18:40 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,48 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-04 09:15</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-04.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Friday, December 4, 2026: breaking news — OpenAI falls behind its fourth-quarter revenue targets and the AI trade wobbles, Anthropic joins the Nasdaq-100, and jobless claims hit their lowest since 1969; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on winter sowing and stored bulbs; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:59</li>
+<li>Space and Science — 1:59–4:01</li>
+<li>Weather — 4:01–5:31</li>
+<li>Garden Minute — 5:31–6:47</li>
+<li>Markets — 6:47–8:35</li>
+<li>Top Equities — 8:35–12:16</li>
+<li>CD Rates — 12:16–12:36</li>
+<li>Sign-off — 12:36–12:50</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://northlandnewsradio.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/">OpenAI falls behind fourth-quarter revenue targets — Reuters</a></li>
+<li><a href="https://www.reuters.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-2026-12-04/">Anthropic joins the Nasdaq-100 on December 21 — Reuters</a></li>
+<li><a href="https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/">Jobless claims fall to lowest since 1969 — Reuters</a></li>
+<li><a href="https://northlandnewsradio.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/">Senators grill Nvidia's Huang over alleged China ties — Reuters</a></li>
+<li><a href="https://science.nasa.gov/blogs/europa-clipper/">Europa Clipper completes Earth flyby — NASA</a></li>
+<li><a href="https://www.vibemathlab.com/news/axiom-lean-proof-classification-finite-simple-groups-cfsg-2026-10">Axiom posts a 43-million-line Lean proof — Vibe Math Lab</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-biochemists-ways-disrupt-aggressive-prostate.html">Biochemists find new ways to disrupt aggressive prostate cancer — Medical Xpress</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-summer-ozone-heart-pays-price.html">Heat plus ozone hits the heart harder — Medical Xpress</a></li>
+<li><a href="https://stocktwits.com/news-articles/markets/equity/yorkville-ives-initiates-coverage-of-rklb-stock-highlights-market-s-recognition-of-generational-shift-in-us-military-space-technology/cN55DxCR9A1">Yorkville Ives initiates coverage of Rocket Lab — Stocktwits</a></li>
+<li><a href="https://www.pfizer.com/newsroom/press-releases">FDA accepts Pfizer's LITFULO application — Pfizer</a></li>
+<li><a href="https://www.reuters.com/business/media-telecom/youtube-discusses-opening-ad-sales-outside-firms-information-reports-2026-12-04/">YouTube discusses opening ad sales to outside firms — Reuters</a></li>
+<li><a href="https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting">SpaceX-Tesla merger talks — Wall Street Horizon</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch/">Micron reports December 17 — Motley Fool</a></li>
+<li><a href="https://commoditynews.morgandowney.com/news/corporate">Chevron sets 2027 capital spending — Morgan Downey</a></li>
+<li><a href="https://seekingalpha.com/news/4678026-eli-lilly-jpmorgan-lead-bofas-ranking-of-most-important-us-stocks">Eli Lilly leads BofA's ranking of most important U.S. stocks — Seeking Alpha</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-04.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-04.mp3" length="12317613" type="audio/mpeg"/>
+      <itunes:duration>12:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-03 09:10</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-03.jpg"/>
