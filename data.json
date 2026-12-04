@@ -1,5 +1,5 @@
 {
- "version": 139,
+ "version": 140,
  "asOf": "Fri Dec 4, 2026, 10:23 AM CT",
  "breaking": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "tag": "US",
-   "headline": "Huang admits Nvidia chips are being smuggled into China",
-   "fact": "Nvidia CEO Jensen Huang conceded under oath in closed-door questioning Tuesday that computers fitted with Nvidia chips are being smuggled into China, and the Senate Banking Committee voted to subpoena the Commerce Secretary if he does not appear on Dec. 17. Nvidia fell 8.6% Friday. (TalkMarkets)",
+   "headline": "Senate gives Lutnick until Dec. 17 to appear in Nvidia chip probe",
+   "fact": "The Senate Banking Committee voted to subpoena Commerce Secretary Lutnick if he does not appear by Dec. 17 in its probe of Nvidia chips reaching China \u2014 CEO Jensen Huang conceded under oath this week that computers fitted with Nvidia chips are being smuggled in through third parties. Nvidia fell 8.6% Friday. (TalkMarkets)",
    "url": "https://talkmarkets.com/article/pre-market-briefing-for-friday-dec-3"
   },
   {
