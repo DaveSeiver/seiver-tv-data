@@ -1,18 +1,18 @@
 {
- "version": 141,
+ "version": 142,
  "asOf": "Fri Dec 4, 2026, 2:09 PM CT",
  "breaking": [
+  {
+   "tag": "World",
+   "headline": "Venezuela's election winner returns from exile after two years",
+   "fact": "Edmundo Gonz\u00e1lez, widely recognized as the winner of Venezuela's last presidential election, landed in Caracas on Thursday after more than two years in exile in Spain, greeted by opposition leader Mar\u00eda Corina Machado and hundreds of supporters. (NPR/AP)",
+   "url": "https://www.whro.org/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
+  },
   {
    "tag": "World",
    "headline": "Syria's navy chief among four officers killed at Saudi base; cause disputed",
    "fact": "Four Syrian officers, including navy commander Brig. Gen. Mohammed al-Saud, were killed Thursday at a Saudi naval base; Syrian and Saudi officials call it a training accident, while AP and Reuters sources say a Houthi strike was responsible. (DevDiscourse/AP)",
    "url": "https://www.devdiscourse.com/article/international/4016080-houthi-strike-kills-syrian-officers-deployed-in-saudi-mission-syrian-officials-say"
-  },
-  {
-   "tag": "World",
-   "headline": "Venezuela's election winner returns from exile after two years",
-   "fact": "Edmundo González, widely recognized as the winner of Venezuela's last presidential election, landed in Caracas on Thursday after more than two years in exile in Spain, greeted by opposition leader María Corina Machado and hundreds of supporters. (NPR/AP)",
-   "url": "https://www.whro.org/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
   },
   {
    "tag": "World",
@@ -29,7 +29,7 @@
   {
    "tag": "Local",
    "headline": "Strong cold front arrives Sunday; Houston highs drop into the 50s",
-   "fact": "After a near-record 82° today and more storms this weekend, a strong front sweeps through Sunday, dropping Houston highs into the 50s and lows into the 40s next week. (Space City Weather)",
+   "fact": "After a near-record 82\u00b0 today and more storms this weekend, a strong front sweeps through Sunday, dropping Houston highs into the 50s and lows into the 40s next week. (Space City Weather)",
    "url": "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/"
   }
  ],
@@ -318,7 +318,7 @@
    "price": "$209.82",
    "change": "-0.21%",
    "dir": "down",
-   "blurb": "Air Liquide slipped 0.2% in Paris to €194.26 on Friday, worth $209.82 at the ECB's Dec 4 rate of 1.0801, holding near the year's high while the rest of the market sank. Deutsche Bank's €212 target and Buy rating still stand as industrial-gas demand holds steady into year-end. Friday's soft jobs report and the Fed's Dec 9 decision are the next markers for the shares.",
+   "blurb": "Air Liquide slipped 0.2% in Paris to \u20ac194.26 on Friday, worth $209.82 at the ECB's Dec 4 rate of 1.0801, holding near the year's high while the rest of the market sank. Deutsche Bank's \u20ac212 target and Buy rating still stand as industrial-gas demand holds steady into year-end. Friday's soft jobs report and the Fed's Dec 9 decision are the next markers for the shares.",
    "spark": [
     190.32,
     191.96,
@@ -328,7 +328,7 @@
     194.66,
     194.26
    ],
-   "subTag": "€194.26 × 1.0801 (ECB Dec 4)",
+   "subTag": "\u20ac194.26 \u00d7 1.0801 (ECB Dec 4)",
    "yieldTag": null,
    "pct": "-0.21%"
   },
@@ -340,7 +340,7 @@
    "price": "$120.05",
    "change": "-0.82%",
    "dir": "down",
-   "blurb": "Anthropic eased 0.8% to $120.05 on Friday, giving back a little of its sharp climb since the Nasdaq-100 announcement — it joins the index on Dec 21. The shares have run from the $80s to near $121 in two weeks on AI-infrastructure optimism, and the Dec 21 inclusion should bring steady passive buying. Index funds will need to own it by Dec 21. Friday's chip rout is the first real test of the rally.",
+   "blurb": "Anthropic eased 0.8% to $120.05 on Friday, giving back a little of its sharp climb since the Nasdaq-100 announcement \u2014 it joins the index on Dec 21. The shares have run from the $80s to near $121 in two weeks on AI-infrastructure optimism, and the Dec 21 inclusion should bring steady passive buying. Index funds will need to own it by Dec 21. Friday's chip rout is the first real test of the rally.",
    "spark": [
     82.79,
     91.88,
@@ -362,7 +362,7 @@
    "price": "$91.43",
    "change": "+0.02%",
    "dir": "up",
-   "blurb": "BIL was flat Friday at $91.43, steady after its December distribution went ex-dividend on Dec 1, the price settling by roughly the $0.29 payout. Its distribution yield stands at 3.66%, and short-term rates stay near 5% — though Friday's soft jobs report, 6,000 jobs lost in November, muddies the Fed's Dec 9 hike call. BIL remains the parking spot for cash waiting on a better entry elsewhere.",
+   "blurb": "BIL was flat Friday at $91.43, steady after its December distribution went ex-dividend on Dec 1, the price settling by roughly the $0.29 payout. Its distribution yield stands at 3.66%, and short-term rates stay near 5% \u2014 though Friday's soft jobs report, 6,000 jobs lost in November, muddies the Fed's Dec 9 hike call. BIL remains the parking spot for cash waiting on a better entry elsewhere.",
    "spark": [
     91.64,
     91.67,
@@ -384,7 +384,7 @@
    "price": "$284.71",
    "change": "-2.40%",
    "dir": "down",
-   "blurb": "Alphabet fell 2.4% to $284.71 on Friday as the AI rout deepened — the Nasdaq slid 2.5% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.9% under their 50-day average, the buy zone behind the Dec 1 trigger still open.",
+   "blurb": "Alphabet fell 2.4% to $284.71 on Friday as the AI rout deepened \u2014 the Nasdaq slid 2.5% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.9% under their 50-day average, the buy zone behind the Dec 1 trigger still open.",
    "spark": [
     273.1,
     274.96,
@@ -486,7 +486,7 @@
    "price": "$28.76",
    "change": "+1.57%",
    "dir": "up",
-   "blurb": "Pfizer rose 1.6% to $28.76 on Friday, up while the market sank, as investors rotated into dividend-paying pharma. The shares yield nearly 6% and sit just under their 50-day average, basing 15.4% off the 90-day low — the freshest setup in the eTrade accrual pool. Watch for pipeline news into year-end and whether the defensive rotation holds if the AI selloff deepens.",
+   "blurb": "Pfizer rose 1.6% to $28.76 on Friday, up while the market sank, as investors rotated into dividend-paying pharma. The shares yield nearly 6% and sit just under their 50-day average, basing 15.4% off the 90-day low \u2014 the freshest setup in the eTrade accrual pool. Watch for pipeline news into year-end and whether the defensive rotation holds if the AI selloff deepens.",
    "spark": [
     28.46,
     28.52,
@@ -508,7 +508,7 @@
    "price": "$56.84",
    "change": "-5.46%",
    "dir": "down",
-   "blurb": "Rocket Lab fell 5.5% to $56.85 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain far above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date — SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
+   "blurb": "Rocket Lab fell 5.5% to $56.85 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain far above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date \u2014 SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
    "spark": [
     47.02,
     50.88,
@@ -530,7 +530,7 @@
    "price": "$8.32",
    "change": "-1.07%",
    "dir": "down",
-   "blurb": "Rithm Capital slipped 1.1% to $8.32 on Friday, drifting with the market as mortgage REITs watch the Fed's Dec 9 decision. The shares pay a double-digit dividend yield, and the rate path — a hike next week, then more in 2027 — matters more to Rithm than any single day's tape. The stock has been range-bound for weeks; the Fed's statement and projections on Wednesday are the next real catalyst.",
+   "blurb": "Rithm Capital slipped 1.1% to $8.32 on Friday, drifting with the market as mortgage REITs watch the Fed's Dec 9 decision. The shares pay a double-digit dividend yield, and the rate path \u2014 a hike next week, then more in 2027 \u2014 matters more to Rithm than any single day's tape. The stock has been range-bound for weeks; the Fed's statement and projections on Wednesday are the next real catalyst.",
    "spark": [
     8.92,
     9.0,
@@ -552,7 +552,7 @@
    "price": "$131.60",
    "change": "-5.15%",
    "dir": "down",
-   "blurb": "SpaceX fell 5.2% to $131.60 on Friday in the broad growth rout, though nothing about the company's own news changed — Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 9.2% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
+   "blurb": "SpaceX fell 5.2% to $131.60 on Friday in the broad growth rout, though nothing about the company's own news changed \u2014 Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 9.2% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
    "spark": [
     127.44,
     133.59,
@@ -596,7 +596,7 @@
    "price": "$2.39",
    "change": "-7.72%",
    "dir": "down",
-   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.9% under their 50-day average and just 9.2% off the 90-day low, with RSI at 33 — oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
+   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.9% under their 50-day average and just 9.2% off the 90-day low, with RSI at 33 \u2014 oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
    "spark": [
     2.21,
     2.26,
@@ -640,7 +640,7 @@
    "price": "$149.94 (est.)",
    "change": "-1.51%",
    "dir": "down",
-   "blurb": "The Vanguard 500 index fund estimate slipped 1.5% to $149.94, tracking the S&P 500's Friday slide as the AI rout deepened — the index fell 1.5% after the OpenAI revenue report. The estimate is anchored to the S&P 500 at $155.58 when the index closed at 7,568.92 on Nov 3. The Fed's Dec 9 decision and next week's inflation data are the next markers for the broad market.",
+   "blurb": "The Vanguard 500 index fund estimate slipped 1.5% to $149.94, tracking the S&P 500's Friday slide as the AI rout deepened \u2014 the index fell 1.5% after the OpenAI revenue report. The estimate is anchored to the S&P 500 at $155.58 when the index closed at 7,568.92 on Nov 3. The Fed's Dec 9 decision and next week's inflation data are the next markers for the broad market.",
    "spark": [
     147.64,
     150.0,
@@ -662,7 +662,7 @@
    "price": "$355.05",
    "change": "-0.51%",
    "dir": "down",
-   "blurb": "Valero eased 0.5% to $355.05 on Friday as crude slipped — WTI fell 1.3% to $83.23 and Brent 1.4% to $91.63 — with the gasoline crack spread still healthy into winter. Refiners have held up better than the market this week as fuel demand stays firm. Watch the next OPEC+ signals and U.S. inventory data, plus whether the Strait of Hormuz disruption starts to bite fuel prices.",
+   "blurb": "Valero eased 0.5% to $355.05 on Friday as crude slipped \u2014 WTI fell 1.3% to $83.23 and Brent 1.4% to $91.63 \u2014 with the gasoline crack spread still healthy into winter. Refiners have held up better than the market this week as fuel demand stays firm. Watch the next OPEC+ signals and U.S. inventory data, plus whether the Strait of Hormuz disruption starts to bite fuel prices.",
    "spark": [
     323.0,
     329.39,
@@ -706,7 +706,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money fund holds its $1.00 price, with the 7-day yield at 4.03% as published Dec 3 — the top parking rate on the page, ahead of Schwab's 3.83%. Short-term rates stay near 5% even after Friday's soft jobs report, with the Fed's Dec 9 hike priced at well above 90%. The fund remains the eTrade accrual pick's safe harbor while no equity setup looks appetizing.",
+   "blurb": "Vanguard's Treasury money fund holds its $1.00 price, with the 7-day yield at 4.03% as published Dec 3 \u2014 the top parking rate on the page, ahead of Schwab's 3.83%. Short-term rates stay near 5% even after Friday's soft jobs report, with the Fed's Dec 9 hike priced at well above 90%. The fund remains the eTrade accrual pick's safe harbor while no equity setup looks appetizing.",
    "spark": null,
    "subTag": "Yield published Dec 3 (Vanguard)",
    "yieldTag": "7-day yield 4.03%",
@@ -739,7 +739,7 @@
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "CENTCOM said Dec. 4 it destroyed a second Iranian mine-laying sea drone this week — an unmanned vessel launched Dec. 3 from Iran's central coast — and insists the strait's international transit lanes 'remain clear of sea mines.' UKMTO's weekly report, also out today, confirmed five incidents this week, including a projectile strike on the LNG carrier Glasgow mid-week and an engine-room fire on a tanker off Fujairah; it counts 156 vessels damaged since the war began. Iran repeated its unverified Friday claim of three tankers hitting mines overnight, with no vessel named and no independent confirmation — a U.S. official called the similar Tuesday claim false. No Iranian crude is getting past the blockade — Kpler counts no export loadings since Aug. 24 — while non-Iranian oil keeps moving: CENTCOM says more than 4,000 vessels have transited under U.S. protection in recent months, carrying over 2 billion barrels of Gulf crude."
+    "body": "CENTCOM said Dec. 4 it destroyed a second Iranian mine-laying sea drone this week \u2014 an unmanned vessel launched Dec. 3 from Iran's central coast \u2014 and insists the strait's international transit lanes 'remain clear of sea mines.' UKMTO's weekly report, also out today, confirmed five incidents this week, including a projectile strike on the LNG carrier Glasgow mid-week and an engine-room fire on a tanker off Fujairah; it counts 156 vessels damaged since the war began. Iran repeated its unverified Friday claim of three tankers hitting mines overnight, with no vessel named and no independent confirmation \u2014 a U.S. official called the similar Tuesday claim false. No Iranian crude is getting past the blockade \u2014 Kpler counts no export loadings since Aug. 24 \u2014 while non-Iranian oil keeps moving: CENTCOM says more than 4,000 vessels have transited under U.S. protection in recent months, carrying over 2 billion barrels of Gulf crude."
    }
   ],
   "stats": ""
@@ -748,13 +748,13 @@
   {
    "tag": "Space",
    "headline": "Chandra team uses machine learning to describe cosmic images faster",
-   "body": "Researchers at NASA's Chandra X-ray Center showed a large language model can draft descriptions of cosmic images, cutting the time to produce scientifically informed alt text by 96% — from about an hour to a few minutes — with expert human editing. The team applied the method to 645 archival Chandra images; the study appears in Frontiers in Artificial Intelligence. (phys.org)",
+   "body": "Researchers at NASA's Chandra X-ray Center showed a large language model can draft descriptions of cosmic images, cutting the time to produce scientifically informed alt text by 96% \u2014 from about an hour to a few minutes \u2014 with expert human editing. The team applied the method to 645 archival Chandra images; the study appears in Frontiers in Artificial Intelligence. (phys.org)",
    "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html"
   },
   {
    "tag": "Space",
    "headline": "Black holes aren't starving their galaxies' cores of gas, archive study finds",
-   "body": "A study of more than 13 years of ALMA archive data found galaxies hosting active black holes hold just as much cold, star-forming gas in their central regions as similar galaxies without them — evidence against the idea that black holes systematically deplete their cores. The SALVAGE catalog is published in the Monthly Notices of the Royal Astronomical Society. (phys.org)",
+   "body": "A study of more than 13 years of ALMA archive data found galaxies hosting active black holes hold just as much cold, star-forming gas in their central regions as similar galaxies without them \u2014 evidence against the idea that black holes systematically deplete their cores. The SALVAGE catalog is published in the Monthly Notices of the Royal Astronomical Society. (phys.org)",
    "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
   },
   {
@@ -819,7 +819,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Fri, Dec 4, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Fri, Dec 4, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
@@ -829,46 +829,46 @@
    "conditions": "Mostly Clear",
    "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 62% · Wind SW 10 mph",
-   "today": "Chance Rain Showers, high 83°F",
-   "tonight": "Patchy Fog, low 70°F",
-   "tomorrow": "Showers And Thunderstorms Likely, high 80°F"
+   "extra": "Humidity 62% \u00b7 Wind SW 10 mph",
+   "today": "Chance Rain Showers, high 83\u00b0F",
+   "tonight": "Patchy Fog, low 70\u00b0F",
+   "tomorrow": "Showers And Thunderstorms Likely, high 80\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 36,
    "conditions": "Fog",
    "icon": "fog",
    "alerts": "",
-   "extra": "Humidity 99% · Wind calm",
-   "today": "Areas Of Fog, high 40°F",
-   "tonight": "Patchy Fog then Areas Of Freezing Fog, low 30°F",
-   "tomorrow": "Areas Of Freezing Fog then Areas Of Fog, high 40°F"
+   "extra": "Humidity 99% \u00b7 Wind calm",
+   "today": "Areas Of Fog, high 40\u00b0F",
+   "tonight": "Patchy Fog then Areas Of Freezing Fog, low 30\u00b0F",
+   "tomorrow": "Areas Of Freezing Fog then Areas Of Fog, high 40\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 39,
    "conditions": "Partly Sunny",
    "icon": "partly",
    "alerts": "Special Weather Statement: freezing rain/snow mix expected Sat. morning into afternoon",
    "extra": "Wind N 16 mph",
-   "today": "Partly Sunny, high 40°F",
-   "tonight": "Mostly Cloudy, low 25°F",
-   "tomorrow": "Light Snow Likely, high 32°F"
+   "today": "Partly Sunny, high 40\u00b0F",
+   "tonight": "Mostly Cloudy, low 25\u00b0F",
+   "tomorrow": "Light Snow Likely, high 32\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 40,
    "conditions": "Light Rain",
    "icon": "rain",
    "alerts": "",
-   "extra": "Humidity 97% · Wind E 10 mph",
-   "today": "Light Rain, high 42°F",
-   "tonight": "Light Rain then Areas Of Fog, low 36°F",
-   "tomorrow": "Patchy Fog then Mostly Cloudy, high 42°F"
+   "extra": "Humidity 97% \u00b7 Wind E 10 mph",
+   "today": "Light Rain, high 42\u00b0F",
+   "tonight": "Light Rain then Areas Of Fog, low 36\u00b0F",
+   "tomorrow": "Patchy Fog then Mostly Cloudy, high 42\u00b0F"
   }
  ],
  "apod": {
@@ -876,7 +876,7 @@
   "title": "Outbursts from a Massive Star",
   "credit": "NASA Image of the Day (NASA/CXC/Univ. of Virginia/M. Aghakhanloo et al.; Optical: SDSS)",
   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg",
-  "explanation": "Using NASA's Chandra X-ray Observatory, astronomers discovered what triggers repeated outbursts from a giant, unstable star in the spiral galaxy NGC 4559, about 30 million light-years away. The volatile star, AT 2016blu, is at least 33 times the mass of the Sun; a previously hidden companion — a black hole or a neutron star — pulls material from it every 113 days as the two orbit each other, heating the captured gas until it shines brightly in X-rays.",
+  "explanation": "Using NASA's Chandra X-ray Observatory, astronomers discovered what triggers repeated outbursts from a giant, unstable star in the spiral galaxy NGC 4559, about 30 million light-years away. The volatile star, AT 2016blu, is at least 33 times the mass of the Sun; a previously hidden companion \u2014 a black hole or a neutron star \u2014 pulls material from it every 113 days as the two orbit each other, heating the captured gas until it shines brightly in X-rays.",
   "pageUrl": "https://www.nasa.gov/image-article/outbursts-from-a-massive-star/"
  },
  "aqiMap": {
@@ -3123,13 +3123,13 @@
     "broker": "Schwab",
     "symbol": "GOOGL",
     "price": "$283.54",
-    "reason": "The standout setup in the Schwab pool: 6.9% off its 90-day low and 8.9% below its 50-day average, RSI 44 — the buy zone is still open after Friday's broad selloff. UAMY is the runner-up, 22.9% under its 50-day average but still falling 7.7% today with no sign of stabilizing; AMGN and BEP sit at their 90-day highs."
+    "reason": "The standout setup in the Schwab pool: 6.9% off its 90-day low and 8.9% below its 50-day average, RSI 44 \u2014 the buy zone is still open after Friday's broad selloff. UAMY is the runner-up, 22.9% under its 50-day average but still falling 7.7% today with no sign of stabilizing; AMGN and BEP sit at their 90-day highs."
    },
    {
     "broker": "eTrade",
     "symbol": "PFE",
     "price": "$28.75",
-    "reason": "Quietly basing 15.4% off its 90-day low, RSI 48, just 0.6% under its 50-day average — the freshest setup available at eTrade, and up 1.6% Friday while chips sank. UAMY is the runner-up, 22.9% under its 50-day average but down 7.7% today; ANT is extended near its 90-day high."
+    "reason": "Quietly basing 15.4% off its 90-day low, RSI 48, just 0.6% under its 50-day average \u2014 the freshest setup available at eTrade, and up 1.6% Friday while chips sank. UAMY is the runner-up, 22.9% under its 50-day average but down 7.7% today; ANT is extended near its 90-day high."
    },
    {
     "broker": "Merrill Lynch",
