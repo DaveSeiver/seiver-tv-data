@@ -1,5 +1,5 @@
 {
- "version": 144,
+ "version": 145,
  "asOf": "Sat Dec 5, 2026, 8:07 AM CT",
  "breaking": [
   {
@@ -11,7 +11,7 @@
   {
    "tag": "US",
    "headline": "Bitcoin flash-crashes below $42,000 on cryptography scare",
-   "fact": "Bitcoin plunged to about $41,700 late Friday — its lowest since February 2024 — shedding roughly 16% in 24 hours as a U.S. government warning on cryptography and an unproven social-media rumor about AI breaking encryption spooked traders; it steadied near $44,600, with about $2 billion in leveraged positions liquidated in an hour. (CoinDesk)",
+   "fact": "Bitcoin plunged to about $41,700 late Friday \u2014 its lowest since February 2024 \u2014 shedding roughly 16% in 24 hours as a U.S. government warning on cryptography and an unproven social-media rumor about AI breaking encryption spooked traders; it steadied near $44,600, with about $2 billion in leveraged positions liquidated in an hour. (CoinDesk)",
    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
   },
   {
@@ -306,7 +306,7 @@
    "price": "$209.82",
    "change": "-0.21%",
    "dir": "down",
-   "blurb": "Air Liquide eased 0.2% in Paris to €194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's €212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.",
+   "blurb": "Air Liquide eased 0.2% in Paris to \u20ac194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's \u20ac212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.",
    "spark": [
     190.32,
     191.96,
@@ -316,7 +316,7 @@
     194.66,
     194.26
    ],
-   "subTag": "€194.26 × 1.0801 (ECB Dec 4)",
+   "subTag": "\u20ac194.26 \u00d7 1.0801 (ECB Dec 4)",
    "yieldTag": null,
    "pct": "-0.21%"
   },
@@ -350,7 +350,7 @@
    "price": "$91.44",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1–3 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.",
+   "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1\u20133 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.",
    "spark": [
     91.64,
     91.67,
@@ -372,7 +372,7 @@
    "price": "$285.39",
    "change": "-2.17%",
    "dir": "down",
-   "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened — the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.",
+   "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened \u2014 the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.",
    "spark": [
     273.1,
     274.96,
@@ -438,7 +438,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters — a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.",
+   "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters \u2014 a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.",
    "spark": null,
    "subTag": "Yield published Dec 3 (Schwab)",
    "yieldTag": "7-day yield 3.83%",
@@ -474,7 +474,7 @@
    "price": "$28.86",
    "change": "+1.91%",
    "dir": "up",
-   "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers — the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.",
+   "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers \u2014 the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.",
    "spark": [
     28.46,
     28.52,
@@ -496,7 +496,7 @@
    "price": "$55.93",
    "change": "-6.98%",
    "dir": "down",
-   "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date — SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
+   "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date \u2014 SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
    "spark": [
     47.02,
     50.88,
@@ -540,7 +540,7 @@
    "price": "$132.01",
    "change": "-4.85%",
    "dir": "down",
-   "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed — Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
+   "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed \u2014 Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
    "spark": [
     127.44,
     133.59,
@@ -584,7 +584,7 @@
    "price": "$2.39",
    "change": "-7.72%",
    "dir": "down",
-   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 — oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
+   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 \u2014 oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
    "spark": [
     2.21,
     2.26,
@@ -694,7 +694,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision — a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.",
+   "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision \u2014 a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.",
    "spark": null,
    "subTag": "Yield published Dec 3 (Vanguard)",
    "yieldTag": "7-day yield 4.03%",
@@ -704,7 +704,7 @@
  "weekInBrief": [
   {
    "headline": "TSMC walks back the $100 billion headline",
-   "body": "TSMC said Friday its Arizona investment remains $265 billion, clarifying that the $100 billion figure its chairman announced alongside President Trump at the Phoenix groundbreaking was already disclosed in July and counted in the total — not new money on top of it. The White House stood by the $365 billion figure. The campus will still hold 12 fabs and an R&D center, with the first 1.4-nanometer chips promised from Fab 5. (Reuters)",
+   "body": "TSMC said Friday its Arizona investment remains $265 billion, clarifying that the $100 billion figure its chairman announced alongside President Trump at the Phoenix groundbreaking was already disclosed in July and counted in the total \u2014 not new money on top of it. The White House stood by the $365 billion figure. The campus will still hold 12 fabs and an R&D center, with the first 1.4-nanometer chips promised from Fab 5. (Reuters)",
    "stamp": "Dec 5, 2026"
   },
   {
@@ -727,7 +727,7 @@
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces “haven't broken it over that seven months” and “I like to see them try.” The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade — Kpler counts no export loadings since Aug. 24 — while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"
+    "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces \u201chaven't broken it over that seven months\u201d and \u201cI like to see them try.\u201d The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade \u2014 Kpler counts no export loadings since Aug. 24 \u2014 while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"
    }
   ],
   "stats": ""
@@ -736,25 +736,25 @@
   {
    "tag": "Space",
    "headline": "Ship 43 fires up as Starship Flight 16 targets Dec. 16",
-   "body": "SpaceX's Ship 43 completed a single-engine Raptor static fire at the Massey's test site late Dec. 4, the first engine milestone on the road to Starship Flight 16. A full six-engine static fire is next, with tracking documents listing a no-earlier-than Dec. 16 launch for Ship 43 and Booster 23 — though SpaceX has yet to confirm the date. (NASASpaceflight via Basenor)",
+   "body": "SpaceX's Ship 43 completed a single-engine Raptor static fire at the Massey's test site late Dec. 4, the first engine milestone on the road to Starship Flight 16. A full six-engine static fire is next, with tracking documents listing a no-earlier-than Dec. 16 launch for Ship 43 and Booster 23 \u2014 though SpaceX has yet to confirm the date. (NASASpaceflight via Basenor)",
    "url": "https://www.basenor.com/blogs/news/ship-43-clears-single-engine-static-fire-ahead-of-starship-flight-16"
   },
   {
    "tag": "Science",
    "headline": "Iguana gene cuts dengue replication 10,000-fold in human cells",
-   "body": "University of Utah researchers found a reptile antiviral gene, harbingerTRIM, that slashed dengue virus replication in human cells by a factor of 10,000 — and also slowed yellow fever and related viruses. The work, published in Science, opens a new line of research into virus-fighting proteins that humans lack. (Phys.org)",
+   "body": "University of Utah researchers found a reptile antiviral gene, harbingerTRIM, that slashed dengue virus replication in human cells by a factor of 10,000 \u2014 and also slowed yellow fever and related viruses. The work, published in Science, opens a new line of research into virus-fighting proteins that humans lack. (Phys.org)",
    "url": "https://phys.org/news/2026-12-iguana-antiviral-protein-humans-dengue.html"
   },
   {
    "tag": "Science",
    "headline": "Acoustic 'paint' lights up brain tumors on ultrasound",
-   "body": "A Caltech-led team has developed an 'acoustic tumor paint' — air-filled protein structures called gas vesicles that gather in glioblastomas and make the tumors visible on ultrasound in real time. The method, reported Dec. 4 in Nature Biomedical Engineering, could guide brain-tumor surgery and catch recurrences earlier. (Medical Xpress)",
+   "body": "A Caltech-led team has developed an 'acoustic tumor paint' \u2014 air-filled protein structures called gas vesicles that gather in glioblastomas and make the tumors visible on ultrasound in real time. The method, reported Dec. 4 in Nature Biomedical Engineering, could guide brain-tumor surgery and catch recurrences earlier. (Medical Xpress)",
    "url": "https://medicalxpress.com/news/2026-12-acoustic-tiny-air-pockets-reveal.html"
   },
   {
    "tag": "Science",
-   "headline": "A spin glass forms without disorder — rewriting the rulebook",
-   "body": "Physicists at OIST and Shizuoka University showed a spin glass can emerge from a spin liquid in the real pyrochlore magnet NaCaNi2F7 with no structural or chemical disorder at all — the first time experiment and theory have pinned down a disorder-free path. Their model also turned up seven spin-liquid phases, four never described before. (Phys.org)",
+   "headline": "A spin glass forms without disorder \u2014 rewriting the rulebook",
+   "body": "Physicists at OIST and Shizuoka University showed a spin glass can emerge from a spin liquid in the real pyrochlore magnet NaCaNi2F7 with no structural or chemical disorder at all \u2014 the first time experiment and theory have pinned down a disorder-free path. Their model also turned up seven spin-liquid phases, four never described before. (Phys.org)",
    "url": "https://phys.org/news/2026-12-rewriting-glass.html"
   }
  ],
@@ -807,7 +807,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Fri, Dec 4, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Fri, Dec 4, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "weather": [
   {
@@ -817,46 +817,46 @@
    "conditions": "Fog",
    "icon": "fog",
    "alerts": "",
-   "extra": "Humidity 94% · Wind SE 10 mph",
-   "today": "Cloudy, high 81°F",
-   "tonight": "Scattered Thunderstorms, low 74°F",
-   "tomorrow": "AM Thunderstorms, high 76°F"
+   "extra": "Humidity 94% \u00b7 Wind SE 10 mph",
+   "today": "Cloudy, high 81\u00b0F",
+   "tonight": "Scattered Thunderstorms, low 74\u00b0F",
+   "tomorrow": "AM Thunderstorms, high 76\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 36,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 84% · Wind SW 2 mph",
-   "today": "AM Clouds/PM Sun, high 40°F",
-   "tonight": "Partly Cloudy, low 26°F",
-   "tomorrow": "Partly Cloudy, high 36°F"
+   "extra": "Humidity 84% \u00b7 Wind SW 2 mph",
+   "today": "AM Clouds/PM Sun, high 40\u00b0F",
+   "tonight": "Partly Cloudy, low 26\u00b0F",
+   "tomorrow": "Partly Cloudy, high 36\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 29,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 98% · Wind SE 7 mph",
-   "today": "PM Snow Showers, high 32°F",
-   "tonight": "Clouds Early/Clearing Late, low 23°F",
-   "tomorrow": "Mostly Sunny, high 34°F"
+   "extra": "Humidity 98% \u00b7 Wind SE 7 mph",
+   "today": "PM Snow Showers, high 32\u00b0F",
+   "tonight": "Clouds Early/Clearing Late, low 23\u00b0F",
+   "tomorrow": "Mostly Sunny, high 34\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 37,
    "conditions": "Cloudy",
    "icon": "clouds",
    "alerts": "Small Craft Advisory until 10:00 AM EST",
-   "extra": "Humidity 88% · Wind NE 8 mph",
-   "today": "Cloudy, high 40°F",
-   "tonight": "Showers Late, low 34°F",
-   "tomorrow": "Showers, high 39°F"
+   "extra": "Humidity 88% \u00b7 Wind NE 8 mph",
+   "today": "Cloudy, high 40\u00b0F",
+   "tonight": "Showers Late, low 34\u00b0F",
+   "tomorrow": "Showers, high 39\u00b0F"
   }
  ],
  "apod": {
@@ -1659,7 +1659,7 @@
     "broker": "eTrade",
     "symbol": "PFE",
     "price": "$28.86",
-    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell 5.4% Friday with no bottom signal yet, and ANT can't be scored on the setup — only 11 days of trading history, already at its high."
+    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell 5.4% Friday with no bottom signal yet, and ANT can't be scored on the setup \u2014 only 11 days of trading history, already at its high."
    },
    {
     "broker": "Merrill Lynch",
@@ -1688,7 +1688,7 @@
   {
    "tag": "Montana",
    "headline": "Spare change powers $22,050 in safety grants across northwest Montana",
-   "body": "Flathead Electric Cooperative members round their bills up to the nearest dollar, and at its November meeting the Roundup for Safety board turned those pennies into $22,050 for five local groups — including a satellite radio system for Columbia Falls police and safety upgrades at the Libby Memorial Events Center. The program has awarded nearly $250,000 this year.",
+   "body": "Flathead Electric Cooperative members round their bills up to the nearest dollar, and at its November meeting the Roundup for Safety board turned those pennies into $22,050 for five local groups \u2014 including a satellite radio system for Columbia Falls police and safety upgrades at the Libby Memorial Events Center. The program has awarded nearly $250,000 this year.",
    "source": "Flathead Electric Cooperative",
    "url": "https://www.flatheadelectric.com/?p=54767"
   },
@@ -1709,7 +1709,7 @@
   {
    "tag": "North Dakota",
    "headline": "Minot bakes cookies for airmen far from home",
-   "body": "The annual Team Minot Cookie Drive returns Dec. 14–15, when the community is invited to drop off home-baked cookies for airmen at Minot Air Force Base — many spending the holidays away from home for the first time. Last year Minot provided more than 10,000 cookies to first-term airmen in the dorms and at missile alert facilities across western North Dakota.",
+   "body": "The annual Team Minot Cookie Drive returns Dec. 14\u201315, when the community is invited to drop off home-baked cookies for airmen at Minot Air Force Base \u2014 many spending the holidays away from home for the first time. Last year Minot provided more than 10,000 cookies to first-term airmen in the dorms and at missile alert facilities across western North Dakota.",
    "source": "Northern Sentry",
    "url": "https://northernsentry.com/2026/12/04/annual-team-minot-cookie-drive-set-for-december-14-15/"
   },
@@ -1722,7 +1722,7 @@
   },
   {
    "tag": "Upper Peninsula",
-   "headline": "The U.P. is America's best snow destination — again",
+   "headline": "The U.P. is America's best snow destination \u2014 again",
    "body": "Michigan's Upper Peninsula has been named the No. 1 Best Destination for Snow in the USA TODAY 10Best Readers' Choice Awards for the fourth consecutive year, holding the top spot since 2023. The region also took No. 1 for fall colors for a sixth time and best golf destination this year.",
    "source": "EIN Presswire",
    "url": "https://www.einpresswire.com/article/960566294/upper-peninsula-named-usa-today-s-best-destination-for-snow-for-fourth-consecutive-year"
@@ -1733,7 +1733,7 @@
   "image": "https://imgs.xkcd.com/comics/canal_construction.png",
   "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
   "url": "https://xkcd.com/3333/",
-  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
   "note": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly."
  },
  "aiModels": [
@@ -1747,9 +1747,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) · ~24GB",
+   "size": "74B (9B active) \u00b7 ~24GB",
    "speed": "~84"
   },
   {
@@ -1761,20 +1761,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) · ~20GB",
-   "speed": "~40–76"
+   "size": "26.4B (3.4B active) \u00b7 ~20GB",
+   "speed": "~40\u201376"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) · ~80GB NVFP4",
+   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU — DGX Spark documented",
+   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -1783,29 +1783,29 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) · ~65GB",
+   "size": "117B (5.1B active) \u00b7 ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   },
   {
    "model": "Amazon Ergo 1.0",
    "maker": "Amazon (FMR)",
-   "size": "1.1T (55B active) · 626GB (4-bit)",
+   "size": "1.1T (55B active) \u00b7 626GB (4-bit)",
    "score": 5.0,
-   "speed": "—",
+   "speed": "\u2014",
    "context": "1M",
    "release": "2026-12-01",
    "license": "Amazon Ergo Open-Weights License",
    "hw": "Multi-GPU server (Trainium3 optimized)",
    "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
-   "notes": "The week's big US open release — frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   }
  ],
@@ -1821,7 +1821,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -1833,7 +1833,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -1844,22 +1844,22 @@
    "bandwidth": "256 GB/s",
    "storage": "1TB",
    "os": "Windows 11 Home",
-   "price": "$3,999.99 (list $4,799.99)",
-   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "price": "$3,999.99",
+   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 76,
-  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
  },
  "buildStack": {
   "pieces": [
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "★ Frontrunner — watching price",
+    "status": "\u2605 Frontrunner \u2014 watching price",
     "cost": "$5,999"
    },
    {
@@ -1888,7 +1888,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
