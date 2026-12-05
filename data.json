@@ -1,5 +1,5 @@
 {
- "version": 145,
+ "version": 146,
  "asOf": "Sat Dec 5, 2026, 8:07 AM CT",
  "breaking": [
   {
@@ -910,7 +910,8 @@
     "art": "https://tv.seiver.me/podcast/ep-art-2026-11-30.jpg",
     "duration": "12 minutes"
    }
-  ]
+  ],
+  "latestHighlight": "OpenAI misses its revenue targets and the AI trade wobbles"
  },
  "portfolio": {
   "mode": "7d",
