@@ -1,5 +1,5 @@
 {
- "version": 147,
+ "version": 148,
  "asOf": "Sat Dec 5, 2026, 8:07 AM CT",
  "breaking": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "tag": "World",
-   "headline": "Truck fire in China highway tunnel kills 26",
-   "fact": "A semi-trailer truck caught fire in the Jikeng Tunnel on the Shenyang-Haikou Expressway in Fujian late Friday, filling the 2.4 km tunnel with smoke and trapping vehicles behind it; 26 people were killed, most of them passengers on a bus behind the truck, and the driver was detained. (Reuters)",
-   "url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/"
+   "headline": "Gunmen kill at least 30 in Nigeria village attacks",
+   "fact": "Armed men attacked several villages in the Barkin Ladi area of Nigeria's central Plateau State from Thursday into Friday, killing at least 30 people and burning dozens of houses and churches; the state government blamed bandit gangs, and a local youth association later raised its toll to 62, with thousands displaced. (Reuters)",
+   "url": "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/"
   }
  ],
  "markets": [
