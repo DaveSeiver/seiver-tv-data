@@ -1,5 +1,5 @@
 {
- "version": 146,
+ "version": 147,
  "asOf": "Sat Dec 5, 2026, 8:07 AM CT",
  "breaking": [
   {
@@ -911,7 +911,7 @@
     "duration": "13 minutes"
    }
   ],
-  "latestHighlight": "OpenAI misses its revenue targets and the AI trade wobbles"
+  "latestHighlight": "Today's Deep Dive is on quantum cryptography"
  },
  "portfolio": {
   "mode": "7d",
