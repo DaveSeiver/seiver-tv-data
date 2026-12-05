@@ -1214,7 +1214,7 @@
         var pc = D.podcast; if (!pc || !pc.rss) return;
         document.getElementById("pcName").textContent = pc.name || "Sean's Weekly Podcast";
         document.getElementById("pcTag").textContent = pc.tagline || "";
-        document.getElementById("pcLatest").textContent = pc.latestTitle ? ("Latest episode: " + pc.latestTitle) : "";
+        document.getElementById("pcLatest").textContent = pc.latestTitle ? ("Latest episode: " + pc.latestTitle + (pc.latestHighlight ? " - " + pc.latestHighlight : "")) : "";
         var meta = "";
         if (pc.latestDate) meta = pc.latestDate;
         if (pc.duration) meta += (meta ? " \u00b7 " : "") + pc.duration;
