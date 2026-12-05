@@ -5,9 +5,9 @@
     <link>https://tv.seiver.me/</link>
     <atom:link href="https://tv.seiver.me/seans-podcast.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-    <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
+    <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:43:12 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,43 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-05 10:39</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Saturday, December 5, 2026: breaking news — militants storm Barrick's Reko Diq mine in Pakistan, Bitcoin flash-crashes below $42,000 on a cryptography scare, and a tunnel fire in China kills 26; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and Birds In Focus on the Barrow's Goldeneye alert and the Bohemian Waxwing; the Science &amp; Technology Deep Dive on quantum cryptography; and a week-in-review markets block on Friday's close, including the gasoline and diesel crack spreads.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:26</li>
+<li>Space and Science — 1:26–3:12</li>
+<li>Weather — 3:12–4:43</li>
+<li>Birds In Focus — 4:43–6:42</li>
+<li>Science and Technology Deep Dive — 6:42–13:54</li>
+<li>Markets — 13:54–15:52</li>
+<li>Sign-off — 15:52–15:59</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/">Militants storm Barrick mine in Pakistan — Reuters</a></li>
+<li><a href="https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed">Bitcoin flash-crashes below $42,000 — CoinDesk</a></li>
+<li><a href="https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/">Truck fire in China highway tunnel kills 26 — Reuters</a></li>
+<li><a href="https://www.basenor.com/blogs/news/ship-43-clears-single-engine-static-fire-ahead-of-starship-flight-16">Ship 43 fires up as Starship Flight 16 targets Dec. 16 — NASASpaceflight via Basenor</a></li>
+<li><a href="https://phys.org/news/2026-12-iguana-antiviral-protein-humans-dengue.html">Iguana gene cuts dengue replication 10,000-fold — Phys.org</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-acoustic-tiny-air-pockets-reveal.html">Acoustic paint lights up brain tumors on ultrasound — Medical Xpress</a></li>
+<li><a href="https://phys.org/news/2026-12-rewriting-glass.html">A spin glass forms without disorder — Phys.org</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://ebird.org/region/US-ND?yr=cur">Barrow's Goldeneye at Devils Lake, North Dakota — eBird</a></li>
+<li><a href="https://www.techtimes.com/articles/331716/20261127/polish-defense-group-adds-wb-space-satellite-software-post-quantum-cryptography.htm">NIST deprecates quantum-vulnerable cryptography after 2030 — Tech Times</a></li>
+<li><a href="http://nrb.bg/en/china-sets-12900-km-quantum-encryption-record/">China sets 12,900 km quantum encryption record — NRB</a></li>
+<li><a href="https://www.intechopen.com/online-first/1265848">Commercial quantum cryptography — IntechOpen</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3" length="15360045" type="audio/mpeg"/>
+      <itunes:duration>15:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-04 09:15</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-04.jpg"/>
