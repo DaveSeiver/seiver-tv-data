@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:43:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:37:26 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,57 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-06 09:13</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-06.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Sunday, December 6, 2026: the news in brief — Eisenkot's midnight deadline in Israel, Canada's missed climate target, and Meta's under-16 account removals in Australia; the Strait of Hormuz; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on winter compost and spring bed planning; the Science &amp; Technology Deep Dive on the Hubble tension; Friday's closing markets, including the gasoline and diesel crack spreads; his top equities with the latest news; the top CD yields at Schwab and eTrade; and the AI update, with Amazon's new Ergo 1.0 model joining the matrix.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Week in Brief — 0:00–1:22</li>
+<li>Strait of Hormuz — 1:22–2:23</li>
+<li>Space and Science — 2:23–4:10</li>
+<li>Weather — 4:10–5:59</li>
+<li>Garden Minute — 5:59–7:13</li>
+<li>Science and Technology Deep Dive — 7:13–31:48</li>
+<li>Markets — 31:48–33:37</li>
+<li>Top Equities — 33:37–37:41</li>
+<li>CD Rates — 37:41–37:58</li>
+<li>AI Update — 37:58–39:12</li>
+<li>Sign-off — 39:12–39:27</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://starlust.org/spacex-conducts-starships-static-fire-test-for-flight-16-prepares-flight-17-booster-for-transport-to-florida/">Ship 43 clears its full six-engine static fire — NASASpaceflight via Starlust</a></li>
+<li><a href="https://nasaspacenews.com/2026/12/interstellar-helium-webb/">Webb finds Earth crossing a stream of interstellar helium — NASA Space News</a></li>
+<li><a href="https://phys.org/news/2026-12-ancient-infection-giant-viruses-aids.html">Ancient giant-virus infections helped marine fungi evolve — Phys.org</a></li>
+<li><a href="https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html">Blood stem cells multiplied 500-fold — Phys.org</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://arxiv.org/abs/2510.23823">H0DN Collaboration — The Local Distance Network (A&amp;A, April 2026)</a></li>
+<li><a href="https://arxiv.org/abs/2506.20707v2">SPT-3G D1 — CMB power spectra and cosmology (Phys. Rev. D, 2026)</a></li>
+<li><a href="https://arxiv.org/abs/2503.14452">ACT DR6 — Power spectra, likelihoods and ΛCDM parameters (JCAP, 2025)</a></li>
+<li><a href="https://arxiv.org/abs/2408.06153">Freedman et al. — CCHP status report, TRGB/JAGB with HST and JWST (2025)</a></li>
+<li><a href="https://www.alphaxiv.org/abs/2408.11770">Riess et al. — JWST cross-check of the HST Cepheid distance ladder (2024)</a></li>
+<li><a href="https://arxiv.org/abs/2505.08051">Poulin et al. — Impact of ACT DR6 and DESI DR2 for Early Dark Energy (2025)</a></li>
+<li><a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae40bf/pdf">García Escudero et al. — Sound-horizon-agnostic H0 from DESI DR2 BAO and CMB lensing (ApJL, 2026)</a></li>
+<li><a href="https://arxiv.org/html/2601.00650v1">Dissecting the Hubble tension — sound-horizon-free H0 measurements (2026)</a></li>
+<li><a href="https://tradingdashboard.com/en/news/valero-closes-houston-refinery-acquisition">Valero closes Houston refinery acquisition — Trading Dashboard</a></li>
+<li><a href="http://poisar.com/news/134214529">Cheniere Energy to join S&amp;P 500 — S&amp;P Dow Jones Indices</a></li>
+<li><a href="http://www.fool.com/investing/2026/12/05/2-things-every-rocket-lab-investor-should-know-heading-into-2027/">Rocket Lab's Iridium acquisition and Neutron in 2027 — Motley Fool</a></li>
+<li><a href="https://www.tradingview.com/news/tradingview:22cde37e4a0db:0-key-facts-alphabet-search-ad-revenue-rises-12-youtube-may-open-ads-to-outside-firms/">YouTube may open ads to outside firms — TradingView / Reuters</a></li>
+<li><a href="https://en.sedaily.com/world/2026/12/06/micron-exits-mobile-nand-bets-all-on-ai-servers">Micron exits mobile NAND, bets on AI servers — Seoul Economic Daily</a></li>
+<li><a href="https://www.defenseworld.net/2026/12/05/eli-lilly-and-company-nyselly-stock-price-up-2-4-after-analyst-upgrade.html">Guggenheim raises Eli Lilly target to $1,553 — Defense World</a></li>
+<li><a href="https://www.fiftyonemagazine.com/p/us-antimony-doubles-its-chad-outlook-after-about-1-225-tons-delivered">US Antimony doubles its Chad outlook — Fifty One Magazine</a></li>
+<li><a href="https://www.thestreet.com/investing/nvidia-sec-filing-governance-crisis">Nvidia faces governance crisis after late SEC filing — TheStreet</a></li>
+<li><a href="https://huggingface.co/Amazon-FMR/Ergo">Amazon Ergo 1.0 — Hugging Face</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3" length="37880877" type="audio/mpeg"/>
+      <itunes:duration>39:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-05 10:39</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg"/>
