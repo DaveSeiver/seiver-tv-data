@@ -6,19 +6,19 @@
   {
    "tag": "World",
    "headline": "CIA: Putin unlikely to weigh a Ukraine peace deal until spring",
-   "fact": "CIA Director John Ratcliffe said Saturday that Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at least next spring, calling the battlefield a “strategic stalemate” and saying Putin believes Ukraine may not withstand another winter of attacks. (Reuters)",
+   "fact": "CIA Director John Ratcliffe said Saturday that Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at least next spring, calling the battlefield a \u201cstrategic stalemate\u201d and saying Putin believes Ukraine may not withstand another winter of attacks. (Reuters)",
    "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/"
   },
   {
    "tag": "World",
    "headline": "Israel kills Hamas military chief in overnight Gaza strike",
-   "fact": "Israel said Sunday it killed Nafez Sbeih, head of Hamas’ armed wing, in an overnight strike on a Gaza City apartment building; Hamas confirmed the death. He was the fifth commander to lead the wing since the war began in October 2023. (Reuters)",
+   "fact": "Israel said Sunday it killed Nafez Sbeih, head of Hamas\u2019 armed wing, in an overnight strike on a Gaza City apartment building; Hamas confirmed the death. He was the fifth commander to lead the wing since the war began in October 2023. (Reuters)",
    "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/"
   },
   {
    "tag": "US",
    "headline": "OpenAI and Anthropic say AI found flaws in internet encryption; Bitcoin sinks",
-   "fact": "The two AI labs said Saturday their unreleased models separately found weaknesses in the math behind internet cryptography — not an immediate threat, they said, and not affecting post-quantum standards. Bitcoin fell below $50,000 Friday and touched about $40,900 Saturday before recovering toward $44,000. (Decrypt)",
+   "fact": "The two AI labs said Saturday their unreleased models separately found weaknesses in the math behind internet cryptography \u2014 not an immediate threat, they said, and not affecting post-quantum standards. Bitcoin fell below $50,000 Friday and touched about $40,900 Saturday before recovering toward $44,000. (Decrypt)",
    "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai?amp=1"
   }
  ],
@@ -307,7 +307,7 @@
    "price": "$209.82",
    "change": "-0.21%",
    "dir": "down",
-   "blurb": "Air Liquide eased 0.2% in Paris to €194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's €212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.",
+   "blurb": "Air Liquide eased 0.2% in Paris to \u20ac194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's \u20ac212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.",
    "spark": [
     190.32,
     191.96,
@@ -317,7 +317,7 @@
     194.66,
     194.26
    ],
-   "subTag": "€194.26 × 1.0801 (ECB Dec 4)",
+   "subTag": "\u20ac194.26 \u00d7 1.0801 (ECB Dec 4)",
    "yieldTag": null,
    "pct": "-0.21%"
   },
@@ -351,7 +351,7 @@
    "price": "$91.44",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1–3 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.",
+   "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1\u20133 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.",
    "spark": [
     91.64,
     91.67,
@@ -373,7 +373,7 @@
    "price": "$285.39",
    "change": "-2.17%",
    "dir": "down",
-   "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened — the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.",
+   "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened \u2014 the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.",
    "spark": [
     273.1,
     274.96,
@@ -439,7 +439,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters — a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.",
+   "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters \u2014 a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.",
    "spark": null,
    "subTag": "Yield published Dec 3 (Schwab)",
    "yieldTag": "7-day yield 3.83%",
@@ -475,7 +475,7 @@
    "price": "$28.86",
    "change": "+1.91%",
    "dir": "up",
-   "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers — the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.",
+   "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers \u2014 the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.",
    "spark": [
     28.46,
     28.52,
@@ -497,7 +497,7 @@
    "price": "$55.93",
    "change": "-6.98%",
    "dir": "down",
-   "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date — SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
+   "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date \u2014 SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
    "spark": [
     47.02,
     50.88,
@@ -541,7 +541,7 @@
    "price": "$132.01",
    "change": "-4.85%",
    "dir": "down",
-   "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed — Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
+   "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed \u2014 Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
    "spark": [
     127.44,
     133.59,
@@ -585,7 +585,7 @@
    "price": "$2.39",
    "change": "-7.72%",
    "dir": "down",
-   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 — oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
+   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 \u2014 oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
    "spark": [
     2.21,
     2.26,
@@ -695,7 +695,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision — a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.",
+   "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision \u2014 a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.",
    "spark": null,
    "subTag": "Yield published Dec 3 (Vanguard)",
    "yieldTag": "7-day yield 4.03%",
@@ -751,13 +751,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Fri, Dec 4, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Fri, Dec 4, 2026 \u00b7 eTrade Fri, Nov 27, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces “haven't broken it over that seven months” and “I like to see them try.” The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade — Kpler counts no export loadings since Aug. 24 — while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"
+    "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces \u201chaven't broken it over that seven months\u201d and \u201cI like to see them try.\u201d The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade \u2014 Kpler counts no export loadings since Aug. 24 \u2014 while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"
    }
   ],
   "stats": ""
@@ -766,12 +766,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-05 10:39",
-  "latestDate": "Saturday, December 5, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3",
-  "duration": "16 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-06 09:13",
+  "latestDate": "Sunday, December 6, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3",
+  "duration": "946992 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-05 10:39",
+    "date": "Saturday, December 5, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg",
+    "duration": "16 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-04 09:15",
     "date": "Friday, December 4, 2026",
@@ -792,13 +799,6 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg",
     "duration": "21 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-01 09:28",
-    "date": "Tuesday, December 1, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-01.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-01.jpg",
-    "duration": "13 minutes"
    }
   ],
   "latestHighlight": "Today's Deep Dive is on quantum cryptography"
@@ -814,9 +814,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) · ~24GB",
+   "size": "74B (9B active) \u00b7 ~24GB",
    "speed": "~84"
   },
   {
@@ -828,20 +828,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) · ~20GB",
-   "speed": "~40–76"
+   "size": "26.4B (3.4B active) \u00b7 ~20GB",
+   "speed": "~40\u201376"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) · ~80GB NVFP4",
+   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU — DGX Spark documented",
+   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -850,29 +850,29 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) · ~65GB",
+   "size": "117B (5.1B active) \u00b7 ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   },
   {
    "model": "Amazon Ergo 1.0",
    "maker": "Amazon (FMR)",
-   "size": "1.1T (55B active) · 626GB (4-bit)",
+   "size": "1.1T (55B active) \u00b7 626GB (4-bit)",
    "score": 5.0,
-   "speed": "—",
+   "speed": "\u2014",
    "context": "1M",
    "release": "2026-12-01",
    "license": "Amazon Ergo Open-Weights License",
    "hw": "Multi-GPU server (Trainium3 optimized)",
    "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
-   "notes": "The week's big US open release — frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   }
  ],
@@ -888,7 +888,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -900,7 +900,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -912,21 +912,21 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 76,
-  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
  },
  "buildStack": {
   "pieces": [
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "★ Frontrunner — watching price",
+    "status": "\u2605 Frontrunner \u2014 watching price",
     "cost": "$5,999"
    },
    {
@@ -955,7 +955,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -1716,8 +1716,8 @@
  },
  "weekInBrief": [
   {
-   "headline": "Militants storm Barrick’s Reko Diq mine in Pakistan; nine killed, operations halted",
-   "body": "Separatist militants attacked Barrick Mining’s Reko Diq copper-gold project in Balochistan early Saturday, killing nine people — an Australian, two South Africans and six Pakistanis — and taking 23 hostages, 19 of whom were freed. All seven attackers were killed, and Barrick suspended all work at one of the world’s largest undeveloped copper-gold deposits. (TBS News)",
+   "headline": "Militants storm Barrick\u2019s Reko Diq mine in Pakistan; nine killed, operations halted",
+   "body": "Separatist militants attacked Barrick Mining\u2019s Reko Diq copper-gold project in Balochistan early Saturday, killing nine people \u2014 an Australian, two South Africans and six Pakistanis \u2014 and taking 23 hostages, 19 of whom were freed. All seven attackers were killed, and Barrick suspended all work at one of the world\u2019s largest undeveloped copper-gold deposits. (TBS News)",
    "stamp": "Dec 6, 2026"
   },
   {
@@ -1727,12 +1727,12 @@
   },
   {
    "headline": "Canada concedes it will miss its 2030 climate target",
-   "body": "Prime Minister Mark Carney said Thursday that Canada is on track to cut emissions about 25% below 2005 levels by 2030, well short of the 40–45% target set under Justin Trudeau, as he unveiled an investment-led Net-Zero Action Agenda; the House passed his fast-track major-projects bill the same day. (AP)",
+   "body": "Prime Minister Mark Carney said Thursday that Canada is on track to cut emissions about 25% below 2005 levels by 2030, well short of the 40\u201345% target set under Justin Trudeau, as he unveiled an investment-led Net-Zero Action Agenda; the House passed his fast-track major-projects bill the same day. (AP)",
    "stamp": "Dec 3, 2026"
   },
   {
-   "headline": "Meta says Australia’s under-16 social media ban hit 1.5 million accounts",
-   "body": "Meta said Sunday it has barred 1,536,000 Facebook and Instagram accounts belonging to under-16s since Australia’s landmark ban took effect last December, roughly doubling its removals since June as AI detection improved. (Reuters)",
+   "headline": "Meta says Australia\u2019s under-16 social media ban hit 1.5 million accounts",
+   "body": "Meta said Sunday it has barred 1,536,000 Facebook and Instagram accounts belonging to under-16s since Australia\u2019s landmark ban took effect last December, roughly doubling its removals since June as AI detection improved. (Reuters)",
    "stamp": "Dec 6, 2026"
   }
  ],
@@ -1740,25 +1740,25 @@
   {
    "tag": "Space",
    "headline": "Ship 43 clears its full six-engine static fire; Starship Flight 16 targets Dec. 16",
-   "body": "SpaceX completed both of Ship 43’s engine tests at Massey’s on Saturday — a single-engine static fire demonstrating a deorbit burn, then a full-duration, roughly 60-second firing of all six Raptor engines. Attention now turns to Booster 23’s static fire; tracking documents still list Dec. 16 as the no-earlier-than date for Flight 16, though SpaceX has not announced one. (NASASpaceflight / Starlust)",
+   "body": "SpaceX completed both of Ship 43\u2019s engine tests at Massey\u2019s on Saturday \u2014 a single-engine static fire demonstrating a deorbit burn, then a full-duration, roughly 60-second firing of all six Raptor engines. Attention now turns to Booster 23\u2019s static fire; tracking documents still list Dec. 16 as the no-earlier-than date for Flight 16, though SpaceX has not announced one. (NASASpaceflight / Starlust)",
    "url": "https://starlust.org/spacex-conducts-starships-static-fire-test-for-flight-16-prepares-flight-17-booster-for-transport-to-florida/"
   },
   {
    "tag": "Space",
-   "headline": "Webb finds Earth is crossing a stream of interstellar helium — glow peaks tomorrow",
-   "body": "JWST data show Earth passes through a thin trail of interstellar helium every year from mid-November to late December, with the glow peaking in a narrow window centered near Dec. 7. Jane Rigby’s team found the faint infrared line in 80% of suitable Webb spectra — and it can double or triple in a day for reasons no one can yet explain. (NASA Space News)",
+   "headline": "Webb finds Earth is crossing a stream of interstellar helium \u2014 glow peaks tomorrow",
+   "body": "JWST data show Earth passes through a thin trail of interstellar helium every year from mid-November to late December, with the glow peaking in a narrow window centered near Dec. 7. Jane Rigby\u2019s team found the faint infrared line in 80% of suitable Webb spectra \u2014 and it can double or triple in a day for reasons no one can yet explain. (NASA Space News)",
    "url": "https://nasaspacenews.com/2026/12/interstellar-helium-webb/"
   },
   {
    "tag": "Science",
    "headline": "Ancient giant-virus infections helped marine fungi evolve",
-   "body": "Marine fungi off O‘ahu carry permanent genetic remnants of ancient giant-virus infections that helped drive their evolution, a University of Hawai‘i team reports in npj Viruses. The viruses integrated into the fungi’s genomes long ago, and the fungi appear to have kept and repurposed useful viral genes — including ones involved in carbon and nitrogen processing — for their own survival. (phys.org)",
+   "body": "Marine fungi off O\u2018ahu carry permanent genetic remnants of ancient giant-virus infections that helped drive their evolution, a University of Hawai\u2018i team reports in npj Viruses. The viruses integrated into the fungi\u2019s genomes long ago, and the fungi appear to have kept and repurposed useful viral genes \u2014 including ones involved in carbon and nitrogen processing \u2014 for their own survival. (phys.org)",
    "url": "https://phys.org/news/2026-12-ancient-infection-giant-viruses-aids.html"
   },
   {
    "tag": "Science",
    "headline": "Blood stem cells multiplied 500-fold while keeping their powers",
-   "body": "Researchers at Kumamoto University expanded functional mouse blood stem cells about 500-fold in 30 days by inhibiting the enzyme Glud1, which keeps the cells dividing without losing their ability to make all blood cell types — a step toward growing transplant-ready human stem cells outside the body. (Nature Communications)",
+   "body": "Researchers at Kumamoto University expanded functional mouse blood stem cells about 500-fold in 30 days by inhibiting the enzyme Glud1, which keeps the cells dividing without losing their ability to make all blood cell types \u2014 a step toward growing transplant-ready human stem cells outside the body. (Nature Communications)",
    "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
   }
  ],
@@ -1773,35 +1773,35 @@
   {
    "tag": "Houston",
    "headline": "Cy-Fair firefighters collect holiday toys through Monday",
-   "body": "The Cy-Fair Fire Department and its firefighters’ association are collecting new, unwrapped toys for local children in need through Monday, Dec. 7, at fire stations across Cypress and northwest Houston and at the department’s administration building on Telge Road. The annual drive is one of the area’s longest-running first-responder toy collections.",
+   "body": "The Cy-Fair Fire Department and its firefighters\u2019 association are collecting new, unwrapped toys for local children in need through Monday, Dec. 7, at fire stations across Cypress and northwest Houston and at the department\u2019s administration building on Telge Road. The annual drive is one of the area\u2019s longest-running first-responder toy collections.",
    "source": "My Neighborhood News",
    "url": "https://myneighborhoodnews.com/cy-fair-firefighters-collecting-holiday-toys-for-local-children-where-barker-can-donate-before-december-7"
   },
   {
    "tag": "Houston",
    "headline": "Woodlands Cars & Coffee marks 25 years with a holiday toy drive",
-   "body": "The Woodlands Car Club is celebrating its 25th anniversary with a grand-finale Cars & Coffee for a Cause this morning at Market Street, running 6 to 10 a.m. Visitors are asked to bring an unwrapped toy for children served by the Montgomery County Women’s Center, with donations also supporting Operation Pets Alive.",
+   "body": "The Woodlands Car Club is celebrating its 25th anniversary with a grand-finale Cars & Coffee for a Cause this morning at Market Street, running 6 to 10 a.m. Visitors are asked to bring an unwrapped toy for children served by the Montgomery County Women\u2019s Center, with donations also supporting Operation Pets Alive.",
    "source": "Roaring Shifts",
    "url": "https://roaringshifts.com/public-meets/the-woodlands-cars-coffee-for-a-cause-holiday-toy-drive-2026-mwbvomercrxwptc9o5k"
   },
   {
-   "tag": "Montana · North Dakota · Michigan",
-   "headline": "White Christmas ‘for sure’ in the northern Rockies, the Dakotas and the U.P.",
-   "body": "A new Fox Weather holiday map puts parts of western and southern Montana, northern North Dakota and Michigan’s Upper Peninsula in the ‘for sure’ zone for snow on Christmas Day, based on historical odds. All of Montana, North Dakota, Minnesota, Wisconsin and Michigan land in the top three tiers, so a white Christmas is the safe bet across Sean’s northern homes.",
-   "source": "Men’s Journal",
+   "tag": "Montana \u00b7 North Dakota \u00b7 Michigan",
+   "headline": "White Christmas \u2018for sure\u2019 in the northern Rockies, the Dakotas and the U.P.",
+   "body": "A new Fox Weather holiday map puts parts of western and southern Montana, northern North Dakota and Michigan\u2019s Upper Peninsula in the \u2018for sure\u2019 zone for snow on Christmas Day, based on historical odds. All of Montana, North Dakota, Minnesota, Wisconsin and Michigan land in the top three tiers, so a white Christmas is the safe bet across Sean\u2019s northern homes.",
+   "source": "Men\u2019s Journal",
    "url": "https://www.mensjournal.com/news/new-map-just-revealed-where-in-the-u-s-will-for-sure-have-a-white-christmas"
   },
   {
-   "tag": "Montana · North Dakota",
-   "headline": "HGTV names Whitefish and Medora among America’s 50 best Christmas towns",
-   "body": "HGTV’s 2026 list of the 50 small towns to visit for Christmas — one per state — includes Whitefish, Montana, and Medora, North Dakota, both a short drive from Sean’s northern homes. The list celebrates everything from sleigh rides and light shows to the small-town parades that anchor the season.",
+   "tag": "Montana \u00b7 North Dakota",
+   "headline": "HGTV names Whitefish and Medora among America\u2019s 50 best Christmas towns",
+   "body": "HGTV\u2019s 2026 list of the 50 small towns to visit for Christmas \u2014 one per state \u2014 includes Whitefish, Montana, and Medora, North Dakota, both a short drive from Sean\u2019s northern homes. The list celebrates everything from sleigh rides and light shows to the small-town parades that anchor the season.",
    "source": "Entertainment Now",
    "url": "https://entertainmentnow.com/hgtv/50-best-christmas-towns-2026"
   },
   {
    "tag": "Upper Peninsula",
    "headline": "Rapid River Lights in the Park glows for three Saturdays",
-   "body": "The Rapid River Business Association’s Lights in the Park drive-through is back at Masonville Township Park on Saturdays Dec. 5, 12 and 19, from 6 to 8 p.m., with food, hayrides, oversized inflatables and Santa. Admission is free, with donations of non-perishable food for local food banks welcomed.",
+   "body": "The Rapid River Business Association\u2019s Lights in the Park drive-through is back at Masonville Township Park on Saturdays Dec. 5, 12 and 19, from 6 to 8 p.m., with food, hayrides, oversized inflatables and Santa. Admission is free, with donations of non-perishable food for local food banks welcomed.",
    "source": "Enbridge",
    "url": "https://www.enbridge.com/projects-and-infrastructure/public-awareness/line-5-newsroom/festivals-displays-brighten-michigan-holiday-season"
   },
@@ -1828,54 +1828,54 @@
    "conditions": "Mostly Cloudy",
    "icon": "clouds",
    "alerts": "",
-   "extra": "Humidity 94% · Wind SSW 8 mph",
-   "today": "Showers & Thunderstorms, high 75°F",
-   "tonight": "Mostly Clear, low 50°F",
-   "tomorrow": "Mostly Sunny, high 60°F"
+   "extra": "Humidity 94% \u00b7 Wind SSW 8 mph",
+   "today": "Showers & Thunderstorms, high 75\u00b0F",
+   "tonight": "Mostly Clear, low 50\u00b0F",
+   "tomorrow": "Mostly Sunny, high 60\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "Sanders County",
    "tempF": 30,
    "conditions": "Fog",
    "icon": "fog",
    "alerts": "",
-   "extra": "Humidity 99% · Wind calm",
-   "today": "Fog then Partly Sunny, high 39°F",
-   "tonight": "Slight Chance Light Snow, low 23°F",
-   "tomorrow": "Slight Chance Light Snow, high 40°F"
+   "extra": "Humidity 99% \u00b7 Wind calm",
+   "today": "Fog then Partly Sunny, high 39\u00b0F",
+   "tonight": "Slight Chance Light Snow, low 23\u00b0F",
+   "tomorrow": "Slight Chance Light Snow, high 40\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "Pierce County",
    "tempF": 21,
    "conditions": "Sunny",
    "icon": "sun",
    "alerts": "",
    "extra": "Wind WNW 16 mph",
-   "today": "Sunny, high 33°F",
-   "tonight": "Partly Cloudy, low 20°F",
-   "tomorrow": "Sunny, high 35°F"
+   "today": "Sunny, high 33\u00b0F",
+   "tonight": "Partly Cloudy, low 20\u00b0F",
+   "tomorrow": "Sunny, high 35\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "detail": "Baraga County",
    "tempF": 36,
    "conditions": "Fog",
    "icon": "fog",
    "alerts": "",
-   "extra": "Humidity 100% · Wind SSW 5 mph",
-   "today": "Rain Showers then Rain & Snow, high 40°F",
-   "tonight": "Chance Rain & Snow, low 25°F",
-   "tomorrow": "Slight Chance Snow Showers then Partly Sunny, high 34°F"
+   "extra": "Humidity 100% \u00b7 Wind SSW 5 mph",
+   "today": "Rain Showers then Rain & Snow, high 40\u00b0F",
+   "tonight": "Chance Rain & Snow, low 25\u00b0F",
+   "tomorrow": "Slight Chance Snow Showers then Partly Sunny, high 34\u00b0F"
   }
  ],
  "apod": {
   "date": "December 6, 2026",
-  "title": "Nor’easter Churns Atlantic Waters",
+  "title": "Nor\u2019easter Churns Atlantic Waters",
   "credit": "NASA Earth Observatory image by Lauren Dauphin, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1024&h=682&fit=clip",
-  "explanation": "Thanksgiving 2026 arrived with a nor’easter that swept from Florida to New England, bringing damaging winds, heavy rain and coastal flooding. After the clouds cleared, MODIS on NASA’s Terra satellite captured the coast of North Carolina, Virginia and Maryland on Nov. 28: the sounds, bays and nearshore waters swirl brown, green and turquoise with sediment churned up from the seafloor by wind and waves, plus runoff from rain-swollen rivers.",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor\u2019easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1024&h=682&fit=clip",
+  "explanation": "Thanksgiving 2026 arrived with a nor\u2019easter that swept from Florida to New England, bringing damaging winds, heavy rain and coastal flooding. After the clouds cleared, MODIS on NASA\u2019s Terra satellite captured the coast of North Carolina, Virginia and Maryland on Nov. 28: the sounds, bays and nearshore waters swirl brown, green and turquoise with sediment churned up from the seafloor by wind and waves, plus runoff from rain-swollen rivers.",
   "pageUrl": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
  },
  "comic": {
@@ -1883,7 +1883,7 @@
   "image": "https://imgs.xkcd.com/comics/home_advice.png",
   "alt": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'",
   "url": "https://xkcd.com/3331/",
-  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
   "note": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'"
  },
  "aqiMap": {
@@ -1898,13 +1898,13 @@
     "broker": "Schwab",
     "symbol": "GOOGL",
     "price": "$285.39",
-    "reason": "Still the cleanest live setup in the Schwab pool on Friday’s close: 7.6% off its 90-day low and 8.3% below its 50-day average at $285.39, RSI 45, after Friday’s 2.2% drop. AMZN is the runner-up, 8.1% off its low but only just under its 50-day average; UAMY sits far deeper under its average but keeps falling with no sign of stabilizing."
+    "reason": "Still the cleanest live setup in the Schwab pool on Friday\u2019s close: 7.6% off its 90-day low and 8.3% below its 50-day average at $285.39, RSI 45, after Friday\u2019s 2.2% drop. AMZN is the runner-up, 8.1% off its low but only just under its 50-day average; UAMY sits far deeper under its average but keeps falling with no sign of stabilizing."
    },
    {
     "broker": "eTrade",
     "symbol": "PFE",
     "price": "$28.86",
-    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell again Friday with no bottom signal yet, and ANT can’t be scored on the setup — only 11 days of trading history, already at its high."
+    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell again Friday with no bottom signal yet, and ANT can\u2019t be scored on the setup \u2014 only 11 days of trading history, already at its high."
    },
    {
     "broker": "Merrill Lynch",
@@ -1916,54 +1916,54 @@
  },
  "deepDive": {
   "paragraphs": [
-   "Ask cosmologists the simplest question in their science — how fast is the universe expanding right now? — and you will get two different answers, each delivered with confidence, each backed by years of careful work, and each incompatible with the other. Measure the expansion from the faint afterglow of the Big Bang and you get about 67 kilometres per second for every megaparsec of distance. Measure it directly, by gauging the distances to galaxies in the nearby universe, and you get about 73. The gap is roughly 9 percent, and the error bars on both numbers have shrunk to about 1 percent, so the disagreement now stands at five standard deviations or more — far too large to be a statistical fluke. This is the Hubble tension, and after a decade of scrutiny it has become the most consequential open problem in cosmology: either one of the measurements harbours a subtle error nobody has found yet, or the standard model of the universe is missing a piece of physics.",
-   "The number at the centre of the dispute is the Hubble constant, written H0. It is the present-day expansion rate of the universe, expressed as a recession speed per unit of distance: a galaxy one megaparsec away — a megaparsec is 3.26 million light-years — recedes at H0 kilometres per second, a galaxy twice as far recedes twice as fast, and so on. The relation, Hubble's law, was discovered by Edwin Hubble in 1929, when he found that the farther away a galaxy is, the faster it appears to be moving away from us. H0 is more than a curiosity. It sets the scale of the universe, fixes the age of the cosmos, and anchors every distance measurement in astronomy, from the size of the observable universe to the brightness of distant supernovae used to study dark energy. Get it wrong by 9 percent and the age of the universe shifts by more than a billion years.",
-   "The argument over H0 is nearly a century old. Hubble's own first estimate, around 500 km/s/Mpc, was far too high, because he mistook bright star clusters for individual stars and underestimated distances. For most of the twentieth century the field was split between camps favouring roughly 50 and roughly 100, a factor-of-two dispute that was only settled when the Hubble Space Telescope was built, in part, to resolve it. The telescope's Key Project, published in 2001 under Wendy Freedman, gave 72 ± 8 km/s/Mpc — a landmark result with a 10 percent uncertainty. What nobody expected was that the next generation of measurements would drive the uncertainty down to 1 percent and, in doing so, split the answer in two.",
-   "The first route to H0 starts at the beginning. About 380,000 years after the Big Bang, the universe cooled enough for atoms to form, and the light that had been trapped in the hot plasma was released. That light is still visible today as the cosmic microwave background, or CMB, a nearly uniform glow across the sky at a temperature of 2.7 degrees above absolute zero. Before atoms formed, sound waves rippled through the plasma, and the distance those waves could travel before freezing in — the sound horizon, about 150 megaparsecs — was stamped onto the CMB as a characteristic size of its hot and cold spots, roughly one degree across on the sky. Measure the apparent size of those spots precisely, as the European Space Agency's Planck satellite did in its 2018 analysis, and you can work backwards through the standard cosmological model, Lambda-CDM, to infer the expansion rate today: 67.4 ± 0.5 km/s/Mpc. Note the word infer. The CMB does not measure today's expansion directly; it measures the early universe, and the model translates that into H0. If the model is wrong in some detail, the translation is wrong.",
-   "The second route is the cosmic distance ladder, a chain of methods that climbs, rung by rung, from the solar neighbourhood out to the expanding universe. The first rungs are geometric: parallax measurements from the Gaia satellite, the water-maser disc orbiting the black hole in the galaxy NGC 4258, whose distance is measured by pure geometry, and eclipsing binary stars in the Large Magellanic Cloud. Those calibrate Cepheid variable stars, whose pulsation period is tied to their true brightness by a law discovered by Henrietta Leavitt in 1912. Cepheids, in turn, calibrate Type Ia supernovae — exploding white dwarf stars bright enough to be seen halfway across the observable universe, in galaxies far enough away that cosmic expansion dominates their motion. The SH0ES team, led by Adam Riess, spent more than a thousand Hubble orbits observing Cepheids in 42 supernova host galaxies and reported in 2022 a value of 73.04 ± 1.04 km/s/Mpc, a full five standard deviations from Planck. Adding the Small Magellanic Cloud as a fourth geometric anchor in 2024 gave 73.17 ± 0.86, a 5.8-sigma discrepancy.",
-   "Put the two numbers side by side and the scale of the problem is stark. The early-universe value is 67.4; the late-universe value is 73.0; the difference, about 5.6 km/s/Mpc, is nearly ten times the combined uncertainty. This is not a case of sloppy work on either side. Both measurements have been refined, re-analysed and independently reproduced for a decade, and the tension has grown as the error bars have shrunk — the opposite of what happens when a discrepancy is caused by noise. In April 2026 the community took stock in a remarkable consensus exercise: the Local Distance Network, a collaboration of 117 astronomers led by Stefano Casertano and Antonella Nota, combined every local distance method — Cepheids, the tip of the red giant branch, Mira variables, masers, supernovae, surface brightness fluctuations, the Tully-Fisher relation and more — into a single covariance-weighted value of 73.50 ± 0.81 km/s/Mpc, a precision of 1.1 percent. It stands 7.1 standard deviations from the combined CMB value of the three microwave-background experiments. Removing any single method barely moves the result.",
-   "For years the most plausible suspect was a flaw in the ladder itself, and the most specific version of that suspicion concerned Cepheids. In distant galaxies, Cepheids sit in crowded star fields, and the Hubble Space Telescope's infrared camera cannot always separate a Cepheid from its neighbours. Blended light would make a Cepheid look brighter than it is, its distance would be underestimated, and H0 would come out too high — exactly the direction of the discrepancy. The James Webb Space Telescope, with its far sharper infrared vision, was the obvious judge, and it has now ruled. In 2023 the SH0ES team re-observed more than 330 Cepheids in NGC 4258 and the supernova host NGC 5584 with Webb: the scatter in the Cepheid brightness relation fell from 0.45 to 0.17 magnitudes, and the Webb and Hubble calibrations agreed to within a few hundredths of a magnitude. A 2024 follow-up with more than 1,000 Cepheids in NGC 4258 and five supernova host galaxies found a mean difference of minus 0.01 ± 0.03 magnitudes and rejected unrecognised crowding as the cause of the tension at 8.2 standard deviations. A cross-check the same year using Webb observations of Cepheids, red giants and carbon stars in the same galaxies gave 73.4, 72.2 and 72.1 respectively — all consistent with Hubble's ladder. In 2025 the SH0ES team's Webb-based update put the local value at 73.49 ± 0.93. The ladder, at least as far as Webb can test it, is holding.",
-   "But the local camp is not unanimous, and the dissent matters. The Chicago-Carnegie Hubble Program, led by Wendy Freedman, calibrates supernovae not with Cepheids but with the tip of the red giant branch — the point at which an ageing red giant's helium core ignites and the star reaches a predictable peak brightness — and with JAGB stars, carbon-rich giants whose brightness is also standard. Its 2025 status report, using Hubble and Webb data with 24 supernova calibrators, gave 70.39 ± 1.22 (statistical) ± 1.33 (systematic) km/s/Mpc, with the Webb-only subsets lower still: 68.81 for the red giant branch and 67.80 for JAGB. Freedman's team concludes its results are consistent with the standard model and that no new physics is needed. Here is the subtlety that keeps the debate honest: the two teams' distance measurements to the same galaxies agree to about 1 percent. The disagreement is not in the telescope data but in the calibration — how the zero points of the different stellar yardsticks are tied together, how dust is corrected for, and which supernova sample is used. It is a genuine scientific dispute between careful groups, and it is one reason the tension cannot yet be declared a proven failure of the standard model.",
-   "Meanwhile the early-universe side has only strengthened. In 2025 the Atacama Cosmology Telescope released its sixth data set, ACT DR6, mapping the microwave background over 19,000 square degrees with polarisation noise three times lower than Planck's. Combined with Planck, CMB lensing and the first year of DESI galaxy data, it gives 68.22 ± 0.36 km/s/Mpc; adding the second DESI data release tightens that to 68.43 ± 0.27. In 2026 the South Pole Telescope's SPT-3G camera published its first cosmology results from the deepest microwave-background maps ever made over its survey field: from its data alone, 66.66 ± 0.60 km/s/Mpc, a 6.2-sigma disagreement with SH0ES — and because SPT is a completely independent instrument from Planck, that result ends any hope that the low value is an artefact of one satellite's systematics. Combining all three microwave-background experiments gives the tightest early-universe value yet, 67.19 ± 0.38. Three telescopes, three independent analyses, one answer: about 67.",
-   "A third, independent line of evidence comes from baryon acoustic oscillations, the same sound horizon frozen into the distribution of galaxies. The Dark Energy Spectroscopic Instrument, DESI, is mapping tens of millions of galaxies to measure that frozen ruler at many distances across cosmic time. Its first-year data, combined with the microwave background, gave 67.97 ± 0.38 km/s/Mpc. Its second data release, published in 2025 and based on more than 14 million galaxies and quasars — the most precise such measurements ever made — delivered a twist: within the standard model, DESI's own preferred parameters sit 2.3 standard deviations from the microwave background's, and letting dark energy evolve with time is preferred over a constant cosmological constant at 3.1 standard deviations from DESI plus the CMB alone, rising to between 2.8 and 4.2 standard deviations once supernova data are added. That evolving-dark-energy hint is contested and may fade with more data, but if it holds, it complicates every proposed solution to the Hubble tension, because a fix that changes the early universe must now also satisfy DESI's late-universe distances.",
-   "Beyond the two main camps, a growing set of one-step methods — measurements that skip the ladder and the microwave background alike — are filling in the middle of the picture, and so far none of them has settled the question. Time-delay cosmography, which measures H0 from the different arrival times of light from a gravitationally lensed quasar, gave 71.6 (+3.9, −3.3) in the TDCOSMO collaboration's 2025 analysis of eight lensed quasars, using Webb, Keck and Very Large Telescope data. The multiply imaged supernova Refsdal, whose four images appeared years apart as predicted, gave 66.6 ± 3.7. Water megamasers orbiting distant black holes give 73.9 ± 3.0. The gravitational-wave standard siren from the neutron-star merger GW170817 in 2017 gave roughly 70, with an uncertainty of about 10 either way. And a 2026 sound-horizon-free analysis, which deliberately threw away the sound-horizon ruler and combined DESI data with CMB lensing, galaxy lensing and supernovae, found 70.0 ± 1.7. The pattern is telling: methods that do not use the distance ladder cluster between about 67 and 71, while the ladder sits at about 73.",
-   "That pattern was formalised in a 2026 analysis of 83 sound-horizon-free measurements, which argued that the tension is better described not as early universe versus late universe, but as the distance ladder versus everything else. The 29 ladder measurements in that study averaged 72.74 ± 0.40 km/s/Mpc, while the 54 methods that avoid the ladder averaged 68.67 ± 0.46 — a 6.7-sigma split, which remains 4.5 sigma even after accounting for correlations between the measurements. This reframing matters, because it changes where to look for the mistake. If the problem were simply that the early universe is misunderstood, you would expect the non-ladder late-universe methods to side with the ladder. Mostly they do not. But the reframing is itself contested: the various non-ladder methods share data sets and assumptions, so their apparent agreement may be partly a shared bias, and the ladder camp points out that its own internal cross-checks — Webb versus Hubble, Cepheids versus red giants — agree with each other at the 1 percent level.",
-   "If the discrepancy is real physics, the leading suspect is early dark energy. The idea is that a brief burst of extra energy, from a hypothetical field that was frozen in the infant universe and then decayed, sped up the expansion just before atoms formed. A faster early expansion shrinks the sound horizon, and a smaller sound horizon, plugged into the microwave-background analysis, yields a larger H0. To close the gap the extra energy would need to reach roughly 10 percent of the universe's energy budget at that moment. The status in 2025 is finely balanced: microwave-background data alone cap the early-dark-energy fraction below about 9 percent at 95 percent confidence and leave a 3.3-sigma tension; adding DESI data produces a mild preference for a fraction around 7 to 8 percent and a Hubble constant near 70 to 71, cutting the tension to roughly 2 sigma — but the preference is weak, partly a statistical artefact of how the parameter space is explored, and the model must also survive the new, sharper small-scale microwave-background data from ACT and SPT. Other proposals fare no better: changing the physics of recombination, for instance by letting the electron mass vary in the early universe, lifts H0 only to about 69.6 in ACT DR6 analyses. Late-time fixes — new kinds of dark energy acting in the recent universe — are squeezed by DESI's distance measurements. And the mundane explanations have not vanished: a subtle bias in supernova calibration, unmodelled dust, or Cepheid metallicity effects could still shift the ladder by the needed few percent, which is why both teams keep auditing each other's work.",
-   "The stakes are larger than a single number. In the standard model, a Hubble constant of 67.4 implies a universe 13.8 billion years old; a value of 73 implies a universe closer to 13 billion years — uncomfortably close to the independently estimated ages of the oldest globular star clusters, around 13 billion years. A universe younger than its oldest stars is impossible, so the tension is also a quiet threat to the cosmic age scale. More profoundly, H0 is the one number that ties the infant universe to the present day: the microwave background tells us the expansion rate 380,000 years after the Big Bang, the ladder tells us the rate now, and the standard model is the bridge between them. If the bridge is sound, one of the measurements is wrong. If both measurements are right, the bridge is broken, and cosmology needs new physics — the first crack in a model that has otherwise survived every test thrown at it for a quarter of a century.",
+   "Ask cosmologists the simplest question in their science \u2014 how fast is the universe expanding right now? \u2014 and you will get two different answers, each delivered with confidence, each backed by years of careful work, and each incompatible with the other. Measure the expansion from the faint afterglow of the Big Bang and you get about 67 kilometres per second for every megaparsec of distance. Measure it directly, by gauging the distances to galaxies in the nearby universe, and you get about 73. The gap is roughly 9 percent, and the error bars on both numbers have shrunk to about 1 percent, so the disagreement now stands at five standard deviations or more \u2014 far too large to be a statistical fluke. This is the Hubble tension, and after a decade of scrutiny it has become the most consequential open problem in cosmology: either one of the measurements harbours a subtle error nobody has found yet, or the standard model of the universe is missing a piece of physics.",
+   "The number at the centre of the dispute is the Hubble constant, written H0. It is the present-day expansion rate of the universe, expressed as a recession speed per unit of distance: a galaxy one megaparsec away \u2014 a megaparsec is 3.26 million light-years \u2014 recedes at H0 kilometres per second, a galaxy twice as far recedes twice as fast, and so on. The relation, Hubble's law, was discovered by Edwin Hubble in 1929, when he found that the farther away a galaxy is, the faster it appears to be moving away from us. H0 is more than a curiosity. It sets the scale of the universe, fixes the age of the cosmos, and anchors every distance measurement in astronomy, from the size of the observable universe to the brightness of distant supernovae used to study dark energy. Get it wrong by 9 percent and the age of the universe shifts by more than a billion years.",
+   "The argument over H0 is nearly a century old. Hubble's own first estimate, around 500 km/s/Mpc, was far too high, because he mistook bright star clusters for individual stars and underestimated distances. For most of the twentieth century the field was split between camps favouring roughly 50 and roughly 100, a factor-of-two dispute that was only settled when the Hubble Space Telescope was built, in part, to resolve it. The telescope's Key Project, published in 2001 under Wendy Freedman, gave 72 \u00b1 8 km/s/Mpc \u2014 a landmark result with a 10 percent uncertainty. What nobody expected was that the next generation of measurements would drive the uncertainty down to 1 percent and, in doing so, split the answer in two.",
+   "The first route to H0 starts at the beginning. About 380,000 years after the Big Bang, the universe cooled enough for atoms to form, and the light that had been trapped in the hot plasma was released. That light is still visible today as the cosmic microwave background, or CMB, a nearly uniform glow across the sky at a temperature of 2.7 degrees above absolute zero. Before atoms formed, sound waves rippled through the plasma, and the distance those waves could travel before freezing in \u2014 the sound horizon, about 150 megaparsecs \u2014 was stamped onto the CMB as a characteristic size of its hot and cold spots, roughly one degree across on the sky. Measure the apparent size of those spots precisely, as the European Space Agency's Planck satellite did in its 2018 analysis, and you can work backwards through the standard cosmological model, Lambda-CDM, to infer the expansion rate today: 67.4 \u00b1 0.5 km/s/Mpc. Note the word infer. The CMB does not measure today's expansion directly; it measures the early universe, and the model translates that into H0. If the model is wrong in some detail, the translation is wrong.",
+   "The second route is the cosmic distance ladder, a chain of methods that climbs, rung by rung, from the solar neighbourhood out to the expanding universe. The first rungs are geometric: parallax measurements from the Gaia satellite, the water-maser disc orbiting the black hole in the galaxy NGC 4258, whose distance is measured by pure geometry, and eclipsing binary stars in the Large Magellanic Cloud. Those calibrate Cepheid variable stars, whose pulsation period is tied to their true brightness by a law discovered by Henrietta Leavitt in 1912. Cepheids, in turn, calibrate Type Ia supernovae \u2014 exploding white dwarf stars bright enough to be seen halfway across the observable universe, in galaxies far enough away that cosmic expansion dominates their motion. The SH0ES team, led by Adam Riess, spent more than a thousand Hubble orbits observing Cepheids in 42 supernova host galaxies and reported in 2022 a value of 73.04 \u00b1 1.04 km/s/Mpc, a full five standard deviations from Planck. Adding the Small Magellanic Cloud as a fourth geometric anchor in 2024 gave 73.17 \u00b1 0.86, a 5.8-sigma discrepancy.",
+   "Put the two numbers side by side and the scale of the problem is stark. The early-universe value is 67.4; the late-universe value is 73.0; the difference, about 5.6 km/s/Mpc, is nearly ten times the combined uncertainty. This is not a case of sloppy work on either side. Both measurements have been refined, re-analysed and independently reproduced for a decade, and the tension has grown as the error bars have shrunk \u2014 the opposite of what happens when a discrepancy is caused by noise. In April 2026 the community took stock in a remarkable consensus exercise: the Local Distance Network, a collaboration of 117 astronomers led by Stefano Casertano and Antonella Nota, combined every local distance method \u2014 Cepheids, the tip of the red giant branch, Mira variables, masers, supernovae, surface brightness fluctuations, the Tully-Fisher relation and more \u2014 into a single covariance-weighted value of 73.50 \u00b1 0.81 km/s/Mpc, a precision of 1.1 percent. It stands 7.1 standard deviations from the combined CMB value of the three microwave-background experiments. Removing any single method barely moves the result.",
+   "For years the most plausible suspect was a flaw in the ladder itself, and the most specific version of that suspicion concerned Cepheids. In distant galaxies, Cepheids sit in crowded star fields, and the Hubble Space Telescope's infrared camera cannot always separate a Cepheid from its neighbours. Blended light would make a Cepheid look brighter than it is, its distance would be underestimated, and H0 would come out too high \u2014 exactly the direction of the discrepancy. The James Webb Space Telescope, with its far sharper infrared vision, was the obvious judge, and it has now ruled. In 2023 the SH0ES team re-observed more than 330 Cepheids in NGC 4258 and the supernova host NGC 5584 with Webb: the scatter in the Cepheid brightness relation fell from 0.45 to 0.17 magnitudes, and the Webb and Hubble calibrations agreed to within a few hundredths of a magnitude. A 2024 follow-up with more than 1,000 Cepheids in NGC 4258 and five supernova host galaxies found a mean difference of minus 0.01 \u00b1 0.03 magnitudes and rejected unrecognised crowding as the cause of the tension at 8.2 standard deviations. A cross-check the same year using Webb observations of Cepheids, red giants and carbon stars in the same galaxies gave 73.4, 72.2 and 72.1 respectively \u2014 all consistent with Hubble's ladder. In 2025 the SH0ES team's Webb-based update put the local value at 73.49 \u00b1 0.93. The ladder, at least as far as Webb can test it, is holding.",
+   "But the local camp is not unanimous, and the dissent matters. The Chicago-Carnegie Hubble Program, led by Wendy Freedman, calibrates supernovae not with Cepheids but with the tip of the red giant branch \u2014 the point at which an ageing red giant's helium core ignites and the star reaches a predictable peak brightness \u2014 and with JAGB stars, carbon-rich giants whose brightness is also standard. Its 2025 status report, using Hubble and Webb data with 24 supernova calibrators, gave 70.39 \u00b1 1.22 (statistical) \u00b1 1.33 (systematic) km/s/Mpc, with the Webb-only subsets lower still: 68.81 for the red giant branch and 67.80 for JAGB. Freedman's team concludes its results are consistent with the standard model and that no new physics is needed. Here is the subtlety that keeps the debate honest: the two teams' distance measurements to the same galaxies agree to about 1 percent. The disagreement is not in the telescope data but in the calibration \u2014 how the zero points of the different stellar yardsticks are tied together, how dust is corrected for, and which supernova sample is used. It is a genuine scientific dispute between careful groups, and it is one reason the tension cannot yet be declared a proven failure of the standard model.",
+   "Meanwhile the early-universe side has only strengthened. In 2025 the Atacama Cosmology Telescope released its sixth data set, ACT DR6, mapping the microwave background over 19,000 square degrees with polarisation noise three times lower than Planck's. Combined with Planck, CMB lensing and the first year of DESI galaxy data, it gives 68.22 \u00b1 0.36 km/s/Mpc; adding the second DESI data release tightens that to 68.43 \u00b1 0.27. In 2026 the South Pole Telescope's SPT-3G camera published its first cosmology results from the deepest microwave-background maps ever made over its survey field: from its data alone, 66.66 \u00b1 0.60 km/s/Mpc, a 6.2-sigma disagreement with SH0ES \u2014 and because SPT is a completely independent instrument from Planck, that result ends any hope that the low value is an artefact of one satellite's systematics. Combining all three microwave-background experiments gives the tightest early-universe value yet, 67.19 \u00b1 0.38. Three telescopes, three independent analyses, one answer: about 67.",
+   "A third, independent line of evidence comes from baryon acoustic oscillations, the same sound horizon frozen into the distribution of galaxies. The Dark Energy Spectroscopic Instrument, DESI, is mapping tens of millions of galaxies to measure that frozen ruler at many distances across cosmic time. Its first-year data, combined with the microwave background, gave 67.97 \u00b1 0.38 km/s/Mpc. Its second data release, published in 2025 and based on more than 14 million galaxies and quasars \u2014 the most precise such measurements ever made \u2014 delivered a twist: within the standard model, DESI's own preferred parameters sit 2.3 standard deviations from the microwave background's, and letting dark energy evolve with time is preferred over a constant cosmological constant at 3.1 standard deviations from DESI plus the CMB alone, rising to between 2.8 and 4.2 standard deviations once supernova data are added. That evolving-dark-energy hint is contested and may fade with more data, but if it holds, it complicates every proposed solution to the Hubble tension, because a fix that changes the early universe must now also satisfy DESI's late-universe distances.",
+   "Beyond the two main camps, a growing set of one-step methods \u2014 measurements that skip the ladder and the microwave background alike \u2014 are filling in the middle of the picture, and so far none of them has settled the question. Time-delay cosmography, which measures H0 from the different arrival times of light from a gravitationally lensed quasar, gave 71.6 (+3.9, \u22123.3) in the TDCOSMO collaboration's 2025 analysis of eight lensed quasars, using Webb, Keck and Very Large Telescope data. The multiply imaged supernova Refsdal, whose four images appeared years apart as predicted, gave 66.6 \u00b1 3.7. Water megamasers orbiting distant black holes give 73.9 \u00b1 3.0. The gravitational-wave standard siren from the neutron-star merger GW170817 in 2017 gave roughly 70, with an uncertainty of about 10 either way. And a 2026 sound-horizon-free analysis, which deliberately threw away the sound-horizon ruler and combined DESI data with CMB lensing, galaxy lensing and supernovae, found 70.0 \u00b1 1.7. The pattern is telling: methods that do not use the distance ladder cluster between about 67 and 71, while the ladder sits at about 73.",
+   "That pattern was formalised in a 2026 analysis of 83 sound-horizon-free measurements, which argued that the tension is better described not as early universe versus late universe, but as the distance ladder versus everything else. The 29 ladder measurements in that study averaged 72.74 \u00b1 0.40 km/s/Mpc, while the 54 methods that avoid the ladder averaged 68.67 \u00b1 0.46 \u2014 a 6.7-sigma split, which remains 4.5 sigma even after accounting for correlations between the measurements. This reframing matters, because it changes where to look for the mistake. If the problem were simply that the early universe is misunderstood, you would expect the non-ladder late-universe methods to side with the ladder. Mostly they do not. But the reframing is itself contested: the various non-ladder methods share data sets and assumptions, so their apparent agreement may be partly a shared bias, and the ladder camp points out that its own internal cross-checks \u2014 Webb versus Hubble, Cepheids versus red giants \u2014 agree with each other at the 1 percent level.",
+   "If the discrepancy is real physics, the leading suspect is early dark energy. The idea is that a brief burst of extra energy, from a hypothetical field that was frozen in the infant universe and then decayed, sped up the expansion just before atoms formed. A faster early expansion shrinks the sound horizon, and a smaller sound horizon, plugged into the microwave-background analysis, yields a larger H0. To close the gap the extra energy would need to reach roughly 10 percent of the universe's energy budget at that moment. The status in 2025 is finely balanced: microwave-background data alone cap the early-dark-energy fraction below about 9 percent at 95 percent confidence and leave a 3.3-sigma tension; adding DESI data produces a mild preference for a fraction around 7 to 8 percent and a Hubble constant near 70 to 71, cutting the tension to roughly 2 sigma \u2014 but the preference is weak, partly a statistical artefact of how the parameter space is explored, and the model must also survive the new, sharper small-scale microwave-background data from ACT and SPT. Other proposals fare no better: changing the physics of recombination, for instance by letting the electron mass vary in the early universe, lifts H0 only to about 69.6 in ACT DR6 analyses. Late-time fixes \u2014 new kinds of dark energy acting in the recent universe \u2014 are squeezed by DESI's distance measurements. And the mundane explanations have not vanished: a subtle bias in supernova calibration, unmodelled dust, or Cepheid metallicity effects could still shift the ladder by the needed few percent, which is why both teams keep auditing each other's work.",
+   "The stakes are larger than a single number. In the standard model, a Hubble constant of 67.4 implies a universe 13.8 billion years old; a value of 73 implies a universe closer to 13 billion years \u2014 uncomfortably close to the independently estimated ages of the oldest globular star clusters, around 13 billion years. A universe younger than its oldest stars is impossible, so the tension is also a quiet threat to the cosmic age scale. More profoundly, H0 is the one number that ties the infant universe to the present day: the microwave background tells us the expansion rate 380,000 years after the Big Bang, the ladder tells us the rate now, and the standard model is the bridge between them. If the bridge is sound, one of the measurements is wrong. If both measurements are right, the bridge is broken, and cosmology needs new physics \u2014 the first crack in a model that has otherwise survived every test thrown at it for a quarter of a century.",
    "What would settle it? Several instruments now coming online are designed, in part, to do exactly that. NASA's Nancy Grace Roman Space Telescope, scheduled to launch in 2027, will find thousands of Type Ia supernovae and measure Cepheids in far more galaxies than Hubble could, sharpening the ladder while testing it with new methods. The Euclid space telescope and the Vera Rubin Observatory will add enormous supernova and galaxy samples of their own. On the early-universe side, the Simons Observatory and the planned CMB-S4 experiment will map the microwave background far more precisely than Planck, pinning down the sound horizon and testing early-dark-energy models directly. Gravitational-wave standard sirens will improve steadily as the LIGO, Virgo and KAGRA detectors collect more neutron-star mergers with visible counterparts, offering a measurement that depends on neither the ladder nor the microwave background. And DESI's full survey, together with Gaia's final parallax catalogue, will tighten both the distance scale and the expansion history. A single independent measurement at 1 to 2 percent precision that lands squarely on either 67 or 73 would end the argument; so far, every new instrument has sharpened the question instead of answering it.",
-   "As of late 2026, the honest state of play is this: two of the most careful measurement programmes in the history of astronomy disagree by 9 percent, and a decade of checking has made the disagreement worse, not better. The James Webb Space Telescope has cleared the distance ladder of its most obvious suspected error. Three microwave-background telescopes agree with each other. The middle-ground measurements mostly lean low, but not decisively. Early dark energy remains the most-studied new-physics candidate, but it has not delivered a clean win, and no single systematic error has been found on either side. The likeliest outcomes, in order, are new physics in the infant universe, an unrecognised error in one of the great measurement chains, or — now the longest odds — a statistical fluke. Whichever it is, the universe is telling cosmologists something they did not expect. The Hubble tension is not a failure of astronomy. It is astronomy working exactly as it should: two good measurements, honestly made, refusing to agree, until the universe is forced to give up its secret."
+   "As of late 2026, the honest state of play is this: two of the most careful measurement programmes in the history of astronomy disagree by 9 percent, and a decade of checking has made the disagreement worse, not better. The James Webb Space Telescope has cleared the distance ladder of its most obvious suspected error. Three microwave-background telescopes agree with each other. The middle-ground measurements mostly lean low, but not decisively. Early dark energy remains the most-studied new-physics candidate, but it has not delivered a clean win, and no single systematic error has been found on either side. The likeliest outcomes, in order, are new physics in the infant universe, an unrecognised error in one of the great measurement chains, or \u2014 now the longest odds \u2014 a statistical fluke. Whichever it is, the universe is telling cosmologists something they did not expect. The Hubble tension is not a failure of astronomy. It is astronomy working exactly as it should: two good measurements, honestly made, refusing to agree, until the universe is forced to give up its secret."
   ],
   "sources": [
    {
-    "label": "H0DN Collaboration — The Local Distance Network (A&A, April 2026)",
+    "label": "H0DN Collaboration \u2014 The Local Distance Network (A&A, April 2026)",
     "url": "https://arxiv.org/abs/2510.23823"
    },
    {
-    "label": "SPT-3G D1 — CMB power spectra and cosmology (Phys. Rev. D, 2026)",
+    "label": "SPT-3G D1 \u2014 CMB power spectra and cosmology (Phys. Rev. D, 2026)",
     "url": "https://arxiv.org/abs/2506.20707v2"
    },
    {
-    "label": "ACT DR6 — Power spectra, likelihoods and ΛCDM parameters (JCAP, 2025)",
+    "label": "ACT DR6 \u2014 Power spectra, likelihoods and \u039bCDM parameters (JCAP, 2025)",
     "url": "https://arxiv.org/abs/2503.14452"
    },
    {
-    "label": "Freedman et al. — CCHP status report, TRGB/JAGB with HST and JWST (2025)",
+    "label": "Freedman et al. \u2014 CCHP status report, TRGB/JAGB with HST and JWST (2025)",
     "url": "https://arxiv.org/abs/2408.06153"
    },
    {
-    "label": "Riess et al. — JWST cross-check of the HST Cepheid distance ladder (2024)",
+    "label": "Riess et al. \u2014 JWST cross-check of the HST Cepheid distance ladder (2024)",
     "url": "https://www.alphaxiv.org/abs/2408.11770"
    },
    {
-    "label": "Poulin et al. — Impact of ACT DR6 and DESI DR2 for Early Dark Energy (2025)",
+    "label": "Poulin et al. \u2014 Impact of ACT DR6 and DESI DR2 for Early Dark Energy (2025)",
     "url": "https://arxiv.org/abs/2505.08051"
    },
    {
-    "label": "García Escudero et al. — Sound-horizon-agnostic H0 from DESI DR2 BAO and CMB lensing (ApJL, 2026)",
+    "label": "Garc\u00eda Escudero et al. \u2014 Sound-horizon-agnostic H0 from DESI DR2 BAO and CMB lensing (ApJL, 2026)",
     "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae40bf/pdf"
    },
    {
-    "label": "Dissecting the Hubble tension — sound-horizon-free H0 measurements (2026)",
+    "label": "Dissecting the Hubble tension \u2014 sound-horizon-free H0 measurements (2026)",
     "url": "https://arxiv.org/html/2601.00650v1"
    }
   ],
