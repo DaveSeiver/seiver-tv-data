@@ -1,1 +1,1972 @@
-{"version": 150, "asOf": "Sun Dec 6, 2026, 8:09 AM CT", "edition": "weekend", "breaking": [{"tag": "World", "headline": "CIA: Putin unlikely to weigh a Ukraine peace deal until spring", "fact": "CIA Director John Ratcliffe said Saturday that Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at least next spring, calling the battlefield a \u201cstrategic stalemate\u201d and saying Putin believes Ukraine may not withstand another winter of attacks. (Reuters)", "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/"}, {"tag": "World", "headline": "Israel kills Hamas military chief in overnight Gaza strike", "fact": "Israel said Sunday it killed Nafez Sbeih, head of Hamas\u2019 armed wing, in an overnight strike on a Gaza City apartment building; Hamas confirmed the death. He was the fifth commander to lead the wing since the war began in October 2023. (Reuters)", "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/"}, {"tag": "US", "headline": "OpenAI and Anthropic say AI found flaws in internet encryption; Bitcoin sinks", "fact": "The two AI labs said Saturday their unreleased models separately found weaknesses in the math behind internet cryptography \u2014 not an immediate threat, they said, and not affecting post-quantum standards. Bitcoin fell below $50,000 Friday and touched about $40,900 Saturday before recovering toward $44,000. (Decrypt)", "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai?amp=1"}], "markets": [{"label": "S&P 500", "value": "7,297.07", "change": "-108.91", "pct": "-1.47%", "dir": "down", "spark": [7623.68, 7676.77, 7722.6, 7743.98, 7720.39, 7580.07, 7541.4, 7568.92, 7688.62, 7353.73, 7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 7404.2, 7401.26, 7405.98, 7297.07]}, {"label": "NASDAQ", "value": "24,186.78", "change": "-586.24", "pct": "-2.37%", "dir": "down", "spark": [25955.34, 26169.38, 26477.81, 26549.85, 26184.72, 25437.0, 25164.31, 25372.01, 25736.51, 24315.0, 24579.43, 25253.14, 25065.87, 25466.19, 25366.09, 25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 24800.05, 24689.01, 24773.02, 24186.78]}, {"label": "Dow Jones", "value": "50,760.79", "change": "-396.08", "pct": "-0.77%", "dir": "down", "spark": [52215.16, 52361.58, 52377.57, 52475.1, 52342.56, 51770.31, 51983.98, 51786.72, 53356.12, 51523.06, 51285.73, 52389.75, 52231.89, 52486.49, 52297.09, 52347.55, 51608.17, 50759.42, 50198.17, 49097.06, 48147.33, 49595.31, 50018.7, 50182.95, 50774.94, 50823.73, 50935.33, 51257.32, 51156.87, 50760.79]}, {"label": "VIX", "value": "21.67", "change": "+3.21", "pct": "+17.39%", "dir": "up", "spark": [18.39, 17.52, 16.91, 17.2, 19.42, 21.15, 20.83, 16.61, 28.18, 25.64, 19.92, 19.46, 17.49, 18.7, 19.3, 22.91, 25.46, 24.56, 28.44, 35.89, 26.62, 26.36, 28.29, 26.8, 23.81, 21.96, 19.26, 18.38, 18.46, 21.67]}, {"label": "10-Yr Treasury", "value": "5.02%", "change": "-0.05", "pct": "-1.06%", "dir": "down", "spark": [4.99, 4.99, 4.99, 5.05, 4.99, 4.93, 4.89, 4.95, 4.89, 4.84, 4.86, 4.86, 4.98, 5.0, 5.1, 5.15, 5.12, 5.1, 5.07, 5.05, 4.91, 4.92, 4.9, 4.85, 4.94, 4.92, 5.05, 5.08, 5.08, 5.02]}, {"label": "WTI Crude", "value": "$83.07", "change": "-1.29", "pct": "-1.53%", "dir": "down", "spark": [103.27, 101.76, 99.9, 102.78, 102.0, 104.12, 96.46, 96.09, 88.12, 90.52, 90.83, 86.85, 86.04, 86.53, 88.74, 88.56, 85.72, 86.01, 83.26, 83.21, 83.98, 80.17, 82.05, 83.68, 83.08, 82.4, 86.41, 86.99, 84.36, 83.07]}, {"label": "Brent Crude", "value": "$91.44", "change": "-1.50", "pct": "-1.61%", "dir": "down", "spark": [116.72, 115.81, 113.88, 115.32, 114.88, 117.64, 104.77, 103.6, 94.62, 98.29, 98.32, 92.57, 91.49, 92.76, 95.82, 95.84, 92.44, 93.14, 91.95, 91.98, 92.57, 89.37, 91.4, 94.61, 95.44, 95.66, 94.79, 95.33, 92.94, 91.44]}], "marketsNote": "", "watchlist": [{"ticker": "AIL.F", "name": "Air Liquide", "link": "https://finance.yahoo.com/quote/AI.PA", "risk": 2, "price": "$209.82", "change": "-0.21%", "dir": "down", "blurb": "Air Liquide eased 0.2% in Paris to \u20ac194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's \u20ac212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.", "spark": [190.32, 191.96, 192.28, 192.04, 193.32, 194.66, 194.26], "subTag": "\u20ac194.26 \u00d7 1.0801 (ECB Dec 4)", "yieldTag": null, "pct": "-0.21%"}, {"ticker": "ANT", "name": "Anthropic", "link": "https://finance.yahoo.com/quote/ANT", "risk": 4, "price": "$126.00", "change": "+4.10%", "dir": "up", "blurb": "Anthropic jumped 4.1% to $126.00 on Friday, defying the chip rout to close at a fresh high ahead of its Dec 21 Nasdaq-100 debut. The shares have run from the $80s to $126 in two weeks on AI-infrastructure optimism, and index funds will need to own it by Dec 21. Friday's rally shows the inclusion bid beating the sector's worst day in weeks; watch whether it holds above $120.", "spark": [82.79, 91.88, 106.45, 110.76, 111.78, 121.04, 126.0], "subTag": null, "yieldTag": null, "pct": "+4.10%"}, {"ticker": "BIL", "name": "SPDR Bloomberg 1-3 Mo T-Bill", "link": "https://finance.yahoo.com/quote/BIL", "risk": 0, "price": "$91.44", "change": "+0.03%", "dir": "up", "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1\u20133 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.", "spark": [91.64, 91.67, 91.67, 91.39, 91.39, 91.41, 91.44], "subTag": "$0.30 dist., ex Dec 1", "yieldTag": "Dist. yield 3.69%", "pct": "+0.03%"}, {"ticker": "GOOGL", "name": "Alphabet", "link": "https://finance.yahoo.com/quote/GOOGL", "risk": 3, "price": "$285.39", "change": "-2.17%", "dir": "down", "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened \u2014 the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.", "spark": [273.1, 274.96, 295.16, 299.98, 291.63, 291.71, 285.39], "subTag": null, "yieldTag": null, "pct": "-2.17%"}, {"ticker": "LLY", "name": "Eli Lilly", "link": "https://finance.yahoo.com/quote/LLY", "risk": 3, "price": "$1,424.07", "change": "+2.38%", "dir": "up", "blurb": "Eli Lilly rose 2.4% to $1,424.07 on Friday, a big winner as money rotated out of chips into defensive growth. The GLP-1 franchise keeps compounding, and the shares have now recovered most of their autumn pullback. Friday's gain came on a day the S&P fell 1.5%, a sign of how crowded the AI trade had become. Watch for year-end guidance and what the Dec 9 Fed decision does to growth valuations.", "spark": [1392.22, 1392.38, 1394.32, 1376.94, 1410.55, 1390.95, 1424.07], "subTag": null, "yieldTag": null, "pct": "+2.38%"}, {"ticker": "LNG", "name": "Cheniere Energy", "link": "https://finance.yahoo.com/quote/LNG", "risk": 3, "price": "$324.61", "change": "+0.34%", "dir": "up", "blurb": "Cheniere edged up 0.3% to $324.61 on Friday, holding near its highs while the market sold off, with natural gas steady and LNG export demand firm. The shares have climbed from near $302 a week ago on strong contracting and winter demand. Energy was one of the few sectors to hold up as oil slipped and the AI rout spread. Watch for winter demand and any new long-term offtake announcements.", "spark": [301.99, 305.04, 311.16, 320.22, 326.09, 323.51, 324.61], "subTag": null, "yieldTag": null, "pct": "+0.34%"}, {"ticker": "SWVXX", "name": "Schwab Value Advantage MF", "link": null, "risk": 1, "price": "$1.00", "change": "", "dir": "up", "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters \u2014 a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.", "spark": null, "subTag": "Yield published Dec 3 (Schwab)", "yieldTag": "7-day yield 3.83%", "pct": ""}, {"ticker": "NVDA", "name": "Nvidia", "link": "https://finance.yahoo.com/quote/NVDA", "risk": 3, "price": "$138.81", "change": "-7.81%", "dir": "down", "blurb": "Nvidia sank 7.8% to $138.81, the AI selloff's epicenter, after Semafor reported a possible 10-Q filing delay and the Journal said OpenAI ended November about 20% short of its revenue target. The Senate chip-smuggling probe adds a second overhang, with Lutnick given until Dec 17 to appear. The stock has surrendered its November gains; the Dec 9 Fed decision and Broadcom's results are the next tests.", "spark": [149.3, 150.49, 152.55, 156.67, 151.72, 150.57, 138.81], "subTag": null, "yieldTag": null, "pct": "-7.81%"}, {"ticker": "PFE", "name": "Pfizer", "link": "https://finance.yahoo.com/quote/PFE", "risk": 2, "price": "$28.86", "change": "+1.91%", "dir": "up", "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers \u2014 the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.", "spark": [28.46, 28.52, 28.59, 28.27, 28.61, 28.32, 28.86], "subTag": null, "yieldTag": null, "pct": "+1.91%"}, {"ticker": "RKLB", "name": "Rocket Lab", "link": "https://finance.yahoo.com/quote/RKLB", "risk": 4, "price": "$55.93", "change": "-6.98%", "dir": "down", "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date \u2014 SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.", "spark": [47.02, 50.88, 54.27, 58.19, 58.56, 60.13, 55.93], "subTag": null, "yieldTag": null, "pct": "-6.98%"}, {"ticker": "RITM", "name": "Rithm Capital", "link": "https://finance.yahoo.com/quote/RITM", "risk": 4, "price": "$8.41", "change": "+0.00%", "dir": "flat", "blurb": "RITM Capital was flat at $8.41 on Friday, one of the few chips to sit out the selloff, with its near-12% dividend yield cushioning the tape. The mortgage REIT has drifted lower as rates stayed high, and the 10-year yield's dip to 5.02% on the soft jobs report offers a little relief. Watch the Dec 9 Fed decision: a hike would pressure book value, while a pause could steady the shares into year-end.", "spark": [8.92, 9.0, 8.68, 8.69, 8.47, 8.41, 8.41], "subTag": null, "yieldTag": null, "pct": "+0.00%"}, {"ticker": "SPCX", "name": "SpaceX", "link": "https://finance.yahoo.com/quote/SPCX", "risk": 4, "price": "$132.01", "change": "-4.85%", "dir": "down", "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed \u2014 Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.", "spark": [127.44, 133.59, 137.92, 137.5, 139.87, 138.74, 132.01], "subTag": null, "yieldTag": null, "pct": "-4.85%"}, {"ticker": "TFC", "name": "Truist Financial", "link": "https://finance.yahoo.com/quote/TFC", "risk": 3, "price": "$46.10", "change": "-0.65%", "dir": "down", "blurb": "Truist slipped 0.7% to $46.10 on Friday, holding up far better than the growth names as banks weathered the selloff. The shares pay a dividend near 4.5% and have been range-bound through the autumn while the Fed's path stayed unclear. Friday's soft jobs report complicates the Dec 9 hike decision, which matters for bank margins. Watch for the Fed's decision and any year-end loan-growth commentary.", "spark": [47.89, 48.5, 47.85, 47.19, 47.28, 46.4, 46.1], "subTag": null, "yieldTag": null, "pct": "-0.65%"}, {"ticker": "UAMY", "name": "U.S. Antimony", "link": "https://finance.yahoo.com/quote/UAMY", "risk": 5, "price": "$2.39", "change": "-7.72%", "dir": "down", "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 \u2014 oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.", "spark": [2.21, 2.26, 2.32, 2.58, 2.65, 2.59, 2.39], "subTag": null, "yieldTag": null, "pct": "-7.72%"}, {"ticker": "UEC", "name": "Uranium Energy", "link": "https://finance.yahoo.com/quote/UEC", "risk": 5, "price": "$6.08", "change": "-5.59%", "dir": "down", "blurb": "Uranium Energy fell 5.6% to $6.08 on Friday, caught in the growth selloff despite steady uranium fundamentals and the nuclear-expansion theme behind the shares. The stock sits 19.4% under its 50-day average and 14.7% off the 90-day low, basing after a strong autumn run. Watch for reactor and SMR approval news and any government uranium-buying headlines to revive the trade.", "spark": [5.69, 5.98, 6.18, 6.39, 6.38, 6.44, 6.08], "subTag": null, "yieldTag": null, "pct": "-5.59%"}, {"ticker": "VI5TC", "name": "VI5TC (est.)", "link": null, "risk": 3, "price": "$149.99 (est.)", "change": "-1.47%", "dir": "down", "blurb": "The S&P 500 index fund estimate slipped 1.5% to $149.99, tracking the index's 1.5% drop to 7,297 on the weak jobs report and the AI rout. The estimate is anchored to the S&P close, so it moves with the market, not with fund flows. Friday's selloff was the market's worst day in weeks, led by Nvidia's 7.8% plunge. The Dec 9 Fed decision is the next catalyst for the index.", "spark": [147.64, 150.0, 150.97, 152.19, 152.13, 152.23, 149.99], "subTag": "S&P 500-anchored estimate", "yieldTag": null, "pct": "-1.47%"}, {"ticker": "VLO", "name": "Valero Energy", "link": "https://finance.yahoo.com/quote/VLO", "risk": 3, "price": "$356.38", "change": "-0.13%", "dir": "down", "blurb": "Valero was nearly flat at $356.38 on Friday, shrugging off the rout as refining margins held and oil eased modestly. The shares have climbed from near $323 a week ago on strong crack spreads and steady fuel demand. Energy was a rare pocket of calm while chips and growth sold off hard. Watch for winter fuel demand, inventories, and whether the crack spreads hold their strength.", "spark": [323.0, 329.39, 339.65, 351.43, 356.72, 356.86, 356.38], "subTag": null, "yieldTag": null, "pct": "-0.13%"}, {"ticker": "VTTHX", "name": "Vanguard Target Ret 2035", "link": "https://finance.yahoo.com/quote/VTTHX", "risk": 3, "price": "$29.06", "change": "+0.17%", "dir": "up", "blurb": "Vanguard's Target Retirement 2035 fund held at a $29.06 NAV as of Dec 3, the latest published price, while Friday's selloff hit stocks after the close. The fund's balanced stock-and-bond mix cushions single-day moves, and its glide path keeps shifting toward bonds as 2035 nears. Friday's jobs miss and the Dec 9 Fed decision will shape the bond side of the mix. The next NAV posts after Monday's close.", "spark": [28.43, 28.45, 28.75, 28.91, 28.99, 29.01, 29.06], "subTag": "NAV as of Dec 3", "yieldTag": null, "pct": "+0.17%"}, {"ticker": "VUSXX", "name": "Vanguard Treasury MMF", "link": null, "risk": 0, "price": "$1.00", "change": "", "dir": "up", "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision \u2014 a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.", "spark": null, "subTag": "Yield published Dec 3 (Vanguard)", "yieldTag": "7-day yield 4.03%", "pct": ""}], "cdRates": {"boxes": [{"callable": {"etrade": "5.05% Central Bk Little Rock", "fdicNote": null, "green": "schwab", "schwab": "5.20%* Morgan Stanley (semi-annual)"}, "noncall": {"etrade": "5.00% Wells Fargo", "fdicNote": null, "green": "schwab", "schwab": "5.00% Wells Fargo"}, "term": "3-Year CDs"}, {"callable": {"etrade": "5.25% First Natl Bk Williamson", "fdicNote": null, "green": "etrade", "schwab": "5.15% Farmers & Merchants Bk"}, "noncall": {"etrade": "5.05% Wells Fargo", "fdicNote": null, "green": "schwab", "schwab": "5.10% Wells Fargo"}, "term": "5-Year CDs"}, {"callable": {"etrade": null, "fdicNote": null, "green": "schwab", "schwab": null}, "noncall": {"etrade": null, "fdicNote": null, "green": "schwab", "schwab": "5.25%* Versabank USA (semi-annual)"}, "term": "10-Year CDs"}], "footnote": "", "ratesAsOf": "Schwab Fri, Dec 4, 2026 \u00b7 eTrade Fri, Nov 27, 2026"}, "hormuz": {"items": [{"headline": "Latest from the Strait", "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces \u201chaven't broken it over that seven months\u201d and \u201cI like to see them try.\u201d The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade \u2014 Kpler counts no export loadings since Aug. 24 \u2014 while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"}], "stats": ""}, "podcast": {"name": "Sean's Podcast", "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.", "rss": "https://tv.seiver.me/seans-podcast.xml", "latestTitle": "Sean's Podcast 2026-12-06 09:13", "latestDate": "Sunday, December 6, 2026", "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3", "duration": "39 minutes", "cover": "https://tv.seiver.me/podcast/cover.jpg", "recent": [{"title": "Sean's Podcast 2026-12-05 10:39", "date": "Saturday, December 5, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg", "duration": "16 minutes"}, {"title": "Sean's Podcast 2026-12-04 09:15", "date": "Friday, December 4, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-04.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-04.jpg", "duration": "13 minutes"}, {"title": "Sean's Podcast 2026-12-03 09:10", "date": "Thursday, December 3, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-03.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-03.jpg", "duration": "12 minutes"}, {"title": "Sean's Podcast 2026-12-02 09:18", "date": "Wednesday, December 2, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg", "duration": "21 minutes"}], "latestHighlight": "Today's Deep Dive is on the Hubble tension"}, "aiModels": [{"model": "Nemotron 3.5 Bolt 74B", "maker": "NVIDIA", "fav": true, "score": 8.4, "context": "Up to 256K", "release": "2026-10-15", "license": "OpenMDW-1.1", "hw": "NVIDIA GPU (Spark-class)", "run": "llama.cpp (GGUF) / vLLM", "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB", "size": "74B (9B active) \u00b7 ~24GB", "speed": "~84"}, {"model": "Inkling 2 Mini", "maker": "Thinking Machines Lab", "score": 8.1, "context": "Up to 1M (advertised)", "release": "2026-11-20", "license": "Apache 2.0", "hw": "GPU / unified memory, 32GB+ class", "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch", "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, but most tokens burn on hidden reasoning.", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "size": "26.4B (3.4B active) \u00b7 ~20GB", "speed": "~40\u201376"}, {"model": "Nemotron 3 Super 120B", "maker": "NVIDIA", "size": "120B (12B active) \u00b7 ~80GB NVFP4", "score": 7.8, "context": "Up to 1M (256K default)", "release": "2026-03-11", "license": "NVIDIA Nemotron Open Model License", "hw": "NVIDIA GPU \u2014 DGX Spark documented", "run": "vLLM / SGLang (WSL2 on Windows); community GGUF", "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", "speed": "~33"}, {"model": "gpt-oss-120b", "maker": "OpenAI", "size": "117B (5.1B active) \u00b7 ~65GB", "score": 7.4, "context": "128K", "release": "2025-08-05", "license": "Apache 2.0", "hw": "GPU / unified memory, 80GB class", "run": "Ollama / LM Studio / vLLM", "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.", "url": "https://huggingface.co/openai/gpt-oss-120b", "speed": "~60"}, {"model": "Amazon Ergo 1.0", "maker": "Amazon (FMR)", "size": "1.1T (55B active) \u00b7 626GB (4-bit)", "score": 5.0, "speed": "\u2014", "context": "1M", "release": "2026-12-01", "license": "Amazon Ergo Open-Weights License", "hw": "Multi-GPU server (Trainium3 optimized)", "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)", "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.", "url": "https://huggingface.co/Amazon-FMR/Ergo"}], "aiHardware": [{"box": "Surface RTX Spark Dev Box", "maker": "Microsoft", "fav": true, "score": 8.6, "chip": "NVIDIA N1X (RTX Spark)", "memory": "128GB unified", "bandwidth": "~300 GB/s", "storage": "2TB", "os": "Windows 11 Pro", "price": "$5,999", "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."}, {"box": "Framework Desktop 192GB", "maker": "Framework", "score": 7.9, "chip": "AMD Ryzen AI Max+ PRO 495", "memory": "192GB unified", "bandwidth": "~273 GB/s", "storage": "Configurable", "os": "Windows 11 (DIY install)", "price": "$6,799 DIY", "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."}, {"box": "AI Workstation 300", "maker": "Corsair", "score": 7.0, "chip": "AMD Ryzen AI Max+ 395", "memory": "128GB (96GB to GPU)", "bandwidth": "256 GB/s", "storage": "1TB", "os": "Windows 11 Home", "price": "$3,999.99", "notes": "Cheapest US-company route to a 128GB Windows box \u2014 on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."}], "readiness": {"score": 76, "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028", "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on", "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."}, "buildStack": {"pieces": [{"piece": "Hardware", "pick": "Surface RTX Spark Dev Box (Microsoft)", "status": "\u2605 Frontrunner \u2014 watching price", "cost": "$5,999"}, {"piece": "Operating system", "pick": "Windows 11 Pro", "status": "Comes with the box", "cost": "Included"}, {"piece": "Brain, always-on", "pick": "Nemotron 3.5 Bolt 74B", "status": "Running favorite", "cost": "$0"}, {"piece": "Brain, deep think", "pick": "Nemotron 3 Super 120B", "status": "Chosen", "cost": "$0"}, {"piece": "Model serving", "pick": "Ollama to start, llama.cpp beneath", "status": "Learning route", "cost": "$0"}, {"piece": "Math engine", "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP", "status": "Confirmed Nov 24, 2026", "cost": "~$400 once"}, {"piece": "Agent harness", "pick": "OpenClaw / Hermes class", "status": "To build & learn", "cost": "$0"}, {"piece": "Memory", "pick": "Local files + local search", "status": "To build", "cost": "$0"}, {"piece": "Safeguards", "pick": "Approval gates + sandboxed tools", "status": "To build", "cost": "$0"}], "footer": "Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."}, "portfolio": {"mode": "7d", "asOf": "Fri, Dec 4, 2026 close", "cells": [{"symbol": "S&P 500", "price": 7297.0698, "spark": [7182.7798, 7297.4902, 7344.73, 7404.2002, 7401.2598, 7405.98, 7297.0698], "index": true, "lead": true}, {"symbol": "DOW", "price": 50760.7891, "spark": [50182.9492, 50774.9414, 50823.7305, 50935.3281, 51257.3203, 51156.8711, 50760.7891], "index": true, "lead": true}, {"symbol": "NASDAQ", "price": 24186.7793, "spark": [23585.8008, 24129.5, 24479.2109, 24800.0508, 24689.0098, 24773.0195, 24186.7793], "index": true, "lead": true}, {"symbol": "GOLD", "price": 3783.3, "spark": [3535.8, 3639.6001, 3665.8, 3627.7, 3679.5, 3770.8999, 3783.3], "lead": true}, {"symbol": "GASOLINE CRACK", "price": 20.3548, "spark": [18.8966, 19.5638, 19.8364, 20.0096, 21.1558, 21.1776, 20.3548], "lead": true}, {"symbol": "DIESEL CRACK", "price": 62.17, "spark": [71.825, 72.929, 70.7236, 71.3294, 71.0686, 66.4242, 62.17], "lead": true}, {"symbol": "EUR/USD", "price": 1.0813, "spark": [1.097, 1.0972, 1.0933, 1.0883, 1.0858, 1.0844, 1.0813], "fx": true, "lead": true}, {"symbol": "BITCOIN", "price": 42236.75, "spark": [59959.4844, 59535.6602, 59621.582, 58867.9922, 52760.8906, 45358.2891, 42236.75], "lead": true}, {"symbol": "AAPL", "price": 345.87, "spark": [355.58, 358.54, 354.0, 351.19, 350.95, 346.85, 345.87]}, {"symbol": "AIL.F", "price": 209.8202, "spark": [205.5646, 207.336, 207.6816, 207.4224, 208.8049, 210.2523, 209.8202]}, {"symbol": "AMGN", "price": 485.35, "spark": [469.24, 474.08, 466.52, 466.63, 482.4, 477.52, 485.35]}, {"symbol": "AMZN", "price": 254.52, "spark": [244.43, 254.12, 258.74, 262.48, 262.47, 258.78, 254.52]}, {"symbol": "ANT", "price": 126.0, "spark": [82.79, 91.88, 106.45, 110.76, 111.78, 121.04, 126.0]}, {"symbol": "ARGT", "price": 69.25, "spark": [67.46, 69.83, 71.06, 70.75, 70.26, 69.07, 69.25]}, {"symbol": "AUGO", "price": 71.56, "spark": [62.94, 68.09, 67.62, 66.74, 69.035, 71.44, 71.56]}, {"symbol": "BEP", "price": 34.49, "spark": [30.45, 31.35, 32.87, 33.73, 34.51, 34.85, 34.49]}, {"symbol": "CEG", "price": 248.05, "spark": [235.28, 238.1, 239.7, 253.43, 261.14, 263.5, 248.05]}, {"symbol": "CHKR", "price": 0.337, "spark": [0.341, 0.342, 0.335, 0.343, 0.358, 0.337, 0.337]}, {"symbol": "CVX", "price": 212.31, "spark": [210.95, 212.45, 211.99, 213.61, 215.67, 212.33, 212.31]}, {"symbol": "ET", "price": 19.22, "spark": [18.81, 18.96, 19.23, 19.45, 19.72, 19.43, 19.22]}, {"symbol": "FSLR", "price": 149.66, "spark": [147.88, 149.77, 147.97, 155.66, 151.82, 153.22, 149.66]}, {"symbol": "GE", "price": 336.82, "spark": [316.98, 323.94, 331.7, 337.01, 338.16, 339.54, 336.82]}, {"symbol": "GEV", "price": 785.17, "spark": [715.0, 735.31, 776.26, 802.72, 819.28, 841.39, 785.17]}, {"symbol": "GOOGL", "price": 285.39, "spark": [273.1, 274.96, 295.16, 299.98, 291.63, 291.71, 285.39]}, {"symbol": "GOOGM", "price": 42.14, "spark": [40.66, 40.81, 42.9, 43.53, 42.78, 42.82, 42.14]}, {"symbol": "GOOW", "price": 44.432, "spark": [42.18, 42.59, 46.27, 47.07, 45.71, 45.541, 44.432]}, {"symbol": "JAAA", "price": 50.52, "spark": [50.65, 50.69, 50.48, 50.48, 50.5, 50.49, 50.52]}, {"symbol": "JEPI", "price": 56.76, "spark": [56.07, 56.73, 56.81, 56.79, 57.08, 57.14, 56.76]}, {"symbol": "JEPQ", "price": 53.73, "spark": [52.72, 53.95, 54.55, 54.71, 54.54, 54.89, 53.73]}, {"symbol": "LLY", "price": 1424.0699, "spark": [1392.22, 1392.38, 1394.3199, 1376.9399, 1410.55, 1390.95, 1424.0699]}, {"symbol": "LNG", "price": 324.61, "spark": [301.99, 305.04, 311.16, 320.22, 326.09, 323.51, 324.61]}, {"symbol": "MINT", "price": 100.42, "spark": [100.65, 100.66, 100.7, 100.35, 100.36, 100.4, 100.42]}, {"symbol": "MP", "price": 39.66, "spark": [35.3, 35.81, 37.14, 39.23, 40.7, 41.82, 39.66]}, {"symbol": "MRNA", "price": 253.34, "spark": [220.84, 228.64, 243.8, 238.53, 252.67, 245.96, 253.34]}, {"symbol": "MU", "price": 727.08, "spark": [601.25, 646.95, 690.46, 731.58, 719.51, 761.1, 727.08]}, {"symbol": "NVDA", "price": 138.81, "spark": [149.3, 150.49, 152.55, 156.67, 151.72, 150.57, 138.81]}, {"symbol": "PFE", "price": 28.86, "spark": [28.46, 28.52, 28.59, 28.27, 28.61, 28.32, 28.86]}, {"symbol": "QQQI", "price": 49.0, "spark": [47.36, 48.59, 49.16, 49.92, 49.75, 50.1, 49.0]}, {"symbol": "QQQY", "price": 18.87, "spark": [18.506, 18.85, 19.1, 19.386, 19.33, 19.37, 18.87]}, {"symbol": "RITM", "price": 8.41, "spark": [8.92, 9.0, 8.68, 8.69, 8.47, 8.41, 8.41]}, {"symbol": "RKLB", "price": 55.93, "spark": [47.02, 50.88, 54.27, 58.19, 58.56, 60.13, 55.93]}, {"symbol": "SPCX", "price": 132.01, "spark": [127.44, 133.59, 137.92, 137.5, 139.87, 138.74, 132.01]}, {"symbol": "SPYI", "price": 50.54, "spark": [49.62, 50.42, 50.66, 51.11, 51.14, 51.145, 50.54]}, {"symbol": "SUN", "price": 64.95, "spark": [62.5, 62.81, 62.58, 65.3, 65.74, 64.78, 64.95]}, {"symbol": "SWDSX", "price": 19.87, "spark": [19.64, 19.83, 19.77, 19.75, 19.88, 19.9, 19.87]}, {"symbol": "SWSSX", "price": 45.0, "spark": [43.86, 44.61, 44.63, 44.88, 45.13, 45.09, 45.0]}, {"symbol": "TFC", "price": 46.1, "spark": [47.89, 48.5, 47.85, 47.19, 47.28, 46.4, 46.1]}, {"symbol": "UAMY", "price": 2.39, "spark": [2.21, 2.26, 2.32, 2.58, 2.65, 2.59, 2.39]}, {"symbol": "UEC", "price": 6.08, "spark": [5.69, 5.98, 6.18, 6.39, 6.38, 6.44, 6.08]}, {"symbol": "UUUU", "price": 5.88, "spark": [5.21, 5.71, 5.91, 6.36, 6.44, 6.35, 5.88]}, {"symbol": "VI5TC", "price": 149.9921, "spark": [147.6428, 150.0007, 150.9717, 152.1942, 152.1337, 152.2307, 149.9921], "est": true}, {"symbol": "VLO", "price": 356.38, "spark": [323.0, 329.39, 339.65, 351.43, 356.72, 356.86, 356.38]}, {"symbol": "VRTX", "price": 547.34, "spark": [564.12, 534.57, 517.73, 519.73, 539.87, 532.75, 547.34]}, {"symbol": "VTTHX", "price": 28.88, "spark": [28.45, 28.75, 28.91, 28.99, 29.01, 29.06, 28.88]}, {"symbol": "XOM", "price": 162.3, "spark": [158.08, 160.18, 161.5, 162.11, 163.06, 161.37, 162.3]}]}, "weekInBrief": [{"headline": "Militants storm Barrick\u2019s Reko Diq mine in Pakistan; nine killed, operations halted", "body": "Separatist militants attacked Barrick Mining\u2019s Reko Diq copper-gold project in Balochistan early Saturday, killing nine people \u2014 an Australian, two South Africans and six Pakistanis \u2014 and taking 23 hostages, 19 of whom were freed. All seven attackers were killed, and Barrick suspended all work at one of the world\u2019s largest undeveloped copper-gold deposits. (TBS News)", "stamp": "Dec 6, 2026"}, {"headline": "Eisenkot faces midnight deadline to form an Israeli government", "body": "Gadi Eisenkot must tell President Isaac Herzog by midnight Sunday whether he has formed a government to replace Benjamin Netanyahu, or ask for a 14-day extension. Israeli media report he plans to say he has a government ready, though he remains short of the 61 Knesset seats needed for a majority. (Reuters)", "stamp": "Dec 6, 2026"}, {"headline": "Canada concedes it will miss its 2030 climate target", "body": "Prime Minister Mark Carney said Thursday that Canada is on track to cut emissions about 25% below 2005 levels by 2030, well short of the 40\u201345% target set under Justin Trudeau, as he unveiled an investment-led Net-Zero Action Agenda; the House passed his fast-track major-projects bill the same day. (AP)", "stamp": "Dec 3, 2026"}, {"headline": "Meta says Australia\u2019s under-16 social media ban hit 1.5 million accounts", "body": "Meta said Sunday it has barred 1,536,000 Facebook and Instagram accounts belonging to under-16s since Australia\u2019s landmark ban took effect last December, roughly doubling its removals since June as AI detection improved. (Reuters)", "stamp": "Dec 6, 2026"}], "space": [{"tag": "Space", "headline": "Ship 43 clears its full six-engine static fire; Starship Flight 16 targets Dec. 16", "body": "SpaceX completed both of Ship 43\u2019s engine tests at Massey\u2019s on Saturday \u2014 a single-engine static fire demonstrating a deorbit burn, then a full-duration, roughly 60-second firing of all six Raptor engines. Attention now turns to Booster 23\u2019s static fire; tracking documents still list Dec. 16 as the no-earlier-than date for Flight 16, though SpaceX has not announced one. (NASASpaceflight / Starlust)", "url": "https://starlust.org/spacex-conducts-starships-static-fire-test-for-flight-16-prepares-flight-17-booster-for-transport-to-florida/"}, {"tag": "Space", "headline": "Webb finds Earth is crossing a stream of interstellar helium \u2014 glow peaks tomorrow", "body": "JWST data show Earth passes through a thin trail of interstellar helium every year from mid-November to late December, with the glow peaking in a narrow window centered near Dec. 7. Jane Rigby\u2019s team found the faint infrared line in 80% of suitable Webb spectra \u2014 and it can double or triple in a day for reasons no one can yet explain. (NASA Space News)", "url": "https://nasaspacenews.com/2026/12/interstellar-helium-webb/"}, {"tag": "Science", "headline": "Ancient giant-virus infections helped marine fungi evolve", "body": "Marine fungi off O\u2018ahu carry permanent genetic remnants of ancient giant-virus infections that helped drive their evolution, a University of Hawai\u2018i team reports in npj Viruses. The viruses integrated into the fungi\u2019s genomes long ago, and the fungi appear to have kept and repurposed useful viral genes \u2014 including ones involved in carbon and nitrogen processing \u2014 for their own survival. (phys.org)", "url": "https://phys.org/news/2026-12-ancient-infection-giant-viruses-aids.html"}, {"tag": "Science", "headline": "Blood stem cells multiplied 500-fold while keeping their powers", "body": "Researchers at Kumamoto University expanded functional mouse blood stem cells about 500-fold in 30 days by inhibiting the enzyme Glud1, which keeps the cells dividing without losing their ability to make all blood cell types \u2014 a step toward growing transplant-ready human stem cells outside the body. (Nature Communications)", "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"}], "weekendStories": [{"tag": "Houston", "headline": "Telemundo Toy Drive collects toys at Traders Village today", "body": "Telemundo Houston is collecting new, unwrapped toys at Traders Village Houston today, Dec. 6, from noon to 4 p.m., with the Latino Learning Center and other community partners on hand. Every donated toy goes to brighten the holidays for children and families in need across the Houston area.", "source": "Traders Village Houston", "url": "https://tradersvillage.com/category/events/telemundo-toy-drive/"}, {"tag": "Houston", "headline": "Cy-Fair firefighters collect holiday toys through Monday", "body": "The Cy-Fair Fire Department and its firefighters\u2019 association are collecting new, unwrapped toys for local children in need through Monday, Dec. 7, at fire stations across Cypress and northwest Houston and at the department\u2019s administration building on Telge Road. The annual drive is one of the area\u2019s longest-running first-responder toy collections.", "source": "My Neighborhood News", "url": "https://myneighborhoodnews.com/cy-fair-firefighters-collecting-holiday-toys-for-local-children-where-barker-can-donate-before-december-7"}, {"tag": "Houston", "headline": "Woodlands Cars & Coffee marks 25 years with a holiday toy drive", "body": "The Woodlands Car Club is celebrating its 25th anniversary with a grand-finale Cars & Coffee for a Cause this morning at Market Street, running 6 to 10 a.m. Visitors are asked to bring an unwrapped toy for children served by the Montgomery County Women\u2019s Center, with donations also supporting Operation Pets Alive.", "source": "Roaring Shifts", "url": "https://roaringshifts.com/public-meets/the-woodlands-cars-coffee-for-a-cause-holiday-toy-drive-2026-mwbvomercrxwptc9o5k"}, {"tag": "Montana \u00b7 North Dakota \u00b7 Michigan", "headline": "White Christmas \u2018for sure\u2019 in the northern Rockies, the Dakotas and the U.P.", "body": "A new Fox Weather holiday map puts parts of western and southern Montana, northern North Dakota and Michigan\u2019s Upper Peninsula in the \u2018for sure\u2019 zone for snow on Christmas Day, based on historical odds. All of Montana, North Dakota, Minnesota, Wisconsin and Michigan land in the top three tiers, so a white Christmas is the safe bet across Sean\u2019s northern homes.", "source": "Men\u2019s Journal", "url": "https://www.mensjournal.com/news/new-map-just-revealed-where-in-the-u-s-will-for-sure-have-a-white-christmas"}, {"tag": "Montana \u00b7 North Dakota", "headline": "HGTV names Whitefish and Medora among America\u2019s 50 best Christmas towns", "body": "HGTV\u2019s 2026 list of the 50 small towns to visit for Christmas \u2014 one per state \u2014 includes Whitefish, Montana, and Medora, North Dakota, both a short drive from Sean\u2019s northern homes. The list celebrates everything from sleigh rides and light shows to the small-town parades that anchor the season.", "source": "Entertainment Now", "url": "https://entertainmentnow.com/hgtv/50-best-christmas-towns-2026"}, {"tag": "Upper Peninsula", "headline": "Rapid River Lights in the Park glows for three Saturdays", "body": "The Rapid River Business Association\u2019s Lights in the Park drive-through is back at Masonville Township Park on Saturdays Dec. 5, 12 and 19, from 6 to 8 p.m., with food, hayrides, oversized inflatables and Santa. Admission is free, with donations of non-perishable food for local food banks welcomed.", "source": "Enbridge", "url": "https://www.enbridge.com/projects-and-infrastructure/public-awareness/line-5-newsroom/festivals-displays-brighten-michigan-holiday-season"}, {"tag": "Animals", "headline": "Brevard Zoo welcomes its second giraffe calf of the year", "body": "Brevard Zoo in Florida is celebrating its second giraffe birth of 2026: a nearly 6-foot-tall female Masai giraffe, born to first-time mom Tisa, who stood within about an hour of birth and is already meeting the rest of the herd. Two calves in one year is welcome news for the endangered subspecies, threatened by habitat loss and poaching in East Africa.", "source": "Brevard Zoo", "url": "https://brevardzoo.org/news/welcoming-a-new-giraffe-calf/"}, {"tag": "Animals", "headline": "Amarillo Zoo rescues a baby spider monkey from a poultry auction", "body": "The Amarillo Zoo & Sanctuary stepped in when a 14-week-old black-handed spider monkey named Parker was offered at a poultry auction, giving him specialized care, a permanent home and a future with his own species. Parker, just under two pounds, is gaining weight and clear of parasites, and keepers hope resident monkeys Malibu and Monji will welcome him into their troop.", "source": "Amarillo Tribune", "url": "https://amarillotribune.org/2026/12/03/dont-miss-amarillo-zoo-sanctuary-welcomes-new-spider-monkey-baby/"}], "weather": [{"name": "Houston Winter Condo", "detail": "ZIP 77056", "tempF": 75, "conditions": "Mostly Cloudy", "icon": "clouds", "alerts": "", "extra": "Humidity 94% \u00b7 Wind SSW 8 mph", "today": "Showers & Thunderstorms, high 75\u00b0F", "tonight": "Mostly Clear, low 50\u00b0F", "tomorrow": "Mostly Sunny, high 60\u00b0F"}, {"name": "Seiver Ranch \u2014 Plains, MT", "detail": "Sanders County", "tempF": 30, "conditions": "Fog", "icon": "fog", "alerts": "", "extra": "Humidity 99% \u00b7 Wind calm", "today": "Fog then Partly Sunny, high 39\u00b0F", "tonight": "Slight Chance Light Snow, low 23\u00b0F", "tomorrow": "Slight Chance Light Snow, high 40\u00b0F"}, {"name": "Seiver Slough \u2014 Rugby, ND", "detail": "Pierce County", "tempF": 21, "conditions": "Sunny", "icon": "sun", "alerts": "", "extra": "Wind WNW 16 mph", "today": "Sunny, high 33\u00b0F", "tonight": "Partly Cloudy, low 20\u00b0F", "tomorrow": "Sunny, high 35\u00b0F"}, {"name": "Seiver Lodge \u2014 L'Anse, MI", "detail": "Baraga County", "tempF": 36, "conditions": "Fog", "icon": "fog", "alerts": "", "extra": "Humidity 100% \u00b7 Wind SSW 5 mph", "today": "Rain Showers then Rain & Snow, high 40\u00b0F", "tonight": "Chance Rain & Snow, low 25\u00b0F", "tomorrow": "Slight Chance Snow Showers then Partly Sunny, high 34\u00b0F"}], "apod": {"date": "December 6, 2026", "title": "Nor\u2019easter Churns Atlantic Waters", "credit": "NASA Earth Observatory image by Lauren Dauphin, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview", "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor\u2019easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1024&h=682&fit=clip", "explanation": "Thanksgiving 2026 arrived with a nor\u2019easter that swept from Florida to New England, bringing damaging winds, heavy rain and coastal flooding. After the clouds cleared, MODIS on NASA\u2019s Terra satellite captured the coast of North Carolina, Virginia and Maryland on Nov. 28: the sounds, bays and nearshore waters swirl brown, green and turquoise with sediment churned up from the seafloor by wind and waves, plus runoff from rain-swollen rivers.", "pageUrl": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"}, "comic": {"title": "Home Advice", "image": "https://imgs.xkcd.com/comics/home_advice.png", "alt": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'", "url": "https://xkcd.com/3331/", "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com", "note": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'"}, "aqiMap": {"image": "aqi-map.jpg", "stamp": "Sun Dec 6, 2026, 7:00 AM CT", "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"}, "accrualPick": {"asOf": "Sun Dec 6, 2026, 8:09 AM CT", "picks": [{"broker": "Schwab", "symbol": "GOOGL", "price": "$285.39", "reason": "Still the cleanest live setup in the Schwab pool on Friday\u2019s close: 7.6% off its 90-day low and 8.3% below its 50-day average at $285.39, RSI 45, after Friday\u2019s 2.2% drop. AMZN is the runner-up, 8.1% off its low but only just under its 50-day average; UAMY sits far deeper under its average but keeps falling with no sign of stabilizing."}, {"broker": "eTrade", "symbol": "PFE", "price": "$28.86", "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell again Friday with no bottom signal yet, and ANT can\u2019t be scored on the setup \u2014 only 11 days of trading history, already at its high."}, {"broker": "Merrill Lynch", "symbol": "GOOGL", "price": "$285.39", "reason": "The same GOOGL setup leads at Merrill Lynch: 7.6% off its 90-day low, 8.3% below its 50-day average, RSI 45. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; nothing else in the Merrill pool is basing as close to its lows."}]}, "deepDive": {"paragraphs": ["Ask cosmologists the simplest question in their science \u2014 how fast is the universe expanding right now? \u2014 and you will get two different answers, each delivered with confidence, each backed by years of careful work, and each incompatible with the other. Measure the expansion from the faint afterglow of the Big Bang and you get about 67 kilometres per second for every megaparsec of distance. Measure it directly, by gauging the distances to galaxies in the nearby universe, and you get about 73. The gap is roughly 9 percent, and the error bars on both numbers have shrunk to about 1 percent, so the disagreement now stands at five standard deviations or more \u2014 far too large to be a statistical fluke. This is the Hubble tension, and after a decade of scrutiny it has become the most consequential open problem in cosmology: either one of the measurements harbours a subtle error nobody has found yet, or the standard model of the universe is missing a piece of physics.", "The number at the centre of the dispute is the Hubble constant, written H0. It is the present-day expansion rate of the universe, expressed as a recession speed per unit of distance: a galaxy one megaparsec away \u2014 a megaparsec is 3.26 million light-years \u2014 recedes at H0 kilometres per second, a galaxy twice as far recedes twice as fast, and so on. The relation, Hubble's law, was discovered by Edwin Hubble in 1929, when he found that the farther away a galaxy is, the faster it appears to be moving away from us. H0 is more than a curiosity. It sets the scale of the universe, fixes the age of the cosmos, and anchors every distance measurement in astronomy, from the size of the observable universe to the brightness of distant supernovae used to study dark energy. Get it wrong by 9 percent and the age of the universe shifts by more than a billion years.", "The argument over H0 is nearly a century old. Hubble's own first estimate, around 500 km/s/Mpc, was far too high, because he mistook bright star clusters for individual stars and underestimated distances. For most of the twentieth century the field was split between camps favouring roughly 50 and roughly 100, a factor-of-two dispute that was only settled when the Hubble Space Telescope was built, in part, to resolve it. The telescope's Key Project, published in 2001 under Wendy Freedman, gave 72 \u00b1 8 km/s/Mpc \u2014 a landmark result with a 10 percent uncertainty. What nobody expected was that the next generation of measurements would drive the uncertainty down to 1 percent and, in doing so, split the answer in two.", "The first route to H0 starts at the beginning. About 380,000 years after the Big Bang, the universe cooled enough for atoms to form, and the light that had been trapped in the hot plasma was released. That light is still visible today as the cosmic microwave background, or CMB, a nearly uniform glow across the sky at a temperature of 2.7 degrees above absolute zero. Before atoms formed, sound waves rippled through the plasma, and the distance those waves could travel before freezing in \u2014 the sound horizon, about 150 megaparsecs \u2014 was stamped onto the CMB as a characteristic size of its hot and cold spots, roughly one degree across on the sky. Measure the apparent size of those spots precisely, as the European Space Agency's Planck satellite did in its 2018 analysis, and you can work backwards through the standard cosmological model, Lambda-CDM, to infer the expansion rate today: 67.4 \u00b1 0.5 km/s/Mpc. Note the word infer. The CMB does not measure today's expansion directly; it measures the early universe, and the model translates that into H0. If the model is wrong in some detail, the translation is wrong.", "The second route is the cosmic distance ladder, a chain of methods that climbs, rung by rung, from the solar neighbourhood out to the expanding universe. The first rungs are geometric: parallax measurements from the Gaia satellite, the water-maser disc orbiting the black hole in the galaxy NGC 4258, whose distance is measured by pure geometry, and eclipsing binary stars in the Large Magellanic Cloud. Those calibrate Cepheid variable stars, whose pulsation period is tied to their true brightness by a law discovered by Henrietta Leavitt in 1912. Cepheids, in turn, calibrate Type Ia supernovae \u2014 exploding white dwarf stars bright enough to be seen halfway across the observable universe, in galaxies far enough away that cosmic expansion dominates their motion. The SH0ES team, led by Adam Riess, spent more than a thousand Hubble orbits observing Cepheids in 42 supernova host galaxies and reported in 2022 a value of 73.04 \u00b1 1.04 km/s/Mpc, a full five standard deviations from Planck. Adding the Small Magellanic Cloud as a fourth geometric anchor in 2024 gave 73.17 \u00b1 0.86, a 5.8-sigma discrepancy.", "Put the two numbers side by side and the scale of the problem is stark. The early-universe value is 67.4; the late-universe value is 73.0; the difference, about 5.6 km/s/Mpc, is nearly ten times the combined uncertainty. This is not a case of sloppy work on either side. Both measurements have been refined, re-analysed and independently reproduced for a decade, and the tension has grown as the error bars have shrunk \u2014 the opposite of what happens when a discrepancy is caused by noise. In April 2026 the community took stock in a remarkable consensus exercise: the Local Distance Network, a collaboration of 117 astronomers led by Stefano Casertano and Antonella Nota, combined every local distance method \u2014 Cepheids, the tip of the red giant branch, Mira variables, masers, supernovae, surface brightness fluctuations, the Tully-Fisher relation and more \u2014 into a single covariance-weighted value of 73.50 \u00b1 0.81 km/s/Mpc, a precision of 1.1 percent. It stands 7.1 standard deviations from the combined CMB value of the three microwave-background experiments. Removing any single method barely moves the result.", "For years the most plausible suspect was a flaw in the ladder itself, and the most specific version of that suspicion concerned Cepheids. In distant galaxies, Cepheids sit in crowded star fields, and the Hubble Space Telescope's infrared camera cannot always separate a Cepheid from its neighbours. Blended light would make a Cepheid look brighter than it is, its distance would be underestimated, and H0 would come out too high \u2014 exactly the direction of the discrepancy. The James Webb Space Telescope, with its far sharper infrared vision, was the obvious judge, and it has now ruled. In 2023 the SH0ES team re-observed more than 330 Cepheids in NGC 4258 and the supernova host NGC 5584 with Webb: the scatter in the Cepheid brightness relation fell from 0.45 to 0.17 magnitudes, and the Webb and Hubble calibrations agreed to within a few hundredths of a magnitude. A 2024 follow-up with more than 1,000 Cepheids in NGC 4258 and five supernova host galaxies found a mean difference of minus 0.01 \u00b1 0.03 magnitudes and rejected unrecognised crowding as the cause of the tension at 8.2 standard deviations. A cross-check the same year using Webb observations of Cepheids, red giants and carbon stars in the same galaxies gave 73.4, 72.2 and 72.1 respectively \u2014 all consistent with Hubble's ladder. In 2025 the SH0ES team's Webb-based update put the local value at 73.49 \u00b1 0.93. The ladder, at least as far as Webb can test it, is holding.", "But the local camp is not unanimous, and the dissent matters. The Chicago-Carnegie Hubble Program, led by Wendy Freedman, calibrates supernovae not with Cepheids but with the tip of the red giant branch \u2014 the point at which an ageing red giant's helium core ignites and the star reaches a predictable peak brightness \u2014 and with JAGB stars, carbon-rich giants whose brightness is also standard. Its 2025 status report, using Hubble and Webb data with 24 supernova calibrators, gave 70.39 \u00b1 1.22 (statistical) \u00b1 1.33 (systematic) km/s/Mpc, with the Webb-only subsets lower still: 68.81 for the red giant branch and 67.80 for JAGB. Freedman's team concludes its results are consistent with the standard model and that no new physics is needed. Here is the subtlety that keeps the debate honest: the two teams' distance measurements to the same galaxies agree to about 1 percent. The disagreement is not in the telescope data but in the calibration \u2014 how the zero points of the different stellar yardsticks are tied together, how dust is corrected for, and which supernova sample is used. It is a genuine scientific dispute between careful groups, and it is one reason the tension cannot yet be declared a proven failure of the standard model.", "Meanwhile the early-universe side has only strengthened. In 2025 the Atacama Cosmology Telescope released its sixth data set, ACT DR6, mapping the microwave background over 19,000 square degrees with polarisation noise three times lower than Planck's. Combined with Planck, CMB lensing and the first year of DESI galaxy data, it gives 68.22 \u00b1 0.36 km/s/Mpc; adding the second DESI data release tightens that to 68.43 \u00b1 0.27. In 2026 the South Pole Telescope's SPT-3G camera published its first cosmology results from the deepest microwave-background maps ever made over its survey field: from its data alone, 66.66 \u00b1 0.60 km/s/Mpc, a 6.2-sigma disagreement with SH0ES \u2014 and because SPT is a completely independent instrument from Planck, that result ends any hope that the low value is an artefact of one satellite's systematics. Combining all three microwave-background experiments gives the tightest early-universe value yet, 67.19 \u00b1 0.38. Three telescopes, three independent analyses, one answer: about 67.", "A third, independent line of evidence comes from baryon acoustic oscillations, the same sound horizon frozen into the distribution of galaxies. The Dark Energy Spectroscopic Instrument, DESI, is mapping tens of millions of galaxies to measure that frozen ruler at many distances across cosmic time. Its first-year data, combined with the microwave background, gave 67.97 \u00b1 0.38 km/s/Mpc. Its second data release, published in 2025 and based on more than 14 million galaxies and quasars \u2014 the most precise such measurements ever made \u2014 delivered a twist: within the standard model, DESI's own preferred parameters sit 2.3 standard deviations from the microwave background's, and letting dark energy evolve with time is preferred over a constant cosmological constant at 3.1 standard deviations from DESI plus the CMB alone, rising to between 2.8 and 4.2 standard deviations once supernova data are added. That evolving-dark-energy hint is contested and may fade with more data, but if it holds, it complicates every proposed solution to the Hubble tension, because a fix that changes the early universe must now also satisfy DESI's late-universe distances.", "Beyond the two main camps, a growing set of one-step methods \u2014 measurements that skip the ladder and the microwave background alike \u2014 are filling in the middle of the picture, and so far none of them has settled the question. Time-delay cosmography, which measures H0 from the different arrival times of light from a gravitationally lensed quasar, gave 71.6 (+3.9, \u22123.3) in the TDCOSMO collaboration's 2025 analysis of eight lensed quasars, using Webb, Keck and Very Large Telescope data. The multiply imaged supernova Refsdal, whose four images appeared years apart as predicted, gave 66.6 \u00b1 3.7. Water megamasers orbiting distant black holes give 73.9 \u00b1 3.0. The gravitational-wave standard siren from the neutron-star merger GW170817 in 2017 gave roughly 70, with an uncertainty of about 10 either way. And a 2026 sound-horizon-free analysis, which deliberately threw away the sound-horizon ruler and combined DESI data with CMB lensing, galaxy lensing and supernovae, found 70.0 \u00b1 1.7. The pattern is telling: methods that do not use the distance ladder cluster between about 67 and 71, while the ladder sits at about 73.", "That pattern was formalised in a 2026 analysis of 83 sound-horizon-free measurements, which argued that the tension is better described not as early universe versus late universe, but as the distance ladder versus everything else. The 29 ladder measurements in that study averaged 72.74 \u00b1 0.40 km/s/Mpc, while the 54 methods that avoid the ladder averaged 68.67 \u00b1 0.46 \u2014 a 6.7-sigma split, which remains 4.5 sigma even after accounting for correlations between the measurements. This reframing matters, because it changes where to look for the mistake. If the problem were simply that the early universe is misunderstood, you would expect the non-ladder late-universe methods to side with the ladder. Mostly they do not. But the reframing is itself contested: the various non-ladder methods share data sets and assumptions, so their apparent agreement may be partly a shared bias, and the ladder camp points out that its own internal cross-checks \u2014 Webb versus Hubble, Cepheids versus red giants \u2014 agree with each other at the 1 percent level.", "If the discrepancy is real physics, the leading suspect is early dark energy. The idea is that a brief burst of extra energy, from a hypothetical field that was frozen in the infant universe and then decayed, sped up the expansion just before atoms formed. A faster early expansion shrinks the sound horizon, and a smaller sound horizon, plugged into the microwave-background analysis, yields a larger H0. To close the gap the extra energy would need to reach roughly 10 percent of the universe's energy budget at that moment. The status in 2025 is finely balanced: microwave-background data alone cap the early-dark-energy fraction below about 9 percent at 95 percent confidence and leave a 3.3-sigma tension; adding DESI data produces a mild preference for a fraction around 7 to 8 percent and a Hubble constant near 70 to 71, cutting the tension to roughly 2 sigma \u2014 but the preference is weak, partly a statistical artefact of how the parameter space is explored, and the model must also survive the new, sharper small-scale microwave-background data from ACT and SPT. Other proposals fare no better: changing the physics of recombination, for instance by letting the electron mass vary in the early universe, lifts H0 only to about 69.6 in ACT DR6 analyses. Late-time fixes \u2014 new kinds of dark energy acting in the recent universe \u2014 are squeezed by DESI's distance measurements. And the mundane explanations have not vanished: a subtle bias in supernova calibration, unmodelled dust, or Cepheid metallicity effects could still shift the ladder by the needed few percent, which is why both teams keep auditing each other's work.", "The stakes are larger than a single number. In the standard model, a Hubble constant of 67.4 implies a universe 13.8 billion years old; a value of 73 implies a universe closer to 13 billion years \u2014 uncomfortably close to the independently estimated ages of the oldest globular star clusters, around 13 billion years. A universe younger than its oldest stars is impossible, so the tension is also a quiet threat to the cosmic age scale. More profoundly, H0 is the one number that ties the infant universe to the present day: the microwave background tells us the expansion rate 380,000 years after the Big Bang, the ladder tells us the rate now, and the standard model is the bridge between them. If the bridge is sound, one of the measurements is wrong. If both measurements are right, the bridge is broken, and cosmology needs new physics \u2014 the first crack in a model that has otherwise survived every test thrown at it for a quarter of a century.", "What would settle it? Several instruments now coming online are designed, in part, to do exactly that. NASA's Nancy Grace Roman Space Telescope, scheduled to launch in 2027, will find thousands of Type Ia supernovae and measure Cepheids in far more galaxies than Hubble could, sharpening the ladder while testing it with new methods. The Euclid space telescope and the Vera Rubin Observatory will add enormous supernova and galaxy samples of their own. On the early-universe side, the Simons Observatory and the planned CMB-S4 experiment will map the microwave background far more precisely than Planck, pinning down the sound horizon and testing early-dark-energy models directly. Gravitational-wave standard sirens will improve steadily as the LIGO, Virgo and KAGRA detectors collect more neutron-star mergers with visible counterparts, offering a measurement that depends on neither the ladder nor the microwave background. And DESI's full survey, together with Gaia's final parallax catalogue, will tighten both the distance scale and the expansion history. A single independent measurement at 1 to 2 percent precision that lands squarely on either 67 or 73 would end the argument; so far, every new instrument has sharpened the question instead of answering it.", "As of late 2026, the honest state of play is this: two of the most careful measurement programmes in the history of astronomy disagree by 9 percent, and a decade of checking has made the disagreement worse, not better. The James Webb Space Telescope has cleared the distance ladder of its most obvious suspected error. Three microwave-background telescopes agree with each other. The middle-ground measurements mostly lean low, but not decisively. Early dark energy remains the most-studied new-physics candidate, but it has not delivered a clean win, and no single systematic error has been found on either side. The likeliest outcomes, in order, are new physics in the infant universe, an unrecognised error in one of the great measurement chains, or \u2014 now the longest odds \u2014 a statistical fluke. Whichever it is, the universe is telling cosmologists something they did not expect. The Hubble tension is not a failure of astronomy. It is astronomy working exactly as it should: two good measurements, honestly made, refusing to agree, until the universe is forced to give up its secret."], "sources": [{"label": "H0DN Collaboration \u2014 The Local Distance Network (A&A, April 2026)", "url": "https://arxiv.org/abs/2510.23823"}, {"label": "SPT-3G D1 \u2014 CMB power spectra and cosmology (Phys. Rev. D, 2026)", "url": "https://arxiv.org/abs/2506.20707v2"}, {"label": "ACT DR6 \u2014 Power spectra, likelihoods and \u039bCDM parameters (JCAP, 2025)", "url": "https://arxiv.org/abs/2503.14452"}, {"label": "Freedman et al. \u2014 CCHP status report, TRGB/JAGB with HST and JWST (2025)", "url": "https://arxiv.org/abs/2408.06153"}, {"label": "Riess et al. \u2014 JWST cross-check of the HST Cepheid distance ladder (2024)", "url": "https://www.alphaxiv.org/abs/2408.11770"}, {"label": "Poulin et al. \u2014 Impact of ACT DR6 and DESI DR2 for Early Dark Energy (2025)", "url": "https://arxiv.org/abs/2505.08051"}, {"label": "Garc\u00eda Escudero et al. \u2014 Sound-horizon-agnostic H0 from DESI DR2 BAO and CMB lensing (ApJL, 2026)", "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae40bf/pdf"}, {"label": "Dissecting the Hubble tension \u2014 sound-horizon-free H0 measurements (2026)", "url": "https://arxiv.org/html/2601.00650v1"}], "title": "The Hubble Tension: Why the Universe Won't Agree on How Fast It's Expanding"}}
+{
+ "version": 151,
+ "asOf": "Sun Dec 6, 2026, 5:08 PM CT",
+ "edition": "weekend",
+ "breaking": [
+  {
+   "tag": "World",
+   "headline": "Eisenkot says he has formed a new government in Israel, set to unseat Netanyahu",
+   "fact": "Israeli opposition leader Gadi Eisenkot told President Isaac Herzog on Sunday he has formed a government, hours before his midnight deadline to do so. A Knesset confidence vote in the coming days will decide whether Benjamin Netanyahu, Israel's longest-serving prime minister, is unseated after the inconclusive Oct. 27 election. (Reuters)",
+   "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06/"
+  },
+  {
+   "tag": "World",
+   "headline": "Barrick suspends Reko Diq operations after eight hostages killed in Pakistan mine attack",
+   "fact": "Militants killed eight hostages — four Barrick employees and four contractors, including one Australian and two South Africans — at the Reko Diq copper-gold project in Balochistan, and Barrick has suspended all work at one of the world's largest undeveloped copper-gold deposits. All seven attackers were killed and more than 1,300 staff were evacuated. (AP)",
+   "url": "https://www.wuot.org/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+  },
+  {
+   "tag": "World",
+   "headline": "Nigeria Plateau attacks death toll rises to 80, local officials say",
+   "fact": "Local officials now put the toll from the Dec. 3–4 attacks on villages in Plateau State's Barkin Ladi area at 80, up from 30 first reported, with more people still missing and over 1,000 homes, churches and food barns razed. The Red Cross confirmed 64 dead and Amnesty International put the toll at 72. (Reuters)",
+   "url": "https://political.org/2026/12/06/death-toll-in-nigerias-plateau-state-attacks-rises-to-80-local-official-and-youth-group-say/"
+  }
+ ],
+ "markets": [
+  {
+   "label": "S&P 500",
+   "value": "7,297.07",
+   "change": "-108.91",
+   "pct": "-1.47%",
+   "dir": "down",
+   "spark": [
+    7623.68,
+    7676.77,
+    7722.6,
+    7743.98,
+    7720.39,
+    7580.07,
+    7541.4,
+    7568.92,
+    7688.62,
+    7353.73,
+    7376.86,
+    7549.94,
+    7520.93,
+    7619.38,
+    7592.4,
+    7561.67,
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07
+   ]
+  },
+  {
+   "label": "NASDAQ",
+   "value": "24,186.78",
+   "change": "-586.24",
+   "pct": "-2.37%",
+   "dir": "down",
+   "spark": [
+    25955.34,
+    26169.38,
+    26477.81,
+    26549.85,
+    26184.72,
+    25437.0,
+    25164.31,
+    25372.01,
+    25736.51,
+    24315.0,
+    24579.43,
+    25253.14,
+    25065.87,
+    25466.19,
+    25366.09,
+    25136.27,
+    24509.76,
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.21,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78
+   ]
+  },
+  {
+   "label": "Dow Jones",
+   "value": "50,760.79",
+   "change": "-396.08",
+   "pct": "-0.77%",
+   "dir": "down",
+   "spark": [
+    52215.16,
+    52361.58,
+    52377.57,
+    52475.1,
+    52342.56,
+    51770.31,
+    51983.98,
+    51786.72,
+    53356.12,
+    51523.06,
+    51285.73,
+    52389.75,
+    52231.89,
+    52486.49,
+    52297.09,
+    52347.55,
+    51608.17,
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50774.94,
+    50823.73,
+    50935.33,
+    51257.32,
+    51156.87,
+    50760.79
+   ]
+  },
+  {
+   "label": "VIX",
+   "value": "21.67",
+   "change": "+3.21",
+   "pct": "+17.39%",
+   "dir": "up",
+   "spark": [
+    18.39,
+    17.52,
+    16.91,
+    17.2,
+    19.42,
+    21.15,
+    20.83,
+    16.61,
+    28.18,
+    25.64,
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67
+   ]
+  },
+  {
+   "label": "10-Yr Treasury",
+   "value": "5.02%",
+   "change": "-0.05",
+   "pct": "-1.06%",
+   "dir": "down",
+   "spark": [
+    4.99,
+    4.99,
+    4.99,
+    5.05,
+    4.99,
+    4.93,
+    4.89,
+    4.95,
+    4.89,
+    4.84,
+    4.86,
+    4.86,
+    4.98,
+    5.0,
+    5.1,
+    5.15,
+    5.12,
+    5.1,
+    5.07,
+    5.05,
+    4.91,
+    4.92,
+    4.9,
+    4.85,
+    4.94,
+    4.92,
+    5.05,
+    5.08,
+    5.08,
+    5.02
+   ]
+  },
+  {
+   "label": "WTI Crude",
+   "value": "$83.07",
+   "change": "-1.29",
+   "pct": "-1.53%",
+   "dir": "down",
+   "spark": [
+    103.27,
+    101.76,
+    99.9,
+    102.78,
+    102.0,
+    104.12,
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.07
+   ]
+  },
+  {
+   "label": "Brent Crude",
+   "value": "$91.44",
+   "change": "-1.50",
+   "pct": "-1.61%",
+   "dir": "down",
+   "spark": [
+    116.72,
+    115.81,
+    113.88,
+    115.32,
+    114.88,
+    117.64,
+    104.77,
+    103.6,
+    94.62,
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.44
+   ]
+  }
+ ],
+ "marketsNote": "",
+ "watchlist": [
+  {
+   "ticker": "AIL.F",
+   "name": "Air Liquide",
+   "link": "https://finance.yahoo.com/quote/AI.PA",
+   "risk": 2,
+   "price": "$209.82",
+   "change": "-0.21%",
+   "dir": "down",
+   "blurb": "Air Liquide eased 0.2% in Paris to €194.26, worth $209.82 at the ECB's Dec 4 rate of 1.0801, and held near its high while Wall Street sank on the weak jobs report and the Nvidia rout. Industrial-gas demand stays steady into year-end, and Deutsche Bank's €212 target and Buy rating still stand. The Fed's Dec 9 decision and next week's European data are the next markers for the shares.",
+   "spark": [
+    190.32,
+    191.96,
+    192.28,
+    192.04,
+    193.32,
+    194.66,
+    194.26
+   ],
+   "subTag": "€194.26 × 1.0801 (ECB Dec 4)",
+   "yieldTag": null,
+   "pct": "-0.21%"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "link": "https://finance.yahoo.com/quote/ANT",
+   "risk": 4,
+   "price": "$126.00",
+   "change": "+4.10%",
+   "dir": "up",
+   "blurb": "Anthropic jumped 4.1% to $126.00 on Friday, defying the chip rout to close at a fresh high ahead of its Dec 21 Nasdaq-100 debut. The shares have run from the $80s to $126 in two weeks on AI-infrastructure optimism, and index funds will need to own it by Dec 21. Friday's rally shows the inclusion bid beating the sector's worst day in weeks; watch whether it holds above $120.",
+   "spark": [
+    82.79,
+    91.88,
+    106.45,
+    110.76,
+    111.78,
+    121.04,
+    126.0
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+4.10%"
+  },
+  {
+   "ticker": "BIL",
+   "name": "SPDR Bloomberg 1-3 Mo T-Bill",
+   "link": "https://finance.yahoo.com/quote/BIL",
+   "risk": 0,
+   "price": "$91.44",
+   "change": "+0.03%",
+   "dir": "up",
+   "blurb": "BIL ticked up to $91.44 on Friday, quiet while stocks sold off, with its distribution yield now 3.69% after the $0.30 payout that went ex-dividend Dec 1. The fund holds 1–3 month Treasury bills, so it keeps paying monthly as the Fed debates its next move on Dec 9. With the 10-year yield easing to 5.02% on the soft jobs report, BIL remains the parking spot for cash waiting on a better entry.",
+   "spark": [
+    91.64,
+    91.67,
+    91.67,
+    91.39,
+    91.39,
+    91.41,
+    91.44
+   ],
+   "subTag": "$0.30 dist., ex Dec 1",
+   "yieldTag": "Dist. yield 3.69%",
+   "pct": "+0.03%"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "link": "https://finance.yahoo.com/quote/GOOGL",
+   "risk": 3,
+   "price": "$285.39",
+   "change": "-2.17%",
+   "dir": "down",
+   "blurb": "Alphabet fell 2.2% to $285.39 on Friday as the AI rout deepened — the Nasdaq slid 2.4% after the Journal reported OpenAI ended November about 20% short of its revenue target. Google's own AI business keeps growing, but the whole sector is being repriced on monetization doubts. The shares now sit 8.3% under their 50-day average, the Dec 1 buy zone still open; the Dec 9 Fed decision is the next test.",
+   "spark": [
+    273.1,
+    274.96,
+    295.16,
+    299.98,
+    291.63,
+    291.71,
+    285.39
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-2.17%"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "link": "https://finance.yahoo.com/quote/LLY",
+   "risk": 3,
+   "price": "$1,424.07",
+   "change": "+2.38%",
+   "dir": "up",
+   "blurb": "Eli Lilly rose 2.4% to $1,424.07 on Friday, a big winner as money rotated out of chips into defensive growth. The GLP-1 franchise keeps compounding, and the shares have now recovered most of their autumn pullback. Friday's gain came on a day the S&P fell 1.5%, a sign of how crowded the AI trade had become. Watch for year-end guidance and what the Dec 9 Fed decision does to growth valuations.",
+   "spark": [
+    1392.22,
+    1392.38,
+    1394.32,
+    1376.94,
+    1410.55,
+    1390.95,
+    1424.07
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+2.38%"
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "link": "https://finance.yahoo.com/quote/LNG",
+   "risk": 3,
+   "price": "$324.61",
+   "change": "+0.34%",
+   "dir": "up",
+   "blurb": "Cheniere edged up 0.3% to $324.61 on Friday, holding near its highs while the market sold off, with natural gas steady and LNG export demand firm. The shares have climbed from near $302 a week ago on strong contracting and winter demand. Energy was one of the few sectors to hold up as oil slipped and the AI rout spread. Watch for winter demand and any new long-term offtake announcements.",
+   "spark": [
+    301.99,
+    305.04,
+    311.16,
+    320.22,
+    326.09,
+    323.51,
+    324.61
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.34%"
+  },
+  {
+   "ticker": "SWVXX",
+   "name": "Schwab Value Advantage MF",
+   "link": null,
+   "risk": 1,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "Schwab's money fund holds its $1.00 price with a 7-day yield of 3.83%, published Dec 3, as cash keeps earning while stocks churn. The yield tracks the Fed's policy rate, so Wednesday's Dec 9 decision is the next thing that matters — a hike would lift it, a pause would hold it near here. For now it pays to wait: the fund keeps compounding while the market decides whether the AI rout has further to run.",
+   "spark": null,
+   "subTag": "Yield published Dec 3 (Schwab)",
+   "yieldTag": "7-day yield 3.83%",
+   "pct": ""
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "link": "https://finance.yahoo.com/quote/NVDA",
+   "risk": 3,
+   "price": "$138.81",
+   "change": "-7.81%",
+   "dir": "down",
+   "blurb": "Nvidia sank 7.8% to $138.81, the AI selloff's epicenter, after Semafor reported a possible 10-Q filing delay and the Journal said OpenAI ended November about 20% short of its revenue target. The Senate chip-smuggling probe adds a second overhang, with Lutnick given until Dec 17 to appear. The stock has surrendered its November gains; the Dec 9 Fed decision and Broadcom's results are the next tests.",
+   "spark": [
+    149.3,
+    150.49,
+    152.55,
+    156.67,
+    151.72,
+    150.57,
+    138.81
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-7.81%"
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "link": "https://finance.yahoo.com/quote/PFE",
+   "risk": 2,
+   "price": "$28.86",
+   "change": "+1.91%",
+   "dir": "up",
+   "blurb": "Pfizer rose 1.9% to $28.86 on Friday, a quiet winner on a brutal day for growth, as investors rotated toward dividend payers — the yield is near 6%. The shares are basing right on their 50-day average, 15.9% off the 90-day low, after months of drift. Friday's gain came with no company news, just rotation away from AI. Watch for pipeline updates and whether the defensive bid holds if the Fed hikes Dec 9.",
+   "spark": [
+    28.46,
+    28.52,
+    28.59,
+    28.27,
+    28.61,
+    28.32,
+    28.86
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+1.91%"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "link": "https://finance.yahoo.com/quote/RKLB",
+   "risk": 4,
+   "price": "$55.93",
+   "change": "-6.98%",
+   "dir": "down",
+   "blurb": "Rocket Lab fell 7.0% to $55.93 on Friday, swept up in the broad growth selloff even as its launch business keeps winning work. The shares remain well above their 90-day low after a steep autumn climb, and Starship Flight 16 still has no official date — SpaceX's next test flight is targeted for late December. Watch for Rocket Lab's next launch manifest updates and whether the stock finds support near $55.",
+   "spark": [
+    47.02,
+    50.88,
+    54.27,
+    58.19,
+    58.56,
+    60.13,
+    55.93
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-6.98%"
+  },
+  {
+   "ticker": "RITM",
+   "name": "Rithm Capital",
+   "link": "https://finance.yahoo.com/quote/RITM",
+   "risk": 4,
+   "price": "$8.41",
+   "change": "+0.00%",
+   "dir": "flat",
+   "blurb": "RITM Capital was flat at $8.41 on Friday, one of the few chips to sit out the selloff, with its near-12% dividend yield cushioning the tape. The mortgage REIT has drifted lower as rates stayed high, and the 10-year yield's dip to 5.02% on the soft jobs report offers a little relief. Watch the Dec 9 Fed decision: a hike would pressure book value, while a pause could steady the shares into year-end.",
+   "spark": [
+    8.92,
+    9.0,
+    8.68,
+    8.69,
+    8.47,
+    8.41,
+    8.41
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.00%"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "link": "https://finance.yahoo.com/quote/SPCX",
+   "risk": 4,
+   "price": "$132.01",
+   "change": "-4.85%",
+   "dir": "down",
+   "blurb": "SpaceX fell 4.9% to $132.01 on Friday in the broad growth rout, though nothing about the company's own news changed — Starship Flight 16 still awaits an official date, with tracker sites pointing to late December. The shares sit 8.8% under their 50-day average after a strong autumn run. Watch for a Flight 16 date announcement and any new Starlink deployment news to steady the tape.",
+   "spark": [
+    127.44,
+    133.59,
+    137.92,
+    137.5,
+    139.87,
+    138.74,
+    132.01
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-4.85%"
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "link": "https://finance.yahoo.com/quote/TFC",
+   "risk": 3,
+   "price": "$46.10",
+   "change": "-0.65%",
+   "dir": "down",
+   "blurb": "Truist slipped 0.7% to $46.10 on Friday, holding up far better than the growth names as banks weathered the selloff. The shares pay a dividend near 4.5% and have been range-bound through the autumn while the Fed's path stayed unclear. Friday's soft jobs report complicates the Dec 9 hike decision, which matters for bank margins. Watch for the Fed's decision and any year-end loan-growth commentary.",
+   "spark": [
+    47.89,
+    48.5,
+    47.85,
+    47.19,
+    47.28,
+    46.4,
+    46.1
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-0.65%"
+  },
+  {
+   "ticker": "UAMY",
+   "name": "U.S. Antimony",
+   "link": "https://finance.yahoo.com/quote/UAMY",
+   "risk": 5,
+   "price": "$2.39",
+   "change": "-7.72%",
+   "dir": "down",
+   "blurb": "U.S. Antimony plunged 7.7% to $2.39 on Friday, the day's worst chip, as the small-cap rout hit the speculative names hardest. The shares now sit 22.6% under their 50-day average and just 9.6% off the 90-day low, with RSI at 33 — oversold, but still falling with no sign of stabilizing. Antimony supply news and any defense-contract headlines remain the catalysts that could turn it.",
+   "spark": [
+    2.21,
+    2.26,
+    2.32,
+    2.58,
+    2.65,
+    2.59,
+    2.39
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-7.72%"
+  },
+  {
+   "ticker": "UEC",
+   "name": "Uranium Energy",
+   "link": "https://finance.yahoo.com/quote/UEC",
+   "risk": 5,
+   "price": "$6.08",
+   "change": "-5.59%",
+   "dir": "down",
+   "blurb": "Uranium Energy fell 5.6% to $6.08 on Friday, caught in the growth selloff despite steady uranium fundamentals and the nuclear-expansion theme behind the shares. The stock sits 19.4% under its 50-day average and 14.7% off the 90-day low, basing after a strong autumn run. Watch for reactor and SMR approval news and any government uranium-buying headlines to revive the trade.",
+   "spark": [
+    5.69,
+    5.98,
+    6.18,
+    6.39,
+    6.38,
+    6.44,
+    6.08
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-5.59%"
+  },
+  {
+   "ticker": "VI5TC",
+   "name": "VI5TC (est.)",
+   "link": null,
+   "risk": 3,
+   "price": "$149.99 (est.)",
+   "change": "-1.47%",
+   "dir": "down",
+   "blurb": "The S&P 500 index fund estimate slipped 1.5% to $149.99, tracking the index's 1.5% drop to 7,297 on the weak jobs report and the AI rout. The estimate is anchored to the S&P close, so it moves with the market, not with fund flows. Friday's selloff was the market's worst day in weeks, led by Nvidia's 7.8% plunge. The Dec 9 Fed decision is the next catalyst for the index.",
+   "spark": [
+    147.64,
+    150.0,
+    150.97,
+    152.19,
+    152.13,
+    152.23,
+    149.99
+   ],
+   "subTag": "S&P 500-anchored estimate",
+   "yieldTag": null,
+   "pct": "-1.47%"
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "link": "https://finance.yahoo.com/quote/VLO",
+   "risk": 3,
+   "price": "$356.38",
+   "change": "-0.13%",
+   "dir": "down",
+   "blurb": "Valero was nearly flat at $356.38 on Friday, shrugging off the rout as refining margins held and oil eased modestly. The shares have climbed from near $323 a week ago on strong crack spreads and steady fuel demand. Energy was a rare pocket of calm while chips and growth sold off hard. Watch for winter fuel demand, inventories, and whether the crack spreads hold their strength.",
+   "spark": [
+    323.0,
+    329.39,
+    339.65,
+    351.43,
+    356.72,
+    356.86,
+    356.38
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-0.13%"
+  },
+  {
+   "ticker": "VTTHX",
+   "name": "Vanguard Target Ret 2035",
+   "link": "https://finance.yahoo.com/quote/VTTHX",
+   "risk": 3,
+   "price": "$29.06",
+   "change": "+0.17%",
+   "dir": "up",
+   "blurb": "Vanguard's Target Retirement 2035 fund held at a $29.06 NAV as of Dec 3, the latest published price, while Friday's selloff hit stocks after the close. The fund's balanced stock-and-bond mix cushions single-day moves, and its glide path keeps shifting toward bonds as 2035 nears. Friday's jobs miss and the Dec 9 Fed decision will shape the bond side of the mix. The next NAV posts after Monday's close.",
+   "spark": [
+    28.43,
+    28.45,
+    28.75,
+    28.91,
+    28.99,
+    29.01,
+    29.06
+   ],
+   "subTag": "NAV as of Dec 3",
+   "yieldTag": null,
+   "pct": "+0.17%"
+  },
+  {
+   "ticker": "VUSXX",
+   "name": "Vanguard Treasury MMF",
+   "link": null,
+   "risk": 0,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "Vanguard's Treasury money fund holds its $1.00 price with a 7-day yield of 4.03%, published Dec 3, the highest of the cash options on the page. It owns only Treasury bills, so it carries no credit risk while stocks sell off and the Fed weighs its Dec 9 move. The yield will follow the Fed's decision — a hike lifts it, a pause holds it. It remains the parking spot for cash waiting on a better entry.",
+   "spark": null,
+   "subTag": "Yield published Dec 3 (Vanguard)",
+   "yieldTag": "7-day yield 4.03%",
+   "pct": ""
+  }
+ ],
+ "cdRates": {
+  "boxes": [
+   {
+    "callable": {
+     "etrade": "5.05% Central Bk Little Rock",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.20%* Morgan Stanley (semi-annual)"
+    },
+    "noncall": {
+     "etrade": "5.00% Wells Fargo",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.00% Wells Fargo"
+    },
+    "term": "3-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.25% First Natl Bk Williamson",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.15% Farmers & Merchants Bk"
+    },
+    "noncall": {
+     "etrade": "5.05% Wells Fargo",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.10% Wells Fargo"
+    },
+    "term": "5-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": null,
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": null
+    },
+    "noncall": {
+     "etrade": null,
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.25%* Versabank USA (semi-annual)"
+    },
+    "term": "10-Year CDs"
+   }
+  ],
+  "footnote": "",
+  "ratesAsOf": "Schwab Fri, Dec 4, 2026 · eTrade Fri, Nov 27, 2026"
+ },
+ "hormuz": {
+  "items": [
+   {
+    "headline": "Latest from the Strait",
+    "body": "CENTCOM dared Tehran to try breaking the blockade on Friday, with spokesman Capt. Tim Hawkins saying Iranian forces “haven't broken it over that seven months” and “I like to see them try.” The New York Times reports fighting over the strait has reached its highest intensity since the summer, with Iranian forces attacking at least 15 commercial vessels in the second half of November and U.S. forces intercepting roughly a dozen Iranian drones a day on average. No Iranian crude is getting past the blockade — Kpler counts no export loadings since Aug. 24 — while Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports, with about two-thirds of the oil moving under U.S. protection. (CENTCOM / NYT / Rystad)"
+   }
+  ],
+  "stats": ""
+ },
+ "podcast": {
+  "name": "Sean's Podcast",
+  "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
+  "rss": "https://tv.seiver.me/seans-podcast.xml",
+  "latestTitle": "Sean's Podcast 2026-12-06 09:13",
+  "latestDate": "Sunday, December 6, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3",
+  "duration": "39 minutes",
+  "cover": "https://tv.seiver.me/podcast/cover.jpg",
+  "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-05 10:39",
+    "date": "Saturday, December 5, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg",
+    "duration": "16 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-04 09:15",
+    "date": "Friday, December 4, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-04.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-04.jpg",
+    "duration": "13 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-03 09:10",
+    "date": "Thursday, December 3, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-03.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-03.jpg",
+    "duration": "12 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-02 09:18",
+    "date": "Wednesday, December 2, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-02.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-02.jpg",
+    "duration": "21 minutes"
+   }
+  ],
+  "latestHighlight": "Today's Deep Dive is on the Hubble tension"
+ },
+ "aiModels": [
+  {
+   "model": "Nemotron 3.5 Bolt 74B",
+   "maker": "NVIDIA",
+   "fav": true,
+   "score": 8.4,
+   "context": "Up to 256K",
+   "release": "2026-10-15",
+   "license": "OpenMDW-1.1",
+   "hw": "NVIDIA GPU (Spark-class)",
+   "run": "llama.cpp (GGUF) / vLLM",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+   "size": "74B (9B active) · ~24GB",
+   "speed": "~84"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "maker": "Thinking Machines Lab",
+   "score": 8.1,
+   "context": "Up to 1M (advertised)",
+   "release": "2026-11-20",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 32GB+ class",
+   "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, but most tokens burn on hidden reasoning.",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
+  },
+  {
+   "model": "Nemotron 3 Super 120B",
+   "maker": "NVIDIA",
+   "size": "120B (12B active) · ~80GB NVFP4",
+   "score": 7.8,
+   "context": "Up to 1M (256K default)",
+   "release": "2026-03-11",
+   "license": "NVIDIA Nemotron Open Model License",
+   "hw": "NVIDIA GPU — DGX Spark documented",
+   "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
+   "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "speed": "~33"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "maker": "OpenAI",
+   "size": "117B (5.1B active) · ~65GB",
+   "score": 7.4,
+   "context": "128K",
+   "release": "2025-08-05",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 80GB class",
+   "run": "Ollama / LM Studio / vLLM",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "url": "https://huggingface.co/openai/gpt-oss-120b",
+   "speed": "~60"
+  },
+  {
+   "model": "Amazon Ergo 1.0",
+   "maker": "Amazon (FMR)",
+   "size": "1.1T (55B active) · 626GB (4-bit)",
+   "score": 5.0,
+   "speed": "—",
+   "context": "1M",
+   "release": "2026-12-01",
+   "license": "Amazon Ergo Open-Weights License",
+   "hw": "Multi-GPU server (Trainium3 optimized)",
+   "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
+   "notes": "The week's big US open release — frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo"
+  }
+ ],
+ "aiHardware": [
+  {
+   "box": "Surface RTX Spark Dev Box",
+   "maker": "Microsoft",
+   "fav": true,
+   "score": 8.6,
+   "chip": "NVIDIA N1X (RTX Spark)",
+   "memory": "128GB unified",
+   "bandwidth": "~300 GB/s",
+   "storage": "2TB",
+   "os": "Windows 11 Pro",
+   "price": "$5,999",
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+  },
+  {
+   "box": "Framework Desktop 192GB",
+   "maker": "Framework",
+   "score": 7.9,
+   "chip": "AMD Ryzen AI Max+ PRO 495",
+   "memory": "192GB unified",
+   "bandwidth": "~273 GB/s",
+   "storage": "Configurable",
+   "os": "Windows 11 (DIY install)",
+   "price": "$6,799 DIY",
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+  },
+  {
+   "box": "AI Workstation 300",
+   "maker": "Corsair",
+   "score": 7.0,
+   "chip": "AMD Ryzen AI Max+ 395",
+   "memory": "128GB (96GB to GPU)",
+   "bandwidth": "256 GB/s",
+   "storage": "1TB",
+   "os": "Windows 11 Home",
+   "price": "$3,999.99",
+   "notes": "Cheapest US-company route to a 128GB Windows box — on a Black Friday-week sale at $3,999.99 against a $4,799.99 list, so the price may not hold. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+  }
+ ],
+ "readiness": {
+  "score": 76,
+  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+ },
+ "buildStack": {
+  "pieces": [
+   {
+    "piece": "Hardware",
+    "pick": "Surface RTX Spark Dev Box (Microsoft)",
+    "status": "★ Frontrunner — watching price",
+    "cost": "$5,999"
+   },
+   {
+    "piece": "Operating system",
+    "pick": "Windows 11 Pro",
+    "status": "Comes with the box",
+    "cost": "Included"
+   },
+   {
+    "piece": "Brain, always-on",
+    "pick": "Nemotron 3.5 Bolt 74B",
+    "status": "Running favorite",
+    "cost": "$0"
+   },
+   {
+    "piece": "Brain, deep think",
+    "pick": "Nemotron 3 Super 120B",
+    "status": "Chosen",
+    "cost": "$0"
+   },
+   {
+    "piece": "Model serving",
+    "pick": "Ollama to start, llama.cpp beneath",
+    "status": "Learning route",
+    "cost": "$0"
+   },
+   {
+    "piece": "Math engine",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "status": "Confirmed Nov 24, 2026",
+    "cost": "~$400 once"
+   },
+   {
+    "piece": "Agent harness",
+    "pick": "OpenClaw / Hermes class",
+    "status": "To build & learn",
+    "cost": "$0"
+   },
+   {
+    "piece": "Memory",
+    "pick": "Local files + local search",
+    "status": "To build",
+    "cost": "$0"
+   },
+   {
+    "piece": "Safeguards",
+    "pick": "Approval gates + sandboxed tools",
+    "status": "To build",
+    "cost": "$0"
+   }
+  ],
+  "footer": "Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."
+ },
+ "portfolio": {
+  "mode": "7d",
+  "asOf": "Fri, Dec 4, 2026 close",
+  "cells": [
+   {
+    "symbol": "S&P 500",
+    "price": 7297.0698,
+    "spark": [
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "DOW",
+    "price": 50760.7891,
+    "spark": [
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "NASDAQ",
+    "price": 24186.7793,
+    "spark": [
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "GOLD",
+    "price": 3783.3,
+    "spark": [
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "GASOLINE CRACK",
+    "price": 20.3548,
+    "spark": [
+     18.8966,
+     19.5638,
+     19.8364,
+     20.0096,
+     21.1558,
+     21.1776,
+     20.3548
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "DIESEL CRACK",
+    "price": 62.17,
+    "spark": [
+     71.825,
+     72.929,
+     70.7236,
+     71.3294,
+     71.0686,
+     66.4242,
+     62.17
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "EUR/USD",
+    "price": 1.0813,
+    "spark": [
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813
+    ],
+    "fx": true,
+    "lead": true
+   },
+   {
+    "symbol": "BITCOIN",
+    "price": 42236.75,
+    "spark": [
+     59959.4844,
+     59535.6602,
+     59621.582,
+     58867.9922,
+     52760.8906,
+     45358.2891,
+     42236.75
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "AAPL",
+    "price": 345.87,
+    "spark": [
+     355.58,
+     358.54,
+     354.0,
+     351.19,
+     350.95,
+     346.85,
+     345.87
+    ]
+   },
+   {
+    "symbol": "AIL.F",
+    "price": 209.8202,
+    "spark": [
+     205.5646,
+     207.336,
+     207.6816,
+     207.4224,
+     208.8049,
+     210.2523,
+     209.8202
+    ]
+   },
+   {
+    "symbol": "AMGN",
+    "price": 485.35,
+    "spark": [
+     469.24,
+     474.08,
+     466.52,
+     466.63,
+     482.4,
+     477.52,
+     485.35
+    ]
+   },
+   {
+    "symbol": "AMZN",
+    "price": 254.52,
+    "spark": [
+     244.43,
+     254.12,
+     258.74,
+     262.48,
+     262.47,
+     258.78,
+     254.52
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "price": 126.0,
+    "spark": [
+     82.79,
+     91.88,
+     106.45,
+     110.76,
+     111.78,
+     121.04,
+     126.0
+    ]
+   },
+   {
+    "symbol": "ARGT",
+    "price": 69.25,
+    "spark": [
+     67.46,
+     69.83,
+     71.06,
+     70.75,
+     70.26,
+     69.07,
+     69.25
+    ]
+   },
+   {
+    "symbol": "AUGO",
+    "price": 71.56,
+    "spark": [
+     62.94,
+     68.09,
+     67.62,
+     66.74,
+     69.035,
+     71.44,
+     71.56
+    ]
+   },
+   {
+    "symbol": "BEP",
+    "price": 34.49,
+    "spark": [
+     30.45,
+     31.35,
+     32.87,
+     33.73,
+     34.51,
+     34.85,
+     34.49
+    ]
+   },
+   {
+    "symbol": "CEG",
+    "price": 248.05,
+    "spark": [
+     235.28,
+     238.1,
+     239.7,
+     253.43,
+     261.14,
+     263.5,
+     248.05
+    ]
+   },
+   {
+    "symbol": "CHKR",
+    "price": 0.337,
+    "spark": [
+     0.341,
+     0.342,
+     0.335,
+     0.343,
+     0.358,
+     0.337,
+     0.337
+    ]
+   },
+   {
+    "symbol": "CVX",
+    "price": 212.31,
+    "spark": [
+     210.95,
+     212.45,
+     211.99,
+     213.61,
+     215.67,
+     212.33,
+     212.31
+    ]
+   },
+   {
+    "symbol": "ET",
+    "price": 19.22,
+    "spark": [
+     18.81,
+     18.96,
+     19.23,
+     19.45,
+     19.72,
+     19.43,
+     19.22
+    ]
+   },
+   {
+    "symbol": "FSLR",
+    "price": 149.66,
+    "spark": [
+     147.88,
+     149.77,
+     147.97,
+     155.66,
+     151.82,
+     153.22,
+     149.66
+    ]
+   },
+   {
+    "symbol": "GE",
+    "price": 336.82,
+    "spark": [
+     316.98,
+     323.94,
+     331.7,
+     337.01,
+     338.16,
+     339.54,
+     336.82
+    ]
+   },
+   {
+    "symbol": "GEV",
+    "price": 785.17,
+    "spark": [
+     715.0,
+     735.31,
+     776.26,
+     802.72,
+     819.28,
+     841.39,
+     785.17
+    ]
+   },
+   {
+    "symbol": "GOOGL",
+    "price": 285.39,
+    "spark": [
+     273.1,
+     274.96,
+     295.16,
+     299.98,
+     291.63,
+     291.71,
+     285.39
+    ]
+   },
+   {
+    "symbol": "GOOGM",
+    "price": 42.14,
+    "spark": [
+     40.66,
+     40.81,
+     42.9,
+     43.53,
+     42.78,
+     42.82,
+     42.14
+    ]
+   },
+   {
+    "symbol": "GOOW",
+    "price": 44.432,
+    "spark": [
+     42.18,
+     42.59,
+     46.27,
+     47.07,
+     45.71,
+     45.541,
+     44.432
+    ]
+   },
+   {
+    "symbol": "JAAA",
+    "price": 50.52,
+    "spark": [
+     50.65,
+     50.69,
+     50.48,
+     50.48,
+     50.5,
+     50.49,
+     50.52
+    ]
+   },
+   {
+    "symbol": "JEPI",
+    "price": 56.76,
+    "spark": [
+     56.07,
+     56.73,
+     56.81,
+     56.79,
+     57.08,
+     57.14,
+     56.76
+    ]
+   },
+   {
+    "symbol": "JEPQ",
+    "price": 53.73,
+    "spark": [
+     52.72,
+     53.95,
+     54.55,
+     54.71,
+     54.54,
+     54.89,
+     53.73
+    ]
+   },
+   {
+    "symbol": "LLY",
+    "price": 1424.0699,
+    "spark": [
+     1392.22,
+     1392.38,
+     1394.3199,
+     1376.9399,
+     1410.55,
+     1390.95,
+     1424.0699
+    ]
+   },
+   {
+    "symbol": "LNG",
+    "price": 324.61,
+    "spark": [
+     301.99,
+     305.04,
+     311.16,
+     320.22,
+     326.09,
+     323.51,
+     324.61
+    ]
+   },
+   {
+    "symbol": "MINT",
+    "price": 100.42,
+    "spark": [
+     100.65,
+     100.66,
+     100.7,
+     100.35,
+     100.36,
+     100.4,
+     100.42
+    ]
+   },
+   {
+    "symbol": "MP",
+    "price": 39.66,
+    "spark": [
+     35.3,
+     35.81,
+     37.14,
+     39.23,
+     40.7,
+     41.82,
+     39.66
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "price": 253.34,
+    "spark": [
+     220.84,
+     228.64,
+     243.8,
+     238.53,
+     252.67,
+     245.96,
+     253.34
+    ]
+   },
+   {
+    "symbol": "MU",
+    "price": 727.08,
+    "spark": [
+     601.25,
+     646.95,
+     690.46,
+     731.58,
+     719.51,
+     761.1,
+     727.08
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "price": 138.81,
+    "spark": [
+     149.3,
+     150.49,
+     152.55,
+     156.67,
+     151.72,
+     150.57,
+     138.81
+    ]
+   },
+   {
+    "symbol": "PFE",
+    "price": 28.86,
+    "spark": [
+     28.46,
+     28.52,
+     28.59,
+     28.27,
+     28.61,
+     28.32,
+     28.86
+    ]
+   },
+   {
+    "symbol": "QQQI",
+    "price": 49.0,
+    "spark": [
+     47.36,
+     48.59,
+     49.16,
+     49.92,
+     49.75,
+     50.1,
+     49.0
+    ]
+   },
+   {
+    "symbol": "QQQY",
+    "price": 18.87,
+    "spark": [
+     18.506,
+     18.85,
+     19.1,
+     19.386,
+     19.33,
+     19.37,
+     18.87
+    ]
+   },
+   {
+    "symbol": "RITM",
+    "price": 8.41,
+    "spark": [
+     8.92,
+     9.0,
+     8.68,
+     8.69,
+     8.47,
+     8.41,
+     8.41
+    ]
+   },
+   {
+    "symbol": "RKLB",
+    "price": 55.93,
+    "spark": [
+     47.02,
+     50.88,
+     54.27,
+     58.19,
+     58.56,
+     60.13,
+     55.93
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "price": 132.01,
+    "spark": [
+     127.44,
+     133.59,
+     137.92,
+     137.5,
+     139.87,
+     138.74,
+     132.01
+    ]
+   },
+   {
+    "symbol": "SPYI",
+    "price": 50.54,
+    "spark": [
+     49.62,
+     50.42,
+     50.66,
+     51.11,
+     51.14,
+     51.145,
+     50.54
+    ]
+   },
+   {
+    "symbol": "SUN",
+    "price": 64.95,
+    "spark": [
+     62.5,
+     62.81,
+     62.58,
+     65.3,
+     65.74,
+     64.78,
+     64.95
+    ]
+   },
+   {
+    "symbol": "SWDSX",
+    "price": 19.87,
+    "spark": [
+     19.64,
+     19.83,
+     19.77,
+     19.75,
+     19.88,
+     19.9,
+     19.87
+    ]
+   },
+   {
+    "symbol": "SWSSX",
+    "price": 45.0,
+    "spark": [
+     43.86,
+     44.61,
+     44.63,
+     44.88,
+     45.13,
+     45.09,
+     45.0
+    ]
+   },
+   {
+    "symbol": "TFC",
+    "price": 46.1,
+    "spark": [
+     47.89,
+     48.5,
+     47.85,
+     47.19,
+     47.28,
+     46.4,
+     46.1
+    ]
+   },
+   {
+    "symbol": "UAMY",
+    "price": 2.39,
+    "spark": [
+     2.21,
+     2.26,
+     2.32,
+     2.58,
+     2.65,
+     2.59,
+     2.39
+    ]
+   },
+   {
+    "symbol": "UEC",
+    "price": 6.08,
+    "spark": [
+     5.69,
+     5.98,
+     6.18,
+     6.39,
+     6.38,
+     6.44,
+     6.08
+    ]
+   },
+   {
+    "symbol": "UUUU",
+    "price": 5.88,
+    "spark": [
+     5.21,
+     5.71,
+     5.91,
+     6.36,
+     6.44,
+     6.35,
+     5.88
+    ]
+   },
+   {
+    "symbol": "VI5TC",
+    "price": 149.9921,
+    "spark": [
+     147.6428,
+     150.0007,
+     150.9717,
+     152.1942,
+     152.1337,
+     152.2307,
+     149.9921
+    ],
+    "est": true
+   },
+   {
+    "symbol": "VLO",
+    "price": 356.38,
+    "spark": [
+     323.0,
+     329.39,
+     339.65,
+     351.43,
+     356.72,
+     356.86,
+     356.38
+    ]
+   },
+   {
+    "symbol": "VRTX",
+    "price": 547.34,
+    "spark": [
+     564.12,
+     534.57,
+     517.73,
+     519.73,
+     539.87,
+     532.75,
+     547.34
+    ]
+   },
+   {
+    "symbol": "VTTHX",
+    "price": 28.88,
+    "spark": [
+     28.45,
+     28.75,
+     28.91,
+     28.99,
+     29.01,
+     29.06,
+     28.88
+    ]
+   },
+   {
+    "symbol": "XOM",
+    "price": 162.3,
+    "spark": [
+     158.08,
+     160.18,
+     161.5,
+     162.11,
+     163.06,
+     161.37,
+     162.3
+    ]
+   }
+  ]
+ },
+ "weekInBrief": [
+  {
+   "headline": "Zelensky arrives in Britain for talks with PM Burnham",
+   "body": "Ukrainian President Volodymyr Zelensky arrived in Britain on Sunday, meeting Ukrainian pilots training under the UK-led Operation Interflex programme with Defence Secretary Wes Streeting. He meets Prime Minister Andy Burnham on Monday and attends the Crimea Platform parliamentary summit, with air defences, a drone deal and security guarantees on the agenda. (Reuters)",
+   "stamp": "Dec 6, 2026"
+  },
+  {
+   "headline": "Hegseth calls $1.5 trillion defence budget an 'absolute requirement'",
+   "body": "Defence Secretary Pete Hegseth used a keynote at the Reagan National Defense Forum on Saturday to press Congress to pass the administration's $1.5 trillion fiscal 2027 defence request, warning that production lines, submarine hulls and missile deliveries all depend on it. The Pentagon is running on a continuing resolution that expires Dec. 11, and the reconciliation route for $350 billion of the total effectively closes when Democrats take both chambers on Jan. 3. (Breaking Defense)",
+   "stamp": "Dec 6, 2026"
+  },
+  {
+   "headline": "Trump names UN ambassador Mike Waltz as White House press secretary",
+   "body": "President Donald Trump announced late Friday that Mike Waltz, the U.S. ambassador to the United Nations, will become White House press secretary starting Jan. 1. Waltz, a former Green Beret, Florida congressman and briefly national security adviser, fills a role vacant since October, when Katie Zacharia was fired after a single briefing. (USA Today)",
+   "stamp": "Dec 6, 2026"
+  },
+  {
+   "headline": "Five killed in blast at Russia's Sarov nuclear-weapons research centre",
+   "body": "A gunpowder charge self-detonated on Thursday evening at a conventional-munitions workshop at the All-Russian Scientific Research Institute of Experimental Physics in the closed city of Sarov, killing five employees. Russian officials say the blast hit a non-nuclear area, the fire was quickly contained, radiation levels are normal and the IAEA has been informed. (CNN)",
+   "stamp": "Dec 6, 2026"
+  }
+ ],
+ "space": [
+  {
+   "tag": "Space",
+   "headline": "Roman Space Telescope to unveil its first images on Dec. 7",
+   "body": "NASA's Nancy Grace Roman Space Telescope, launched Aug. 30 and now operating a million miles from Earth, will show its first pictures of deep space on Monday, Dec. 7. At 42 feet long — bigger than a bus — Roman will capture deep, wide, sweeping views of the universe that no telescope has managed before, though NASA has not said which stars or galaxies will appear in the debut images. (USA Today)",
+   "url": "https://atdaybreak.news/news/space-telescope-bigger-bus-will-soon-show-first/"
+  },
+  {
+   "tag": "Science",
+   "headline": "OpenAI claims the generalized Poincaré conjecture has fallen to AI",
+   "body": "OpenAI announced on Dec. 4 that its AI has disproved the generalized Poincaré conjecture, one of topology's grandest open questions, by constructing infinitely many four-dimensional spaces that are spherical in shape yet cannot be smoothly mapped onto one another. The claim, posted as six manuscripts, is not yet independently verified — though one construction was reportedly translated into the formal language Lean — and Anthropic mathematician Levent Alpöge is said to have reached similar results without posting them. (Nature)",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0"
+  },
+  {
+   "tag": "Space",
+   "headline": "Webb confirms the most distant little red dot yet, 450 million years after the Big Bang",
+   "body": "Astronomers using the James Webb Space Telescope have confirmed CW-LRD-z10, the most distant 'little red dot' found so far, seen as it was about 450 million years after the Big Bang at redshift 10.36. The tiny, compact red object — likely a young, fast-growing black hole — pushes the hunt for the first giant black holes back to the era when their seeds may have formed, though the black hole itself is not yet confirmed. (Astrophysical Journal Letters)",
+   "url": "https://nasaspacenews.com/2026/12/most-distant-little-red-dot/"
+  },
+  {
+   "tag": "Science",
+   "headline": "Eighteen new radiation-resistant bacteria species found in Antarctica",
+   "body": "Researchers have formally characterized 18 novel species of Deinococcus — one of biology's toughest bacterial genera — isolated from Antarctica's ice-free soils and polar rock surfaces. Whole-genome analysis shows the newcomers pair multi-layered DNA-repair networks with solar-powered proton pumps and CO2 capture, and more than half of their genes encode proteins with no confirmed function, a reservoir of novel cold-active enzymes. (International Journal of Systematic and Evolutionary Microbiology)",
+   "url": "https://crvscience.com/news/18-novel-antarctic-deinococcus-species"
+  }
+ ],
+ "weekendStories": [
+  {
+   "tag": "Houston",
+   "headline": "Social Good in Action hosts its 12th annual Holiday Experience for 300+ Houston children",
+   "body": "Social Good in Action will host its 12th Annual Holiday Experience on Saturday, Dec. 19, from 10:30 a.m. to 2 p.m. at 390 Glenborough Drive, with free toys, food and gifts for more than 300 children and families — plus a surprise visit from Batman and the Grinch. Founded in 2009 by Houston educator Martesha C. Lagard, the nonprofit has served more than 64,000 people across the Houston area.",
+   "source": "Social Good in Action",
+   "url": "https://sgiausa.org/2026/12/06/social-good-in-action-hosts-12th-annual-holiday-experience-free-toys-food-and-gifts-for-300-houston-children/"
+  },
+  {
+   "tag": "North Dakota",
+   "headline": "Minot giving trees aim to gift every Kalix client this Christmas",
+   "body": "Local businesses in Minot are hosting giving trees so every adult client of Kalix, the area's disability service, has a Christmas gift to open. Kalix client Kelli Sem set up the trees at four businesses — Homesteaders, First International Bank, Ryan Buick GMC and Vallely Sport and Marine — each tag carrying one client's wish list, with gifts due back by Dec. 21.",
+   "source": "Wisevoter / KX News",
+   "url": "https://wisevoter.com/world/us/nd/minot/2026/12/03/minot-giving-trees-kalix-clients-gifts"
+  },
+  {
+   "tag": "North Dakota",
+   "headline": "Magic City TubaChristmas fills Dakota Square Mall with low brass on Dec. 19",
+   "body": "Minot's TubaChristmas returns on Saturday, Dec. 19, with a free public concert at 1 p.m. in Dakota Square Mall's JCPenney Court. Tuba and euphonium players of all levels are invited to register that morning and rehearse before the concert, a holiday tradition presented with permission from the Harvey Phillips Foundation.",
+   "source": "Visit Minot",
+   "url": "https://visitminot.org/event-calendar/magic-city-tubachristmas-2/"
+  },
+  {
+   "tag": "Upper Peninsula",
+   "headline": "Light Up Baraga County brings a Christmas parade to L'Anse on Dec. 19",
+   "body": "L'Anse hosts Light Up Baraga County on Saturday, Dec. 19, an annual community celebration with a Christmas parade of decorated floats and a visit from Santa. The small-town tradition gathers neighbors from across Baraga County for an evening of lights and holiday cheer on the shore of Lake Superior's Keweenaw Bay.",
+   "source": "Awesome Mitten",
+   "url": "https://www.awesomemitten.com/december-events/"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Montana's 12 Days of Giving kicks off with a statewide food-bank drive",
+   "body": "Gov. Greg Gianforte launched the sixth annual interagency food drive competition to support the Montana Food Bank Network, which serves all 56 counties through more than 330 partners and distributes over 16 million pounds of food a year. The drive runs through Dec. 17, and the network says every $1 donated provides more than four meals.",
+   "source": "State of Montana",
+   "url": "https://news.mt.gov/Governors-Office/Gov-Gianforte-Launches-Sixth-Annual-State-Agency-Competition-to-Support-Montana-Food-Bank-Network.html"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Four cheetah cubs born at Kuno National Park on International Cheetah Day",
+   "body": "A two-and-a-half-year-old cheetah from Botswana gave birth to four healthy cubs at Kuno National Park on Dec. 4, International Cheetah Day, taking India's cheetah population to 66, including 47 Indian-born animals. The birth is the latest milestone for Project Cheetah, which is working to establish a thriving cheetah population in India.",
+   "source": "Press Information Bureau, India",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345500&reg=3&lang=1"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Three spotted hyena cubs arrive at the Buffalo Zoo for the holidays",
+   "body": "The Buffalo Zoo has welcomed three spotted hyena cubs, around eight months old, on an Association of Zoos and Aquariums Species Survival Plan transfer from Hemker Park and Zoo in Minnesota. The inquisitive, energetic cubs will be visible on warmer winter days and regularly once spring arrives, rotating habitat time with the zoo's 19-year-old elder hyena, Taz.",
+   "source": "Buffalo Zoo",
+   "url": "https://www.wnypapers.com/news/article/current/2026/12/02/167683/3-spotted-hyena-cubs-arrive-at-buffalo-zoo"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Baby sloth born at Longleat as the safari park marks its 60th year",
+   "body": "Longleat safari park has welcomed a baby Linne's two-toed sloth, born to six-year-old Truffles and her partner Chico as part of a European breeding programme. Keepers say Truffles is being a very attentive mum, grooming her baby and carrying it around the cave, with supplementary goat's milk feeds helping give the pair the best possible start after previous unsuccessful attempts to raise young.",
+   "source": "Warminster Journal",
+   "url": "https://warminsterjournal.co.uk/longleat-baby-sloth-born/"
+  }
+ ],
+ "weather": [
+  {
+   "name": "Houston Winter Condo",
+   "detail": "ZIP 77056",
+   "tempF": 70,
+   "conditions": "Sunny",
+   "icon": "sun",
+   "alerts": "",
+   "extra": "Humidity 49% · Wind NW 10 mph",
+   "today": "Sunny, high 76°F",
+   "tonight": "Mostly Clear, low 50°F",
+   "tomorrow": "Partly Sunny, high 59°F"
+  },
+  {
+   "name": "Seiver Ranch — Plains, MT",
+   "detail": "Sanders County",
+   "tempF": 38,
+   "conditions": "Mostly Cloudy",
+   "icon": "clouds",
+   "alerts": "",
+   "extra": "Humidity 66% · Wind WSW 1 mph",
+   "today": "Mostly Cloudy, high 39°F",
+   "tonight": "Mostly Cloudy then Slight Chance Light Snow, low 23°F",
+   "tomorrow": "Slight Chance Light Snow, high 38°F"
+  },
+  {
+   "name": "Seiver Slough — Rugby, ND",
+   "detail": "Pierce County",
+   "tempF": 30,
+   "conditions": "Sunny",
+   "icon": "sun",
+   "alerts": "",
+   "extra": "Humidity 81% · Wind W 14 mph",
+   "today": "Sunny, high 34°F",
+   "tonight": "Partly Cloudy, low 20°F",
+   "tomorrow": "Sunny, high 35°F"
+  },
+  {
+   "name": "Seiver Lodge — L'Anse, MI",
+   "detail": "Baraga County",
+   "tempF": 35,
+   "conditions": "Chance Rain And Snow Showers",
+   "icon": "rain",
+   "alerts": "",
+   "extra": "Humidity 90% · Wind NW 10 mph",
+   "today": "Rain & Snow Showers, high 40°F",
+   "tonight": "Chance Rain And Snow Showers, low 27°F",
+   "tomorrow": "Slight Chance Snow Showers then Mostly Cloudy, high 34°F"
+  }
+ ],
+ "apod": {
+  "date": "November 29, 2026",
+  "title": "Barnard 68: Dark Molecular Cloud",
+  "credit": "FORS Team, 8.2-meter VLT Antu, ESO",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=1024&h=1024&fit=clip",
+  "explanation": "What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. One of the most notable of these dark absorption nebulae is a cloud toward the constellation Ophiuchus known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but these clouds are themselves likely places for new stars to form — Barnard 68 itself has been found likely to collapse and form a new star system.",
+  "pageUrl": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+ },
+ "comic": {
+  "title": "Tiny Squirrels",
+  "image": "https://imgs.xkcd.com/comics/tiny_squirrels.png",
+  "alt": "It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.",
+  "url": "https://xkcd.com/3330/",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "note": "It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number."
+ },
+ "aqiMap": {
+  "image": "aqi-map.jpg",
+  "stamp": "Sun Dec 6, 2026, 4:00 PM CT",
+  "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"
+ },
+ "accrualPick": {
+  "asOf": "Sun Dec 6, 2026, 5:08 PM CT",
+  "picks": [
+   {
+    "broker": "Schwab",
+    "symbol": "GOOGL",
+    "price": "$285.39",
+    "reason": "The cleanest live setup in the Schwab pool on Friday's close: 7.6% off its 90-day low and 8.3% below its 50-day average at $285.39, RSI 45, after Friday's 2.2% drop. AMZN is the runner-up, 8.1% off its low but only just under its 50-day average; UAMY sits far deeper under its average but keeps falling with no sign of stabilizing."
+   },
+   {
+    "broker": "eTrade",
+    "symbol": "PFE",
+    "price": "$28.86",
+    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell again Friday with no bottom signal yet, and ANT can't be scored on the setup — Yahoo returns no usable price series for it."
+   },
+   {
+    "broker": "Merrill Lynch",
+    "symbol": "GOOGL",
+    "price": "$285.39",
+    "reason": "The same GOOGL setup leads at Merrill Lynch: 7.6% off its 90-day low, 8.3% below its 50-day average, RSI 45. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; nothing else in the Merrill pool is basing as close to its lows."
+   }
+  ]
+ },
+ "deepDive": {
+  "paragraphs": [
+   "Ask cosmologists the simplest question in their science — how fast is the universe expanding right now? — and you will get two different answers, each delivered with confidence, each backed by years of careful work, and each incompatible with the other. Measure the expansion from the faint afterglow of the Big Bang and you get about 67 kilometres per second for every megaparsec of distance. Measure it directly, by gauging the distances to galaxies in the nearby universe, and you get about 73. The gap is roughly 9 percent, and the error bars on both numbers have shrunk to about 1 percent, so the disagreement now stands at five standard deviations or more — far too large to be a statistical fluke. This is the Hubble tension, and after a decade of scrutiny it has become the most consequential open problem in cosmology: either one of the measurements harbours a subtle error nobody has found yet, or the standard model of the universe is missing a piece of physics.",
+   "The number at the centre of the dispute is the Hubble constant, written H0. It is the present-day expansion rate of the universe, expressed as a recession speed per unit of distance: a galaxy one megaparsec away — a megaparsec is 3.26 million light-years — recedes at H0 kilometres per second, a galaxy twice as far recedes twice as fast, and so on. The relation, Hubble's law, was discovered by Edwin Hubble in 1929, when he found that the farther away a galaxy is, the faster it appears to be moving away from us. H0 is more than a curiosity. It sets the scale of the universe, fixes the age of the cosmos, and anchors every distance measurement in astronomy, from the size of the observable universe to the brightness of distant supernovae used to study dark energy. Get it wrong by 9 percent and the age of the universe shifts by more than a billion years.",
+   "The argument over H0 is nearly a century old. Hubble's own first estimate, around 500 km/s/Mpc, was far too high, because he mistook bright star clusters for individual stars and underestimated distances. For most of the twentieth century the field was split between camps favouring roughly 50 and roughly 100, a factor-of-two dispute that was only settled when the Hubble Space Telescope was built, in part, to resolve it. The telescope's Key Project, published in 2001 under Wendy Freedman, gave 72 ± 8 km/s/Mpc — a landmark result with a 10 percent uncertainty. What nobody expected was that the next generation of measurements would drive the uncertainty down to 1 percent and, in doing so, split the answer in two.",
+   "The first route to H0 starts at the beginning. About 380,000 years after the Big Bang, the universe cooled enough for atoms to form, and the light that had been trapped in the hot plasma was released. That light is still visible today as the cosmic microwave background, or CMB, a nearly uniform glow across the sky at a temperature of 2.7 degrees above absolute zero. Before atoms formed, sound waves rippled through the plasma, and the distance those waves could travel before freezing in — the sound horizon, about 150 megaparsecs — was stamped onto the CMB as a characteristic size of its hot and cold spots, roughly one degree across on the sky. Measure the apparent size of those spots precisely, as the European Space Agency's Planck satellite did in its 2018 analysis, and you can work backwards through the standard cosmological model, Lambda-CDM, to infer the expansion rate today: 67.4 ± 0.5 km/s/Mpc. Note the word infer. The CMB does not measure today's expansion directly; it measures the early universe, and the model translates that into H0. If the model is wrong in some detail, the translation is wrong.",
+   "The second route is the cosmic distance ladder, a chain of methods that climbs, rung by rung, from the solar neighbourhood out to the expanding universe. The first rungs are geometric: parallax measurements from the Gaia satellite, the water-maser disc orbiting the black hole in the galaxy NGC 4258, whose distance is measured by pure geometry, and eclipsing binary stars in the Large Magellanic Cloud. Those calibrate Cepheid variable stars, whose pulsation period is tied to their true brightness by a law discovered by Henrietta Leavitt in 1912. Cepheids, in turn, calibrate Type Ia supernovae — exploding white dwarf stars bright enough to be seen halfway across the observable universe, in galaxies far enough away that cosmic expansion dominates their motion. The SH0ES team, led by Adam Riess, spent more than a thousand Hubble orbits observing Cepheids in 42 supernova host galaxies and reported in 2022 a value of 73.04 ± 1.04 km/s/Mpc, a full five standard deviations from Planck. Adding the Small Magellanic Cloud as a fourth geometric anchor in 2024 gave 73.17 ± 0.86, a 5.8-sigma discrepancy.",
+   "Put the two numbers side by side and the scale of the problem is stark. The early-universe value is 67.4; the late-universe value is 73.0; the difference, about 5.6 km/s/Mpc, is nearly ten times the combined uncertainty. This is not a case of sloppy work on either side. Both measurements have been refined, re-analysed and independently reproduced for a decade, and the tension has grown as the error bars have shrunk — the opposite of what happens when a discrepancy is caused by noise. In April 2026 the community took stock in a remarkable consensus exercise: the Local Distance Network, a collaboration of 117 astronomers led by Stefano Casertano and Antonella Nota, combined every local distance method — Cepheids, the tip of the red giant branch, Mira variables, masers, supernovae, surface brightness fluctuations, the Tully-Fisher relation and more — into a single covariance-weighted value of 73.50 ± 0.81 km/s/Mpc, a precision of 1.1 percent. It stands 7.1 standard deviations from the combined CMB value of the three microwave-background experiments. Removing any single method barely moves the result.",
+   "For years the most plausible suspect was a flaw in the ladder itself, and the most specific version of that suspicion concerned Cepheids. In distant galaxies, Cepheids sit in crowded star fields, and the Hubble Space Telescope's infrared camera cannot always separate a Cepheid from its neighbours. Blended light would make a Cepheid look brighter than it is, its distance would be underestimated, and H0 would come out too high — exactly the direction of the discrepancy. The James Webb Space Telescope, with its far sharper infrared vision, was the obvious judge, and it has now ruled. In 2023 the SH0ES team re-observed more than 330 Cepheids in NGC 4258 and the supernova host NGC 5584 with Webb: the scatter in the Cepheid brightness relation fell from 0.45 to 0.17 magnitudes, and the Webb and Hubble calibrations agreed to within a few hundredths of a magnitude. A 2024 follow-up with more than 1,000 Cepheids in NGC 4258 and five supernova host galaxies found a mean difference of minus 0.01 ± 0.03 magnitudes and rejected unrecognised crowding as the cause of the tension at 8.2 standard deviations. A cross-check the same year using Webb observations of Cepheids, red giants and carbon stars in the same galaxies gave 73.4, 72.2 and 72.1 respectively — all consistent with Hubble's ladder. In 2025 the SH0ES team's Webb-based update put the local value at 73.49 ± 0.93. The ladder, at least as far as Webb can test it, is holding.",
+   "But the local camp is not unanimous, and the dissent matters. The Chicago-Carnegie Hubble Program, led by Wendy Freedman, calibrates supernovae not with Cepheids but with the tip of the red giant branch — the point at which an ageing red giant's helium core ignites and the star reaches a predictable peak brightness — and with JAGB stars, carbon-rich giants whose brightness is also standard. Its 2025 status report, using Hubble and Webb data with 24 supernova calibrators, gave 70.39 ± 1.22 (statistical) ± 1.33 (systematic) km/s/Mpc, with the Webb-only subsets lower still: 68.81 for the red giant branch and 67.80 for JAGB. Freedman's team concludes its results are consistent with the standard model and that no new physics is needed. Here is the subtlety that keeps the debate honest: the two teams' distance measurements to the same galaxies agree to about 1 percent. The disagreement is not in the telescope data but in the calibration — how the zero points of the different stellar yardsticks are tied together, how dust is corrected for, and which supernova sample is used. It is a genuine scientific dispute between careful groups, and it is one reason the tension cannot yet be declared a proven failure of the standard model.",
+   "Meanwhile the early-universe side has only strengthened. In 2025 the Atacama Cosmology Telescope released its sixth data set, ACT DR6, mapping the microwave background over 19,000 square degrees with polarisation noise three times lower than Planck's. Combined with Planck, CMB lensing and the first year of DESI galaxy data, it gives 68.22 ± 0.36 km/s/Mpc; adding the second DESI data release tightens that to 68.43 ± 0.27. In 2026 the South Pole Telescope's SPT-3G camera published its first cosmology results from the deepest microwave-background maps ever made over its survey field: from its data alone, 66.66 ± 0.60 km/s/Mpc, a 6.2-sigma disagreement with SH0ES — and because SPT is a completely independent instrument from Planck, that result ends any hope that the low value is an artefact of one satellite's systematics. Combining all three microwave-background experiments gives the tightest early-universe value yet, 67.19 ± 0.38. Three telescopes, three independent analyses, one answer: about 67.",
+   "A third, independent line of evidence comes from baryon acoustic oscillations, the same sound horizon frozen into the distribution of galaxies. The Dark Energy Spectroscopic Instrument, DESI, is mapping tens of millions of galaxies to measure that frozen ruler at many distances across cosmic time. Its first-year data, combined with the microwave background, gave 67.97 ± 0.38 km/s/Mpc. Its second data release, published in 2025 and based on more than 14 million galaxies and quasars — the most precise such measurements ever made — delivered a twist: within the standard model, DESI's own preferred parameters sit 2.3 standard deviations from the microwave background's, and letting dark energy evolve with time is preferred over a constant cosmological constant at 3.1 standard deviations from DESI plus the CMB alone, rising to between 2.8 and 4.2 standard deviations once supernova data are added. That evolving-dark-energy hint is contested and may fade with more data, but if it holds, it complicates every proposed solution to the Hubble tension, because a fix that changes the early universe must now also satisfy DESI's late-universe distances.",
+   "Beyond the two main camps, a growing set of one-step methods — measurements that skip the ladder and the microwave background alike — are filling in the middle of the picture, and so far none of them has settled the question. Time-delay cosmography, which measures H0 from the different arrival times of light from a gravitationally lensed quasar, gave 71.6 (+3.9, −3.3) in the TDCOSMO collaboration's 2025 analysis of eight lensed quasars, using Webb, Keck and Very Large Telescope data. The multiply imaged supernova Refsdal, whose four images appeared years apart as predicted, gave 66.6 ± 3.7. Water megamasers orbiting distant black holes give 73.9 ± 3.0. The gravitational-wave standard siren from the neutron-star merger GW170817 in 2017 gave roughly 70, with an uncertainty of about 10 either way. And a 2026 sound-horizon-free analysis, which deliberately threw away the sound-horizon ruler and combined DESI data with CMB lensing, galaxy lensing and supernovae, found 70.0 ± 1.7. The pattern is telling: methods that do not use the distance ladder cluster between about 67 and 71, while the ladder sits at about 73.",
+   "That pattern was formalised in a 2026 analysis of 83 sound-horizon-free measurements, which argued that the tension is better described not as early universe versus late universe, but as the distance ladder versus everything else. The 29 ladder measurements in that study averaged 72.74 ± 0.40 km/s/Mpc, while the 54 methods that avoid the ladder averaged 68.67 ± 0.46 — a 6.7-sigma split, which remains 4.5 sigma even after accounting for correlations between the measurements. This reframing matters, because it changes where to look for the mistake. If the problem were simply that the early universe is misunderstood, you would expect the non-ladder late-universe methods to side with the ladder. Mostly they do not. But the reframing is itself contested: the various non-ladder methods share data sets and assumptions, so their apparent agreement may be partly a shared bias, and the ladder camp points out that its own internal cross-checks — Webb versus Hubble, Cepheids versus red giants — agree with each other at the 1 percent level.",
+   "If the discrepancy is real physics, the leading suspect is early dark energy. The idea is that a brief burst of extra energy, from a hypothetical field that was frozen in the infant universe and then decayed, sped up the expansion just before atoms formed. A faster early expansion shrinks the sound horizon, and a smaller sound horizon, plugged into the microwave-background analysis, yields a larger H0. To close the gap the extra energy would need to reach roughly 10 percent of the universe's energy budget at that moment. The status in 2025 is finely balanced: microwave-background data alone cap the early-dark-energy fraction below about 9 percent at 95 percent confidence and leave a 3.3-sigma tension; adding DESI data produces a mild preference for a fraction around 7 to 8 percent and a Hubble constant near 70 to 71, cutting the tension to roughly 2 sigma — but the preference is weak, partly a statistical artefact of how the parameter space is explored, and the model must also survive the new, sharper small-scale microwave-background data from ACT and SPT. Other proposals fare no better: changing the physics of recombination, for instance by letting the electron mass vary in the early universe, lifts H0 only to about 69.6 in ACT DR6 analyses. Late-time fixes — new kinds of dark energy acting in the recent universe — are squeezed by DESI's distance measurements. And the mundane explanations have not vanished: a subtle bias in supernova calibration, unmodelled dust, or Cepheid metallicity effects could still shift the ladder by the needed few percent, which is why both teams keep auditing each other's work.",
+   "The stakes are larger than a single number. In the standard model, a Hubble constant of 67.4 implies a universe 13.8 billion years old; a value of 73 implies a universe closer to 13 billion years — uncomfortably close to the independently estimated ages of the oldest globular star clusters, around 13 billion years. A universe younger than its oldest stars is impossible, so the tension is also a quiet threat to the cosmic age scale. More profoundly, H0 is the one number that ties the infant universe to the present day: the microwave background tells us the expansion rate 380,000 years after the Big Bang, the ladder tells us the rate now, and the standard model is the bridge between them. If the bridge is sound, one of the measurements is wrong. If both measurements are right, the bridge is broken, and cosmology needs new physics — the first crack in a model that has otherwise survived every test thrown at it for a quarter of a century.",
+   "What would settle it? Several instruments now coming online are designed, in part, to do exactly that. NASA's Nancy Grace Roman Space Telescope, scheduled to launch in 2027, will find thousands of Type Ia supernovae and measure Cepheids in far more galaxies than Hubble could, sharpening the ladder while testing it with new methods. The Euclid space telescope and the Vera Rubin Observatory will add enormous supernova and galaxy samples of their own. On the early-universe side, the Simons Observatory and the planned CMB-S4 experiment will map the microwave background far more precisely than Planck, pinning down the sound horizon and testing early-dark-energy models directly. Gravitational-wave standard sirens will improve steadily as the LIGO, Virgo and KAGRA detectors collect more neutron-star mergers with visible counterparts, offering a measurement that depends on neither the ladder nor the microwave background. And DESI's full survey, together with Gaia's final parallax catalogue, will tighten both the distance scale and the expansion history. A single independent measurement at 1 to 2 percent precision that lands squarely on either 67 or 73 would end the argument; so far, every new instrument has sharpened the question instead of answering it.",
+   "As of late 2026, the honest state of play is this: two of the most careful measurement programmes in the history of astronomy disagree by 9 percent, and a decade of checking has made the disagreement worse, not better. The James Webb Space Telescope has cleared the distance ladder of its most obvious suspected error. Three microwave-background telescopes agree with each other. The middle-ground measurements mostly lean low, but not decisively. Early dark energy remains the most-studied new-physics candidate, but it has not delivered a clean win, and no single systematic error has been found on either side. The likeliest outcomes, in order, are new physics in the infant universe, an unrecognised error in one of the great measurement chains, or — now the longest odds — a statistical fluke. Whichever it is, the universe is telling cosmologists something they did not expect. The Hubble tension is not a failure of astronomy. It is astronomy working exactly as it should: two good measurements, honestly made, refusing to agree, until the universe is forced to give up its secret."
+  ],
+  "sources": [
+   {
+    "label": "H0DN Collaboration — The Local Distance Network (A&A, April 2026)",
+    "url": "https://arxiv.org/abs/2510.23823"
+   },
+   {
+    "label": "SPT-3G D1 — CMB power spectra and cosmology (Phys. Rev. D, 2026)",
+    "url": "https://arxiv.org/abs/2506.20707v2"
+   },
+   {
+    "label": "ACT DR6 — Power spectra, likelihoods and ΛCDM parameters (JCAP, 2025)",
+    "url": "https://arxiv.org/abs/2503.14452"
+   },
+   {
+    "label": "Freedman et al. — CCHP status report, TRGB/JAGB with HST and JWST (2025)",
+    "url": "https://arxiv.org/abs/2408.06153"
+   },
+   {
+    "label": "Riess et al. — JWST cross-check of the HST Cepheid distance ladder (2024)",
+    "url": "https://www.alphaxiv.org/abs/2408.11770"
+   },
+   {
+    "label": "Poulin et al. — Impact of ACT DR6 and DESI DR2 for Early Dark Energy (2025)",
+    "url": "https://arxiv.org/abs/2505.08051"
+   },
+   {
+    "label": "García Escudero et al. — Sound-horizon-agnostic H0 from DESI DR2 BAO and CMB lensing (ApJL, 2026)",
+    "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae40bf/pdf"
+   },
+   {
+    "label": "Dissecting the Hubble tension — sound-horizon-free H0 measurements (2026)",
+    "url": "https://arxiv.org/html/2601.00650v1"
+   }
+  ],
+  "title": "The Hubble Tension: Why the Universe Won't Agree on How Fast It's Expanding"
+ }
+}
