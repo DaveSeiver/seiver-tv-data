@@ -1,5 +1,5 @@
 {
- "version": 152,
+ "version": 153,
  "asOf": "Mon Dec 7, 2026, 7:00 AM CT",
  "breaking": [
   {
@@ -2876,21 +2876,21 @@
   "picks": [
    {
     "broker": "Schwab",
-    "symbol": "GOOGL",
-    "price": "$285.39",
-    "reason": "The cleanest live setup in the Schwab pool on Friday's close: 7.6% off its 90-day low and 8.3% below its 50-day average at $285.39, RSI 45, after Friday's 2.2% drop. AMZN is the runner-up, 8.1% off its low but only just under its 50-day average; UAMY sits far deeper under its average but keeps falling with no sign of stabilizing."
+    "symbol": "SWDSX",
+    "price": "$19.87",
+    "reason": "Market gate closed: the NASDAQ sits 12.4% below its October high and under its 50-day average, and the bottom is not confirmed \u2014 no higher low has formed and the early-December bounce has already failed. Parked in the safe bet, SWDSX. First in line when the gate opens: GOOGL \u2014 7.6% off its 90-day low, 8.3% below its 50-day average, RSI 46."
    },
    {
     "broker": "eTrade",
-    "symbol": "PFE",
-    "price": "$28.86",
-    "reason": "Quietly basing 15.9% off its 90-day low, RSI 50, sitting right on its 50-day average after a 1.9% gain Friday while the growth names sold off. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; UEC is deeper under its average but fell again Friday with no bottom signal yet, and ANT has only 11 days of price history and sits at its highs, 53.8% off its low."
+    "symbol": "VUSXX",
+    "price": "$1.00",
+    "reason": "Market gate closed: the NASDAQ sits 12.4% below its October high and under its 50-day average, and the bottom is not confirmed \u2014 no higher low has formed and the early-December bounce has already failed. Parked in the safe bet, VUSXX. First in line when the gate opens: PFE \u2014 quietly basing 15.9% off its 90-day low, RSI 50, holding its 50-day average."
    },
    {
     "broker": "Merrill Lynch",
-    "symbol": "GOOGL",
-    "price": "$285.39",
-    "reason": "The same GOOGL setup leads at Merrill Lynch: 7.6% off its 90-day low, 8.3% below its 50-day average, RSI 45. SPCX is the runner-up, 8.8% under its 50-day average but 21.9% off its low; nothing else in the Merrill pool is basing as close to its lows."
+    "symbol": "ML-BNK",
+    "price": "$1.00",
+    "reason": "Market gate closed: the NASDAQ sits 12.4% below its October high and under its 50-day average, and the bottom is not confirmed \u2014 no higher low has formed and the early-December bounce has already failed. Parked in the safe bet, ML-BNK. First in line when the gate opens: GOOGL \u2014 7.6% off its 90-day low, 8.3% below its 50-day average, RSI 46."
    }
   ]
  },
