@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:37:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:08:28 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,47 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-07 09:05</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-07.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Monday, December 7, 2026: breaking news — China tests a space-based weapon to shoot down a missile, a Houthi drone strikes Riyadh's Faisaliah Tower, Nvidia delays its quarterly report, Schumer will not seek reelection, and US stocks begin 23-hour trading; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on overwintering plants indoors and starting kitchen herbs; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–2:56</li>
+<li>Space and Science — 2:56–4:48</li>
+<li>Weather — 4:48–6:26</li>
+<li>Garden Minute — 6:26–7:35</li>
+<li>Markets — 7:35–9:12</li>
+<li>Top Equities — 9:12–12:21</li>
+<li>CD Rates — 12:21–12:45</li>
+<li>Sign-off — 12:45–12:57</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test">China tested a space-based weapon to shoot down a missile — CNN</a></li>
+<li><a href="https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/">Houthi drone strikes Riyadh's Faisaliah Tower — Reuters</a></li>
+<li><a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">Nvidia delays quarterly report — Wall Street Journal</a></li>
+<li><a href="https://www.wvlt.tv/2026/12/06/sen-chuck-schumer-will-not-seek-reelection-2028/">Schumer says he won't seek reelection in 2028 — AP via WVLT</a></li>
+<li><a href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/">US stocks begin 23-hour trading — Reuters</a></li>
+<li><a href="https://www.usatoday.com/story/graphics/2026/12/07/nancy-grace-telescope-images/93068978007/">Roman Space Telescope unveils its first images — USA Today</a></li>
+<li><a href="https://phys.org/news/2026-12-archaeologist-discoveries-guatemala-reshape-maya.html">Two royal Maya tombs found in Guatemala — Phys.org</a></li>
+<li><a href="https://artesh.com/brief/health-science/2026-12-06/">Cancer immunotherapy shows broad activity in early trial — ESMO Asia 2026</a></li>
+<li><a href="https://artesh.com/brief/health-science/">Colossal's dire wolf program grows to five pups — Colossal Biosciences</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://zolmax.com/investing/alphabet-nasdaqgoog-stock-falls-2-1-heres-why/12103706.html">Alphabet goes ex-dividend — Zolmax</a></li>
+<li><a href="https://www.archynewsy.com/nasdaq-futures-fall-on-ai-doubts-before-fed-tesla-ends-spacex-merger-talks-nvidia-slides/">Tesla ends SpaceX merger talks — Archynewsy</a></li>
+<li><a href="https://www.de6636.com/insights/news/live-news/article-8-2298059-20261206">Micron's buyback restrictions expire Wednesday — TradingKey</a></li>
+<li><a href="https://www.devdiscourse.com/article/international/4017790-us-stocks-nasdaq-sp-500-set-for-lower-open-on-ai-growth-concerns-tesla-slides">Eli Lilly's retatrutide trial results — Devdiscourse</a></li>
+<li><a href="https://www.financialcontent.com/article/accwirecq-2026-12-7-united-states-antimony-provides-fourth-quarter-2026-antimony-production-guidance">US Antimony Q4 production guidance — FinancialContent</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-07.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-07.mp3" length="12440493" type="audio/mpeg"/>
+      <itunes:duration>12:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-06 09:13</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-06.jpg"/>
