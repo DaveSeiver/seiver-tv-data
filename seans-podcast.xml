@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:08:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:18:37 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,49 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-08 09:17</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-08.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Tuesday, December 8, 2026: breaking news — the Pentagon's shutdown contingency for Ukraine aid, Wall Street futures steady before the Fed meeting, a $730 million Obamacare enrollment fraud indictment, storms flooding tents in Gaza, and a record December day for tornado warnings; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on cold frames and suet feeders, plus a birthday wish for Helena; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–2:35</li>
+<li>Space and Science — 2:35–4:33</li>
+<li>Weather — 4:33–6:30</li>
+<li>Garden Minute — 6:30–7:39</li>
+<li>Birthday Wish — 7:39–7:47</li>
+<li>Markets — 7:47–9:17</li>
+<li>Top Equities — 9:17–12:11</li>
+<li>CD Rates — 12:11–12:33</li>
+<li>Sign-off — 12:33–12:45</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress?cid=external-feeds_iluminar_meta">Pentagon drafts order to halt Ukraine aid if the government shuts down — CNN</a></li>
+<li><a href="https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/">Wall Street futures edge up before the Fed meeting — Reuters</a></li>
+<li><a href="https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme">31 charged in $730 million Obamacare enrollment fraud scheme — U.S. Department of Justice</a></li>
+<li><a href="https://srnnews.com/rain-turns-1000-gaza-displacement-camps-into-disaster-areas/">Storms flood more than 100,000 tents in Gaza — SRN News</a></li>
+<li><a href="https://ryanhallyall.com/news/record-129-tornado-warnings-hit-the-south-on-sunday-dec-6">Record 129 tornado warnings set a December mark — Ryan Hall, Y'all</a></li>
+<li><a href="https://thespaceroad.com/articles/when-will-starship-launch-from-florida/">SpaceX ships first Starship booster to Florida — The Space Road</a></li>
+<li><a href="https://www.csiro.au/en/news/All/News/2026/December/New-species-of-clam-found-in-urchin-throat">A clam that lives inside a sea urchin's throat — CSIRO</a></li>
+<li><a href="https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html">Undergraduate spots a new snake species in a 60-year-old collection — Phys.org</a></li>
+<li><a href="https://phys.org/news/2026-12-accidental-discovery-days.html">Vibrations keep bubbles from bursting for days — Phys.org</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts and Plains solar — Open-Meteo</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts — National Weather Service</a></li>
+<li><a href="https://power.larc.nasa.gov/">Soil moisture — NASA POWER</a></li>
+<li><a href="https://www.outerspacetoday.com/article/spacex-wins-93m-space-force-task-order-to-launch-rocket-lab-satellites">SpaceX lands $93M Space Force order to launch Rocket Lab satellites — Outer Space Today</a></li>
+<li><a href="https://www.tradingview.com/news/tradingview:62e296640e226:0-stifel-initiates-coverage-of-alphabet-at-hold-sets-price-target-at-185/">Stifel initiates coverage of Alphabet at Hold — TradingView</a></li>
+<li><a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262337096-spacex-faces-797-6m-share-unlock-dec-8-spcx-tradingkey">SpaceX faces 797.6 million share unlock on Dec. 8 — TradingKey</a></li>
+<li><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up — TechCrunch</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-08.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-08.mp3" length="12253485" type="audio/mpeg"/>
+      <itunes:duration>12:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-07 09:05</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-07.jpg"/>
