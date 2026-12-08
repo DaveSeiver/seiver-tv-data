@@ -1,5 +1,5 @@
 {
-  "version": 160,
+  "version": 161,
   "asOf": "Tue Dec 8, 2026, 2:09 PM CT",
   "breaking": [
     {
@@ -15,16 +15,16 @@
       "url": "https://www.usatoday.com/story/news/politics/2026/12/08/supreme-court-voting-citizenship-proof/93089767007/"
     },
     {
-      "tag": "Local",
-      "headline": "Whitmire directs Houston police not to contact ICE over administrative warrants",
-      "fact": "Three days after Texas Republicans were swept out in the midterms, Mayor John Whitmire ordered police not to contact Immigration and Customs Enforcement over administrative warrants, calling it the start of a healing process; Gov. Abbott had threatened to claw back public-safety grants over the practice. (KTTZ)",
-      "url": "https://radio.kttz.org/2026-12-08/some-texas-cities-want-more-local-control-returned-will-democrats-deliver"
+      "tag": "US",
+      "headline": "U.S. productivity surges 4.9% in third quarter as unit labor costs fall",
+      "fact": "Revised Q3 figures put nonfarm productivity up 4.9% annualized, above the 4.5% consensus, while unit labor costs fell 2.0% — a combination that eases the inflation pressure the Fed is fighting as its December meeting opens. (Zacks)",
+      "url": "https://www.zacks.com/stock/news/3041756/us-productivity-surges-as-small-business-optimism-slips"
     },
     {
       "tag": "US",
-      "headline": "Navy reports 14 suicides, 124 attempts across nine carrier strike groups this year",
-      "fact": "The Navy told Congress 14 sailors across nine carrier strike groups died by suicide this year and 124 attempted it; eight of the deaths and 59 attempts came in groups deployed to the Middle East under CENTCOM for Iran operations. (Just Security)",
-      "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+      "headline": "Trade deficit widens 15% in October as AI imports surge to a record",
+      "fact": "The Commerce Department put the October goods and services deficit at $120.3 billion, up from a revised $104.5 billion in September, as imports jumped 5.8% to a record $451.6 billion — AI-related computers, semiconductors and telecom gear alone rose $11.8 billion and now account for over 30% of goods imports. (Transport Topics)",
+      "url": "https://www.ttnews.com/articles/trade-deficit-widens-october"
     },
     {
       "tag": "US",
@@ -725,8 +725,8 @@
       "stamp": "Dec 8, 2026"
     },
     {
-      "headline": "Carlson interviews Iran's foreign minister as war grinds on",
-      "body": "Conservative commentator Tucker Carlson released an interview with Iranian Foreign Minister Abbas Araghchi, who said the 'main problem right now is the question of confidence and trust' between the United States and Iran.",
+      "headline": "U.S. small business confidence fell to a two-year low in November",
+      "body": "The NFIB Small Business Optimism Index fell 2.6 points to 95.2 in November, its lowest since October 2024 and below its 53-year average of 98, as expected business conditions plunged 17 points and the uncertainty index climbed to 89.",
       "stamp": "Dec 8, 2026"
     },
     {
