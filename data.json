@@ -1,5 +1,5 @@
 {
- "version": 167,
+ "version": 168,
  "asOf": "Wed Dec 9, 2026, 10:26 AM CT",
  "breaking": [
   {
@@ -774,15 +774,15 @@
   "boxes": [
    {
     "callable": {
-     "etrade": "5.05% Central Bk Little Rock",
-     "fdicNote": null,
-     "green": "schwab",
+     "etrade": "5.35%* Morgan Stanley (semi-annual)",
+     "fdicNote": "FDIC reminder: eTrade joint holds $11k at Morgan Stanley Private Bk (#34221) - $489k available before the $500k FDIC insurance limit",
+     "green": "etrade",
      "schwab": "5.20%* Morgan Stanley (semi-annual)"
     },
     "noncall": {
-     "etrade": "5.00% Wells Fargo",
+     "etrade": "5.05% Wells Fargo",
      "fdicNote": null,
-     "green": "schwab",
+     "green": "etrade",
      "schwab": "5.00% Wells Fargo"
     },
     "term": "3-Year CDs"
