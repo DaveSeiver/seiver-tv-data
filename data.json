@@ -1,5 +1,5 @@
 {
- "version": 166,
+ "version": 167,
  "asOf": "Wed Dec 9, 2026, 10:26 AM CT",
  "breaking": [
   {
@@ -789,13 +789,13 @@
    },
    {
     "callable": {
-     "etrade": "5.25% First Natl Bk Williamson",
+     "etrade": "5.15% Farmers & Merchants Bk",
      "fdicNote": null,
-     "green": "etrade",
+     "green": "schwab",
      "schwab": "5.25% Buckeye State Bk"
     },
     "noncall": {
-     "etrade": "5.05% Wells Fargo",
+     "etrade": "5.10% Wells Fargo",
      "fdicNote": null,
      "green": "etrade",
      "schwab": "5.00% First Natl Bk of America"
