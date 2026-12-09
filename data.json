@@ -1,5 +1,5 @@
 {
- "version": 165,
+ "version": 166,
  "asOf": "Wed Dec 9, 2026, 10:26 AM CT",
  "breaking": [
   {
@@ -804,13 +804,13 @@
    },
    {
     "callable": {
-     "etrade": null,
+     "etrade": "5.15%* BMO Bk (quarterly)",
      "fdicNote": null,
-     "green": "schwab",
+     "green": "etrade",
      "schwab": null
     },
     "noncall": {
-     "etrade": null,
+     "etrade": "5.25%* Versabank USA (semi-annual)",
      "fdicNote": null,
      "green": "schwab",
      "schwab": "5.25%* Versabank USA (semi-annual)"
@@ -819,7 +819,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Wed, Dec 9, 2026 · eTrade Fri, Nov 27, 2026"
+  "ratesAsOf": "Schwab Wed, Dec 9, 2026 · eTrade Wed, Dec 9, 2026"
  },
  "weather": [
   {
