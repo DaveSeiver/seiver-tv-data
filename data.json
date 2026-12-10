@@ -3056,12 +3056,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-09 09:19",
-  "latestDate": "Wednesday, December 9, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-09.mp3",
-  "duration": "30 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-10 09:06",
+  "latestDate": "Thursday, December 10, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3",
+  "duration": "12 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-09 09:19",
+    "date": "Wednesday, December 9, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-09.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-09.jpg",
+    "duration": "30 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-08 09:17",
     "date": "Tuesday, December 8, 2026",
@@ -3082,15 +3089,8 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-06.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-06.jpg",
     "duration": "39 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-05 10:39",
-    "date": "Saturday, December 5, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-05.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-05.jpg",
-    "duration": "16 minutes"
    }
   ],
-  "latestHighlight": "Today's Deep Dive is on the abc conjecture"
+  "latestHighlight": "Israel votes on a government that would end the Netanyahu era"
  }
 }
