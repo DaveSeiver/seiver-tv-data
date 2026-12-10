@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:21:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:03:13 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,48 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-10 09:06</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-10.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Thursday, December 10, 2026: breaking news — the Knesset vote on the Eisenkot government, the House stopgap funding bill, November inflation at 3.7 percent with core at 2.9, cyberattacks on unemployment portals, and the Houston ISD superintendent vote; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on winter soil testing and irrigation planning; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–2:12</li>
+<li>Space and Science — 2:12–4:07</li>
+<li>Weather — 4:07–5:24</li>
+<li>Garden Minute — 5:24–6:33</li>
+<li>Markets — 6:33–7:59</li>
+<li>Top Equities — 7:59–11:50</li>
+<li>CD Rates — 11:50–12:05</li>
+<li>Sign-off — 12:05–12:20</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://apprise.news/article/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government-4c01b19c4d5c">Israel votes today on Eisenkot government — AP via Apprise News</a></li>
+<li><a href="https://www.wvlt.tv/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/">House passes stopgap funding bill — AP via WVLT</a></li>
+<li><a href="https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9">Inflation was 3.7 percent in November — Wall Street Journal</a></li>
+<li><a href="https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/">Cyberattacks knock unemployment portals offline — USA TODAY</a></li>
+<li><a href="https://theblackobserver.com/the-state-took-houstons-schools-over-one-campus-its-superintendent-is-quitting-21000-students-later/">Houston ISD board votes on superintendent's resignation — The Black Observer</a></li>
+<li><a href="https://www.wol.com/2026/12/10/spacex-starship-expected-to-arrive-on-floridas-space-coast-this-weekend-as-ksc-prepares-for-launch/">Starship booster arrives in Florida this weekend — WOL/FOX 35 Orlando</a></li>
+<li><a href="https://www.eso.org/public/news/eso2615/">Youngest dead galaxy still holds a vast gas reservoir — ESO</a></li>
+<li><a href="https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html">Wafer-scale graphene transfer — phys.org</a></li>
+<li><a href="https://phys.org/news/2026-12-true-life-earth-lab-protein.html">Lab experiment backs a protein-first path to life's origins — phys.org</a></li>
+<li><a href="https://open-meteo.com/">Week-ahead forecasts, Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://moneyheap.ai/stocks/RKLB">NASA awards Rocket Lab up to $36.8M spacecraft contract — MoneyHeap</a></li>
+<li><a href="https://www.dailypolitical.com/2026/12/10/pfizer-nysepfe-stock-moved-up-to-buy-by-hsbc.html">Pfizer moved up to buy by HSBC — Daily Political</a></li>
+<li><a href="https://bytebrief.ai/brief/2026-12-10">Google launches Gemini agents globally; Apple appeals EU fine — ByteBrief</a></li>
+<li><a href="https://investdailypro.com/2026/12/10/mu-stock-739-micron-jumps-11-as-buyback-limit-ends/">Micron jumps 11 percent as buyback limit ends — Invest Daily Pro</a></li>
+<li><a href="https://budfox.ai/nvidia-cuts-huang-s-salary-to-1-files-delayed-10-q-ahead-of-deadline">Nvidia cuts Huang's salary to $1, files delayed 10-Q — BudFox.ai</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3" length="11848365" type="audio/mpeg"/>
+      <itunes:duration>12:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-09 09:19</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-09.jpg"/>
