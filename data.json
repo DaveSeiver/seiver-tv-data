@@ -1,44 +1,44 @@
 {
- "version": 177,
- "asOf": "Fri Dec 11, 2026, 2:05 PM CT",
+ "version": 178,
+ "asOf": "Fri Dec 11, 2026, 5:05 PM CT",
  "breaking": [
   {
    "tag": "World",
-   "headline": "Putin agrees to holiday ceasefires in Ukraine; 3,404-prisoner exchange finalized",
-   "fact": "President Trump said Friday after a call with Vladimir Putin that Russia agreed to pause fighting Dec. 31-Jan. 2 and Jan. 6-8, with a Dec. 24-26 pause also under consideration, and Moscow confirmed the agreement while Ukraine had not yet confirmed. Trump and envoy Steve Witkoff said a finalized exchange next week would return 3,404 prisoners, 1,702 from each side, the largest of the war. (Reuters via WTBX; USA TODAY)",
-   "url": "https://wtbx.com/2026/12/11/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire/"
+   "headline": "Zelenskyy now backs holiday ceasefires, confirming Ukraine's support after Trump call",
+   "fact": "Ukraine's President Volodymyr Zelenskyy said Friday after a 50-minute call with President Trump that Ukraine supports temporary holiday ceasefires, with Dec. 24-26, Dec. 31-Jan. 2 and Jan. 6-8 under discussion and details still to be worked out \u2014 Ukraine had not confirmed the plan when it was announced earlier Friday. He also confirmed preparations for the prisoner exchange Trump put at 3,404 people, 1,702 from each side. (Okay News; CNN via Nimda)",
+   "url": "https://www.okaynews.com/zelenskyy-backs-ukraine-russia-holiday-ceasefire-proposal/"
   },
   {
    "tag": "US",
-   "headline": "Senate votes 85-14 to advance stopgap funding through March 19",
-   "fact": "The Senate voted 85-14 Friday to advance the House-passed stopgap that would fund most federal agencies at current levels through March 19, 2027, clearing a key procedural hurdle hours before funding expires at midnight. Lawmakers hoped to hold a final vote later Friday to avert what would be the third shutdown of 2026. (NPR via KANW)",
-   "url": "https://www.kanw.org/npr-news/2026-12-11/senate-inches-closer-on-vote-to-avoid-an-end-of-day-government-shutdown?_amp=true"
+   "headline": "Nasdaq rises 1.1% as chips rebound Friday, but Dow slips and week ends down over 3%",
+   "fact": "Stocks closed mostly higher Friday as Nvidia rose 1.5% and Broadcom jumped about 9% in a chip rebound, lifting the Nasdaq Composite 1.1% and the S&P 500 0.3% while the Dow slipped 0.3%. The bounce only partly repaired Thursday's selloff: the Dow finished the week down 3.5%, the S&P 500 down 3.1% and the Nasdaq down 2.5%. (Investopedia)",
+   "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
   },
   {
    "tag": "US",
-   "headline": "Fed finalizes Basel III bank capital rules over rare 4-3 dissent",
-   "fact": "The Federal Reserve, FDIC and OCC on Thursday finalized capital rules that will let the largest U.S. banks hold about 4.1% less capital, regional banks about 5% less and smaller banks nearly 8% less, effective Jan. 1, 2028. Three Democratic-appointed governors dissented in the Fed's rare 4-3 split, warning the easing could weaken the banking system. (Insurance Journal; FDIC)",
-   "url": "https://www.insurancejournal.com/news/national/2026/12/11/895537.htm"
-  },
-  {
-   "tag": "US",
-   "headline": "US natural gas futures jump 8.9% to 10-month high as LNG plants draw record 20 Bcf/d",
-   "fact": "Front-month U.S. natural gas futures rose 32.6 cents, or 8.9%, Thursday to their highest level in more than 10 months after a colder eastern-U.S. forecast for Dec. 19-23 triggered short covering. Feedgas to the nine big U.S. LNG plants has averaged a record 20.0 Bcf/d so far in December, even as EIA storage sits 4.6% above normal after a small 23 Bcf draw. (Utica Midstream; Barchart; LSEG via Reuters)",
-   "url": "https://uticamidstream.com/news/2026-12-11/us-gas-futures-jump-8-9-percent-to-a-10-month-high-as-lng-plants-draw-a.html"
+   "headline": "Fed's Waller says hawkish 2027 projections did the work of a bigger hike",
+   "fact": "Federal Reserve Governor Christopher Waller said Friday he backed this week's quarter-point rate increase rather than dissenting for a larger move because projections showing two or three more hikes in 2027 sent an appropriately hawkish signal and pinned down expectations for another increase as soon as January. Richmond Fed President Thomas Barkin separately warned businesses facing broad cost increases are determined to pass them on, likely lifting first-quarter inflation readings. (Reuters via MIX-FM)",
+   "url": "https://mymixfm.com/2026/12/11/fed-policymakers-express-concerns-about-inflation-path/"
   },
   {
    "tag": "Local",
-   "headline": "Montana judge could rule Friday on challenge to NorthWestern-Black Hills merger",
-   "fact": "Montana Farmers Union and 350 Montana asked a Helena judge Thursday to suspend state approval of NorthWestern Energy's already-completed merger with Black Hills and to release notes from regulators' closed session before the 3-2 approval vote. Judge Kathy Seeley said she could rule as soon as Friday; the combined company, Bright Horizon Energy, closed Nov. 13. (Daily Montanan via United Herald; KULR8)",
-   "url": "https://montana.unitedherald.org/en/posts/montana-merger-challengers-seek-notes-from-utility-regulators-closed-meeting-7842367"
+   "headline": "Waymo widens Houston robotaxi service to 70 square miles, adding River Oaks and East End",
+   "fact": "Waymo expanded its Houston service area to 70 square miles effective immediately on Friday, adding the Second, Third and Fifth Wards, the East End and River Oaks, plus more of the Heights and Garden Oaks. The expansion brings driverless rides to a much larger slice of central Houston. (InnovationMap and CultureMap via Houston Robotics)",
+   "url": "https://houstonrobotics.com/news/article/robotics-this-week-2026-12-11"
+  },
+  {
+   "tag": "US",
+   "headline": "US rig count edges up to 608, with Texas adding 54 rigs from a year ago",
+   "fact": "The U.S. rig count rose by one to 608 in the week ended Dec. 11, as oil rigs increased by two to 472 while natural-gas rigs fell by one to 126, Baker Hughes reported. Texas added one rig to reach 282, up 54 from a year earlier and accounting for most of the national fleet's year-over-year growth, while the Permian Basin held steady at 278. (Baker Hughes via EnergyNow)",
+   "url": "https://energynow.com/2026/12/u-s-rig-count-climbs-to-608-as-oil-drilling-expands-despite-crude-price-selloff/"
   }
  ],
  "markets": [
   {
    "label": "S&P 500",
-   "value": "7,081.06",
-   "change": "+34.49",
-   "pct": "+0.49%",
+   "value": "7,066.17",
+   "change": "+19.60",
+   "pct": "+0.28%",
    "dir": "up",
    "spark": [
     7580.07,
@@ -70,14 +70,14 @@
     7257.08,
     7258.07,
     7046.57,
-    7081.06
+    7066.17
    ]
   },
   {
    "label": "NASDAQ",
-   "value": "23,593.94",
-   "change": "+259.60",
-   "pct": "+1.11%",
+   "value": "23,587.96",
+   "change": "+253.62",
+   "pct": "+1.09%",
    "dir": "up",
    "spark": [
     25437.0,
@@ -109,14 +109,14 @@
     24026.11,
     24063.38,
     23334.34,
-    23593.94
+    23587.96
    ]
   },
   {
    "label": "Dow Jones",
-   "value": "49,141.23",
-   "change": "-7.36",
-   "pct": "-0.01%",
+   "value": "48,993.88",
+   "change": "-154.71",
+   "pct": "-0.31%",
    "dir": "down",
    "spark": [
     51770.31,
@@ -148,14 +148,14 @@
     50738.8,
     50735.17,
     49148.59,
-    49141.23
+    48993.88
    ]
   },
   {
    "label": "VIX",
-   "value": "23.28",
-   "change": "-2.95",
-   "pct": "-11.25%",
+   "value": "23.25",
+   "change": "-2.98",
+   "pct": "-11.36%",
    "dir": "down",
    "spark": [
     21.15,
@@ -187,14 +187,14 @@
     21.83,
     20.73,
     26.23,
-    23.28
+    23.25
    ]
   },
   {
    "label": "10-Yr Treasury",
-   "value": "4.89%",
-   "change": "-0.04",
-   "pct": "-0.85%",
+   "value": "4.88%",
+   "change": "-0.05",
+   "pct": "-0.93%",
    "dir": "down",
    "spark": [
     4.93,
@@ -226,14 +226,14 @@
     5.0,
     4.94,
     4.93,
-    4.89
+    4.88
    ]
   },
   {
    "label": "WTI Crude",
-   "value": "$77.13",
-   "change": "-4.78",
-   "pct": "-5.84%",
+   "value": "$76.95",
+   "change": "-4.96",
+   "pct": "-6.06%",
    "dir": "down",
    "spark": [
     104.12,
@@ -265,14 +265,14 @@
     82.29,
     82.01,
     81.91,
-    77.13
+    76.95
    ]
   },
   {
    "label": "Brent Crude",
-   "value": "$82.95",
-   "change": "-7.23",
-   "pct": "-8.02%",
+   "value": "$82.74",
+   "change": "-7.44",
+   "pct": "-8.25%",
    "dir": "down",
    "spark": [
     117.64,
@@ -304,7 +304,7 @@
     90.75,
     89.7,
     90.18,
-    82.95
+    82.74
    ]
   }
  ],
@@ -318,7 +318,7 @@
    "price": "$200.00",
    "change": "-0.95%",
    "dir": "down",
-   "blurb": "Air Liquide closed down about 1.0% in Paris Friday at \u20ac184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to \u20ac215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term through the volatility.",
+   "blurb": "Air Liquide closed down 1.0% in Paris Friday at \u20ac184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and its signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to \u20ac215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term.",
    "spark": [
     194.66,
     194.26,
@@ -337,10 +337,10 @@
    "name": "Anthropic",
    "link": "https://finance.yahoo.com/quote/ANT",
    "risk": 4,
-   "price": "$121.40",
-   "change": "+4.48%",
+   "price": "$121.64",
+   "change": "+4.68%",
    "dir": "up",
-   "blurb": "Anthropic is up about 4.5% Friday afternoon at $121.40, rebounding from Thursday's drop even as Nscale paused the West Virginia data center tied to its compute deal, feeding AI-financing worries. Rosenblatt initiated coverage with a Buy rating and $145 target this week, and Nasdaq-100 inclusion takes effect Dec. 21, though a share unlock arrives Dec. 15. Financing headlines remain the swing factor.",
+   "blurb": "Anthropic closed up 4.7% Friday at $121.64, rebounding from Thursday's drop even as Nscale paused the West Virginia data center tied to its compute deal, feeding AI-financing worries. Rosenblatt initiated coverage with a Buy rating and $145 target this week, and Nasdaq-100 inclusion takes effect Dec. 21, though a share unlock arrives Dec. 15. Financing headlines remain the swing factor here.",
    "spark": [
     121.04,
     126.0,
@@ -348,11 +348,11 @@
     116.8,
     118.47,
     116.2,
-    121.4
+    121.64
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+4.48%"
+   "pct": "+4.68%"
   },
   {
    "ticker": "BIL",
@@ -362,7 +362,7 @@
    "price": "$91.51",
    "change": "+0.03%",
    "dir": "up",
-   "blurb": "The Treasury-bill ETF is essentially flat Friday afternoon at $91.51 and still carries a 3.69% distribution yield after its $0.30 payout, ex-dividend Dec. 1. Stocks are rebounding modestly after Thursday's roughly 3% rout, while crude oil is down sharply as war premium unwinds. BIL keeps paying while it parks cash, and it remains the Merrill Lynch safe pool's parking spot while the gate stays shut.",
+   "blurb": "The Treasury-bill ETF closed essentially flat Friday at $91.51 and still carries a 3.69% distribution yield after its $0.30 payout, ex-dividend Dec. 1. Stocks rebounded modestly after Thursday's roughly 3% rout, while crude oil fell sharply as war premium unwound. BIL keeps paying while it parks cash, and it remains the Merrill Lynch safe pool's parking spot while the accrual gate stays shut.",
    "spark": [
     91.41,
     91.44,
@@ -381,10 +381,10 @@
    "name": "Alphabet",
    "link": "https://finance.yahoo.com/quote/GOOGL",
    "risk": 3,
-   "price": "$267.56",
-   "change": "-1.62%",
+   "price": "$268.85",
+   "change": "-1.15%",
    "dir": "down",
-   "blurb": "Alphabet is down about 1.6% Friday afternoon at $267.56, sliding even as the broad market rebounds, after Thursday's 3.7% drop; Piper Sandler trimmed its target to $342 Friday while keeping Overweight. The shares sit near their 90-day low, well below their 50-day average, with RSI in the high 30s at Thursday's close. GOOGL is first in line when the accrual gate finally opens.",
+   "blurb": "Alphabet closed down 1.2% Friday at $268.85, sliding even as the broad market rebounded, after Thursday's 3.7% drop; Piper Sandler trimmed its target to $342 Friday while keeping Overweight. The shares sit just 1.3% above their 90-day low and 11.9% below their 50-day average, with RSI at 37.1. GOOGL is first in line at Schwab and Merrill Lynch when the accrual gate finally opens.",
    "spark": [
     291.71,
     285.39,
@@ -392,21 +392,21 @@
     284.55,
     282.54,
     271.98,
-    267.56
+    268.85
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-1.62%"
+   "pct": "-1.15%"
   },
   {
    "ticker": "LLY",
    "name": "Eli Lilly",
    "link": "https://finance.yahoo.com/quote/LLY",
    "risk": 3,
-   "price": "$1,373.56",
-   "change": "+0.26%",
+   "price": "$1,374.86",
+   "change": "+0.36%",
    "dir": "up",
-   "blurb": "Eli Lilly is up about 0.3% Friday afternoon at $1,373.56, steadying after Thursday's 2.7% drop in the broad selloff. Coverage this week recapped retatrutide's TRIUMPH-5 results, with weight loss of 25.7% against 20.3% for Zepbound; the obesity filing is still expected by early 2027 and nothing is approved yet. The dividend was raised 15% and a $30 billion buyback authorized. Valuation leaves little room.",
+   "blurb": "Eli Lilly closed up 0.4% Friday at $1,374.86, steadying after Thursday's 2.7% drop in the broad selloff. Coverage this week recapped retatrutide's TRIUMPH-5 results, with weight loss of 25.7% against 20.3% for Zepbound; the obesity filing is still expected by early 2027 and nothing is approved yet. The dividend was raised 15% and a $30 billion buyback authorized. Valuation leaves little room.",
    "spark": [
     1390.95,
     1424.07,
@@ -414,21 +414,21 @@
     1424.1,
     1407.69,
     1369.98,
-    1373.56
+    1374.86
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+0.26%"
+   "pct": "+0.36%"
   },
   {
    "ticker": "LNG",
    "name": "Cheniere Energy",
    "link": "https://finance.yahoo.com/quote/LNG",
    "risk": 3,
-   "price": "$308.66",
-   "change": "-3.80%",
+   "price": "$309.21",
+   "change": "-3.62%",
    "dir": "down",
-   "blurb": "Cheniere Energy is down about 3.8% Friday afternoon at $308.66, sliding with energy as crude falls sharply and war premium unwinds, even as U.S. LNG plants draw record feedgas of 20.0 Bcf a day so far in December. Long-term liquefied natural gas contracts anchor Cheniere's story, with Gulf Coast export capacity the growth engine into 2027. The drop tracks oil, not company news.",
+   "blurb": "Cheniere Energy closed down 3.6% Friday at $309.21, sliding with energy as crude fell sharply and war premium unwound, even as U.S. LNG plants draw record feedgas of 20.0 Bcf a day so far in December. Long-term liquefied natural gas contracts anchor Cheniere's story, with Gulf Coast export capacity the growth engine into 2027. Friday's drop tracked oil prices, not any company-specific news.",
    "spark": [
     323.51,
     324.61,
@@ -436,11 +436,11 @@
     325.79,
     323.4,
     320.84,
-    308.66
+    309.21
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-3.80%"
+   "pct": "-3.62%"
   },
   {
    "ticker": "SWVXX",
@@ -450,7 +450,7 @@
    "price": "$1.00",
    "change": "",
    "dir": "up",
-   "blurb": "Schwab's money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 3.83% as published Dec. 10 on Schwab's own page. The Fed's signal of more 2027 hikes should support money-fund yields even as stocks rebound Friday. SWVXX remains the Schwab cash-parking vehicle while the accrual gate stays shut and equity picks wait for a confirmed NASDAQ bottom to form.",
+   "blurb": "Schwab's money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 3.83% as published Dec. 10 on Schwab's own page. The Fed's signal of more 2027 hikes should support money-fund yields even as stocks rebounded Friday. SWVXX remains the Schwab cash-parking vehicle while the accrual gate stays shut and equity picks wait for a confirmed NASDAQ bottom to form.",
    "spark": null,
    "subTag": "Yield published Dec 10 (Schwab)",
    "yieldTag": "7-day yield 3.83%",
@@ -461,10 +461,10 @@
    "name": "Nvidia",
    "link": "https://finance.yahoo.com/quote/NVDA",
    "risk": 3,
-   "price": "$128.36",
-   "change": "+2.22%",
+   "price": "$127.53",
+   "change": "+1.56%",
    "dir": "up",
-   "blurb": "Nvidia is up about 2.2% Friday afternoon at $128.36, rebounding after Thursday's 5.5% drop following CEO Jensen Huang's House Intelligence testimony on chip diversion to China; StoneX cut its target to $200 Friday but kept its Buy rating. The delayed quarterly filing flagged government probes and lawsuits. No charge or finding against the company; a long-term hold through the noise.",
+   "blurb": "Nvidia closed up 1.6% Friday at $127.53, rebounding after Thursday's 5.5% drop following CEO Jensen Huang's House Intelligence testimony on chip diversion to China; StoneX cut its target to $200 Friday but kept its Buy rating. The delayed quarterly filing flagged government probes and lawsuits. No charge or finding against the company; a long-term hold through all the noise.",
    "spark": [
     150.57,
     138.81,
@@ -472,21 +472,21 @@
     129.86,
     132.82,
     125.57,
-    128.36
+    127.53
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+2.22%"
+   "pct": "+1.56%"
   },
   {
    "ticker": "PFE",
    "name": "Pfizer",
    "link": "https://finance.yahoo.com/quote/PFE",
    "risk": 2,
-   "price": "$27.91",
-   "change": "-0.50%",
+   "price": "$27.82",
+   "change": "-0.82%",
    "dir": "down",
-   "blurb": "Pfizer is down about 0.5% Friday afternoon at $27.91, easing after Thursday's smaller-than-market drop. HSBC upgraded the stock to Buy Thursday with a $35 target, a Dec. 15 call will lay out 2027 guidance, and the $0.43 dividend is payable Mar. 5, 2027. The shares sit only about 2% above their 90-day low with RSI in the low 40s, first in line at eTrade once the accrual gate opens.",
+   "blurb": "Pfizer closed down 0.8% Friday at $27.82, easing after Thursday's smaller-than-market drop. HSBC upgraded the stock to Buy Thursday with a $35 target, a Dec. 15 call will lay out 2027 guidance, and the $0.43 dividend is payable Mar. 5, 2027. The shares sit only 1.5% above their 90-day low with RSI at 40.1, first in line at eTrade once the accrual gate opens and buying resumes.",
    "spark": [
     28.32,
     28.86,
@@ -494,21 +494,21 @@
     28.73,
     28.37,
     28.05,
-    27.91
+    27.82
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-0.50%"
+   "pct": "-0.82%"
   },
   {
    "ticker": "RKLB",
    "name": "Rocket Lab",
    "link": "https://finance.yahoo.com/quote/RKLB",
    "risk": 4,
-   "price": "$55.19",
-   "change": "-2.60%",
+   "price": "$55.84",
+   "change": "-1.46%",
    "dir": "down",
-   "blurb": "Rocket Lab is down about 2.6% Friday afternoon at $55.19, easing further after Thursday's drop despite a NASA award of up to $36.8 million for spacecraft and Electron work. Lockheed Martin has booked a HASTE launch for a February 2027 missile-defense test, and Rocket Lab is pressing the FCC on its $8 billion Iridium takeover, targeted for mid-2027. Shares remain well above their 90-day low.",
+   "blurb": "Rocket Lab closed down 1.5% Friday at $55.84, easing further after Thursday's drop despite a NASA award of up to $36.8 million for spacecraft and Electron work. Lockheed Martin has booked a HASTE launch for a February 2027 missile-defense test, and Rocket Lab is pressing the FCC on its $8 billion Iridium takeover, targeted for mid-2027. The shares remain well above their 90-day low here.",
    "spark": [
     60.13,
     55.93,
@@ -516,21 +516,21 @@
     57.14,
     58.06,
     56.67,
-    55.19
+    55.84
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-2.60%"
+   "pct": "-1.46%"
   },
   {
    "ticker": "RITM",
    "name": "Rithm Capital",
    "link": "https://finance.yahoo.com/quote/RITM",
    "risk": 4,
-   "price": "$8.37",
-   "change": "+1.95%",
+   "price": "$8.32",
+   "change": "+1.34%",
    "dir": "up",
-   "blurb": "Rithm Capital is up about 2.0% Friday afternoon at $8.37, bouncing after Thursday's drop as mortgage names recover and regulators finalize easier bank capital rules. KBW kept its Outperform rating Thursday but trimmed its target to $12 from $13. The 10-year Treasury yield has eased to about 4.89%, taking some pressure off mortgage-servicing values. RITM's dividend remains the draw here.",
+   "blurb": "Rithm Capital closed up 1.3% Friday at $8.32, bouncing after Thursday's drop as mortgage names recovered and regulators finalized easier bank capital rules. KBW kept its Outperform rating Thursday but trimmed its target to $12 from $13. The 10-year Treasury yield eased to about 4.88%, taking some pressure off mortgage-servicing values. RITM's dividend remains the main draw for holders here.",
    "spark": [
     8.41,
     8.41,
@@ -538,21 +538,21 @@
     8.13,
     8.34,
     8.21,
-    8.37
+    8.32
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+1.95%"
+   "pct": "+1.34%"
   },
   {
    "ticker": "SPCX",
    "name": "SpaceX",
    "link": "https://finance.yahoo.com/quote/SPCX",
    "risk": 4,
-   "price": "$140.78",
-   "change": "+1.12%",
+   "price": "$144.76",
+   "change": "+3.98%",
    "dir": "up",
-   "blurb": "SpaceX shares are up about 1.1% Friday afternoon at $140.78, extending Thursday's gain against the selloff. A Falcon 9 launched the classified NROL-53 payload from Vandenberg at 8 a.m. Central today and landed its booster, while Booster 23 ran a pad deluge test ahead of Starship Flight 16, whose earliest date now points to Dec. 20 with no official SpaceX launch date announced yet.",
+   "blurb": "SpaceX shares closed up 4.0% Friday at $144.76, extending Thursday's gain against the selloff. A Falcon 9 launched the classified NROL-53 payload from Vandenberg at 8 a.m. Central today and landed its booster, while Booster 23 static-fired successfully Friday afternoon ahead of Starship Flight 16, now no earlier than Dec. 20 with no official SpaceX launch date announced yet.",
    "spark": [
     138.74,
     132.01,
@@ -560,21 +560,21 @@
     135.13,
     137.98,
     139.22,
-    140.78
+    144.76
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+1.12%"
+   "pct": "+3.98%"
   },
   {
    "ticker": "TFC",
    "name": "Truist Financial",
    "link": "https://finance.yahoo.com/quote/TFC",
    "risk": 3,
-   "price": "$42.54",
-   "change": "-0.91%",
+   "price": "$42.15",
+   "change": "-1.82%",
    "dir": "down",
-   "blurb": "Truist is down about 0.9% Friday afternoon at $42.54, slipping again after Thursday's 3.4% slide with regional banks as the Dow fell 1,587 points on rate fears; the shares touched a 52-week low Thursday. No company headline drove the move; deposit costs and loan growth remain the swing factors, with the dividend providing cushion. Easier final capital rules may help over time.",
+   "blurb": "Truist closed down 1.8% Friday at $42.15, slipping again after Thursday's 3.4% slide with regional banks as the Dow fell 1,587 points on rate fears; the shares touched a 52-week low Thursday. No company headline drove the move; deposit costs and loan growth remain the swing factors, with the dividend providing cushion. Easier final capital rules may help the bank over time.",
    "spark": [
     46.4,
     46.1,
@@ -582,21 +582,21 @@
     45.13,
     44.45,
     42.93,
-    42.54
+    42.15
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-0.91%"
+   "pct": "-1.82%"
   },
   {
    "ticker": "UAMY",
    "name": "U.S. Antimony",
    "link": "https://finance.yahoo.com/quote/UAMY",
    "risk": 5,
-   "price": "$1.98",
-   "change": "-8.14%",
+   "price": "$2.02",
+   "change": "-6.05%",
    "dir": "down",
-   "blurb": "United States Antimony is down about 8.1% Friday afternoon at $1.98, cooling hard after Wednesday's 8.5% jump and Thursday's drop. A Dec. 9 filing reaffirmed Defense Logistics Agency acceptance of 276,000 to 356,000 pounds of ingots in 2026 under its up-to-$245 million contract, with government work rising past half of production in 2027. Washed out near its low, but still very volatile.",
+   "blurb": "United States Antimony closed down 6.0% Friday at $2.02, cooling hard after Wednesday's 8.5% jump and Thursday's drop, and sitting right at its 90-day low. A Dec. 9 filing reaffirmed Defense Logistics Agency acceptance of 276,000 to 356,000 pounds of ingots in 2026 under its up-to-$245 million contract, with government work rising past half of production in 2027. Washed out, but still very volatile.",
    "spark": [
     2.59,
     2.39,
@@ -604,21 +604,21 @@
     2.12,
     2.3,
     2.15,
-    1.98
+    2.02
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-8.14%"
+   "pct": "-6.05%"
   },
   {
    "ticker": "UEC",
    "name": "Uranium Energy",
    "link": "https://finance.yahoo.com/quote/UEC",
    "risk": 5,
-   "price": "$5.14",
-   "change": "+1.68%",
+   "price": "$5.16",
+   "change": "+2.18%",
    "dir": "up",
-   "blurb": "Uranium Energy is up about 1.7% Friday afternoon at $5.14, stabilizing near its 90-day low after Thursday's 15.8% plunge on a quarterly net loss with no sales; the CEO bought 25,000 shares at $5.00 and the CFO 10,000 at $5.20 on Friday. Production rose 17%, second-quarter output is guided higher, and the company holds $686 million in liquid assets with no debt on hand.",
+   "blurb": "Uranium Energy closed up 2.2% Friday at $5.16, stabilizing near its 90-day low after Thursday's 15.8% plunge on a quarterly net loss with no sales; the CEO bought 25,000 shares at $5.00 and the CFO 10,000 at $5.20 on Friday. Production rose 17%, second-quarter output is guided higher, and the company holds $686 million in liquid assets with no debt on hand at all right now.",
    "spark": [
     6.44,
     6.08,
@@ -626,21 +626,21 @@
     6.03,
     6.0,
     5.05,
-    5.14
+    5.16
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "+1.68%"
+   "pct": "+2.18%"
   },
   {
    "ticker": "VI5TC",
    "name": "Vanguard Inst 500 Index",
    "link": null,
    "risk": 3,
-   "price": "$145.55 (est.)",
-   "change": "+0.49%",
+   "price": "$145.25 (est.)",
+   "change": "+0.28%",
    "dir": "up",
-   "blurb": "The S&P 500-anchored estimate for this Air Liquide-linked holding is about $145.55 Friday afternoon, up roughly 0.5% with the index's rebound after Thursday's rout. The estimate scales the $155.58 account value seen Nov. 4, when the S&P 500 closed at 7,568.92, by the index's move since then. An estimate only, not a traded quote. A locked work-related holding, tracked for scale.",
+   "blurb": "The S&P 500-anchored estimate for this Air Liquide-linked holding is about $145.25 at Friday's close, up roughly 0.3% with the index's rebound after Thursday's rout. The estimate scales the $155.58 account value seen Nov. 4, when the S&P 500 closed at 7,568.92, by the index's move since then. An estimate only, not a traded quote. A locked work-related holding, tracked for scale.",
    "spark": [
     152.23,
     149.99,
@@ -648,21 +648,21 @@
     149.17,
     149.19,
     144.84,
-    145.55
+    145.25
    ],
    "subTag": "S&P 500-anchored estimate",
    "yieldTag": null,
-   "pct": "+0.49%"
+   "pct": "+0.28%"
   },
   {
    "ticker": "VLO",
    "name": "Valero Energy",
    "link": "https://finance.yahoo.com/quote/VLO",
    "risk": 3,
-   "price": "$331.79",
-   "change": "-3.84%",
+   "price": "$332.46",
+   "change": "-3.65%",
    "dir": "down",
-   "blurb": "Valero is down about 3.8% Friday afternoon at $331.79, sliding with refiners as crude falls sharply and supply-risk premium unwinds after the House Iran-war vote and Israel's change of prime minister. Valero's $320.5 million Houston Ship Channel refinery purchase is set to close by year-end, targeting a restart by late 2027, and its $1.20 dividend pays Dec. 21. The vested Merrill shares stay held.",
+   "blurb": "Valero closed down 3.6% Friday at $332.46, sliding with refiners as crude fell sharply and supply-risk premium unwound after the House Iran-war vote and Israel's change of prime minister. Valero's $320.5 million Houston Ship Channel refinery purchase closed this week, targeting a restart by late 2027, and its $1.20 dividend pays Dec. 21. The vested Merrill Lynch shares stay held for now.",
    "spark": [
     356.86,
     356.38,
@@ -670,11 +670,11 @@
     346.19,
     347.56,
     345.05,
-    331.79
+    332.46
    ],
    "subTag": null,
    "yieldTag": null,
-   "pct": "-3.84%"
+   "pct": "-3.65%"
   },
   {
    "ticker": "VTTHX",
@@ -715,42 +715,38 @@
  ],
  "weekInBrief": [
   {
-   "headline": "Kinder Morgan plans $4.4 billion in 2027 spending on $14.4 billion gas backlog",
-   "body": "Kinder Morgan said Dec. 8 it plans about $4.4 billion in 2027 discretionary capital spending, up from a forecast $3.4 billion for 2026, driven by demand for natural gas infrastructure. Its $14.4 billion project backlog, mainly long-haul gas pipelines and storage, is expected to generate about $2.5 billion in annual EBITDA with a capital-weighted in-service date in the first half of 2029. (Reuters via 935 The Lloyd)",
-   "stamp": "Dec 8, 2026",
-   "url": "https://935thelloyd.com/2026/12/08/kinder-morgan-forecasts-higher-2027-capital-spending-on-gas-infrastructure-demand/"
+   "headline": "Japan sets $410 billion five-year defence plan, up 54% from prior plan",
+   "body": "Japan said Friday it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% from the previous plan but short of the 3.5% of GDP Washington has asked allies to spend on defence. The plan follows weeks of wrangling between defence officials seeking more funds to counter China's military might and the finance ministry trying to rein in spending. (Reuters via MWC Radio)",
+   "stamp": "Dec 11, 2026, 6:54 AM CT",
+   "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/11/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more/1562219/?refer-section=world"
   },
   {
-   "headline": "Arctic Report Card: record-low winter sea ice, first corrosive ocean basin",
-   "body": "The 21st Arctic Report Card, released Dec. 8 at the American Geophysical Union meeting, found 2026 was the Arctic's sixth-warmest year on record, March sea-ice maximum set a record low for the second straight year, and Greenland lost mass for a 30th consecutive year. The Pacific Arctic Basin became the first major ocean basin with extensive corrosive conditions as waters acidify two to four times faster than the global average. (Eos / AGU)",
-   "stamp": "Dec 8, 2026",
-   "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+   "headline": "FDIC finalizes stablecoin rule: 1:1 reserves, two-day redemption for bank issuers",
+   "body": "The FDIC board approved a final rule Thursday implementing the GENIUS Act, creating a pathway for FDIC-supervised banks to issue payment stablecoins through subsidiaries, effective Jan. 18, 2027. Issuers must maintain 1:1 reserve backing, generally redeem within two business days, and meet a $5 million minimum capital requirement; reserve deposits are not insured to token holders on a pass-through basis. (The Block; FDIC)",
+   "stamp": "Dec 11, 2026",
+   "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
   },
   {
-   "headline": "FDA clears first drug specifically for primary CNS lymphoma",
-   "body": "The FDA on Dec. 3 granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma who have had at least one prior therapy including high-dose methotrexate, making it the first FDA-approved treatment specifically indicated for the rare cancer. In a 47-patient phase 2 trial, 68% responded with a median response duration of 9.3 months; a confirmatory trial is underway. (FDA)",
-   "stamp": "Dec 3, 2026",
-   "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+   "headline": "China's cabinet pledges to front-load policy support to steady 2027 growth",
+   "body": "China's cabinet on Friday pledged to front-load policy supports to keep the economy on a stable footing next year, state radio reported. The economy is on track to meet the government's 4.5%-5.0% growth target this year despite weak consumption and a property downturn. (Reuters via Devdiscourse)",
+   "stamp": "Dec 11, 2026",
+   "url": "https://www.devdiscourse.com/article/international/4020021-china-cabinet-calls-for-early-policy-action-to-keep-growth-on-stable-footing-next-year"
   },
   {
-   "headline": "Attackers exploiting third Cisco email gateway flaw this year, CISA warns",
-   "body": "Cisco disclosed Dec. 9 that attackers are actively exploiting CVE-2026-131530 in its Secure Email Gateway anti-spam engine, letting an unauthenticated sender hide code in email headers and potentially execute commands with root privileges on any physical or virtual appliance running an engine older than 3.13.3-118. CISA added it to its Known Exploited Vulnerabilities catalog the same day; there is no workaround, only the engine update. (The Register; Cisco; CISA)",
-   "stamp": "Dec 10, 2026, 11:10 AM CT",
-   "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+   "headline": "US DFC approves $3.7 billion in investments, including Ukraine gas and critical minerals",
+   "body": "The U.S. International Development Finance Corp said Friday its board approved $3.7 billion in new investments, including $500 million in political-risk insurance for Energy Resources of Ukraine to expand its natural-gas trading and a first joint investment fund in Central Asia committing $100 million in equity. The deals aim to strengthen U.S. economic security and allied supply chains for critical minerals, energy and infrastructure. (DFC; Reuters)",
+   "stamp": "Dec 11, 2026",
+   "url": "https://www.dfc.gov/media/press-releases/dfc-approves-37-billion-new-investments-strengthen-us-economic-security-and"
   }
  ],
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "New since the 10 a.m. build: CENTCOM chief Adm. Brad Cooper said in a Dec. 10 video, reported Friday, that the U.S. blockade has now cut off more than $35 billion in Iranian oil revenue \u2014 up from more than $25 billion in October \u2014 and that Iran faces a 2027 budget with zero oil revenue, while Iran's waterway authority announced Dec. 10 that vessels visiting Israeli ports from Jan. 1, 2027 will be barred from the strait for 24 months. The IMF said Dec. 10 that Iran's seaborne oil exports, 1.7\u20131.8 million barrels a day before the war, are now effectively zero, matching Kpler's report of no Iranian crude or condensate loadings since Aug. 24 and floating storage run down to zero. Essentially no Iranian crude is getting past the U.S. blockade, while non-Iranian Gulf crude flows averaged about 13 million barrels a day in November \u2014 roughly 80% of prewar exports, Rystad Energy estimated \u2014 and CENTCOM says Gulf partners have exported more than 2 billion barrels of crude under U.S. protection since the summer, including record volumes in recent weeks. (OilPrice; Breitbart; Iran News Wire; Rystad Energy via Portage County Legal News; IMF; Kpler; CENTCOM)",
+    "body": "New since the 2 p.m. build: U.S. officials at CENTCOM's Freedom of Navigation and Energy Forum in London this week pressed shipping companies and oil traders to send more vessels through the strait, but offered no additional military support despite the security risks, Reuters-sourced reporting said Friday; Secretary of State Marco Rubio said Wednesday the U.S. will keep up economic and maritime pressure, while Iran has offered to reopen the strait within two days if the U.S. lifts its naval blockade and meets other demands. Essentially no Iranian crude is getting past the U.S. blockade - the IMF put Iran's seaborne oil exports at effectively zero on Dec. 10, matching Kpler's report of no Iranian crude or condensate loadings since Aug. 24 - while non-Iranian Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports by Rystad Energy's estimate, and CENTCOM says Gulf partners have exported more than 2 billion barrels of crude under U.S. protection since the summer. (Marine Insight / Reuters; IMF; Kpler; Rystad Energy; CENTCOM)",
     "sources": [
-     "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html",
-     "https://www.breitbart.com/middle-east/2026/12/11/u-s-says-iran-lost-35-billion-in-oil-revenue-from-hormuz-blockade-so-far/",
-     "https://irannewswire.org/tehran-tightens-hormuz-restrictions-iran-oil-exports-collapse/?amp",
-     "https://pclnews.com/editorial/39459",
-     "https://www.epza.com.pk/imf-iran-seaborne-oil-exports-zero-effectively-stopped-war-heavy-toll-economy/",
-     "https://artesh.com/brief/economy/"
+     "https://www.marineinsight.com/us-urges-more-ships-strait-of-hormuz-us-urges-more-strait-of-hormuz-transits/",
+     "https://www.shipuniverse.com/news/u-s-redirects-170-commercial-ships-as-hormuz-traffic-remains-80-below-normal/"
     ],
     "closingSentenceBasis": "Oil-only, no transit counts, no Brent/WTI: Iranian seaborne exports effectively zero (IMF Dec 10 + Kpler no loadings since Aug 24, floating storage zero) vs non-Iranian Gulf crude ~13 mbd Nov (Rystad) and CENTCOM >2B bbl under US protection since summer."
    }
@@ -760,27 +756,27 @@
  "space": [
   {
    "tag": "Space",
-   "headline": "Booster 23 deluge test runs Friday; Flight 16 earliest date now Dec. 20, SpaceX silent",
-   "body": "A Dec. 11 update from the Starship Desk tracker moved Flight 16's earliest possible launch to Dec. 20, based on a new aviation notice for a possible Pacific return route, New Space Economy reported Friday. SpaceX has announced no date: Booster 23 was lifted onto Pad 2's mount Dec. 9, a planned Dec. 10 engine firing did not take place, and crews ran the pad water-deluge system Dec. 11, while Ship 43 completed its six-engine static fire Dec. 6. An FAA hazard window still covers Dec. 16\u201322, 3:00\u20134:55 p.m. Central daily, but that is an airspace notice, not a SpaceX launch time; Flight 15 on Nov. 13\u201314 remains the latest flight, ending in the first tower catch of a Starship upper stage. (New Space Economy; The Space Road tracker, updated Dec. 11)",
-   "url": "https://newspaceeconomy.ca/2026/12/11/starship-flight-16-december-20-provisional-launch-date/"
+   "headline": "Booster 23 static-fires successfully Friday afternoon; Flight 16 now no earlier than Dec. 20",
+   "body": "New since the 2 p.m. build: Super Heavy Booster 23 performed a successful 15-second static fire on Friday, Dec. 11, at Starbase Pad 2, clearing the booster's main preflight engine test for Starship Flight 16. Ship 43 completed its six-engine static fire on Dec. 6, so both Block 3 vehicles have now fired; trackers put Flight 16 no earlier than Dec. 20 based on a replaced Pacific airspace notice, and SpaceX has still announced no launch date. Flight 15 on Nov. 13-14 remains the latest flight, ending in the first tower catch of a Starship upper stage. (NASASpaceflight via Starship Flight 16 tracker)",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
   },
   {
    "tag": "Science",
-   "headline": "AI math avalanche: December brings claimed solutions across four fields in a week",
-   "body": "Quanta Magazine reported Dec. 11 that AI models have resolved major open questions in analysis, topology, algebraic geometry and number theory since the start of December. Anthropic found a counterexample settling the invariant subspace problem Dec. 2, OpenAI's Dec. 4 result disproves the smooth Poincar\u00e9 conjecture in four dimensions, and on Dec. 6 Princeton mathematicians announced 4.5 million lines of anonymous Lean code proving resolution of singularities. On Dec. 7 Anthropic's Levent Alp\u00f6ge announced further number-theory results including a proof of the abc conjecture, though Quanta notes those proofs themselves had not yet been shared as the article went to press. (Quanta Magazine)",
-   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-  },
-  {
-   "tag": "Science",
-   "headline": "Surface reaction explains why olivine locks away CO2 far faster than models predicted",
-   "body": "University of Tokyo-led researchers found that CO2 reacts directly with oxygen sites on olivine's surface, forming surface carbonate that makes calcium ions far easier to release, Phys.org reported Dec. 11 from a Nature Communications study. Simulations put the energy-barrier cut at about 60%, speeding calcium release by roughly a factor of a million under modeled conditions, and adding the reaction to a larger model reproduced experiments where calcium-rich olivine powder converted completely within about two hours under CO2. The result could sharpen how rocks are chosen and used to store carbon dioxide. (Phys.org / Nature Communications)",
-   "url": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html"
+   "headline": "AI helps prove Saari's 56-year-old four-body conjecture, Illinois team reports",
+   "body": "University of Illinois researchers Ayan Mitra and Phuong Cao reported Dec. 11 that they proved Donald Saari's 1970 conjecture on the four-body problem in early December using AI models including Codex, Google Antigravity and Claude Code to build and cross-check the proof. The conjecture says four bodies moving in a plane without colliding, while keeping a constant moment of inertia, must rotate together around a common center with fixed distances between each pair. The team published the full proof code, a visualization and a verification map; Codex and Antigravity ran one session non-stop for about nine days without closing it before the combined approach succeeded. (The Daily Illini)",
+   "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/"
   },
   {
    "tag": "Space",
-   "headline": "Ryugu samples: sodium and chlorine clung to clay, not salt, in asteroid's ancient water",
-   "body": "A Kanazawa and University of Tokyo group using synchrotron X-ray spectroscopy found most sodium and chlorine in samples from the C-type asteroid Ryugu existed adsorbed onto clay minerals rather than as salts such as sodium chloride, Phys.org reported Dec. 11 from a Nature Communications study. The chemistry suggests the liquid water inside Ryugu's parent body was rich in hydrogen gas, indicating alteration took place beneath surface ice. The finding rewrites assumptions about the salty oceans once imagined inside such asteroids. (Phys.org / Nature Communications)",
-   "url": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html"
+   "headline": "BepiColombo splits in two at Mercury: ESA and JAXA orbiters now flying independently",
+   "body": "ESA's Mercury Planetary Orbiter and JAXA's Mio separated successfully on Dec. 9 at 4:47 p.m. Central, about 8,847 kilometers above Mercury, after travelling joined for eight years since their Oct. 20, 2018 launch. Both spacecraft are healthy and confirmed by signal, making BepiColombo the first mission with two spacecraft orbiting Mercury at once; Mio is already in its elongated science orbit, while MPO begins lowering toward its polar orbit with a Dec. 13 burn and sheds Mio's sunshield Dec. 16. Science operations for both begin in April 2027. (NASASpaceflight; ESA/JAXA)",
+   "url": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/"
+  },
+  {
+   "tag": "Science",
+   "headline": "DNA in a 38,000-year stalagmite carries a molecular timestamp, study finds",
+   "body": "Microbial DNA preserved in growth layers of a roughly 60-centimeter stalagmite from Tham Doun Mai Cave in Laos grew more damaged, shorter and more chemically modified at its fragment ends the older the layer, a Friedrich Schiller University Jena-led team reported Dec. 11 in Nature Communications. The pattern held across microbial groups over the stalagmite's roughly 38,000 years of growth, so DNA damage can place samples in relative chronological order. It is not yet a universal DNA clock - absolute dating needs more stalagmites and conditions - but it could help judge whether ancient DNA is worth hunting in cave sediments and fossils. (Balance of the Microverse / Nature Communications)",
+   "url": "https://www.microverse-cluster.de/en/news/dna-as-a-timekeeper.html"
   }
  ],
  "cdRates": {
@@ -836,83 +832,75 @@
  },
  "weather": [
   {
-   "name": "Houston Winter Condo",
+   "alerts": "",
+   "conditions": "Partly Cloudy",
    "detail": "ZIP 77056",
-   "tempF": 68,
-   "conditions": "Clear",
-   "icon": "sun",
-   "alerts": "",
-   "extra": "Humidity 32% \u00b7 Wind SE 11 mph",
+   "extra": "Humidity 47% \u00b7 Wind SE 13 mph",
+   "icon": "partly",
+   "name": "Houston Winter Condo",
+   "tempF": 65,
    "today": "Sunny, high 71\u00b0F",
-   "tonight": "Rain Showers Likely, low 59\u00b0F",
-   "tomorrow": "Showers And Thunderstorms, high 77\u00b0F"
+   "tomorrow": "Showers And Thunderstorms, high 77\u00b0F",
+   "tonight": "Rain Showers Likely, low 59\u00b0F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
-   "detail": "",
-   "tempF": 35,
-   "conditions": "Mostly Cloudy",
-   "icon": "clouds",
    "alerts": "Winter Weather Advisory",
-   "extra": "Humidity 91% \u00b7 Wind Calm",
+   "conditions": "Light Snow",
+   "detail": "",
+   "extra": "Humidity 77% \u00b7 Wind NW 6 mph",
+   "icon": "snow",
+   "name": "Seiver Ranch \u2014 Plains, MT",
+   "tempF": 37,
    "today": "Chance Light Snow, high 39\u00b0F",
-   "tonight": "Chance Light Snow then Mostly Cloudy, low 23\u00b0F",
-   "tomorrow": "Sunny, high 32\u00b0F"
+   "tomorrow": "Sunny, high 32\u00b0F",
+   "tonight": "Chance Light Snow then Mostly Cloudy, low 23\u00b0F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
-   "detail": "",
-   "tempF": 45,
-   "conditions": "Mostly Cloudy",
-   "icon": "clouds",
    "alerts": "Wind Advisory",
-   "extra": "Humidity 66% \u00b7 Wind SW 11 mph",
-   "today": "Mostly Cloudy, high 48\u00b0F",
-   "tonight": "Mostly Cloudy, low 19\u00b0F",
-   "tomorrow": "Mostly Cloudy then Isolated Snow Showers, high 23\u00b0F"
+   "conditions": "Fair",
+   "detail": "",
+   "extra": "Humidity 55% \u00b7 Wind W 11 mph",
+   "icon": "partly",
+   "name": "Seiver Slough \u2014 Rugby, ND",
+   "tempF": 44,
+   "today": "Mostly Cloudy, high 50\u00b0F",
+   "tomorrow": "Mostly Cloudy then Scattered Snow Showers, high 23\u00b0F",
+   "tonight": "Mostly Cloudy, low 19\u00b0F"
   },
   {
-   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
-   "detail": "",
-   "tempF": 34,
-   "conditions": "Clear",
-   "icon": "sun",
    "alerts": "",
-   "extra": "Humidity 60% \u00b7 Wind ESE 7 mph",
-   "today": "Mostly Sunny, high 36\u00b0F",
-   "tonight": "Mostly Cloudy, low 28\u00b0F",
-   "tomorrow": "Mostly Cloudy, high 44\u00b0F"
+   "conditions": "Mostly Cloudy",
+   "detail": "",
+   "extra": "Humidity 65% \u00b7 Wind SE 5 mph",
+   "icon": "clouds",
+   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "tempF": 33,
+   "today": "Partly Sunny, high 36\u00b0F",
+   "tomorrow": "Mostly Cloudy, high 44\u00b0F",
+   "tonight": "Mostly Cloudy, low 30\u00b0F"
   }
  ],
  "apod": {
-  "date": "December 3, 2026",
-  "title": "The Dragon's Egg",
-  "credit": "NASA Astronomy Picture of the Day \u2014 Credit & Copyright: Anirudh Shastry",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
-  "explanation": "This emission nebula, nicknamed the Dragon's Egg for its shape and its closeness to the Dragons of Ara nebula, is gas ejected from its central star and ionized by the star's radiation. That central star is a close binary of two massive O-type stars, possibly the product of an earlier merger in a triple system, orbiting too closely to be separated by an ordinary telescope. Studying the Egg is helping astronomers understand the fates and properties of massive stars.",
-  "pageUrl": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+  "date": "January 30, 2026",
+  "title": "Dark rings and new light",
+  "credit": "ESA/Hubble Picture of the Month - ESA/Hubble & NASA, R. J. Foley (UC Santa Cruz), Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA",
+  "image": "https://cdn.esahubble.org/archives/images/large/potm2601a.jpg",
+  "explanation": "NGC 7722, a lenticular galaxy about 187 million light-years away in Pegasus, glows with a bright central bulge and extended halo crossed by long lanes of dark red dust - the sharpest Hubble image yet of the galaxy. Lenticular galaxies sit between spirals and ellipticals, with a visible disc of concentric dust rings but no defined spiral arms; NGC 7722's dust lanes are thought to be debris from a past merger with another galaxy. Hubble took the image with its Wide Field Camera 3 while following up a 2020 Type Ia supernova in the galaxy, long after the explosion had faded.",
+  "pageUrl": "https://esahubble.org/images/potm2601a/"
  },
  "aqiMap": {
   "image": "aqi-map.jpg",
-  "stamp": "Fri Dec 11, 2026, 1:00 PM CT",
+  "stamp": "Fri Dec 11, 2026, 4:00 PM CT",
   "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"
  },
  "portfolio": {
   "mode": "24h",
-  "asOf": "Fri, Dec 11, 2026, 1:59 PM CT",
+  "asOf": "Fri, Dec 11, 2026, 4:58 PM CT",
   "cells": [
    {
     "symbol": "GOLD",
-    "price": 3742.3999,
+    "price": 3753.3999,
     "spark": [
-     3721.3,
-     3725.5,
-     3719.3,
-     3720.8999,
-     3714.8999,
-     3713.3,
-     3707.3999,
-     3704.7,
      3705.3999,
      3705.8999,
      3703.3,
@@ -997,23 +985,23 @@
      3745.0,
      3744.3,
      3739.1001,
-     3742.2,
-     3742.3999
+     3743.7,
+     3740.0,
+     3742.3999,
+     3742.8,
+     3742.8999,
+     3748.3999,
+     3748.8,
+     3751.8,
+     3753.3999,
+     3753.3999
     ],
     "lead": true
    },
    {
     "symbol": "SILVER",
-    "price": 43.715,
+    "price": 43.885,
     "spark": [
-     43.9,
-     43.925,
-     43.815,
-     43.87,
-     43.65,
-     43.7,
-     43.565,
-     43.34,
      43.215,
      43.26,
      43.135,
@@ -1098,25 +1086,23 @@
      43.785,
      43.755,
      43.705,
-     43.715,
-     43.715
+     43.755,
+     43.675,
+     43.66,
+     43.73,
+     43.705,
+     43.81,
+     43.875,
+     43.94,
+     43.885,
+     43.885
     ],
     "lead": true
    },
    {
     "symbol": "EUR/USD",
-    "price": 1.0785,
+    "price": 1.0791,
     "spark": [
-     1.0768,
-     1.0764,
-     1.0767,
-     1.0764,
-     1.0761,
-     1.0761,
-     1.0763,
-     1.0765,
-     1.0767,
-     1.0768,
      1.0769,
      1.0768,
      1.0768,
@@ -1203,24 +1189,26 @@
      1.0784,
      1.0784,
      1.0786,
-     1.0784,
-     1.0785
+     1.0786,
+     1.0786,
+     1.079,
+     1.0787,
+     1.0785,
+     1.0787,
+     1.0789,
+     1.0786,
+     1.0786,
+     1.0791,
+     1.0791,
+     1.0791
     ],
     "fx": true,
     "lead": true
    },
    {
     "symbol": "USD/JPY",
-    "price": 161.402,
+    "price": 161.37,
     "spark": [
-     161.655,
-     161.711,
-     161.689,
-     161.719,
-     161.719,
-     161.724,
-     161.675,
-     161.638,
      161.58,
      161.498,
      161.544,
@@ -1309,28 +1297,24 @@
      161.377,
      161.367,
      161.393,
-     161.397,
-     161.402
+     161.395,
+     161.38,
+     161.361,
+     161.389,
+     161.387,
+     161.374,
+     161.372,
+     161.374,
+     161.37,
+     161.37
     ],
     "num2": true,
     "lead": true
    },
    {
     "symbol": "BITCOIN",
-    "price": 46606.6914,
+    "price": 46848.5781,
     "spark": [
-     47444.25,
-     47482.6211,
-     47412.8984,
-     47389.4219,
-     47307.7383,
-     47406.8594,
-     47330.2617,
-     47290.8398,
-     47329.0703,
-     47386.9297,
-     47394.7891,
-     46957.1602,
      46933.1484,
      47216.3086,
      47123.7617,
@@ -1415,14 +1399,26 @@
      46825.8789,
      46678.4805,
      46668.4609,
-     46604.8984,
-     46606.6914
+     46614.1016,
+     46480.3281,
+     46482.5,
+     46555.9805,
+     46501.2812,
+     46712.6719,
+     46663.9688,
+     46631.9609,
+     46697.7109,
+     46585.1094,
+     46770.9297,
+     46785.8906,
+     46829.4297,
+     46848.5781
     ],
     "lead": true
    },
    {
     "symbol": "5-YEAR",
-    "price": 4.739,
+    "price": 4.734,
     "spark": [
      4.771,
      4.775,
@@ -1451,21 +1447,16 @@
      4.746,
      4.741,
      4.737,
-     4.737,
-     4.739
+     4.739,
+     4.734
     ],
     "yield": true,
     "lead": true
    },
    {
     "symbol": "RUSSELL 2000",
-    "price": 2653.353,
+    "price": 2646.1592,
     "spark": [
-     2662.7202,
-     2661.9265,
-     2658.5464,
-     2656.1284,
-     2659.9304,
      2653.209,
      2647.468,
      2637.0488,
@@ -1487,24 +1478,21 @@
      2660.7371,
      2657.2922,
      2653.7395,
-     2653.3516,
-     2653.353
+     2653.4265,
+     2652.1033,
+     2646.6245,
+     2643.9824,
+     2649.8386,
+     2646.5767,
+     2646.1592
     ],
     "index": true,
     "lead": true
    },
    {
     "symbol": "NATURAL GAS",
-    "price": 3.994,
+    "price": 4.001,
     "spark": [
-     4.001,
-     4.019,
-     4.015,
-     4.022,
-     4.033,
-     4.034,
-     4.02,
-     4.034,
      4.026,
      4.025,
      4.032,
@@ -1589,19 +1577,23 @@
      3.965,
      3.978,
      3.998,
-     3.993,
-     3.994
+     3.997,
+     4.009,
+     4.009,
+     4.005,
+     4.008,
+     4.005,
+     3.999,
+     4.002,
+     4.001,
+     4.001
     ],
     "lead": true
    },
    {
     "symbol": "AAPL",
-    "price": 340.4801,
+    "price": 338.65,
     "spark": [
-     342.68,
-     342.41,
-     341.75,
-     342.35,
      341.39,
      341.0205,
      341.02,
@@ -1624,8 +1616,12 @@
      340.8,
      340.975,
      340.77,
-     340.5,
-     340.4801
+     340.59,
+     339.35,
+     339.49,
+     339.71,
+     338.45,
+     338.65
     ]
    },
    {
@@ -1672,12 +1668,8 @@
    },
    {
     "symbol": "AMGN",
-    "price": 474.395,
+    "price": 472.32,
     "spark": [
-     471.2225,
-     471.58,
-     471.74,
-     471.6,
      471.59,
      473.6,
      474.125,
@@ -1700,18 +1692,18 @@
      473.875,
      474.35,
      474.0,
-     474.25,
-     474.395
+     474.37,
+     473.78,
+     473.655,
+     474.48,
+     472.3,
+     472.32
     ]
    },
    {
     "symbol": "AMZN",
-    "price": 251.935,
+    "price": 252.39,
     "spark": [
-     249.31,
-     249.82,
-     249.58,
-     250.03,
      249.9,
      252.275,
      251.01,
@@ -1734,18 +1726,18 @@
      252.58,
      252.29,
      252.335,
-     251.925,
-     251.935
+     251.985,
+     251.84,
+     251.9,
+     252.29,
+     252.22,
+     252.39
     ]
    },
    {
     "symbol": "ANT",
-    "price": 121.4525,
+    "price": 121.64,
     "spark": [
-     116.3002,
-     116.34,
-     116.005,
-     116.48,
      116.06,
      115.47,
      117.2389,
@@ -1768,17 +1760,18 @@
      119.47,
      119.8,
      120.855,
-     121.5481,
-     121.4525
+     121.38,
+     120.445,
+     119.6593,
+     120.8063,
+     121.72,
+     121.64
     ]
    },
    {
     "symbol": "ARGT",
-    "price": 68.87,
+    "price": 68.98,
     "spark": [
-     68.4692,
-     68.5,
-     68.57,
      68.435,
      68.415,
      68.47,
@@ -1799,18 +1792,18 @@
      68.92,
      68.82,
      68.62,
-     68.64,
-     68.87
+     68.735,
+     68.87,
+     68.79,
+     69.02,
+     69.11,
+     68.98
     ]
    },
    {
     "symbol": "AUGO",
-    "price": 70.915,
+    "price": 70.42,
     "spark": [
-     67.93,
-     67.86,
-     68.03,
-     67.95,
      67.81,
      68.06,
      67.33,
@@ -1833,18 +1826,18 @@
      70.6,
      70.25,
      70.63,
-     70.895,
-     70.915
+     71.005,
+     70.8825,
+     70.55,
+     70.12,
+     70.45,
+     70.42
     ]
    },
    {
     "symbol": "BEP",
-    "price": 33.765,
+    "price": 33.53,
     "spark": [
-     33.715,
-     33.67,
-     33.53,
-     33.52,
      33.44,
      33.8,
      33.42,
@@ -1868,17 +1861,17 @@
      33.88,
      33.925,
      33.765,
-     33.765
+     33.74,
+     33.575,
+     33.64,
+     33.535,
+     33.53
     ]
    },
    {
     "symbol": "CEG",
-    "price": 229.41,
+    "price": 225.93,
     "spark": [
-     233.46,
-     234.57,
-     233.99,
-     234.75,
      233.09,
      232.215,
      227.9,
@@ -1901,18 +1894,18 @@
      229.29,
      229.73,
      229.885,
-     229.47,
-     229.41
+     229.72,
+     229.4,
+     228.655,
+     228.41,
+     225.83,
+     225.93
     ]
    },
    {
     "symbol": "CVX",
-    "price": 199.39,
+    "price": 198.47,
     "spark": [
-     210.34,
-     210.22,
-     210.335,
-     210.54,
      210.06,
      200.44,
      199.54,
@@ -1935,18 +1928,18 @@
      200.263,
      200.07,
      199.7225,
-     199.42,
-     199.39
+     199.43,
+     199.36,
+     199.38,
+     199.81,
+     198.42,
+     198.47
     ]
    },
    {
     "symbol": "ET",
-    "price": 18.735,
+    "price": 18.72,
     "spark": [
-     19.02,
-     19.01,
-     18.995,
-     19.135,
      19.14,
      18.8,
      18.71,
@@ -1969,18 +1962,18 @@
      18.785,
      18.735,
      18.735,
-     18.735,
-     18.735
+     18.745,
+     18.715,
+     18.74,
+     18.765,
+     18.7,
+     18.72
     ]
    },
    {
     "symbol": "FSLR",
-    "price": 143.1,
+    "price": 144.56,
     "spark": [
-     142.08,
-     142.42,
-     141.065,
-     141.54,
      140.705,
      142.28,
      142.0,
@@ -2003,18 +1996,18 @@
      143.37,
      143.2,
      143.465,
-     143.005,
-     143.1
+     143.1401,
+     142.79,
+     142.69,
+     143.92,
+     144.555,
+     144.56
     ]
    },
    {
     "symbol": "GE",
-    "price": 345.965,
+    "price": 346.19,
     "spark": [
-     335.74,
-     335.47,
-     335.07,
-     336.37,
      335.05,
      344.26,
      343.46,
@@ -2037,18 +2030,18 @@
      346.87,
      346.13,
      346.42,
-     345.995,
-     345.965
+     346.15,
+     344.03,
+     344.11,
+     345.82,
+     346.21,
+     346.19
     ]
    },
    {
     "symbol": "GOOGL",
-    "price": 267.47,
+    "price": 268.85,
     "spark": [
-     270.82,
-     271.27,
-     270.73,
-     271.8,
      271.81,
      265.28,
      262.635,
@@ -2071,18 +2064,18 @@
      267.23,
      267.57,
      268.14,
-     267.495,
-     267.47
+     267.56,
+     267.61,
+     268.13,
+     268.6451,
+     268.78,
+     268.85
     ]
    },
    {
     "symbol": "GOOGM",
-    "price": 40.26,
+    "price": 40.38,
     "spark": [
-     40.51,
-     40.53,
-     40.47,
-     40.5725,
      40.67,
      40.03,
      39.815,
@@ -2105,15 +2098,18 @@
      40.231,
      40.247,
      40.34,
-     40.2699,
-     40.26
+     40.26,
+     40.27,
+     40.35,
+     40.36,
+     40.39,
+     40.38
     ]
    },
    {
     "symbol": "GOOW",
-    "price": 40.8,
+    "price": 40.9328,
     "spark": [
-     41.495,
      41.295,
      41.41,
      41.48,
@@ -2133,17 +2129,16 @@
      40.8,
      40.685,
      40.7337,
-     40.8
+     40.8,
+     40.755,
+     40.69,
+     40.9328
     ]
    },
    {
     "symbol": "JAAA",
-    "price": 50.575,
+    "price": 50.58,
     "spark": [
-     50.55,
-     50.545,
-     50.545,
-     50.545,
      50.55,
      50.5698,
      50.565,
@@ -2167,17 +2162,17 @@
      50.5785,
      50.575,
      50.575,
-     50.575
+     50.575,
+     50.575,
+     50.575,
+     50.58,
+     50.58
     ]
    },
    {
     "symbol": "JEPI",
-    "price": 55.3986,
+    "price": 55.23,
     "spark": [
-     55.265,
-     55.2401,
-     55.19,
-     55.2499,
      55.12,
      55.223,
      55.185,
@@ -2200,18 +2195,18 @@
      55.505,
      55.48,
      55.455,
-     55.405,
-     55.3986
+     55.42,
+     55.275,
+     55.255,
+     55.375,
+     55.24,
+     55.23
     ]
    },
    {
     "symbol": "JEPQ",
-    "price": 52.87,
+    "price": 52.86,
     "spark": [
-     52.375,
-     52.36,
-     52.345,
-     52.4101,
      52.205,
      52.2759,
      52.24,
@@ -2234,18 +2229,18 @@
      52.965,
      52.9487,
      52.965,
-     52.87,
-     52.87
+     52.895,
+     52.76,
+     52.745,
+     52.8801,
+     52.825,
+     52.86
     ]
    },
    {
     "symbol": "LLY",
-    "price": 1374.335,
+    "price": 1374.86,
     "spark": [
-     1369.0601,
-     1370.13,
-     1367.49,
-     1367.97,
      1369.77,
      1377.035,
      1377.5,
@@ -2268,18 +2263,18 @@
      1373.965,
      1375.26,
      1373.34,
-     1374.26,
-     1374.335
+     1374.5601,
+     1373.155,
+     1372.2,
+     1376.5,
+     1374.24,
+     1374.86
     ]
    },
    {
     "symbol": "LNG",
-    "price": 308.51,
+    "price": 309.21,
     "spark": [
-     320.89,
-     320.78,
-     321.4,
-     322.06,
      320.85,
      309.375,
      308.5425,
@@ -2301,19 +2296,19 @@
      309.4,
      310.22,
      310.28,
-     309.53,
-     308.58,
-     308.51
+     309.55,
+     308.73,
+     308.94,
+     308.415,
+     309.89,
+     309.31,
+     309.21
     ]
    },
    {
     "symbol": "MINT",
-    "price": 100.495,
+    "price": 100.51,
     "spark": [
-     100.47,
-     100.475,
-     100.47,
-     100.475,
      100.47,
      100.49,
      100.49,
@@ -2336,18 +2331,18 @@
      100.5,
      100.5,
      100.49,
-     100.4985,
-     100.495
+     100.495,
+     100.495,
+     100.4941,
+     100.4963,
+     100.5,
+     100.51
     ]
    },
    {
     "symbol": "MP",
-    "price": 34.9817,
+    "price": 35.23,
     "spark": [
-     36.03,
-     36.13,
-     36.1,
-     36.395,
      36.28,
      35.85,
      34.91,
@@ -2369,19 +2364,19 @@
      35.28,
      35.2,
      35.08,
-     35.12,
-     34.98,
-     34.9817
+     35.13,
+     35.01,
+     34.8428,
+     34.91,
+     35.14,
+     35.21,
+     35.23
     ]
    },
    {
     "symbol": "MRNA",
-    "price": 237.97,
+    "price": 235.11,
     "spark": [
-     238.37,
-     236.68,
-     237.295,
-     238.6525,
      238.59,
      236.53,
      235.03,
@@ -2404,18 +2399,18 @@
      241.425,
      240.02,
      240.22,
-     238.695,
-     237.97
+     237.54,
+     235.87,
+     235.45,
+     235.982,
+     235.25,
+     235.11
     ]
    },
    {
     "symbol": "MU",
-    "price": 755.37,
+    "price": 756.75,
     "spark": [
-     725.74,
-     724.67,
-     722.73,
-     722.85,
      708.95,
      730.9051,
      721.42,
@@ -2438,18 +2433,18 @@
      758.2212,
      757.14,
      758.47,
-     755.63,
-     755.37
+     756.15,
+     752.455,
+     752.545,
+     757.75,
+     756.48,
+     756.75
     ]
    },
    {
     "symbol": "NVDA",
-    "price": 128.365,
+    "price": 127.53,
     "spark": [
-     126.18,
-     126.1794,
-     126.49,
-     126.695,
      125.435,
      124.91,
      124.38,
@@ -2472,18 +2467,18 @@
      128.065,
      128.525,
      128.6357,
-     128.3805,
-     128.365
+     128.38,
+     127.87,
+     127.69,
+     127.93,
+     127.44,
+     127.53
     ]
    },
    {
     "symbol": "PFE",
-    "price": 27.915,
+    "price": 27.82,
     "spark": [
-     28.135,
-     28.115,
-     28.075,
-     28.155,
      28.0533,
      28.145,
      28.075,
@@ -2506,18 +2501,18 @@
      27.935,
      27.975,
      27.935,
-     27.92,
-     27.915
+     27.915,
+     27.85,
+     27.875,
+     27.995,
+     27.815,
+     27.82
     ]
    },
    {
     "symbol": "QQQI",
-    "price": 48.165,
+    "price": 48.12,
     "spark": [
-     47.71,
-     47.695,
-     47.68,
-     47.77,
      47.555,
      47.59,
      47.5699,
@@ -2540,19 +2535,18 @@
      48.255,
      48.23,
      48.2528,
+     48.185,
+     48.05,
+     48.05,
      48.165,
-     48.165
+     48.13,
+     48.12
     ]
    },
    {
     "symbol": "QQQY",
-    "price": 18.335,
+    "price": 18.31,
     "spark": [
-     18.181,
-     18.17,
-     18.15,
-     18.1399,
-     18.1751,
      18.07,
      18.1,
      18.14,
@@ -2573,18 +2567,16 @@
      18.4,
      18.34,
      18.34,
-     18.33,
-     18.335
+     18.335,
+     18.2989,
+     18.31,
+     18.31
     ]
    },
    {
     "symbol": "RITM",
-    "price": 8.375,
+    "price": 8.32,
     "spark": [
-     8.235,
-     8.215,
-     8.1951,
-     8.2,
      8.21,
      8.29,
      8.295,
@@ -2607,18 +2599,18 @@
      8.3666,
      8.3602,
      8.37,
-     8.3799,
-     8.375
+     8.375,
+     8.3282,
+     8.315,
+     8.345,
+     8.32,
+     8.32
     ]
    },
    {
     "symbol": "RKLB",
-    "price": 55.1501,
+    "price": 55.84,
     "spark": [
-     56.46,
-     56.19,
-     56.4244,
-     57.0201,
      56.6,
      55.005,
      54.1,
@@ -2641,18 +2633,18 @@
      56.035,
      55.5899,
      55.43,
-     55.165,
-     55.1501
+     55.25,
+     55.175,
+     55.03,
+     55.58,
+     55.825,
+     55.84
     ]
    },
    {
     "symbol": "SPCX",
-    "price": 140.825,
+    "price": 144.76,
     "spark": [
-     137.89,
-     137.92,
-     138.27,
-     139.165,
      139.18,
      137.12,
      138.01,
@@ -2675,18 +2667,18 @@
      141.455,
      140.57,
      140.642,
-     140.76,
-     140.825
+     140.98,
+     140.735,
+     140.19,
+     140.6413,
+     144.86,
+     144.76
     ]
    },
    {
     "symbol": "SPYI",
-    "price": 49.29,
+    "price": 49.19,
     "spark": [
-     49.15,
-     49.135,
-     49.105,
-     49.17,
      49.0383,
      49.03,
      48.9551,
@@ -2709,18 +2701,18 @@
      49.375,
      49.352,
      49.355,
-     49.295,
-     49.29
+     49.305,
+     49.1886,
+     49.19,
+     49.29,
+     49.17,
+     49.19
     ]
    },
    {
     "symbol": "SUN",
-    "price": 64.53,
+    "price": 65.15,
     "spark": [
-     66.36,
-     66.46,
-     66.57,
-     66.8,
      66.85,
      64.82,
      64.34,
@@ -2743,8 +2735,12 @@
      65.06,
      64.66,
      64.545,
-     64.52,
-     64.53
+     64.53,
+     64.46,
+     64.62,
+     64.985,
+     65.24,
+     65.15
     ]
    },
    {
@@ -2767,12 +2763,8 @@
    },
    {
     "symbol": "TFC",
-    "price": 42.555,
+    "price": 42.15,
     "spark": [
-     43.19,
-     43.125,
-     43.025,
-     43.075,
      42.94,
      42.615,
      42.47,
@@ -2796,17 +2788,17 @@
      42.575,
      42.45,
      42.565,
-     42.555
+     42.315,
+     42.31,
+     42.34,
+     42.14,
+     42.15
     ]
    },
    {
     "symbol": "UAMY",
-    "price": 1.98,
+    "price": 2.02,
     "spark": [
-     2.155,
-     2.165,
-     2.16,
-     2.175,
      2.16,
      2.105,
      2.05,
@@ -2828,19 +2820,19 @@
      2.01,
      2.015,
      1.995,
-     1.99,
-     1.975,
-     1.98
+     1.995,
+     1.9801,
+     1.985,
+     1.995,
+     2.005,
+     2.02,
+     2.02
     ]
    },
    {
     "symbol": "UEC",
-    "price": 5.157,
+    "price": 5.16,
     "spark": [
-     5.045,
-     5.06,
-     5.05,
-     5.065,
      5.045,
      5.125,
      5.0935,
@@ -2863,18 +2855,18 @@
      5.19,
      5.155,
      5.155,
-     5.15,
-     5.157
+     5.16,
+     5.145,
+     5.165,
+     5.185,
+     5.155,
+     5.16
     ]
    },
    {
     "symbol": "UUUU",
     "price": 5.31,
     "spark": [
-     5.295,
-     5.295,
-     5.27,
-     5.275,
      5.23,
      5.195,
      5.12,
@@ -2897,18 +2889,18 @@
      5.36,
      5.3099,
      5.3295,
+     5.32,
+     5.3,
+     5.28,
      5.315,
+     5.305,
      5.31
     ]
    },
    {
     "symbol": "VI5TC",
-    "price": 145.5711,
+    "price": 145.2459,
     "spark": [
-     145.2097,
-     145.1528,
-     145.0381,
-     145.2689,
      144.827,
      144.8104,
      144.5834,
@@ -2931,19 +2923,19 @@
      145.8194,
      145.7643,
      145.7343,
-     145.5542,
-     145.5711
+     145.6013,
+     145.2309,
+     145.2145,
+     145.5563,
+     145.2274,
+     145.2459
     ],
     "est": true
    },
    {
     "symbol": "VLO",
-    "price": 330.605,
+    "price": 332.46,
     "spark": [
-     345.435,
-     345.375,
-     345.66,
-     346.22,
      345.14,
      330.97,
      329.3,
@@ -2965,19 +2957,19 @@
      333.57,
      333.14,
      332.59,
-     331.995,
-     331.755,
-     330.605
+     332.04,
+     331.0,
+     331.115,
+     331.675,
+     333.815,
+     332.43,
+     332.46
     ]
    },
    {
     "symbol": "VRTX",
-    "price": 524.01,
+    "price": 521.38,
     "spark": [
-     527.215,
-     524.345,
-     523.36,
-     523.94,
      524.44,
      527.19,
      528.33,
@@ -3000,8 +2992,12 @@
      523.91,
      523.47,
      523.32,
-     524.01,
-     524.01
+     524.0,
+     522.71,
+     521.3,
+     524.025,
+     521.44,
+     521.38
     ]
    },
    {
@@ -3015,12 +3011,8 @@
    },
    {
     "symbol": "XOM",
-    "price": 153.13,
+    "price": 152.54,
     "spark": [
-     160.82,
-     160.7701,
-     160.93,
-     161.33,
      161.01,
      153.87,
      152.98,
@@ -3043,32 +3035,36 @@
      154.1,
      153.61,
      153.29,
-     153.12,
-     153.13
+     153.17,
+     153.19,
+     153.29,
+     153.67,
+     152.52,
+     152.54
     ]
    }
   ]
  },
  "accrualPick": {
-  "asOf": "Fri Dec 11, 2026, 2:05 PM CT",
+  "asOf": "Fri Dec 11, 2026, 5:05 PM CT",
   "picks": [
    {
     "broker": "Schwab",
     "symbol": "JAAA",
-    "price": "$50.57",
-    "reason": "The NASDAQ gate is closed: the NASDAQ closed Thursday 15.5% below its 90-day high and 8.3% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's roughly 1.1% rebound is not yet two closes above the 10-day average or a +1.75% follow-through close. With no confirmed bottom, Schwab parks in JAAA at $50.57 \u2014 Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 2.5% off its 90-day low at Thursday's close with RSI 38.5 and 11.3% below its 50-day average."
+    "price": "$50.58",
+    "reason": "The NASDAQ gate is closed: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, Schwab parks in JAAA at $50.58 \u2014 Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 1.3% off its 90-day low at Friday's close with RSI 37.1 and 11.9% below its 50-day average."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 \u2014 the NASDAQ closed Thursday 15.5% below its 90-day high and 8.3% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's roughly 1.1% rebound is not yet two closes above the 10-day average or a +1.75% follow-through close. PFE is first in line when the gate opens, quietly basing 2.4% off its 90-day low with RSI 42.5 and 3.0% below its 50-day average at Thursday's close, ahead of ET at 4.2% off its low."
+    "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 \u2014 the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. PFE is first in line when the gate opens, quietly basing 1.5% off its 90-day low with RSI 40.1 and 3.8% below its 50-day average at Friday's close, ahead of ET at 1.8% off its low."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.51",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Thursday 15.5% below its 90-day high and 8.3% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's roughly 1.1% rebound is not yet two closes above the 10-day average or a +1.75% follow-through close. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 2.5% off its 90-day low with RSI 38.5 and 11.3% below its 50-day average at Thursday's close, ahead of PFE's quieter base."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average at Friday's close, ahead of PFE's quieter base."
    }
   ]
  },
