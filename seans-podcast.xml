@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:03:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:05:04 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,46 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-11 09:06</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-11.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Friday, December 11, 2026: breaking news — Trump extending the China trade truce, the House vote to curb the Iran war as oil falls nearly 5 percent, Russian strikes on Kyiv, the Senate funding vote, and the Houston ISD superintendent resignation; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on orchard sanitation and dormant oil; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–2:05</li>
+<li>Space and Science — 2:05–3:47</li>
+<li>Weather — 3:47–4:55</li>
+<li>Garden Minute — 4:55–6:00</li>
+<li>Markets — 6:00–7:22</li>
+<li>Top Equities — 7:22–10:20</li>
+<li>CD Rates — 10:20–10:42</li>
+<li>Sign-off — 10:42–10:54</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.wvlt.tv/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/">Trump says US will extend China trade truce — WVLT / Gray DC</a></li>
+<li><a href="https://etf.net/news/oil-falls-to-lowest-since-august-2026-12-11">House votes to curb Iran war; oil falls — ETF.net / Reuters</a></li>
+<li><a href="https://dukecountry.fm/2026/12/11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge/">Russian strikes kill six in Ukraine — Reuters via Duke Country FM</a></li>
+<li><a href="https://www.krvs.org/npr-news/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill">Senate votes on government funding bill — NPR via KRVS</a></li>
+<li><a href="https://thepineypoint.com/news/who-is-kasey-bailey-acting-superintendent-of-houston-isd-following-mike-miles-resignation">Houston ISD approves Miles resignation — The Piney Point</a></li>
+<li><a href="https://bsky.app/profile/visitstarbase.bsky.social/post/3n4feulphcc26">Starship Flight 16 points to Dec. 20 — Visit Starbase</a></li>
+<li><a href="https://nasaspacenews.com/2026/12/moon-rock-patterns-history/">Moon rock patterns — NASA Space News</a></li>
+<li><a href="https://phys.org/news/2026-12-scientists-uncover-genetic-safety-fungi.html">Bread mold genetic safety switch — phys.org</a></li>
+<li><a href="https://phys.org/news/2026-12-nature-patterns-defy-newton-law.html">Active yarn patterns — phys.org</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://power.larc.nasa.gov/">Plains soil moisture — NASA POWER</a></li>
+<li><a href="https://openbell.live/news/rklb-rocket-lab-presses-fcc-for-prompt-8b-iridium-deal-approval-2026-12-11">Rocket Lab presses FCC on Iridium deal — OpenBell</a></li>
+<li><a href="https://nrb.bg/en/nvidia-falls-5-46-as-viral-loss-claims-miss-mark/">Nvidia falls 5.46 percent — NRB</a></li>
+<li><a href="https://www.techwazir.com/aapl-closes-below-5t-as-tech-stocks-shrink-put-up-nvidia-scandal/">Apple closes below $5 trillion — TechWazir</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3" length="10473645" type="audio/mpeg"/>
+      <itunes:duration>10:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-10 09:06</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-10.jpg"/>
