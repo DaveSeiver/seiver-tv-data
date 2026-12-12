@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:05:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:06:59 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,45 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-12 09:06</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-12.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Saturday, December 12, 2026: breaking news — blasts at a Serbian explosives factory, the Senate passing stopgap funding, and a House vote stalling a defense bill with Nvidia chip export curbs; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains; Birds In Focus, with a Groove-billed Ani rare bird alert near Galveston and the Whooping Crane; a Science and Technology Deep Dive on retatrutide versus Zepbound; and the markets week in review on Friday's close, including the gasoline and diesel crack spreads.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:19</li>
+<li>Space and Science — 1:19–3:38</li>
+<li>Weather — 3:38–5:16</li>
+<li>Birds In Focus — 5:16–6:57</li>
+<li>Science and Technology Deep Dive — 6:57–27:34</li>
+<li>Markets — 27:34–29:15</li>
+<li>Sign-off — 29:15–29:27</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.kcsm.org/npr-news/2026-12-12/at-least-7-dead-and-more-than-1-300-injured-in-blasts-at-serbian-explosives-factory">Blasts at Serbian explosives factory — AP via KCSM</a></li>
+<li><a href="https://www.wcmu.org/national-world-news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown">Senate passes stopgap funding bill — NPR via WCMU</a></li>
+<li><a href="https://www.tekedia.com/us-house-defeat-of-defence-bill-threatens-new-nvidia-chip-export-controls-targeting-china/">House vote stalls defense bill with Nvidia chip curbs — Tekedia</a></li>
+<li><a href="https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/">Bennu samples and phosphorus chemistry — NASA</a></li>
+<li><a href="https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture">Google AI and the q-stability conjecture — Interesting Engineering</a></li>
+<li><a href="https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html?deviceType=desktop">White dwarf and brown dwarf pair — Phys.org</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-discovery-artery-narrowing-heart-surgery.html">BAHCC1 protein and artery narrowing — MedicalXpress</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://open-meteo.com/">Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://ebird.org/alert/rba/US-TX-167?continue">Galveston County rare bird alert, Groove-billed Ani — eBird</a></li>
+<li><a href="https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial?asPDF=1">Deep Dive: TRIUMPH-5 retatrutide vs Zepbound topline results — Eli Lilly, Dec 7, 2026</a></li>
+<li><a href="https://www.healio.com/news/endocrinology/20261207/retatrutide-bests-zepbound-for-weight-loss">Deep Dive: Retatrutide bests Zepbound — Healio</a></li>
+<li><a href="https://www.pharmacytimes.com/view/retatrutide-tops-tirzepatide-on-weight-loss-in-triumph-5">Deep Dive: TRIUMPH-5 design and results — Pharmacy Times</a></li>
+<li><a href="https://www.ageyn.com/research/retatrutide-phase-2-trial-deep-dive">Deep Dive: Retatrutide phase 2 trial summary — Ageyn</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-12.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-12.mp3" length="28286253" type="audio/mpeg"/>
+      <itunes:duration>29:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-11 09:06</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-11.jpg"/>
