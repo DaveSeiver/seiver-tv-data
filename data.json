@@ -6,19 +6,19 @@
   {
    "tag": "World",
    "headline": "Blasts at Serbian explosives factory kill at least 7, injure more than 1,300",
-   "fact": "Explosions early Saturday at the Prva Iskra plant in Barič, about 18 miles from Belgrade, leveled much of the complex, damaged homes and forced evacuations; 122 injured remained hospitalized. (AP via KCSM)",
+   "fact": "Explosions early Saturday at the Prva Iskra plant in Bari\u010d, about 18 miles from Belgrade, leveled much of the complex, damaged homes and forced evacuations; 122 injured remained hospitalized. (AP via KCSM)",
    "url": "https://www.kcsm.org/npr-news/2026-12-12/at-least-7-dead-and-more-than-1-300-injured-in-blasts-at-serbian-explosives-factory"
   },
   {
    "tag": "US",
-   "headline": "Senate passes stopgap funding bill 82–14, averting a government shutdown",
+   "headline": "Senate passes stopgap funding bill 82\u201314, averting a government shutdown",
    "fact": "Final passage Friday night, hours before the midnight deadline, keeps the government funded through March 19 and sends the bill to President Trump for signature. (NPR via WCMU)",
    "url": "https://www.wcmu.org/national-world-news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
   },
   {
    "tag": "US",
    "headline": "House vote stalls defense bill carrying new Nvidia chip export curbs on China",
-   "fact": "Lawmakers rejected the procedural rule 197–224, stranding provisions that would bar Blackwell-class chip exports to China for at least 18 months, with the current Congress expiring Jan. 3. (Tekedia)",
+   "fact": "Lawmakers rejected the procedural rule 197\u2013224, stranding provisions that would bar Blackwell-class chip exports to China for at least 18 months, with the current Congress expiring Jan. 3. (Tekedia)",
    "url": "https://www.tekedia.com/us-house-defeat-of-defence-bill-threatens-new-nvidia-chip-export-controls-targeting-china/"
   }
  ],
@@ -307,7 +307,7 @@
    "price": "$200.00",
    "change": "-0.95%",
    "dir": "down",
-   "blurb": "Air Liquide closed down 1.0% in Paris Friday at €184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and its signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to €215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term.",
+   "blurb": "Air Liquide closed down 1.0% in Paris Friday at \u20ac184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and its signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to \u20ac215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term.",
    "spark": [
     194.66,
     194.26,
@@ -317,7 +317,7 @@
     186.62,
     184.84
    ],
-   "subTag": "€184.84 × 1.0820 (ECB Dec 11)",
+   "subTag": "\u20ac184.84 \u00d7 1.0820 (ECB Dec 11)",
    "yieldTag": null,
    "pct": "-0.95%"
   },
@@ -751,7 +751,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Wed, Dec 9, 2026 · eTrade Wed, Dec 9, 2026"
+  "ratesAsOf": "Schwab Wed, Dec 9, 2026 \u00b7 eTrade Wed, Dec 9, 2026"
  },
  "hormuz": {
   "items": [
@@ -771,12 +771,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-11 09:06",
-  "latestDate": "Friday, December 11, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3",
-  "duration": "11 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-12 09:06",
+  "latestDate": "Saturday, December 12, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-12.mp3",
+  "duration": "29 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-11 09:06",
+    "date": "Friday, December 11, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-11.jpg",
+    "duration": "11 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-10 09:06",
     "date": "Thursday, December 10, 2026",
@@ -797,16 +804,9 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-08.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-08.jpg",
     "duration": "13 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-07 09:05",
-    "date": "Monday, December 7, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-07.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-07.jpg",
-    "duration": "13 minutes"
    }
   ],
-  "latestHighlight": "Trump extends the China trade truce as oil slides on the Iran war vote"
+  "latestHighlight": "Today's Deep Dive is on retatrutide versus Zepbound"
  },
  "aiModels": [
   {
@@ -819,9 +819,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) · ~24GB",
+   "size": "74B (9B active) \u00b7 ~24GB",
    "speed": "~84"
   },
   {
@@ -833,20 +833,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) · ~20GB",
-   "speed": "~40–76"
+   "size": "26.4B (3.4B active) \u00b7 ~20GB",
+   "speed": "~40\u201376"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) · ~80GB NVFP4",
+   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU — DGX Spark documented",
+   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -855,43 +855,43 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) · ~65GB",
+   "size": "117B (5.1B active) \u00b7 ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   },
   {
    "model": "ZAYA1.5-8B-Diffusion",
    "maker": "Zyphra",
-   "size": "8.8B (1.3B active) · 9.5B checkpoint",
+   "size": "8.8B (1.3B active) \u00b7 9.5B checkpoint",
    "score": 6.3,
-   "speed": "—",
+   "speed": "\u2014",
    "context": "131K",
    "release": "2026-12-10",
    "license": "Apache 2.0",
    "hw": "NVIDIA GPU (DGX Spark listed) / AMD MI355X",
    "run": "vLLM (custom zaya image; WSL2 on Windows) / Transformers; community GGUF",
-   "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding — but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.",
+   "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding \u2014 but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.",
    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
   },
   {
    "model": "Amazon Ergo 1.0",
    "maker": "Amazon (FMR)",
-   "size": "1.1T (55B active) · 626GB (4-bit)",
+   "size": "1.1T (55B active) \u00b7 626GB (4-bit)",
    "score": 5.0,
-   "speed": "—",
+   "speed": "\u2014",
    "context": "1M",
    "release": "2026-12-01",
    "license": "Amazon Ergo Open-Weights License",
    "hw": "Multi-GPU server (Trainium3 optimized)",
    "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
-   "notes": "The week's big US open release — frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   }
  ],
@@ -907,7 +907,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -919,7 +919,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -931,21 +931,21 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 76,
-  "headline": "Close — the box exists and the speed is there; the brain is one tier shy — projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability needs a ~700GB box — the DGX Station class, whose Windows price is still unannounced · memory-shortage prices are still rising, so waiting keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "$6,399 → Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse — chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
  },
  "buildStack": {
   "pieces": [
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "★ Frontrunner — watching price",
+    "status": "\u2605 Frontrunner \u2014 watching price",
     "cost": "$5,999"
    },
    {
@@ -974,7 +974,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -1709,8 +1709,8 @@
  },
  "weekInBrief": [
   {
-   "headline": "Xi Jinping confirmed for Miami G20 summit Dec. 13–16",
-   "body": "Beijing announced Friday that President Xi will attend the 21st G20 Summit in Miami at President Trump's invitation, setting up another in-person Trump–Xi meeting as the U.S.–China trade truce nears its Jan. 10 expiry. (Xinhua via gov.cn)",
+   "headline": "Xi Jinping confirmed for Miami G20 summit Dec. 13\u201316",
+   "body": "Beijing announced Friday that President Xi will attend the 21st G20 Summit in Miami at President Trump's invitation, setting up another in-person Trump\u2013Xi meeting as the U.S.\u2013China trade truce nears its Jan. 10 expiry. (Xinhua via gov.cn)",
    "stamp": "Dec 11, 2026",
    "url": "https://english.www.gov.cn/news/202612/11/content_WS6b1bd2fbc6d00ca5f9a0ed6e.html"
   },
@@ -1728,7 +1728,7 @@
   },
   {
    "headline": "Texas takes delivery of nearly $500 million in state-owned gold",
-   "body": "Comptroller Don Huffines said 334 bars totaling about 133,000 troy ounces, bought with rainy-day-fund assets, are now in the Texas Bullion Depository in Leander — the first gold Texas has owned in its own name in modern history. (Texas Comptroller)",
+   "body": "Comptroller Don Huffines said 334 bars totaling about 133,000 troy ounces, bought with rainy-day-fund assets, are now in the Texas Bullion Depository in Leander \u2014 the first gold Texas has owned in its own name in modern history. (Texas Comptroller)",
    "stamp": "Dec 11, 2026",
    "url": "https://comptroller.texas.gov/about/media-center/news/20261211-comptroller-don-huffines-takes-delivery-of-nearly-half-a-billion-dollars-in-gold-the-first-gold-owned-by-the-state-in-modern-history-1796934664310?googsrc=ai-uk"
   }
@@ -1737,7 +1737,7 @@
   {
    "tag": "Space",
    "headline": "Bennu samples hold the energy-chain chemistry at the heart of ATP",
-   "body": "Two Japanese-led teams reported Friday that grains from asteroid Bennu, delivered to Earth by NASA's OSIRIS-REx in 2023, contain triphosphate — the three-phosphate chain at the heart of ATP, the molecule all Earth cells use to store energy — plus carbon-oxygen-phosphorus bonds like those in DNA and RNA backbones. NASA stresses this is not a sign of life on Bennu; it shows life's essential ingredients can form naturally in space, and these are the first such phosphorus compounds identified in extraterrestrial samples. (NASA)",
+   "body": "Two Japanese-led teams reported Friday that grains from asteroid Bennu, delivered to Earth by NASA's OSIRIS-REx in 2023, contain triphosphate \u2014 the three-phosphate chain at the heart of ATP, the molecule all Earth cells use to store energy \u2014 plus carbon-oxygen-phosphorus bonds like those in DNA and RNA backbones. NASA stresses this is not a sign of life on Bennu; it shows life's essential ingredients can form naturally in space, and these are the first such phosphorus compounds identified in extraterrestrial samples. (NASA)",
    "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
   },
   {
@@ -1754,7 +1754,7 @@
   },
   {
    "tag": "Science",
-   "headline": "Protein that narrows arteries after heart surgery identified — blocking it worked in mice",
+   "headline": "Protein that narrows arteries after heart surgery identified \u2014 blocking it worked in mice",
    "body": "University of Virginia researchers reported Dec. 11 in Circulation Research that a cellular protein, BAHCC1, rises in diseased or injured arteries and shuts down protective genes, causing smooth muscle cells to multiply and re-narrow vessels after angioplasty or bypass surgery. Blocking the protein's effects in lab mice prevented the harmful narrowing, giving scientists a promising target for keeping repaired arteries open. (MedicalXpress)",
    "url": "https://medicalxpress.com/news/2026-12-discovery-artery-narrowing-heart-surgery.html"
   }
@@ -1763,7 +1763,7 @@
   {
    "tag": "Houston",
    "headline": "Houston firefighters hand out toys this morning in Operation Stocking Stuffer",
-   "body": "Volunteers spent the week sorting thousands of donated toys inside an Amegy Bank, packing them into bags for this morning's giveaway at Fondé Community Center, which starts at 8 a.m. today with no registration required. The Houston Fire Department drive, grown from an educator's community collection more than 30 years ago, typically helps about 5,500 families put a toy under the tree.",
+   "body": "Volunteers spent the week sorting thousands of donated toys inside an Amegy Bank, packing them into bags for this morning's giveaway at Fond\u00e9 Community Center, which starts at 8 a.m. today with no registration required. The Houston Fire Department drive, grown from an educator's community collection more than 30 years ago, typically helps about 5,500 families put a toy under the tree.",
    "source": "Kansas City Daily Tribune",
    "url": "https://www.kansascitydailytribune.com/stories/when-groceries-come-first-whats-left-for-christmas-a-houston-mom-shares-the-math,2329555"
   },
@@ -1777,7 +1777,7 @@
   {
    "tag": "Plains, Montana",
    "headline": "Plains art students paint Christmas cheer across downtown storefronts",
-   "body": "Thirty Plains School District art students spent a day last week painting festive Christmas scenes on local business windows, continuing a tradition more than 30 years old led by art teacher Kristen Cole. Highlights include a moose at Em's Café, a Charlie Brown-style tree at the DNRC office, and a 'The Mitten'-inspired design at the Plains Public Library — all provided free as community service.",
+   "body": "Thirty Plains School District art students spent a day last week painting festive Christmas scenes on local business windows, continuing a tradition more than 30 years old led by art teacher Kristen Cole. Highlights include a moose at Em's Caf\u00e9, a Charlie Brown-style tree at the DNRC office, and a 'The Mitten'-inspired design at the Plains Public Library \u2014 all provided free as community service.",
    "source": "Valley Press / Mineral Independent",
    "url": "https://vp-mi.com/news/2026/dec/09/plains-art-students-bring-holiday-cheer-to-local-businesses/"
   },
@@ -1791,7 +1791,7 @@
   {
    "tag": "North Dakota",
    "headline": "Holiday Train rolls through North Dakota next Saturday, food donations stay local",
-   "body": "The CPKC Holiday Train makes its North Dakota stops on Saturday, Dec. 19 — Carrington, Harvey, Minot, and Kenmare — with free concerts by Shawnee Kish and Jamie Fine beside the light-covered train. Attendees are asked to bring a food or cash donation, and everything collected at each stop stays with that community's food pantry or shelter coalition.",
+   "body": "The CPKC Holiday Train makes its North Dakota stops on Saturday, Dec. 19 \u2014 Carrington, Harvey, Minot, and Kenmare \u2014 with free concerts by Shawnee Kish and Jamie Fine beside the light-covered train. Attendees are asked to bring a food or cash donation, and everything collected at each stop stays with that community's food pantry or shelter coalition.",
    "source": "US 103.3",
    "url": "https://us1033.com/cp-holiday-train-north-dakota/"
   },
@@ -1805,14 +1805,14 @@
   {
    "tag": "Animals",
    "headline": "Cincinnati Zoo's baby giraffe gets her name: Dolly",
-   "body": "The Cincinnati Zoo announced Dec. 8 that its livestream-famous giraffe calf — the first birth the zoo ever streamed live — has been named Dolly through its ADOPT program naming contest. Keepers say the nearly six-foot, 99-pound calf already has a big personality, and the livestreams of her barn and yard continue for her many online fans.",
+   "body": "The Cincinnati Zoo announced Dec. 8 that its livestream-famous giraffe calf \u2014 the first birth the zoo ever streamed live \u2014 has been named Dolly through its ADOPT program naming contest. Keepers say the nearly six-foot, 99-pound calf already has a big personality, and the livestreams of her barn and yard continue for her many online fans.",
    "source": "Cincinnati Zoo & Botanical Garden",
    "url": "https://cincinnatizoo.org/giraffe-baby-at-the-cincinnati-zoo-has-a-name-dolly/"
   },
   {
    "tag": "Space",
    "headline": "Geminid meteor shower peaks Sunday night under dark skies",
-   "body": "The Geminids, one of the year's most dependable meteor showers, peak Sunday night into Monday morning, with up to 120 meteors an hour possible under ideal dark-sky conditions. A waxing crescent moon sets early in the evening, leaving dark skies; NASA suggests heading out around 9 or 10 p.m., with the best rates in the hours after midnight — no telescope needed, just warm layers and patience.",
+   "body": "The Geminids, one of the year's most dependable meteor showers, peak Sunday night into Monday morning, with up to 120 meteors an hour possible under ideal dark-sky conditions. A waxing crescent moon sets early in the evening, leaving dark skies; NASA suggests heading out around 9 or 10 p.m., with the best rates in the hours after midnight \u2014 no telescope needed, just warm layers and patience.",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/"
   }
@@ -1824,53 +1824,53 @@
    "conditions": "Cloudy",
    "tempF": 66,
    "icon": "clouds",
-   "extra": "Humidity 90% · Wind SE 8 mph",
+   "extra": "Humidity 90% \u00b7 Wind SE 8 mph",
    "alerts": "",
-   "today": "Thunderstorms, high 74°F",
-   "tonight": "Showers late, low 65°F",
-   "tomorrow": "PM thunderstorms, high 70°F"
+   "today": "Thunderstorms, high 74\u00b0F",
+   "tonight": "Showers late, low 65\u00b0F",
+   "tomorrow": "PM thunderstorms, high 70\u00b0F"
   },
   {
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "detail": "",
    "conditions": "Cloudy",
    "tempF": 32,
    "icon": "clouds",
-   "extra": "Humidity 60% · Wind WNW 8 mph",
+   "extra": "Humidity 60% \u00b7 Wind WNW 8 mph",
    "alerts": "",
-   "today": "AM clouds/PM sun, high 34°F",
-   "tonight": "Mostly cloudy, low 26°F",
-   "tomorrow": "Cloudy, high 34°F"
+   "today": "AM clouds/PM sun, high 34\u00b0F",
+   "tonight": "Mostly cloudy, low 26\u00b0F",
+   "tomorrow": "Cloudy, high 34\u00b0F"
   },
   {
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "detail": "",
    "conditions": "Cloudy/Wind",
    "tempF": 21,
    "icon": "clouds",
-   "extra": "Humidity 62% · Wind W 25 mph",
+   "extra": "Humidity 62% \u00b7 Wind W 25 mph",
    "alerts": "Wind Advisory until Sun 12:00 AM CST",
-   "today": "Cloudy/wind, high 24°F",
-   "tonight": "Cloudy, low 9°F",
-   "tomorrow": "Partly cloudy, high 25°F"
+   "today": "Cloudy/wind, high 24\u00b0F",
+   "tonight": "Cloudy, low 9\u00b0F",
+   "tomorrow": "Partly cloudy, high 25\u00b0F"
   },
   {
-   "name": "Seiver Lodge — L’Anse, MI",
+   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
    "detail": "",
    "conditions": "Partly Cloudy",
    "tempF": 39,
    "icon": "partly",
-   "extra": "Humidity 80% · Wind S 13 mph",
-   "alerts": "Gale Warning until Sat 1:00 PM EST; Small Craft Advisory Sat 1:00 PM EST–Sun 1:00 AM EST; Gale Warning Sun 1:00 AM–1:00 PM EST",
-   "today": "Mostly cloudy, high 45°F",
-   "tonight": "Rain/snow early, low 24°F",
-   "tomorrow": "Cloudy, high 29°F"
+   "extra": "Humidity 80% \u00b7 Wind S 13 mph",
+   "alerts": "Gale Warning until Sat 1:00 PM EST; Small Craft Advisory Sat 1:00 PM EST\u2013Sun 1:00 AM EST; Gale Warning Sun 1:00 AM\u20131:00 PM EST",
+   "today": "Mostly cloudy, high 45\u00b0F",
+   "tonight": "Rain/snow early, low 24\u00b0F",
+   "tomorrow": "Cloudy, high 29\u00b0F"
   }
  ],
  "apod": {
   "date": "December 12, 2026",
   "title": "Phaethon's Brood",
-  "credit": "Mikiya Sato (Nippon Meteor Society) — NASA Astronomy Picture of the Day",
+  "credit": "Mikiya Sato (Nippon Meteor Society) \u2014 NASA Astronomy Picture of the Day",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
   "explanation": "Asteroid 3200 Phaethon, parent of the Geminid meteor shower, leaves a short trail against stars in Perseus, with faint parallel Geminid streaks flashing across the field. The portrait was recorded near the shower's peak on Dec. 13, 2017, three days before Phaethon's historic close approach to Earth; this year's Geminid peak falls the night of Dec. 13/14.",
   "pageUrl": "https://apod.nasa.gov/apod/"
@@ -1880,7 +1880,7 @@
   "image": "https://imgs.xkcd.com/comics/bank_exchange.png",
   "alt": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
   "url": "https://xkcd.com/3336/",
-  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
   "note": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores."
  },
  "aqiMap": {
@@ -1895,19 +1895,19 @@
     "broker": "Schwab",
     "symbol": "JAAA",
     "price": "$50.58",
-    "reason": "The NASDAQ gate is closed: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, Schwab parks in JAAA at $50.58 — Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 1.3% off its 90-day low at Friday's close with RSI 37.1 and 11.9% below its 50-day average."
+    "reason": "The NASDAQ gate is closed: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, Schwab parks in JAAA at $50.58 \u2014 Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 1.3% off its 90-day low at Friday's close with RSI 37.1 and 11.9% below its 50-day average."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 — the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. PFE is first in line when the gate opens, quietly basing 1.5% off its 90-day low with RSI 40.1 and 3.8% below its 50-day average at Friday's close, ahead of ET at 1.8% off its low."
+    "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 \u2014 the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. PFE is first in line when the gate opens, quietly basing 1.5% off its 90-day low with RSI 40.1 and 3.8% below its 50-day average at Friday's close, ahead of ET at 1.8% off its low."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.51",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average at Friday's close, ahead of PFE's quieter base."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5), and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average at Friday's close, ahead of PFE's quieter base."
    }
   ]
  }
