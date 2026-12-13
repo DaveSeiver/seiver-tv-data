@@ -1,1 +1,1951 @@
-{"version": 181, "asOf": "Sun Dec 13, 2026, 8:10 AM CT", "edition": "weekend", "breaking": [{"tag": "World", "headline": "Xi Jinping arrives in Florida today for Miami G20, fourth Trump meeting this year ahead", "fact": "China's President Xi Jinping is in Florida Dec. 13\u201316 for the Dec. 14\u201315 G20 summit at Trump National Doral, Beijing announced, setting up a fourth in-person meeting with President Trump this year as trade and AI top the agenda. (Washington Examiner)", "url": "https://www.washingtonexaminer.com/news/world/4831134/xi-jinping-attend-g20-miami-who-else-will-be-there/"}, {"tag": "World", "headline": "Canada and India conclude comprehensive trade deal cutting tariffs on 95% of trade", "fact": "Canada and India concluded talks Saturday on a Comprehensive Economic Partnership Agreement that Prime Minister Mark Carney said would reduce or eliminate tariffs on 95% of bilateral trade, diversifying Canada's trade away from the US; signing is targeted next year after legal review and parliamentary debate. (Reuters via MWC Radio)", "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/12/canada-concludes-trade-deal-talks-with-india-carney-says/1562390/?refer-section=business"}, {"tag": "World", "headline": "Israel's Eisenkot to launch Oct. 7 security-failures inquiry Monday", "fact": "Prime Minister Gadi Eisenkot said Sunday his Cabinet will approve a state commission of inquiry Monday into the security failures preceding Hamas' Oct. 7, 2023 attack, and vowed to abide by President Trump's stalled Gaza peace plan. (AP via Apprise News)", "url": "https://apprise.news/article/eisenkot-announces-probe-into-oct-7-security-failures-and-other-mideast-news-a542bdcf38e3"}], "markets": [{"label": "S&P 500", "value": "7,066.17", "change": "+19.60", "pct": "+0.28%", "dir": "up", "spark": [7580.07, 7541.4, 7568.92, 7688.62, 7353.73, 7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 7404.2, 7401.26, 7405.98, 7297.07, 7222.54, 7257.08, 7258.07, 7046.57, 7066.17]}, {"label": "NASDAQ", "value": "23,587.96", "change": "+253.62", "pct": "+1.09%", "dir": "up", "spark": [25437.0, 25164.31, 25372.01, 25736.51, 24315.0, 24579.43, 25253.14, 25065.87, 25466.19, 25366.09, 25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 24800.05, 24689.01, 24773.02, 24186.78, 23826.04, 24026.11, 24063.38, 23334.34, 23587.96]}, {"label": "Dow Jones", "value": "48,993.88", "change": "-154.71", "pct": "-0.31%", "dir": "down", "spark": [51770.31, 51983.98, 51786.72, 53356.12, 51523.06, 51285.73, 52389.75, 52231.89, 52486.49, 52297.09, 52347.55, 51608.17, 50759.42, 50198.17, 49097.06, 48147.33, 49595.31, 50018.7, 50182.95, 50774.94, 50823.73, 50935.33, 51257.32, 51156.87, 50760.79, 50420.61, 50738.8, 50735.17, 49148.59, 48993.88]}, {"label": "VIX", "value": "23.25", "change": "-2.98", "pct": "-11.36%", "dir": "down", "spark": [21.15, 20.83, 16.61, 28.18, 25.64, 19.92, 19.46, 17.49, 18.7, 19.3, 22.91, 25.46, 24.56, 28.44, 35.89, 26.62, 26.36, 28.29, 26.8, 23.81, 21.96, 19.26, 18.38, 18.46, 21.67, 23.26, 21.83, 20.73, 26.23, 23.25]}, {"label": "10-Yr Treasury", "value": "4.88%", "change": "-0.05", "pct": "-0.93%", "dir": "down", "spark": [4.93, 4.89, 4.95, 4.89, 4.84, 4.86, 4.86, 4.98, 5.0, 5.1, 5.15, 5.12, 5.1, 5.07, 5.05, 4.91, 4.92, 4.9, 4.85, 4.94, 4.92, 5.05, 5.08, 5.08, 5.02, 5.0, 5.0, 4.94, 4.93, 4.88]}, {"label": "WTI Crude", "value": "$76.95", "change": "-4.96", "pct": "-6.06%", "dir": "down", "spark": [104.12, 96.46, 96.09, 88.12, 90.52, 90.83, 86.85, 86.04, 86.53, 88.74, 88.56, 85.72, 86.01, 83.26, 83.21, 83.98, 80.17, 82.05, 83.68, 83.08, 82.4, 86.41, 86.99, 84.36, 83.15, 81.59, 82.29, 82.01, 81.91, 76.95]}, {"label": "Brent Crude", "value": "$82.74", "change": "-7.44", "pct": "-8.25%", "dir": "down", "spark": [117.64, 104.77, 103.6, 94.62, 98.29, 98.32, 92.57, 91.49, 92.76, 95.82, 95.84, 92.44, 93.14, 91.95, 91.98, 92.57, 89.37, 91.4, 94.61, 95.44, 95.66, 94.79, 95.33, 92.94, 91.63, 89.89, 90.75, 89.7, 90.18, 82.74]}], "marketsNote": "", "watchlist": [{"ticker": "AIL.F", "name": "Air Liquide", "link": "https://finance.yahoo.com/quote/AI.PA", "risk": 2, "price": "$200.00", "change": "-0.95%", "dir": "down", "blurb": "Air Liquide closed down 1.0% in Paris Friday at \u20ac184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and its signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to \u20ac215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term.", "spark": [194.66, 194.26, 195.0, 193.86, 192.96, 186.62, 184.84], "subTag": "\u20ac184.84 \u00d7 1.0820 (ECB Dec 11)", "yieldTag": null, "pct": "-0.95%"}, {"ticker": "ANT", "name": "Anthropic", "link": "https://finance.yahoo.com/quote/ANT", "risk": 4, "price": "$121.64", "change": "+4.68%", "dir": "up", "blurb": "Anthropic closed up 4.7% Friday at $121.64, rebounding from Thursday's drop even as Nscale paused the West Virginia data center tied to its compute deal, feeding AI-financing worries. Rosenblatt initiated coverage with a Buy rating and $145 target this week, and Nasdaq-100 inclusion takes effect Dec. 21, though a share unlock arrives Dec. 15. Financing headlines remain the swing factor here.", "spark": [121.04, 126.0, 115.68, 116.8, 118.47, 116.2, 121.64], "subTag": null, "yieldTag": null, "pct": "+4.68%"}, {"ticker": "BIL", "name": "SPDR Bloomberg 1-3 Mo T-Bill", "link": "https://finance.yahoo.com/quote/BIL", "risk": 0, "price": "$91.51", "change": "+0.03%", "dir": "up", "blurb": "The Treasury-bill ETF closed essentially flat Friday at $91.51 and still carries a 3.69% distribution yield after its $0.30 payout, ex-dividend Dec. 1. Stocks rebounded modestly after Thursday's roughly 3% rout, while crude oil fell sharply as war premium unwound. BIL keeps paying while it parks cash, and it remains the Merrill Lynch safe pool's parking spot while the accrual gate stays shut.", "spark": [91.41, 91.44, 91.45, 91.46, 91.47, 91.48, 91.51], "subTag": "$0.30 dist., ex Dec 1", "yieldTag": "Dist. yield 3.69%", "pct": "+0.03%"}, {"ticker": "GOOGL", "name": "Alphabet", "link": "https://finance.yahoo.com/quote/GOOGL", "risk": 3, "price": "$268.85", "change": "-1.15%", "dir": "down", "blurb": "Alphabet closed down 1.2% Friday at $268.85, sliding even as the broad market rebounded, after Thursday's 3.7% drop; Piper Sandler trimmed its target to $342 Friday while keeping Overweight. The shares sit just 1.3% above their 90-day low and 11.9% below their 50-day average, with RSI at 37.1. GOOGL is first in line at Schwab and Merrill Lynch when the accrual gate finally opens.", "spark": [291.71, 285.39, 287.75, 284.55, 282.54, 271.98, 268.85], "subTag": null, "yieldTag": null, "pct": "-1.15%"}, {"ticker": "LLY", "name": "Eli Lilly", "link": "https://finance.yahoo.com/quote/LLY", "risk": 3, "price": "$1,374.86", "change": "+0.36%", "dir": "up", "blurb": "Eli Lilly closed up 0.4% Friday at $1,374.86, steadying after Thursday's 2.7% drop in the broad selloff. Coverage this week recapped retatrutide's TRIUMPH-5 results, with weight loss of 25.7% against 20.3% for Zepbound; the obesity filing is still expected by early 2027 and nothing is approved yet. The dividend was raised 15% and a $30 billion buyback authorized. Valuation leaves little room.", "spark": [1390.95, 1424.07, 1428.54, 1424.1, 1407.69, 1369.98, 1374.86], "subTag": null, "yieldTag": null, "pct": "+0.36%"}, {"ticker": "LNG", "name": "Cheniere Energy", "link": "https://finance.yahoo.com/quote/LNG", "risk": 3, "price": "$309.21", "change": "-3.62%", "dir": "down", "blurb": "Cheniere Energy closed down 3.6% Friday at $309.21, sliding with energy as crude fell sharply and war premium unwound, even as U.S. LNG plants draw record feedgas of 20.0 Bcf a day so far in December. Long-term liquefied natural gas contracts anchor Cheniere's story, with Gulf Coast export capacity the growth engine into 2027. Friday's drop tracked oil prices, not any company-specific news.", "spark": [323.51, 324.61, 320.56, 325.79, 323.4, 320.84, 309.21], "subTag": null, "yieldTag": null, "pct": "-3.62%"}, {"ticker": "SWVXX", "name": "Schwab Value Advantage MF", "link": "https://finance.yahoo.com/quote/SWVXX", "risk": 1, "price": "$1.00", "change": "", "dir": "up", "blurb": "Schwab's money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 3.83% as published Dec. 10 on Schwab's own page. The Fed's signal of more 2027 hikes should support money-fund yields even as stocks rebounded Friday. SWVXX remains the Schwab cash-parking vehicle while the accrual gate stays shut and equity picks wait for a confirmed NASDAQ bottom to form.", "spark": null, "subTag": "Yield published Dec 10 (Schwab)", "yieldTag": "7-day yield 3.83%", "pct": ""}, {"ticker": "NVDA", "name": "Nvidia", "link": "https://finance.yahoo.com/quote/NVDA", "risk": 3, "price": "$127.53", "change": "+1.56%", "dir": "up", "blurb": "Nvidia closed up 1.6% Friday at $127.53, rebounding after Thursday's 5.5% drop following CEO Jensen Huang's House Intelligence testimony on chip diversion to China; StoneX cut its target to $200 Friday but kept its Buy rating. The delayed quarterly filing flagged government probes and lawsuits. No charge or finding against the company; a long-term hold through all the noise.", "spark": [150.57, 138.81, 130.87, 129.86, 132.82, 125.57, 127.53], "subTag": null, "yieldTag": null, "pct": "+1.56%"}, {"ticker": "PFE", "name": "Pfizer", "link": "https://finance.yahoo.com/quote/PFE", "risk": 2, "price": "$27.82", "change": "-0.82%", "dir": "down", "blurb": "Pfizer closed down 0.8% Friday at $27.82, easing after Thursday's smaller-than-market drop. HSBC upgraded the stock to Buy Thursday with a $35 target, a Dec. 15 call will lay out 2027 guidance, and the $0.43 dividend is payable Mar. 5, 2027. The shares sit only 1.5% above their 90-day low with RSI at 40.1, first in line at eTrade once the accrual gate opens and buying resumes.", "spark": [28.32, 28.86, 28.92, 28.73, 28.37, 28.05, 27.82], "subTag": null, "yieldTag": null, "pct": "-0.82%"}, {"ticker": "RKLB", "name": "Rocket Lab", "link": "https://finance.yahoo.com/quote/RKLB", "risk": 4, "price": "$55.84", "change": "-1.46%", "dir": "down", "blurb": "Rocket Lab closed down 1.5% Friday at $55.84, easing further after Thursday's drop despite a NASA award of up to $36.8 million for spacecraft and Electron work. Lockheed Martin has booked a HASTE launch for a February 2027 missile-defense test, and Rocket Lab is pressing the FCC on its $8 billion Iridium takeover, targeted for mid-2027. The shares remain well above their 90-day low here.", "spark": [60.13, 55.93, 54.49, 57.14, 58.06, 56.67, 55.84], "subTag": null, "yieldTag": null, "pct": "-1.46%"}, {"ticker": "RITM", "name": "Rithm Capital", "link": "https://finance.yahoo.com/quote/RITM", "risk": 4, "price": "$8.32", "change": "+1.34%", "dir": "up", "blurb": "Rithm Capital closed up 1.3% Friday at $8.32, bouncing after Thursday's drop as mortgage names recovered and regulators finalized easier bank capital rules. KBW kept its Outperform rating Thursday but trimmed its target to $12 from $13. The 10-year Treasury yield eased to about 4.88%, taking some pressure off mortgage-servicing values. RITM's dividend remains the main draw for holders here.", "spark": [8.41, 8.41, 8.26, 8.13, 8.34, 8.21, 8.32], "subTag": null, "yieldTag": null, "pct": "+1.34%"}, {"ticker": "SPCX", "name": "SpaceX", "link": "https://finance.yahoo.com/quote/SPCX", "risk": 4, "price": "$144.76", "change": "+3.98%", "dir": "up", "blurb": "SpaceX shares closed up 4.0% Friday at $144.76, extending Thursday's gain against the selloff. A Falcon 9 launched the classified NROL-53 payload from Vandenberg at 8 a.m. Central today and landed its booster, while Booster 23 static-fired successfully Friday afternoon ahead of Starship Flight 16, now no earlier than Dec. 20 with no official SpaceX launch date announced yet.", "spark": [138.74, 132.01, 128.2, 135.13, 137.98, 139.22, 144.76], "subTag": null, "yieldTag": null, "pct": "+3.98%"}, {"ticker": "TFC", "name": "Truist Financial", "link": "https://finance.yahoo.com/quote/TFC", "risk": 3, "price": "$42.15", "change": "-1.82%", "dir": "down", "blurb": "Truist closed down 1.8% Friday at $42.15, slipping again after Thursday's 3.4% slide with regional banks as the Dow fell 1,587 points on rate fears; the shares touched a 52-week low Thursday. No company headline drove the move; deposit costs and loan growth remain the swing factors, with the dividend providing cushion. Easier final capital rules may help the bank over time.", "spark": [46.4, 46.1, 45.73, 45.13, 44.45, 42.93, 42.15], "subTag": null, "yieldTag": null, "pct": "-1.82%"}, {"ticker": "UAMY", "name": "U.S. Antimony", "link": "https://finance.yahoo.com/quote/UAMY", "risk": 5, "price": "$2.02", "change": "-6.05%", "dir": "down", "blurb": "United States Antimony closed down 6.0% Friday at $2.02, cooling hard after Wednesday's 8.5% jump and Thursday's drop, and sitting right at its 90-day low. A Dec. 9 filing reaffirmed Defense Logistics Agency acceptance of 276,000 to 356,000 pounds of ingots in 2026 under its up-to-$245 million contract, with government work rising past half of production in 2027. Washed out, but still very volatile.", "spark": [2.59, 2.39, 2.17, 2.12, 2.3, 2.15, 2.02], "subTag": null, "yieldTag": null, "pct": "-6.05%"}, {"ticker": "UEC", "name": "Uranium Energy", "link": "https://finance.yahoo.com/quote/UEC", "risk": 5, "price": "$5.16", "change": "+2.18%", "dir": "up", "blurb": "Uranium Energy closed up 2.2% Friday at $5.16, stabilizing near its 90-day low after Thursday's 15.8% plunge on a quarterly net loss with no sales; the CEO bought 25,000 shares at $5.00 and the CFO 10,000 at $5.20 on Friday. Production rose 17%, second-quarter output is guided higher, and the company holds $686 million in liquid assets with no debt on hand at all right now.", "spark": [6.44, 6.08, 5.91, 6.03, 6.0, 5.05, 5.16], "subTag": null, "yieldTag": null, "pct": "+2.18%"}, {"ticker": "VI5TC", "name": "Vanguard Inst 500 Index", "link": null, "risk": 3, "price": "$145.25 (est.)", "change": "+0.28%", "dir": "up", "blurb": "The S&P 500-anchored estimate for this Air Liquide-linked holding is about $145.25 at Friday's close, up roughly 0.3% with the index's rebound after Thursday's rout. The estimate scales the $155.58 account value seen Nov. 4, when the S&P 500 closed at 7,568.92, by the index's move since then. An estimate only, not a traded quote. A locked work-related holding, tracked for scale.", "spark": [152.23, 149.99, 148.46, 149.17, 149.19, 144.84, 145.25], "subTag": "S&P 500-anchored estimate", "yieldTag": null, "pct": "+0.28%"}, {"ticker": "VLO", "name": "Valero Energy", "link": "https://finance.yahoo.com/quote/VLO", "risk": 3, "price": "$332.46", "change": "-3.65%", "dir": "down", "blurb": "Valero closed down 3.6% Friday at $332.46, sliding with refiners as crude fell sharply and supply-risk premium unwound after the House Iran-war vote and Israel's change of prime minister. Valero's $320.5 million Houston Ship Channel refinery purchase closed this week, targeting a restart by late 2027, and its $1.20 dividend pays Dec. 21. The vested Merrill Lynch shares stay held for now.", "spark": [356.86, 356.38, 350.93, 346.19, 347.56, 345.05, 332.46], "subTag": null, "yieldTag": null, "pct": "-3.65%"}, {"ticker": "VTTHX", "name": "Vanguard Target 2035", "link": "https://finance.yahoo.com/quote/VTTHX", "risk": 3, "price": "$28.31", "change": "-1.87%", "dir": "down", "blurb": "This Air Liquide supplemental fund priced at $28.31 on Thursday, Dec. 10, down about 1.9% on the day; mutual funds price once daily after the close, so Friday's move will not show until tonight. The fund is fully taxable and is not part of Helena's TRP pool. With crude down sharply Friday and stocks rebounding, the next NAV will reflect a mixed tape. A locked work-related holding.", "spark": [29.01, 29.06, 28.88, 28.72, 28.78, 28.85, 28.31], "subTag": "NAV as of Dec 10", "yieldTag": null, "pct": "-1.87%"}, {"ticker": "VUSXX", "name": "Vanguard Treasury MMF", "link": "https://finance.yahoo.com/quote/VUSXX", "risk": 0, "price": "$1.00", "change": "", "dir": "up", "blurb": "Vanguard's Treasury money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 4.06% as published Dec. 10 on Vanguard's own page. The Fed's signal of more 2027 hikes supports Treasury money-fund yields. VUSXX is the eTrade safe-pool parking spot while the accrual gate stays shut. It pays while equity picks wait for a confirmed NASDAQ bottom to form.", "spark": null, "subTag": "Yield published Dec 10 (Vanguard)", "yieldTag": "7-day yield 4.06%", "pct": ""}], "cdRates": {"boxes": [{"callable": {"etrade": "5.35%* Morgan Stanley (semi-annual)", "fdicNote": "FDIC reminder: eTrade joint holds $11k at Morgan Stanley Private Bk (#34221) - $489k available before the $500k FDIC insurance limit", "green": "etrade", "schwab": "5.20%* Morgan Stanley (semi-annual)"}, "noncall": {"etrade": "5.05% Wells Fargo", "fdicNote": null, "green": "etrade", "schwab": "5.00% Wells Fargo"}, "term": "3-Year CDs"}, {"callable": {"etrade": "5.15% Farmers & Merchants Bk", "fdicNote": null, "green": "schwab", "schwab": "5.25% Buckeye State Bk"}, "noncall": {"etrade": "5.10% Wells Fargo", "fdicNote": null, "green": "etrade", "schwab": "5.00% First Natl Bk of America"}, "term": "5-Year CDs"}, {"callable": {"etrade": "5.15%* BMO Bk (quarterly)", "fdicNote": null, "green": "etrade", "schwab": null}, "noncall": {"etrade": "5.25%* Versabank USA (semi-annual)", "fdicNote": null, "green": "schwab", "schwab": "5.25%* Versabank USA (semi-annual)"}, "term": "10-Year CDs"}], "footnote": "", "ratesAsOf": "Schwab Wed, Dec 9, 2026 \u00b7 eTrade Wed, Dec 9, 2026"}, "hormuz": {"items": [{"headline": "Latest from the Strait", "body": "New since the 2 p.m. build: U.S. officials at CENTCOM's Freedom of Navigation and Energy Forum in London this week pressed shipping companies and oil traders to send more vessels through the strait, but offered no additional military support despite the security risks, Reuters-sourced reporting said Friday; Secretary of State Marco Rubio said Wednesday the U.S. will keep up economic and maritime pressure, while Iran has offered to reopen the strait within two days if the U.S. lifts its naval blockade and meets other demands. Essentially no Iranian crude is getting past the U.S. blockade - the IMF put Iran's seaborne oil exports at effectively zero on Dec. 10, matching Kpler's report of no Iranian crude or condensate loadings since Aug. 24 - while non-Iranian Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports by Rystad Energy's estimate, and CENTCOM says Gulf partners have exported more than 2 billion barrels of crude under U.S. protection since the summer. (Marine Insight / Reuters; IMF; Kpler; Rystad Energy; CENTCOM)", "sources": ["https://www.marineinsight.com/us-urges-more-ships-strait-of-hormuz-us-urges-more-strait-of-hormuz-transits/", "https://www.shipuniverse.com/news/u-s-redirects-170-commercial-ships-as-hormuz-traffic-remains-80-below-normal/"], "closingSentenceBasis": "Oil-only, no transit counts, no Brent/WTI: Iranian seaborne exports effectively zero (IMF Dec 10 + Kpler no loadings since Aug 24, floating storage zero) vs non-Iranian Gulf crude ~13 mbd Nov (Rystad) and CENTCOM >2B bbl under US protection since summer."}], "stats": ""}, "podcast": {"name": "Sean's Podcast", "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.", "rss": "https://tv.seiver.me/seans-podcast.xml", "latestTitle": "Sean's Podcast 2026-12-12 09:06", "latestDate": "Saturday, December 12, 2026", "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-12.mp3", "duration": "29 minutes", "cover": "https://tv.seiver.me/podcast/cover.jpg", "recent": [{"title": "Sean's Podcast 2026-12-11 09:06", "date": "Friday, December 11, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-11.jpg", "duration": "11 minutes"}, {"title": "Sean's Podcast 2026-12-10 09:06", "date": "Thursday, December 10, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-10.jpg", "duration": "12 minutes"}, {"title": "Sean's Podcast 2026-12-09 09:19", "date": "Wednesday, December 9, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-09.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-09.jpg", "duration": "30 minutes"}, {"title": "Sean's Podcast 2026-12-08 09:17", "date": "Tuesday, December 8, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-08.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-08.jpg", "duration": "13 minutes"}], "latestHighlight": "Today's Deep Dive is on retatrutide versus Zepbound"}, "aiModels": [{"model": "Nemotron 3.5 Bolt 74B", "maker": "NVIDIA", "fav": true, "score": 8.4, "context": "Up to 256K", "release": "2026-10-15", "license": "OpenMDW-1.1", "hw": "NVIDIA GPU (Spark-class)", "run": "llama.cpp (GGUF) / vLLM", "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB", "size": "74B (9B active) \u00b7 ~24GB", "speed": "~84"}, {"model": "Inkling 2 Mini", "maker": "Thinking Machines Lab", "score": 8.1, "context": "Up to 1M (advertised)", "release": "2026-11-20", "license": "Apache 2.0", "hw": "GPU / unified memory, 32GB+ class", "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch", "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "size": "26.4B (3.4B active) \u00b7 ~20GB", "speed": "~40\u201376"}, {"model": "Nemotron 3 Super 120B", "maker": "NVIDIA", "size": "120B (12B active) \u00b7 ~80GB NVFP4", "score": 7.8, "context": "Up to 1M (256K default)", "release": "2026-03-11", "license": "NVIDIA Nemotron Open Model License", "hw": "NVIDIA GPU \u2014 DGX Spark documented", "run": "vLLM / SGLang (WSL2 on Windows); community GGUF", "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", "speed": "~33"}, {"model": "gpt-oss-120b", "maker": "OpenAI", "size": "117B (5.1B active) \u00b7 ~65GB", "score": 7.4, "context": "128K", "release": "2025-08-05", "license": "Apache 2.0", "hw": "GPU / unified memory, 80GB class", "run": "Ollama / LM Studio / vLLM", "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.", "url": "https://huggingface.co/openai/gpt-oss-120b", "speed": "~60"}, {"model": "ZAYA1.5-8B-Diffusion", "maker": "Zyphra", "size": "8.8B (1.3B active) \u00b7 9.5B checkpoint", "score": 6.3, "speed": "\u2014", "context": "131K", "release": "2026-12-10", "license": "Apache 2.0", "hw": "NVIDIA GPU (DGX Spark listed) / AMD MI355X", "run": "vLLM (custom zaya image; WSL2 on Windows) / Transformers; community GGUF", "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding \u2014 but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.", "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"}, {"model": "Amazon Ergo 1.0", "maker": "Amazon (FMR)", "size": "1.1T (55B active) \u00b7 626GB (4-bit)", "score": 5.0, "speed": "\u2014", "context": "1M", "release": "2026-12-01", "license": "Amazon Ergo Open-Weights License", "hw": "Multi-GPU server (Trainium3 optimized)", "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)", "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.", "url": "https://huggingface.co/Amazon-FMR/Ergo"}], "aiHardware": [{"box": "Surface RTX Spark Dev Box", "maker": "Microsoft", "fav": true, "score": 8.6, "chip": "NVIDIA N1X (RTX Spark)", "memory": "128GB unified", "bandwidth": "~300 GB/s", "storage": "2TB", "os": "Windows 11 Pro", "price": "$5,999", "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."}, {"box": "Framework Desktop 192GB", "maker": "Framework", "score": 7.9, "chip": "AMD Ryzen AI Max+ PRO 495", "memory": "192GB unified", "bandwidth": "~273 GB/s", "storage": "Configurable", "os": "Windows 11 (DIY install)", "price": "$6,799 DIY", "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."}, {"box": "AI Workstation 300", "maker": "Corsair", "score": 7.0, "chip": "AMD Ryzen AI Max+ 395", "memory": "128GB (96GB to GPU)", "bandwidth": "256 GB/s", "storage": "1TB", "os": "Windows 11 Home", "price": "$3,999.99", "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."}], "readiness": {"score": 76, "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028", "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on", "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."}, "buildStack": {"pieces": [{"piece": "Hardware", "pick": "Surface RTX Spark Dev Box (Microsoft)", "status": "\u2605 Frontrunner \u2014 watching price", "cost": "$5,999"}, {"piece": "Operating system", "pick": "Windows 11 Pro", "status": "Comes with the box", "cost": "Included"}, {"piece": "Brain, always-on", "pick": "Nemotron 3.5 Bolt 74B", "status": "Running favorite", "cost": "$0"}, {"piece": "Brain, deep think", "pick": "Nemotron 3 Super 120B", "status": "Chosen", "cost": "$0"}, {"piece": "Model serving", "pick": "Ollama to start, llama.cpp beneath", "status": "Learning route", "cost": "$0"}, {"piece": "Math engine", "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP", "status": "Confirmed Nov 24, 2026", "cost": "~$400 once"}, {"piece": "Agent harness", "pick": "OpenClaw / Hermes class", "status": "To build & learn", "cost": "$0"}, {"piece": "Memory", "pick": "Local files + local search", "status": "To build", "cost": "$0"}, {"piece": "Safeguards", "pick": "Approval gates + sandboxed tools", "status": "To build", "cost": "$0"}], "footer": "Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."}, "portfolio": {"mode": "7d", "asOf": "Fri, Dec 11, 2026 close", "cells": [{"symbol": "S&P 500", "price": 7066.1699, "spark": [7405.98, 7297.0698, 7222.54, 7257.0801, 7258.0698, 7046.5698, 7066.1699], "index": true, "lead": true}, {"symbol": "DOW", "price": 48993.8789, "spark": [51156.8711, 50760.7891, 50420.6094, 50738.8008, 50735.1719, 49148.5898, 48993.8789], "index": true, "lead": true}, {"symbol": "NASDAQ", "price": 23587.9609, "spark": [24773.0195, 24186.7793, 23826.0391, 24026.1094, 24063.3809, 23334.3398, 23587.9609], "index": true, "lead": true}, {"symbol": "GOLD", "price": 3743.7, "spark": [3770.8999, 3783.3, 3784.8, 3797.1001, 3801.8, 3745.8, 3743.7], "lead": true}, {"symbol": "GASOLINE CRACK", "price": 21.7646, "spark": [21.1776, 20.3548, 20.827, 22.1892, 22.5532, 22.187, 21.7646], "lead": true}, {"symbol": "DIESEL CRACK", "price": 58.0106, "spark": [66.4242, 62.17, 59.7778, 60.7032, 59.4754, 58.7942, 58.0106], "lead": true}, {"symbol": "EUR/USD", "price": 1.0762, "spark": [1.0844, 1.0813, 1.0822, 1.0871, 1.0866, 1.0892, 1.0762], "fx": true, "lead": true}, {"symbol": "BITCOIN", "price": 47817.8008, "spark": [46408.9492, 47403.4336, 47297.5195, 50420.1289, 46876.6289, 46930.4453, 47817.8008], "lead": true}, {"symbol": "AAPL", "price": 338.65, "spark": [346.85, 345.87, 349.46, 354.05, 352.27, 341.43, 338.65]}, {"symbol": "AIL.F", "price": 199.9969, "spark": [210.6221, 210.1893, 210.99, 209.7565, 208.7827, 201.9228, 199.9969]}, {"symbol": "AMGN", "price": 472.32, "spark": [477.52, 485.35, 481.26, 481.12, 481.92, 471.67, 472.32]}, {"symbol": "AMZN", "price": 252.39, "spark": [258.78, 254.52, 255.26, 259.43, 257.55, 249.89, 252.39]}, {"symbol": "ANT", "price": 121.64, "spark": [121.04, 126.0, 115.68, 116.8, 118.47, 116.2, 121.64]}, {"symbol": "ARGT", "price": 68.98, "spark": [69.07, 69.25, 68.65, 68.66, 69.22, 68.25, 68.98]}, {"symbol": "AUGO", "price": 70.42, "spark": [71.44, 71.56, 71.43, 70.21, 73.67, 67.73, 70.42]}, {"symbol": "BEP", "price": 33.53, "spark": [34.85, 34.49, 34.52, 33.94, 34.12, 33.44, 33.53]}, {"symbol": "CEG", "price": 225.93, "spark": [263.5, 248.05, 243.23, 240.12, 242.32, 233.16, 225.93]}, {"symbol": "CVX", "price": 198.47, "spark": [212.33, 212.31, 212.02, 212.45, 212.37, 210.08, 198.47]}, {"symbol": "ET", "price": 18.72, "spark": [19.43, 19.22, 18.89, 19.05, 19.0, 19.16, 18.72]}, {"symbol": "FSLR", "price": 144.56, "spark": [153.22, 149.66, 147.14, 145.04, 146.32, 140.74, 144.56]}, {"symbol": "GE", "price": 346.19, "spark": [339.54, 336.82, 332.61, 334.71, 346.12, 335.0, 346.19]}, {"symbol": "GOOGL", "price": 268.85, "spark": [291.71, 285.39, 287.75, 284.55, 282.54, 271.98, 268.85]}, {"symbol": "GOOGM", "price": 40.38, "spark": [42.82, 42.14, 42.48, 42.19, 41.95, 40.64, 40.38]}, {"symbol": "GOOW", "price": 40.933, "spark": [45.541, 44.432, 44.47, 43.84, 43.466, 41.48, 40.933]}, {"symbol": "JAAA", "price": 50.58, "spark": [50.49, 50.52, 50.53, 50.53, 50.55, 50.55, 50.58]}, {"symbol": "JEPI", "price": 55.23, "spark": [57.14, 56.76, 56.31, 56.4, 56.48, 55.13, 55.23]}, {"symbol": "JEPQ", "price": 52.86, "spark": [54.89, 53.73, 53.02, 53.39, 53.7, 52.21, 52.86]}, {"symbol": "LLY", "price": 1374.86, "spark": [1390.95, 1424.0699, 1428.54, 1424.1, 1407.6899, 1369.98, 1374.86]}, {"symbol": "LNG", "price": 309.21, "spark": [323.51, 324.61, 320.56, 325.79, 323.4, 320.84, 309.21]}, {"symbol": "MINT", "price": 100.51, "spark": [100.4, 100.42, 100.43, 100.44, 100.46, 100.46, 100.51]}, {"symbol": "MP", "price": 35.23, "spark": [41.82, 39.66, 37.52, 36.45, 38.73, 36.29, 35.23]}, {"symbol": "MRNA", "price": 235.11, "spark": [245.96, 253.34, 258.39, 256.68, 250.36, 238.7, 235.11]}, {"symbol": "MU", "price": 756.75, "spark": [761.1, 727.08, 678.12, 665.15, 739.08, 709.77, 756.75]}, {"symbol": "NVDA", "price": 127.53, "spark": [150.57, 138.81, 130.87, 129.86, 132.82, 125.57, 127.53]}, {"symbol": "PFE", "price": 27.82, "spark": [28.32, 28.86, 28.92, 28.73, 28.37, 28.05, 27.82]}, {"symbol": "QQQI", "price": 48.12, "spark": [50.1, 49.0, 48.32, 48.72, 48.98, 47.57, 48.12]}, {"symbol": "QQQY", "price": 18.31, "spark": [19.37, 18.87, 18.564, 18.7, 18.77, 18.11, 18.31]}, {"symbol": "RITM", "price": 8.32, "spark": [8.41, 8.41, 8.26, 8.13, 8.34, 8.21, 8.32]}, {"symbol": "RKLB", "price": 55.84, "spark": [60.13, 55.93, 54.49, 57.14, 58.06, 56.67, 55.84]}, {"symbol": "SPCX", "price": 144.76, "spark": [138.74, 132.01, 128.2, 135.13, 137.98, 139.22, 144.76]}, {"symbol": "SPYI", "price": 49.19, "spark": [51.145, 50.54, 50.11, 50.35, 50.37, 49.03, 49.19]}, {"symbol": "SUN", "price": 65.15, "spark": [64.78, 64.95, 64.89, 64.73, 64.69, 66.97, 65.15]}, {"symbol": "SWDSX", "price": 19.34, "spark": [19.9, 19.87, 19.78, 19.88, 19.86, 19.43, 19.34]}, {"symbol": "SWSSX", "price": 42.96, "spark": [45.09, 45.0, 44.23, 44.09, 44.39, 43.06, 42.96]}, {"symbol": "TFC", "price": 42.15, "spark": [46.4, 46.1, 45.73, 45.13, 44.45, 42.93, 42.15]}, {"symbol": "UAMY", "price": 2.02, "spark": [2.59, 2.39, 2.17, 2.12, 2.3, 2.15, 2.02]}, {"symbol": "UEC", "price": 5.16, "spark": [6.44, 6.08, 5.91, 6.03, 6.0, 5.05, 5.16]}, {"symbol": "UUUU", "price": 5.31, "spark": [6.35, 5.88, 5.62, 5.63, 5.67, 5.24, 5.31]}, {"symbol": "VI5TC", "price": 145.2459, "spark": [152.2307, 149.9921, 148.4601, 149.1701, 149.1904, 144.843, 145.2459], "est": true}, {"symbol": "VLO", "price": 332.46, "spark": [356.86, 356.38, 350.93, 346.19, 347.56, 345.05, 332.46]}, {"symbol": "VRTX", "price": 521.38, "spark": [532.75, 547.34, 546.05, 540.0, 541.07, 524.58, 521.38]}, {"symbol": "VTTHX", "price": 28.36, "spark": [29.06, 28.88, 28.72, 28.78, 28.85, 28.31, 28.36]}, {"symbol": "XOM", "price": 152.54, "spark": [161.37, 162.3, 162.15, 162.74, 163.31, 161.01, 152.54]}]}, "weekInBrief": [{"headline": "Belgian government resigns after budget talks fail", "body": "Prime Minister Bart De Wever resigned Saturday after his five-party coalition failed to agree next year's budget and roughly \u20ac10 billion in cuts by 2029. King Philippe accepted the resignation and tasked the government with handling current affairs in a caretaker capacity. (CNN)", "stamp": "Dec 12, 2026", "url": "https://www.cnn.com/2026/12/12/europe/belgium-resigns-budget-deadlock-latam-intl?cid=external-feeds_iluminar_meta"}, {"headline": "House passes five-year farm bill with year-round E15 ethanol sales", "body": "The House passed a five-year farm bill Dec. 11 by 376\u201343, permanently authorizing year-round sales of E15 ethanol gasoline and delaying nutrition-assistance funding changes for two years. The bill now goes to the Senate, where leaders face a tight deadline before the current Congress ends. (Transport Topics)", "stamp": "Dec 11, 2026, 9:59 AM CT", "url": "https://www.ttnews.com/articles/house-passes-farm-bill"}, {"headline": "USDA cuts corn export forecast, raises soybean export outlook", "body": "USDA's December WASDE lowered 2026/27 US corn exports by 100 million bushels to 3.175 billion, raising corn ending stocks to 1.858 billion bushels. Soybean exports were raised 20 million bushels to 1.74 billion on stronger shipments, with ending stocks unchanged at 300 million. (Agri-Pulse)", "stamp": "Dec 10, 2026, 12:58 PM CT", "url": "https://www.agri-pulse.com/articles/25647-usda-cuts-corn-export-forecast-raises-soybean-export-outlook"}, {"headline": "Tens of thousands protest across Germany after first AfD state premier elected", "body": "Tens of thousands protested Saturday in Berlin, Hamburg, Leipzig, Munich and other cities after Ulrich Siegmund was elected Saxony-Anhalt premier on Tuesday, making it Germany's first AfD-governed state. Organizer Campact reported about 130,000 participants nationwide. (dpa via deutschland.de)", "stamp": "Dec 13, 2026, 2:49 AM CT", "url": "https://www.deutschland.de/en/news/tens-of-thousands-protest-against-the-afd"}], "space": [{"tag": "Space", "headline": "Roman Space Telescope settles into its L2 orbit, science operations begin by Jan. 1", "body": "NASA's Nancy Grace Roman Space Telescope has completed its insertion burn into an orbit around Lagrange point L2, about 1.5 million kilometres from Earth \u2014 the new step since its first images were released Dec. 7 \u2014 with science operations scheduled to begin by Jan. 1, 2027. Its early billion-pixel Carina Nebula panorama shows more than 2 million stars captured in nine hours, and another early image shows the merging galaxy Fornax A. (Terra World News / NASA)", "url": "https://terraworldnews.com/en/news/2026/12/13/ki-roman-teleskop-l2-erste-bilder-2026-12-13"}, {"tag": "Space", "headline": "Perseverance is back on its primary radio after weeks of paused science", "body": "NASA's Perseverance rover resumed normal use of its primary UHF radio on Dec. 9 after a fault that began Oct. 30 paused science operations for weeks. Engineers first restored limited science with the backup radio on Dec. 1, tested the primary radio through Mars Reconnaissance Orbiter on Dec. 3, and are now preparing to examine a new rock target. (NASA via Voyager Files)", "url": "https://voyagerfilesspace.com/articles/news-2026-12-12-perseverance-radio/"}, {"tag": "Science", "headline": "Tobacco plants engineered to produce the chemotherapy drug Taxol", "body": "Researchers transferred more than 20 yew-tree genes into the tobacco species Nicotiana benthamiana and reconstructed the complete biological pathway for producing taxol, also called paclitaxel. The engineered plants produced the chemotherapy drug at levels comparable to yew bark, potentially providing a faster and more affordable production route once the genes can be permanently integrated into stable plants. (ScienceDaily)", "url": "https://sciencedaily.com/releases/2026/12/261212075349.htm"}, {"tag": "Science", "headline": "Venus' harsh surface may preserve mineral clues to a lost watery past", "body": "Researchers exposed six minerals to simulated Venus surface conditions for 60 days in NASA Glenn's Extreme Environment Rig and found hydrogen fluoride transforms water-bearing minerals into stable fluorine-bearing micas, while another reaction formed magnesite. The results suggest Venus's atmosphere can preserve mineral evidence of a wetter past for future missions to detect. (ScienceDaily)", "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"}], "weekendStories": [{"tag": "Houston", "headline": "$100,000 gift supports Houston's baby food bank", "body": "ExxonMobil gave L.I.F.E. Houston a $100,000 Chairman's Gift to support emergency infant formula and nutrition education for Houston families in crisis. Founded in 1988, L.I.F.E. Houston is described as Houston's only food bank dedicated exclusively to babies.", "source": "L.I.F.E. Houston", "url": "https://www.lifehouston.org/post/exxonmobil-chairmans-gift-life-houston-infant-nutrition"}, {"tag": "Houston", "headline": "Share Your Holidays fills more than 32,700 holiday-box reservations", "body": "ABC13's Share Your Holidays campaign helped fulfill more than 32,700 Holiday Box reservations for families across the Houston Food Bank's 18-county service area. The campaign also raised more than $94,000 through text-to-give fundraising and $390,000 in corporate sponsorships, with fundraising continuing through Dec. 31.", "source": "Houston Food Bank", "url": "https://www.houstonfoodbank.org/abc13s-share-your-holidays-makes-an-impact/"}, {"tag": "Montana", "headline": "Montana ranchers paid when grizzlies appear on their land", "body": "A Montana pilot program uses 27 game cameras across more than 115,000 acres to document grizzly bears and pay for their presence rather than only compensating livestock losses. In its first season, the Grizzly Payment for Presence Program paid $19,000 to a local range-riding program after documenting grizzlies on more than 30 days.", "source": "Montana Free Press via The Teletext", "url": "http://www.teletext.ca/world/2026/12/09/montanafreepress-new_program_pays_montana_ranchers_for_live_grizzlies_d569d58f.html"}, {"tag": "Montana", "headline": "Vilicus Farms named 2026 Organic Grower of the Year", "body": "Doug Crabtree and Anna Jones-Crabtree of Vilicus Farms in northern Montana were named the 2026 Organic Grower of the Year. Their 11,200-acre operation dedicates more than 2,900 acres to pollinator-friendly habitat and has earned recognition as the world's largest Bee Better Certified farm.", "source": "Farms.com", "url": "https://www.farms.com/ag-industry-news/montana-farmers-win-2026-organic-grower-of-the-year-249.aspx"}, {"tag": "North Dakota", "headline": "Minot cookie drive supports Air Force personnel Dec. 14\u201315", "body": "Minot residents are invited to bake and donate cookies Dec. 14\u201315 for personnel at Minot Air Force Base, including first-term Airmen living in dorms and Airmen at missile alert facilities across western North Dakota. Volunteers will sort, box, and distribute the cookies to service members spending the holidays away from loved ones.", "source": "Minot Area Chamber EDC", "url": "https://minotchamberedc.com/news/2026-team-minot-cookie-drive-set-for-december-14-15/"}, {"tag": "Animals", "headline": "Two critically endangered Eastern bongo calves born in Jacksonville", "body": "Jacksonville Zoo and Gardens welcomed two Eastern bongo calves born a day apart to mothers Cayenne and Shimba. Eastern bongos are critically endangered, with fewer than 100 thought to remain in the wild, making each zoo birth valuable to the breeding program.", "source": "Action News Jax via Tazzora", "url": "https://www.tazzora.com/story/jacksonville-bongo-calves"}, {"tag": "Michigan", "headline": "Ancient lake sturgeon make a remarkable comeback", "body": "About 600 juvenile lake sturgeon, each roughly 5 inches long, were released into Michigan's Hubbard Lake as part of a long-running restoration effort. Black Lake's adult sturgeon population has more than doubled from its late-1990s low, and in 2025 the first hatchery-raised female returned to the Black River to spawn at about 24 years old.", "source": "Phys.org", "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"}, {"tag": "Animals", "headline": "Baby Masai giraffe Amelia joins the Brevard Zoo herd", "body": "Amelia, a Masai giraffe calf born Dec. 1 at Brevard Zoo, began joining the outdoor herd with her mother, Tisa, on Dec. 8. She is the zoo's second Masai giraffe calf born this year, welcome news for an endangered subspecies threatened by habitat loss and poaching in Tanzania and Kenya.", "source": "Florida Today via Pembroke Pines FL News", "url": "https://www.pembrokepinesflnews.com/news/article318521102.html"}], "weather": [{"name": "Houston Winter Condo", "detail": "ZIP 77056", "conditions": "Fog", "tempF": 67, "icon": "fog", "extra": "Humidity 98% \u00b7 Wind E 6 mph", "alerts": "Dense Fog Advisory until Sun 8:00 AM CST", "today": "Thundershowers, high 69\u00b0F", "tonight": "Clouds early, clearing late, low 45\u00b0F", "tomorrow": "Partly cloudy, high 54\u00b0F"}, {"name": "Seiver Ranch \u2014 Plains, MT", "detail": "", "conditions": "Cloudy", "tempF": 31, "icon": "clouds", "extra": "Humidity 75% \u00b7 Wind SSW 8 mph", "alerts": "Winter Weather Advisory Sun 5:00 AM\u2013Mon 8:00 AM MST", "today": "AM snow showers, high 34\u00b0F", "tonight": "Cloudy, low 31\u00b0F", "tomorrow": "Cloudy, high 39\u00b0F"}, {"name": "Seiver Slough \u2014 Rugby, ND", "detail": "", "conditions": "Cloudy/Wind", "tempF": 6, "icon": "clouds", "extra": "Humidity 75% \u00b7 Wind W 21 mph", "alerts": "", "today": "Mostly sunny/wind, high 23\u00b0F", "tonight": "Partly cloudy, low 7\u00b0F", "tomorrow": "Sunny, high 18\u00b0F"}, {"name": "Seiver Lodge \u2014 L\u2019Anse, MI", "detail": "", "conditions": "Mostly Cloudy", "tempF": 26, "icon": "clouds", "extra": "Humidity 68% \u00b7 Wind SW 14 mph", "alerts": "Gale Warning until Sun 1:00 PM EST; Small Craft Advisory Sun 1:00 PM\u2013Mon 4:00 AM EST", "today": "Cloudy/wind, high 29\u00b0F", "tonight": "Partly cloudy, low 19\u00b0F", "tomorrow": "Mostly sunny, high 34\u00b0F"}], "apod": {"date": "December 13, 2026", "title": "Geminid Meteors over MAGIC Telescopes", "credit": "Marcin Rosadzi\u0144ski \u2014 NASA Astronomy Picture of the Day", "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip", "explanation": "Meteor streaks from last December's Geminid shower, traced back to their radiant in Gemini, rain over the LST-1 and MAGIC gamma-ray telescope dishes on La Palma in this composite of thousands of exposures over five mid-December nights. The dust grains come from asteroid 3200 Phaethon, and this year's Geminids peak tonight, Dec. 13\u201314. The Milky Way's central band and Orion's nebulas complete the scene.", "pageUrl": "https://apod.nasa.gov/apod/ap261213.html"}, "comic": {"title": "Metacleaner", "image": "https://imgs.xkcd.com/comics/metacleaner.png", "alt": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.", "url": "https://xkcd.com/3334/", "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com", "note": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting."}, "aqiMap": {"image": "aqi-map.jpg", "stamp": "Sun Dec 13, 2026, 8:00 AM CT", "credit": "AQI & wind data: Open-Meteo CAMS / Met Norway wind"}, "accrualPick": {"asOf": "Sun Dec 13, 2026, 8:10 AM CT", "picks": [{"broker": "Schwab", "symbol": "JAAA", "price": "$50.58", "reason": "The NASDAQ gate is closed on Friday's closes: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, Schwab parks in JAAA at $50.58 \u2014 Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average, ahead of PFE's quieter base 1.5% off its low."}, {"broker": "eTrade", "symbol": "VUSXX", "price": "$1.00", "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 \u2014 the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. ET is first in line when the gate opens, quietly basing 1.8% off its 90-day low with RSI 40.6 and 5.0% below its 50-day average at Friday's close, ahead of UEC at 2.2% off its low but 28.0% under its 50-day average."}, {"broker": "Merrill Lynch", "symbol": "BIL", "price": "$91.51", "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average at Friday's close, ahead of PFE 1.5% off its low with RSI 40.1."}]}, "deepDive": {"paragraphs": ["There may be a planet in our own solar system that no one has ever seen. Not a dwarf planet like Pluto, and not a rocky world like Mars, but something roughly five to ten times the mass of Earth, orbiting the Sun so far out that one year there lasts ten thousand of ours or more. Astronomers call it Planet Nine. It has never been photographed, never been tracked across the sky, and never produced a spectrum. Everything claimed for it rests on the behavior of much smaller icy bodies whose orbits appear, to some researchers, to be shepherded by an unseen gravitational hand. Other researchers look at the same small bodies and see not a planet but a mirage created by the way telescopes search. A decade after the modern hypothesis was published, that argument is still unsettled \u2014 but the instrument most likely to settle it has now begun its survey.", "The story begins with Sedna. Discovered in 2003, Sedna is a reddish icy world roughly a thousand kilometers across whose orbit is unlike anything then known. It never comes closer to the Sun than about 76 times the Earth-Sun distance \u2014 one astronomical unit, or AU \u2014 and it travels out beyond 900 AU. Neptune, at 30 AU, is far too distant and too light to have placed Sedna on such an orbit and left it there. Something must have lifted Sedna's closest approach away from the giant planets, or Sedna formed somewhere else entirely and was captured. For years it was an intriguing anomaly. Then surveys found more objects like it: 2012 VP113, nicknamed Biden, with a perihelion near 80 AU, and a growing family of what are now called extreme trans-Neptunian objects, or ETNOs \u2014 bodies with very large, elongated orbits whose closest approaches keep them mostly beyond Neptune's reach.", "In January 2016, Caltech astronomers Konstantin Batygin and Michael Brown published the paper that made Planet Nine famous. They examined six ETNOs with semimajor axes \u2014 half the long diameter of the orbit, a measure of its overall size \u2014 greater than 250 AU and perihelia beyond 30 AU. The six orbits were not pointing in random directions. Their perihelia, the points where each object swings closest to the Sun, clustered in roughly the same direction, and the planes of their orbits were tilted in a similar way. Batygin and Brown calculated that such alignment arising by chance was very unlikely, on the order of a few chances in a hundred thousand in their original estimate. That number has been argued about ever since, but the qualitative observation was striking: six distant objects, discovered by six different surveys on six different telescopes, seemed to be leaning the same way.", "The alignment mattered because it should not last. Each ETNO's orbit slowly precesses \u2014 its orientation rotates \u2014 at a rate that depends on the size of the orbit. Left to the known planets alone, the six orientations should smear out around the circle within a few hundred million years, a small fraction of the solar system's 4.5-billion-year age. For the clustering to survive to the present, Batygin and Brown argued, something massive must be actively confining it. Their simulations showed that a planet of roughly ten Earth masses, on a wide eccentric orbit averaging perhaps 700 AU from the Sun and tilted to the plane of the known planets, would do the job: its gravity would torque the small bodies into alignment, with their perihelia pointing roughly opposite to the planet's own perihelion, a configuration dynamicists call anti-alignment. The same planet would also explain a separate puzzle, a population of objects on orbits tilted nearly perpendicular to the solar system's plane, and it might account for the slight tilt of the Sun's spin axis relative to the planets.", "The proposed planet has changed shape as the data improved. In 2021, Brown and Batygin published a more rigorous statistical assessment, folding in estimates of observational bias and running large suites of simulations. They derived a mass of about 6.2 Earth masses, a semimajor axis near 380 AU, an orbital inclination around 16 degrees, and a perihelion distance near 300 AU. A 2025 analysis by Amir Siraj, Christopher Chyba, and Scott Tremaine at Princeton, working independently, also found that a planet-mass body fits the distant objects, but preferred a somewhat different orbit: about 4.4 Earth masses at a semimajor axis near 290 AU. These are not small disagreements about decimals; they are different addresses in a very large, very dark neighborhood. But they agree on the kind of object involved: a mini-Neptune, perhaps two to two-and-a-half times Earth's radius, with a rocky or icy core wrapped in a modest hydrogen-helium envelope, shining by reflected sunlight at roughly magnitude 22 \u2014 about a hundred thousand times fainter than the dimmest star visible to the naked eye.", "How would such a planet get there? The leading ideas are violent. It may have formed closer to the Sun, among the giant planets, and been thrown outward by gravitational scattering during the solar system's chaotic youth, then had its orbit stabilized \u2014 its perihelion lifted away from the giants \u2014 by the gravity of the Sun's birth cluster of stars, by a passing star, or by the combined pull of a massive early disk of small bodies. Alternatively, it may have been captured from another star during a close encounter in that birth cluster, or it may have formed in place from an unusually massive outer disk, though building a several-Earth-mass core hundreds of AU from the Sun, where material is sparse and orbital periods are millennia long, is difficult. None of these origin stories is evidence for the planet; they are attempts to show that its existence would not be physically absurd. Exoplanet surveys help here in a general way: planets of five to ten Earth masses are among the most common kinds of planets around other stars, so a solar system with one more of them, exiled to the cold, is not a strange idea on its face.", "The case against begins with a simple question: where were the telescopes looking? Distant objects are only detectable when they are near perihelion, closest to the Sun and therefore brightest, and surveys overwhelmingly point near the ecliptic, the plane of Earth's orbit, avoiding the crowded star fields of the Milky Way and observing at particular times of year. Those choices preferentially find objects whose perihelia happen to lie in the directions and seasons surveyed. The Outer Solar System Origins Survey, OSSOS, which ran on the Canada-France-Hawaii Telescope from 2013 to 2017 and discovered more than 800 trans-Neptunian objects, was designed specifically to measure such biases. Its team showed that their detections of large-orbit objects were consistent with an underlying population pointing in all directions, once the survey's pointing history was taken into account. Kevin Napier and collaborators reached a similar conclusion in 2021, finding the known ETNOs consistent with a uniform distribution at modest significance. In this telling, the clustering is a selection effect: we found aligned objects because alignment is what our searches were tuned to find.", "Batygin, Brown, and their collaborators answer that the bias corrections are themselves model-dependent, and that when the full set of distant objects is analyzed with their methods, the clustering remains significant at better than 99 percent confidence. In 2024, Batygin, Alessandro Morbidelli, Brown, and David Nesvorny added a different line of argument, looking not at the clustered ETNOs but at long-period objects that cross Neptune's orbit on nearly flat paths. Their simulations with Planet Nine reproduced that population's properties; without the planet, they reported, the match failed at roughly the five-sigma level within their framework. Skeptics reply that five sigma inside a simulation framework is only as trustworthy as the framework's assumptions about the early solar system and the survey selection function. The honest summary is that two competent groups, applying bias corrections in different ways to small samples, reach opposite conclusions. With only a few dozen relevant objects known, the statistics are fragile: adding or removing a handful of discoveries moves the significance appreciably. A 2026 reanalysis by Siraj, Chyba, and Tremaine, expanding the stable-object sample from 21 to 25, found the apsidal clustering signal weakening from about 2.7 sigma to about 1.9 sigma \u2014 suggestive, in the language of the field, but well short of proof.", "New discoveries have complicated the picture in both directions. In 2025, astronomers using the Subaru Telescope announced 2023 KQ14, nicknamed Ammonite, only the fourth known sednoid \u2014 an object, like Sedna, whose perihelion is so distant that Neptune cannot be responsible for its orbit. Ammonite's orbit points in a different direction from the other three sednoids, and simulations show it has been stable for billions of years. Its discoverers concluded that if Planet Nine exists, it is probably more distant than the classic 2016 proposal, because a closer planet would have disturbed Ammonite's orbit; alternatively, Ammonite may be a fossil of an era when the outer solar system was shaped by something else, such as a passing star. Another object, 2017 OF201, announced in 2025, has an orbit that likewise sits awkwardly with some Planet Nine configurations. Each new ETNO is thus a test: the hypothesis must accommodate not just the aligned majority but the misaligned exceptions, and the allowed space for the planet's orbit narrows with every find.", "Meanwhile, the direct search has been quietly eliminating territory. The Wide-field Infrared Survey Explorer and Pan-STARRS found no Planet Nine, though neither could have seen it everywhere it might hide. Combining Pan-STARRS, the Zwicky Transient Facility, and the Dark Energy Survey, searchers have ruled out roughly 78 percent of the parameter space favored by Brown and Batygin's models \u2014 the brighter, closer, and more favorably placed versions of the planet. What remains is the harder remainder: fainter, farther, or currently located in crowded or poorly surveyed parts of the sky, including regions near the galactic plane where a slow-moving magnitude-22 dot drowns among stars. The 8.2-meter Subaru Telescope, with its wide-field Hyper Suprime-Cam, has been conducting a dedicated search, and archival data keep being mined in new ways. In 2025, Terry Long Phan and colleagues searched infrared archives from IRAS, which surveyed the sky in 1983, and AKARI, which did so in 2006, for a source that had moved as a distant planet would in the intervening 23 years. Of thirteen candidate pairs, one survived inspection. Two detections, decades apart, cannot fix an orbit, and later reporting suggested the candidate's implied path differs markedly from the predicted Planet Nine orbit. It remains a candidate, not a discovery \u2014 a reminder of how many faint moving things the archives contain and how hard confirmation is.", "There are also explanations that invoke no planet at all. A massive disk or ring of small bodies in the outer solar system, totaling perhaps ten Earth masses, could exert a collective gravitational torque that aligns the ETNOs through its own self-gravity; simulations by Antranik Sefilian, Jihad Touma, and others showed such a disk can produce clustering, though whether that much mass can plausibly remain out there, unseen, is debated. A primordial black hole of a few Earth masses has been proposed, which would explain the gravity while explaining the failure to see anything \u2014 an idea that is testable in principle through microlensing and accretion signatures but currently has no positive evidence. Modified-gravity proposals, in the spirit of MOND, have been applied to the ETNO data with claimed success, though they must also survive the many other tests such theories face elsewhere. And the simplest alternative remains that the clustering is a statistical fluke amplified by selection effects, and the outer solar system is merely sparse, cold, and incompletely catalogued.", "What would settle the question? A direct detection would, instantly: a point of light moving against the stars at the glacial pace of an object hundreds of AU away, confirmed over multiple oppositions, with an orbit that matches the dynamical predictions. Short of that, a much larger census of ETNOs with well-understood survey biases would do nearly as well. If hundreds of distant objects turn out to be aligned, selection effects become untenable; if they point every which way, the clustering dissolves and Planet Nine with it. That census is precisely what the Vera C. Rubin Observatory is built to deliver. Rubin, on Cerro Pach\u00f3n in Chile, carries the largest digital camera ever built for astronomy and began its ten-year Legacy Survey of Space and Time on June 30, 2026. Even its early optimization imaging turned up hundreds of trans-Neptunian objects. Over the survey, Rubin is expected to multiply the known population of distant small bodies severalfold, with a pointing history recorded in exacting detail \u2014 the raw material for bias corrections that do not depend on guesswork. Rubin might also image Planet Nine itself, if it is bright enough and in the surveyed sky, though a magnitude-22 object moving a few arcseconds per hour is at the edge of what a survey optimized for other science will flag, and linking its detections across nights is a computational challenge in its own right.", "So where does the balance of evidence sit at the end of 2026? The measured facts are these: a few dozen icy bodies on enormous orbits show a degree of alignment whose significance is disputed, somewhere between a one-in-twenty fluke and a one-in-a-thousand one, depending on whose bias model you trust. Simulations show a several-Earth-mass planet at a few hundred AU would maintain that alignment and reproduce other features of the outer solar system; other simulations show a massive disk, or nothing at all, might do as well. Direct searches have excluded most, but not all, of the favored hiding places. The newest sednoid points the wrong way and pushes any planet farther out. No image, spectrum, or confirmed candidate exists. NASA's public position remains that Planet Nine has not been discovered and the debate is open, which is exactly right.", "That is a genuinely unusual situation in modern astronomy: a hypothesis about our own neighborhood, formulated with pencil, paper, and simulations in the tradition that found Neptune in 1846, awaiting a verdict from a survey telescope. Neptune's discovery is the encouraging precedent \u2014 Le Verrier computed where an unseen planet had to be, and Galle found it within a degree of the prediction the same night he looked. The discouraging precedent is Planet X, Percival Lowell's predicted trans-Neptunian planet, whose supposed gravitational signatures turned out to be errors, even though the search it inspired accidentally found Pluto. Planet Nine could follow either script. The difference now is that the test is actually running. Within the next several years, Rubin's catalogue should either reveal a shepherded population too aligned to be chance, reveal the planet itself, or quietly dissolve the pattern that started all this. Until then, the most accurate statement is also the most tantalizing: the outer solar system behaves, a little, as if something big is out there in the dark \u2014 and we are finally building the census that can tell us whether it is."], "sources": [{"label": "Batygin & Brown 2016, Astronomical Journal \u2014 the original hypothesis", "url": "https://en.wikipedia.org/wiki/Planet_Nine"}, {"label": "Planet Nine evidence review, updated Dec. 7, 2026", "url": "https://www.andrewpeterallen.com/planet-nine"}, {"label": "Batygin & Brown 2016 evidence summary", "url": "https://www.officialx.com/article/planet-nine-2016-batygin-brown-six-orbits"}, {"label": "Planet Nine overview \u2014 orbit estimates, searches, Ammonite", "url": "https://www.edgepedia.org/planet-nine"}], "title": "Planet Nine: The World That May Be Hiding in the Dark"}}
+{
+ "version": 181,
+ "asOf": "Sun Dec 13, 2026, 8:10 AM CT",
+ "edition": "weekend",
+ "breaking": [
+  {
+   "tag": "World",
+   "headline": "Xi Jinping arrives in Florida today for Miami G20, fourth Trump meeting this year ahead",
+   "fact": "China's President Xi Jinping is in Florida Dec. 13\u201316 for the Dec. 14\u201315 G20 summit at Trump National Doral, Beijing announced, setting up a fourth in-person meeting with President Trump this year as trade and AI top the agenda. (Washington Examiner)",
+   "url": "https://www.washingtonexaminer.com/news/world/4831134/xi-jinping-attend-g20-miami-who-else-will-be-there/"
+  },
+  {
+   "tag": "World",
+   "headline": "Canada and India conclude comprehensive trade deal cutting tariffs on 95% of trade",
+   "fact": "Canada and India concluded talks Saturday on a Comprehensive Economic Partnership Agreement that Prime Minister Mark Carney said would reduce or eliminate tariffs on 95% of bilateral trade, diversifying Canada's trade away from the US; signing is targeted next year after legal review and parliamentary debate. (Reuters via MWC Radio)",
+   "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/12/canada-concludes-trade-deal-talks-with-india-carney-says/1562390/?refer-section=business"
+  },
+  {
+   "tag": "World",
+   "headline": "Israel's Eisenkot to launch Oct. 7 security-failures inquiry Monday",
+   "fact": "Prime Minister Gadi Eisenkot said Sunday his Cabinet will approve a state commission of inquiry Monday into the security failures preceding Hamas' Oct. 7, 2023 attack, and vowed to abide by President Trump's stalled Gaza peace plan. (AP via Apprise News)",
+   "url": "https://apprise.news/article/eisenkot-announces-probe-into-oct-7-security-failures-and-other-mideast-news-a542bdcf38e3"
+  }
+ ],
+ "markets": [
+  {
+   "label": "S&P 500",
+   "value": "7,066.17",
+   "change": "+19.60",
+   "pct": "+0.28%",
+   "dir": "up",
+   "spark": [
+    7580.07,
+    7541.4,
+    7568.92,
+    7688.62,
+    7353.73,
+    7376.86,
+    7549.94,
+    7520.93,
+    7619.38,
+    7592.4,
+    7561.67,
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17
+   ]
+  },
+  {
+   "label": "NASDAQ",
+   "value": "23,587.96",
+   "change": "+253.62",
+   "pct": "+1.09%",
+   "dir": "up",
+   "spark": [
+    25437.0,
+    25164.31,
+    25372.01,
+    25736.51,
+    24315.0,
+    24579.43,
+    25253.14,
+    25065.87,
+    25466.19,
+    25366.09,
+    25136.27,
+    24509.76,
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.21,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96
+   ]
+  },
+  {
+   "label": "Dow Jones",
+   "value": "48,993.88",
+   "change": "-154.71",
+   "pct": "-0.31%",
+   "dir": "down",
+   "spark": [
+    51770.31,
+    51983.98,
+    51786.72,
+    53356.12,
+    51523.06,
+    51285.73,
+    52389.75,
+    52231.89,
+    52486.49,
+    52297.09,
+    52347.55,
+    51608.17,
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50774.94,
+    50823.73,
+    50935.33,
+    51257.32,
+    51156.87,
+    50760.79,
+    50420.61,
+    50738.8,
+    50735.17,
+    49148.59,
+    48993.88
+   ]
+  },
+  {
+   "label": "VIX",
+   "value": "23.25",
+   "change": "-2.98",
+   "pct": "-11.36%",
+   "dir": "down",
+   "spark": [
+    21.15,
+    20.83,
+    16.61,
+    28.18,
+    25.64,
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25
+   ]
+  },
+  {
+   "label": "10-Yr Treasury",
+   "value": "4.88%",
+   "change": "-0.05",
+   "pct": "-0.93%",
+   "dir": "down",
+   "spark": [
+    4.93,
+    4.89,
+    4.95,
+    4.89,
+    4.84,
+    4.86,
+    4.86,
+    4.98,
+    5.0,
+    5.1,
+    5.15,
+    5.12,
+    5.1,
+    5.07,
+    5.05,
+    4.91,
+    4.92,
+    4.9,
+    4.85,
+    4.94,
+    4.92,
+    5.05,
+    5.08,
+    5.08,
+    5.02,
+    5.0,
+    5.0,
+    4.94,
+    4.93,
+    4.88
+   ]
+  },
+  {
+   "label": "WTI Crude",
+   "value": "$76.95",
+   "change": "-4.96",
+   "pct": "-6.06%",
+   "dir": "down",
+   "spark": [
+    104.12,
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    76.95
+   ]
+  },
+  {
+   "label": "Brent Crude",
+   "value": "$82.74",
+   "change": "-7.44",
+   "pct": "-8.25%",
+   "dir": "down",
+   "spark": [
+    117.64,
+    104.77,
+    103.6,
+    94.62,
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    82.74
+   ]
+  }
+ ],
+ "marketsNote": "",
+ "watchlist": [
+  {
+   "ticker": "AIL.F",
+   "name": "Air Liquide",
+   "link": "https://finance.yahoo.com/quote/AI.PA",
+   "risk": 2,
+   "price": "$200.00",
+   "change": "-0.95%",
+   "dir": "down",
+   "blurb": "Air Liquide closed down 1.0% in Paris Friday at \u20ac184.84, extending Thursday's slide as Europe digests the Fed's hawkish hike and its signal of more tightening in 2027. At the ECB's Dec. 11 reference rate of 1.0820, that converts to about $200.00 a share. Mizuho raised its target to \u20ac215 Thursday and kept its Outperform rating. A locked work-related holding, held for the long term.",
+   "spark": [
+    194.66,
+    194.26,
+    195.0,
+    193.86,
+    192.96,
+    186.62,
+    184.84
+   ],
+   "subTag": "\u20ac184.84 \u00d7 1.0820 (ECB Dec 11)",
+   "yieldTag": null,
+   "pct": "-0.95%"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "link": "https://finance.yahoo.com/quote/ANT",
+   "risk": 4,
+   "price": "$121.64",
+   "change": "+4.68%",
+   "dir": "up",
+   "blurb": "Anthropic closed up 4.7% Friday at $121.64, rebounding from Thursday's drop even as Nscale paused the West Virginia data center tied to its compute deal, feeding AI-financing worries. Rosenblatt initiated coverage with a Buy rating and $145 target this week, and Nasdaq-100 inclusion takes effect Dec. 21, though a share unlock arrives Dec. 15. Financing headlines remain the swing factor here.",
+   "spark": [
+    121.04,
+    126.0,
+    115.68,
+    116.8,
+    118.47,
+    116.2,
+    121.64
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+4.68%"
+  },
+  {
+   "ticker": "BIL",
+   "name": "SPDR Bloomberg 1-3 Mo T-Bill",
+   "link": "https://finance.yahoo.com/quote/BIL",
+   "risk": 0,
+   "price": "$91.51",
+   "change": "+0.03%",
+   "dir": "up",
+   "blurb": "The Treasury-bill ETF closed essentially flat Friday at $91.51 and still carries a 3.69% distribution yield after its $0.30 payout, ex-dividend Dec. 1. Stocks rebounded modestly after Thursday's roughly 3% rout, while crude oil fell sharply as war premium unwound. BIL keeps paying while it parks cash, and it remains the Merrill Lynch safe pool's parking spot while the accrual gate stays shut.",
+   "spark": [
+    91.41,
+    91.44,
+    91.45,
+    91.46,
+    91.47,
+    91.48,
+    91.51
+   ],
+   "subTag": "$0.30 dist., ex Dec 1",
+   "yieldTag": "Dist. yield 3.69%",
+   "pct": "+0.03%"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "link": "https://finance.yahoo.com/quote/GOOGL",
+   "risk": 3,
+   "price": "$268.85",
+   "change": "-1.15%",
+   "dir": "down",
+   "blurb": "Alphabet closed down 1.2% Friday at $268.85, sliding even as the broad market rebounded, after Thursday's 3.7% drop; Piper Sandler trimmed its target to $342 Friday while keeping Overweight. The shares sit just 1.3% above their 90-day low and 11.9% below their 50-day average, with RSI at 37.1. GOOGL is first in line at Schwab and Merrill Lynch when the accrual gate finally opens.",
+   "spark": [
+    291.71,
+    285.39,
+    287.75,
+    284.55,
+    282.54,
+    271.98,
+    268.85
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-1.15%"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "link": "https://finance.yahoo.com/quote/LLY",
+   "risk": 3,
+   "price": "$1,374.86",
+   "change": "+0.36%",
+   "dir": "up",
+   "blurb": "Eli Lilly closed up 0.4% Friday at $1,374.86, steadying after Thursday's 2.7% drop in the broad selloff. Coverage this week recapped retatrutide's TRIUMPH-5 results, with weight loss of 25.7% against 20.3% for Zepbound; the obesity filing is still expected by early 2027 and nothing is approved yet. The dividend was raised 15% and a $30 billion buyback authorized. Valuation leaves little room.",
+   "spark": [
+    1390.95,
+    1424.07,
+    1428.54,
+    1424.1,
+    1407.69,
+    1369.98,
+    1374.86
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.36%"
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "link": "https://finance.yahoo.com/quote/LNG",
+   "risk": 3,
+   "price": "$309.21",
+   "change": "-3.62%",
+   "dir": "down",
+   "blurb": "Cheniere Energy closed down 3.6% Friday at $309.21, sliding with energy as crude fell sharply and war premium unwound, even as U.S. LNG plants draw record feedgas of 20.0 Bcf a day so far in December. Long-term liquefied natural gas contracts anchor Cheniere's story, with Gulf Coast export capacity the growth engine into 2027. Friday's drop tracked oil prices, not any company-specific news.",
+   "spark": [
+    323.51,
+    324.61,
+    320.56,
+    325.79,
+    323.4,
+    320.84,
+    309.21
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-3.62%"
+  },
+  {
+   "ticker": "SWVXX",
+   "name": "Schwab Value Advantage MF",
+   "link": "https://finance.yahoo.com/quote/SWVXX",
+   "risk": 1,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "Schwab's money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 3.83% as published Dec. 10 on Schwab's own page. The Fed's signal of more 2027 hikes should support money-fund yields even as stocks rebounded Friday. SWVXX remains the Schwab cash-parking vehicle while the accrual gate stays shut and equity picks wait for a confirmed NASDAQ bottom to form.",
+   "spark": null,
+   "subTag": "Yield published Dec 10 (Schwab)",
+   "yieldTag": "7-day yield 3.83%",
+   "pct": ""
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "link": "https://finance.yahoo.com/quote/NVDA",
+   "risk": 3,
+   "price": "$127.53",
+   "change": "+1.56%",
+   "dir": "up",
+   "blurb": "Nvidia closed up 1.6% Friday at $127.53, rebounding after Thursday's 5.5% drop following CEO Jensen Huang's House Intelligence testimony on chip diversion to China; StoneX cut its target to $200 Friday but kept its Buy rating. The delayed quarterly filing flagged government probes and lawsuits. No charge or finding against the company; a long-term hold through all the noise.",
+   "spark": [
+    150.57,
+    138.81,
+    130.87,
+    129.86,
+    132.82,
+    125.57,
+    127.53
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+1.56%"
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "link": "https://finance.yahoo.com/quote/PFE",
+   "risk": 2,
+   "price": "$27.82",
+   "change": "-0.82%",
+   "dir": "down",
+   "blurb": "Pfizer closed down 0.8% Friday at $27.82, easing after Thursday's smaller-than-market drop. HSBC upgraded the stock to Buy Thursday with a $35 target, a Dec. 15 call will lay out 2027 guidance, and the $0.43 dividend is payable Mar. 5, 2027. The shares sit only 1.5% above their 90-day low with RSI at 40.1, first in line at eTrade once the accrual gate opens and buying resumes.",
+   "spark": [
+    28.32,
+    28.86,
+    28.92,
+    28.73,
+    28.37,
+    28.05,
+    27.82
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-0.82%"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "link": "https://finance.yahoo.com/quote/RKLB",
+   "risk": 4,
+   "price": "$55.84",
+   "change": "-1.46%",
+   "dir": "down",
+   "blurb": "Rocket Lab closed down 1.5% Friday at $55.84, easing further after Thursday's drop despite a NASA award of up to $36.8 million for spacecraft and Electron work. Lockheed Martin has booked a HASTE launch for a February 2027 missile-defense test, and Rocket Lab is pressing the FCC on its $8 billion Iridium takeover, targeted for mid-2027. The shares remain well above their 90-day low here.",
+   "spark": [
+    60.13,
+    55.93,
+    54.49,
+    57.14,
+    58.06,
+    56.67,
+    55.84
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-1.46%"
+  },
+  {
+   "ticker": "RITM",
+   "name": "Rithm Capital",
+   "link": "https://finance.yahoo.com/quote/RITM",
+   "risk": 4,
+   "price": "$8.32",
+   "change": "+1.34%",
+   "dir": "up",
+   "blurb": "Rithm Capital closed up 1.3% Friday at $8.32, bouncing after Thursday's drop as mortgage names recovered and regulators finalized easier bank capital rules. KBW kept its Outperform rating Thursday but trimmed its target to $12 from $13. The 10-year Treasury yield eased to about 4.88%, taking some pressure off mortgage-servicing values. RITM's dividend remains the main draw for holders here.",
+   "spark": [
+    8.41,
+    8.41,
+    8.26,
+    8.13,
+    8.34,
+    8.21,
+    8.32
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+1.34%"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "link": "https://finance.yahoo.com/quote/SPCX",
+   "risk": 4,
+   "price": "$144.76",
+   "change": "+3.98%",
+   "dir": "up",
+   "blurb": "SpaceX shares closed up 4.0% Friday at $144.76, extending Thursday's gain against the selloff. A Falcon 9 launched the classified NROL-53 payload from Vandenberg at 8 a.m. Central today and landed its booster, while Booster 23 static-fired successfully Friday afternoon ahead of Starship Flight 16, now no earlier than Dec. 20 with no official SpaceX launch date announced yet.",
+   "spark": [
+    138.74,
+    132.01,
+    128.2,
+    135.13,
+    137.98,
+    139.22,
+    144.76
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+3.98%"
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "link": "https://finance.yahoo.com/quote/TFC",
+   "risk": 3,
+   "price": "$42.15",
+   "change": "-1.82%",
+   "dir": "down",
+   "blurb": "Truist closed down 1.8% Friday at $42.15, slipping again after Thursday's 3.4% slide with regional banks as the Dow fell 1,587 points on rate fears; the shares touched a 52-week low Thursday. No company headline drove the move; deposit costs and loan growth remain the swing factors, with the dividend providing cushion. Easier final capital rules may help the bank over time.",
+   "spark": [
+    46.4,
+    46.1,
+    45.73,
+    45.13,
+    44.45,
+    42.93,
+    42.15
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-1.82%"
+  },
+  {
+   "ticker": "UAMY",
+   "name": "U.S. Antimony",
+   "link": "https://finance.yahoo.com/quote/UAMY",
+   "risk": 5,
+   "price": "$2.02",
+   "change": "-6.05%",
+   "dir": "down",
+   "blurb": "United States Antimony closed down 6.0% Friday at $2.02, cooling hard after Wednesday's 8.5% jump and Thursday's drop, and sitting right at its 90-day low. A Dec. 9 filing reaffirmed Defense Logistics Agency acceptance of 276,000 to 356,000 pounds of ingots in 2026 under its up-to-$245 million contract, with government work rising past half of production in 2027. Washed out, but still very volatile.",
+   "spark": [
+    2.59,
+    2.39,
+    2.17,
+    2.12,
+    2.3,
+    2.15,
+    2.02
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-6.05%"
+  },
+  {
+   "ticker": "UEC",
+   "name": "Uranium Energy",
+   "link": "https://finance.yahoo.com/quote/UEC",
+   "risk": 5,
+   "price": "$5.16",
+   "change": "+2.18%",
+   "dir": "up",
+   "blurb": "Uranium Energy closed up 2.2% Friday at $5.16, stabilizing near its 90-day low after Thursday's 15.8% plunge on a quarterly net loss with no sales; the CEO bought 25,000 shares at $5.00 and the CFO 10,000 at $5.20 on Friday. Production rose 17%, second-quarter output is guided higher, and the company holds $686 million in liquid assets with no debt on hand at all right now.",
+   "spark": [
+    6.44,
+    6.08,
+    5.91,
+    6.03,
+    6.0,
+    5.05,
+    5.16
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+2.18%"
+  },
+  {
+   "ticker": "VI5TC",
+   "name": "Vanguard Inst 500 Index",
+   "link": null,
+   "risk": 3,
+   "price": "$145.25 (est.)",
+   "change": "+0.28%",
+   "dir": "up",
+   "blurb": "The S&P 500-anchored estimate for this Air Liquide-linked holding is about $145.25 at Friday's close, up roughly 0.3% with the index's rebound after Thursday's rout. The estimate scales the $155.58 account value seen Nov. 4, when the S&P 500 closed at 7,568.92, by the index's move since then. An estimate only, not a traded quote. A locked work-related holding, tracked for scale.",
+   "spark": [
+    152.23,
+    149.99,
+    148.46,
+    149.17,
+    149.19,
+    144.84,
+    145.25
+   ],
+   "subTag": "S&P 500-anchored estimate",
+   "yieldTag": null,
+   "pct": "+0.28%"
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "link": "https://finance.yahoo.com/quote/VLO",
+   "risk": 3,
+   "price": "$332.46",
+   "change": "-3.65%",
+   "dir": "down",
+   "blurb": "Valero closed down 3.6% Friday at $332.46, sliding with refiners as crude fell sharply and supply-risk premium unwound after the House Iran-war vote and Israel's change of prime minister. Valero's $320.5 million Houston Ship Channel refinery purchase closed this week, targeting a restart by late 2027, and its $1.20 dividend pays Dec. 21. The vested Merrill Lynch shares stay held for now.",
+   "spark": [
+    356.86,
+    356.38,
+    350.93,
+    346.19,
+    347.56,
+    345.05,
+    332.46
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-3.65%"
+  },
+  {
+   "ticker": "VTTHX",
+   "name": "Vanguard Target 2035",
+   "link": "https://finance.yahoo.com/quote/VTTHX",
+   "risk": 3,
+   "price": "$28.31",
+   "change": "-1.87%",
+   "dir": "down",
+   "blurb": "This Air Liquide supplemental fund priced at $28.31 on Thursday, Dec. 10, down about 1.9% on the day; mutual funds price once daily after the close, so Friday's move will not show until tonight. The fund is fully taxable and is not part of Helena's TRP pool. With crude down sharply Friday and stocks rebounding, the next NAV will reflect a mixed tape. A locked work-related holding.",
+   "spark": [
+    29.01,
+    29.06,
+    28.88,
+    28.72,
+    28.78,
+    28.85,
+    28.31
+   ],
+   "subTag": "NAV as of Dec 10",
+   "yieldTag": null,
+   "pct": "-1.87%"
+  },
+  {
+   "ticker": "VUSXX",
+   "name": "Vanguard Treasury MMF",
+   "link": "https://finance.yahoo.com/quote/VUSXX",
+   "risk": 0,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "Vanguard's Treasury money market fund holds its stable $1.00 share price, with the 7-day SEC yield at 4.06% as published Dec. 10 on Vanguard's own page. The Fed's signal of more 2027 hikes supports Treasury money-fund yields. VUSXX is the eTrade safe-pool parking spot while the accrual gate stays shut. It pays while equity picks wait for a confirmed NASDAQ bottom to form.",
+   "spark": null,
+   "subTag": "Yield published Dec 10 (Vanguard)",
+   "yieldTag": "7-day yield 4.06%",
+   "pct": ""
+  }
+ ],
+ "cdRates": {
+  "boxes": [
+   {
+    "callable": {
+     "etrade": "5.35%* Morgan Stanley (semi-annual)",
+     "fdicNote": "FDIC reminder: eTrade joint holds $11k at Morgan Stanley Private Bk (#34221) - $489k available before the $500k FDIC insurance limit",
+     "green": "etrade",
+     "schwab": "5.20%* Morgan Stanley (semi-annual)"
+    },
+    "noncall": {
+     "etrade": "5.05% Wells Fargo",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.00% Wells Fargo"
+    },
+    "term": "3-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.15% Farmers & Merchants Bk",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.25% Buckeye State Bk"
+    },
+    "noncall": {
+     "etrade": "5.10% Wells Fargo",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.00% First Natl Bk of America"
+    },
+    "term": "5-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.15%* BMO Bk (quarterly)",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": null
+    },
+    "noncall": {
+     "etrade": "5.25%* Versabank USA (semi-annual)",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.25%* Versabank USA (semi-annual)"
+    },
+    "term": "10-Year CDs"
+   }
+  ],
+  "footnote": "",
+  "ratesAsOf": "Schwab Wed, Dec 9, 2026 \u00b7 eTrade Wed, Dec 9, 2026"
+ },
+ "hormuz": {
+  "items": [
+   {
+    "headline": "Latest from the Strait",
+    "body": "New since the 2 p.m. build: U.S. officials at CENTCOM's Freedom of Navigation and Energy Forum in London this week pressed shipping companies and oil traders to send more vessels through the strait, but offered no additional military support despite the security risks, Reuters-sourced reporting said Friday; Secretary of State Marco Rubio said Wednesday the U.S. will keep up economic and maritime pressure, while Iran has offered to reopen the strait within two days if the U.S. lifts its naval blockade and meets other demands. Essentially no Iranian crude is getting past the U.S. blockade - the IMF put Iran's seaborne oil exports at effectively zero on Dec. 10, matching Kpler's report of no Iranian crude or condensate loadings since Aug. 24 - while non-Iranian Gulf crude flows averaged about 13 million barrels a day in November, roughly 80% of prewar exports by Rystad Energy's estimate, and CENTCOM says Gulf partners have exported more than 2 billion barrels of crude under U.S. protection since the summer. (Marine Insight / Reuters; IMF; Kpler; Rystad Energy; CENTCOM)",
+    "sources": [
+     "https://www.marineinsight.com/us-urges-more-ships-strait-of-hormuz-us-urges-more-strait-of-hormuz-transits/",
+     "https://www.shipuniverse.com/news/u-s-redirects-170-commercial-ships-as-hormuz-traffic-remains-80-below-normal/"
+    ],
+    "closingSentenceBasis": "Oil-only, no transit counts, no Brent/WTI: Iranian seaborne exports effectively zero (IMF Dec 10 + Kpler no loadings since Aug 24, floating storage zero) vs non-Iranian Gulf crude ~13 mbd Nov (Rystad) and CENTCOM >2B bbl under US protection since summer."
+   }
+  ],
+  "stats": ""
+ },
+ "podcast": {
+  "name": "Sean's Podcast",
+  "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
+  "rss": "https://tv.seiver.me/seans-podcast.xml",
+  "latestTitle": "Sean's Podcast 2026-12-13 09:06",
+  "latestDate": "Sunday, December 13, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-13.mp3",
+  "duration": "35 minutes",
+  "cover": "https://tv.seiver.me/podcast/cover.jpg",
+  "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-12 09:06",
+    "date": "Saturday, December 12, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-12.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-12.jpg",
+    "duration": "29 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-11 09:06",
+    "date": "Friday, December 11, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-11.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-11.jpg",
+    "duration": "11 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-10 09:06",
+    "date": "Thursday, December 10, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-10.jpg",
+    "duration": "12 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-09 09:19",
+    "date": "Wednesday, December 9, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-09.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-09.jpg",
+    "duration": "30 minutes"
+   }
+  ],
+  "latestHighlight": "Today's Deep Dive is on Planet Nine"
+ },
+ "aiModels": [
+  {
+   "model": "Nemotron 3.5 Bolt 74B",
+   "maker": "NVIDIA",
+   "fav": true,
+   "score": 8.4,
+   "context": "Up to 256K",
+   "release": "2026-10-15",
+   "license": "OpenMDW-1.1",
+   "hw": "NVIDIA GPU (Spark-class)",
+   "run": "llama.cpp (GGUF) / vLLM",
+   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+   "size": "74B (9B active) \u00b7 ~24GB",
+   "speed": "~84"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "maker": "Thinking Machines Lab",
+   "score": 8.1,
+   "context": "Up to 1M (advertised)",
+   "release": "2026-11-20",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 32GB+ class",
+   "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "size": "26.4B (3.4B active) \u00b7 ~20GB",
+   "speed": "~40\u201376"
+  },
+  {
+   "model": "Nemotron 3 Super 120B",
+   "maker": "NVIDIA",
+   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "score": 7.8,
+   "context": "Up to 1M (256K default)",
+   "release": "2026-03-11",
+   "license": "NVIDIA Nemotron Open Model License",
+   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
+   "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "speed": "~33"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "maker": "OpenAI",
+   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "score": 7.4,
+   "context": "128K",
+   "release": "2025-08-05",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 80GB class",
+   "run": "Ollama / LM Studio / vLLM",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "url": "https://huggingface.co/openai/gpt-oss-120b",
+   "speed": "~60"
+  },
+  {
+   "model": "ZAYA1.5-8B-Diffusion",
+   "maker": "Zyphra",
+   "size": "8.8B (1.3B active) \u00b7 9.5B checkpoint",
+   "score": 6.3,
+   "speed": "\u2014",
+   "context": "131K",
+   "release": "2026-12-10",
+   "license": "Apache 2.0",
+   "hw": "NVIDIA GPU (DGX Spark listed) / AMD MI355X",
+   "run": "vLLM (custom zaya image; WSL2 on Windows) / Transformers; community GGUF",
+   "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding \u2014 but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.",
+   "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
+  },
+  {
+   "model": "Amazon Ergo 1.0",
+   "maker": "Amazon (FMR)",
+   "size": "1.1T (55B active) \u00b7 626GB (4-bit)",
+   "score": 5.0,
+   "speed": "\u2014",
+   "context": "1M",
+   "release": "2026-12-01",
+   "license": "Amazon Ergo Open-Weights License",
+   "hw": "Multi-GPU server (Trainium3 optimized)",
+   "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
+   "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo"
+  }
+ ],
+ "aiHardware": [
+  {
+   "box": "Surface RTX Spark Dev Box",
+   "maker": "Microsoft",
+   "fav": true,
+   "score": 8.6,
+   "chip": "NVIDIA N1X (RTX Spark)",
+   "memory": "128GB unified",
+   "bandwidth": "~300 GB/s",
+   "storage": "2TB",
+   "os": "Windows 11 Pro",
+   "price": "$5,999",
+   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+  },
+  {
+   "box": "Framework Desktop 192GB",
+   "maker": "Framework",
+   "score": 7.9,
+   "chip": "AMD Ryzen AI Max+ PRO 495",
+   "memory": "192GB unified",
+   "bandwidth": "~273 GB/s",
+   "storage": "Configurable",
+   "os": "Windows 11 (DIY install)",
+   "price": "$6,799 DIY",
+   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+  },
+  {
+   "box": "AI Workstation 300",
+   "maker": "Corsair",
+   "score": 7.0,
+   "chip": "AMD Ryzen AI Max+ 395",
+   "memory": "128GB (96GB to GPU)",
+   "bandwidth": "256 GB/s",
+   "storage": "1TB",
+   "os": "Windows 11 Home",
+   "price": "$3,999.99",
+   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+  }
+ ],
+ "readiness": {
+  "score": 76,
+  "headline": "Close \u2014 the box exists and the speed is there; the brain is one tier shy \u2014 projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability needs a ~700GB box \u2014 the DGX Station class, whose Windows price is still unannounced \u00b7 memory-shortage prices are still rising, so waiting keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "$6,399 \u2192 Surface Dev Box ($5,999, now in stock) + Wolfram 15 Personal Plus (~$400, the math engine) + Bolt 74B always-on (~84 tok/s) + Super 120B for deep think = a working local agent at 76/100. The experience today: about half the capability of hosted Muse \u2014 chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica."
+ },
+ "buildStack": {
+  "pieces": [
+   {
+    "piece": "Hardware",
+    "pick": "Surface RTX Spark Dev Box (Microsoft)",
+    "status": "\u2605 Frontrunner \u2014 watching price",
+    "cost": "$5,999"
+   },
+   {
+    "piece": "Operating system",
+    "pick": "Windows 11 Pro",
+    "status": "Comes with the box",
+    "cost": "Included"
+   },
+   {
+    "piece": "Brain, always-on",
+    "pick": "Nemotron 3.5 Bolt 74B",
+    "status": "Running favorite",
+    "cost": "$0"
+   },
+   {
+    "piece": "Brain, deep think",
+    "pick": "Nemotron 3 Super 120B",
+    "status": "Chosen",
+    "cost": "$0"
+   },
+   {
+    "piece": "Model serving",
+    "pick": "Ollama to start, llama.cpp beneath",
+    "status": "Learning route",
+    "cost": "$0"
+   },
+   {
+    "piece": "Math engine",
+    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "status": "Confirmed Nov 24, 2026",
+    "cost": "~$400 once"
+   },
+   {
+    "piece": "Agent harness",
+    "pick": "OpenClaw / Hermes class",
+    "status": "To build & learn",
+    "cost": "$0"
+   },
+   {
+    "piece": "Memory",
+    "pick": "Local files + local search",
+    "status": "To build",
+    "cost": "$0"
+   },
+   {
+    "piece": "Safeguards",
+    "pick": "Approval gates + sandboxed tools",
+    "status": "To build",
+    "cost": "$0"
+   }
+  ],
+  "footer": "Known total: ~$6,399 one-time. Subscriptions: $0. Tokens: $0."
+ },
+ "portfolio": {
+  "mode": "7d",
+  "asOf": "Fri, Dec 11, 2026 close",
+  "cells": [
+   {
+    "symbol": "S&P 500",
+    "price": 7066.1699,
+    "spark": [
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "DOW",
+    "price": 48993.8789,
+    "spark": [
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "NASDAQ",
+    "price": 23587.9609,
+    "spark": [
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "GOLD",
+    "price": 3743.7,
+    "spark": [
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "GASOLINE CRACK",
+    "price": 21.7646,
+    "spark": [
+     21.1776,
+     20.3548,
+     20.827,
+     22.1892,
+     22.5532,
+     22.187,
+     21.7646
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "DIESEL CRACK",
+    "price": 58.0106,
+    "spark": [
+     66.4242,
+     62.17,
+     59.7778,
+     60.7032,
+     59.4754,
+     58.7942,
+     58.0106
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "EUR/USD",
+    "price": 1.0762,
+    "spark": [
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762
+    ],
+    "fx": true,
+    "lead": true
+   },
+   {
+    "symbol": "BITCOIN",
+    "price": 47817.8008,
+    "spark": [
+     46408.9492,
+     47403.4336,
+     47297.5195,
+     50420.1289,
+     46876.6289,
+     46930.4453,
+     47817.8008
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "AAPL",
+    "price": 338.65,
+    "spark": [
+     346.85,
+     345.87,
+     349.46,
+     354.05,
+     352.27,
+     341.43,
+     338.65
+    ]
+   },
+   {
+    "symbol": "AIL.F",
+    "price": 199.9969,
+    "spark": [
+     210.6221,
+     210.1893,
+     210.99,
+     209.7565,
+     208.7827,
+     201.9228,
+     199.9969
+    ]
+   },
+   {
+    "symbol": "AMGN",
+    "price": 472.32,
+    "spark": [
+     477.52,
+     485.35,
+     481.26,
+     481.12,
+     481.92,
+     471.67,
+     472.32
+    ]
+   },
+   {
+    "symbol": "AMZN",
+    "price": 252.39,
+    "spark": [
+     258.78,
+     254.52,
+     255.26,
+     259.43,
+     257.55,
+     249.89,
+     252.39
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "price": 121.64,
+    "spark": [
+     121.04,
+     126.0,
+     115.68,
+     116.8,
+     118.47,
+     116.2,
+     121.64
+    ]
+   },
+   {
+    "symbol": "ARGT",
+    "price": 68.98,
+    "spark": [
+     69.07,
+     69.25,
+     68.65,
+     68.66,
+     69.22,
+     68.25,
+     68.98
+    ]
+   },
+   {
+    "symbol": "AUGO",
+    "price": 70.42,
+    "spark": [
+     71.44,
+     71.56,
+     71.43,
+     70.21,
+     73.67,
+     67.73,
+     70.42
+    ]
+   },
+   {
+    "symbol": "BEP",
+    "price": 33.53,
+    "spark": [
+     34.85,
+     34.49,
+     34.52,
+     33.94,
+     34.12,
+     33.44,
+     33.53
+    ]
+   },
+   {
+    "symbol": "CEG",
+    "price": 225.93,
+    "spark": [
+     263.5,
+     248.05,
+     243.23,
+     240.12,
+     242.32,
+     233.16,
+     225.93
+    ]
+   },
+   {
+    "symbol": "CVX",
+    "price": 198.47,
+    "spark": [
+     212.33,
+     212.31,
+     212.02,
+     212.45,
+     212.37,
+     210.08,
+     198.47
+    ]
+   },
+   {
+    "symbol": "ET",
+    "price": 18.72,
+    "spark": [
+     19.43,
+     19.22,
+     18.89,
+     19.05,
+     19.0,
+     19.16,
+     18.72
+    ]
+   },
+   {
+    "symbol": "FSLR",
+    "price": 144.56,
+    "spark": [
+     153.22,
+     149.66,
+     147.14,
+     145.04,
+     146.32,
+     140.74,
+     144.56
+    ]
+   },
+   {
+    "symbol": "GE",
+    "price": 346.19,
+    "spark": [
+     339.54,
+     336.82,
+     332.61,
+     334.71,
+     346.12,
+     335.0,
+     346.19
+    ]
+   },
+   {
+    "symbol": "GOOGL",
+    "price": 268.85,
+    "spark": [
+     291.71,
+     285.39,
+     287.75,
+     284.55,
+     282.54,
+     271.98,
+     268.85
+    ]
+   },
+   {
+    "symbol": "GOOGM",
+    "price": 40.38,
+    "spark": [
+     42.82,
+     42.14,
+     42.48,
+     42.19,
+     41.95,
+     40.64,
+     40.38
+    ]
+   },
+   {
+    "symbol": "GOOW",
+    "price": 40.933,
+    "spark": [
+     45.541,
+     44.432,
+     44.47,
+     43.84,
+     43.466,
+     41.48,
+     40.933
+    ]
+   },
+   {
+    "symbol": "JAAA",
+    "price": 50.58,
+    "spark": [
+     50.49,
+     50.52,
+     50.53,
+     50.53,
+     50.55,
+     50.55,
+     50.58
+    ]
+   },
+   {
+    "symbol": "JEPI",
+    "price": 55.23,
+    "spark": [
+     57.14,
+     56.76,
+     56.31,
+     56.4,
+     56.48,
+     55.13,
+     55.23
+    ]
+   },
+   {
+    "symbol": "JEPQ",
+    "price": 52.86,
+    "spark": [
+     54.89,
+     53.73,
+     53.02,
+     53.39,
+     53.7,
+     52.21,
+     52.86
+    ]
+   },
+   {
+    "symbol": "LLY",
+    "price": 1374.86,
+    "spark": [
+     1390.95,
+     1424.0699,
+     1428.54,
+     1424.1,
+     1407.6899,
+     1369.98,
+     1374.86
+    ]
+   },
+   {
+    "symbol": "LNG",
+    "price": 309.21,
+    "spark": [
+     323.51,
+     324.61,
+     320.56,
+     325.79,
+     323.4,
+     320.84,
+     309.21
+    ]
+   },
+   {
+    "symbol": "MINT",
+    "price": 100.51,
+    "spark": [
+     100.4,
+     100.42,
+     100.43,
+     100.44,
+     100.46,
+     100.46,
+     100.51
+    ]
+   },
+   {
+    "symbol": "MP",
+    "price": 35.23,
+    "spark": [
+     41.82,
+     39.66,
+     37.52,
+     36.45,
+     38.73,
+     36.29,
+     35.23
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "price": 235.11,
+    "spark": [
+     245.96,
+     253.34,
+     258.39,
+     256.68,
+     250.36,
+     238.7,
+     235.11
+    ]
+   },
+   {
+    "symbol": "MU",
+    "price": 756.75,
+    "spark": [
+     761.1,
+     727.08,
+     678.12,
+     665.15,
+     739.08,
+     709.77,
+     756.75
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "price": 127.53,
+    "spark": [
+     150.57,
+     138.81,
+     130.87,
+     129.86,
+     132.82,
+     125.57,
+     127.53
+    ]
+   },
+   {
+    "symbol": "PFE",
+    "price": 27.82,
+    "spark": [
+     28.32,
+     28.86,
+     28.92,
+     28.73,
+     28.37,
+     28.05,
+     27.82
+    ]
+   },
+   {
+    "symbol": "QQQI",
+    "price": 48.12,
+    "spark": [
+     50.1,
+     49.0,
+     48.32,
+     48.72,
+     48.98,
+     47.57,
+     48.12
+    ]
+   },
+   {
+    "symbol": "QQQY",
+    "price": 18.31,
+    "spark": [
+     19.37,
+     18.87,
+     18.564,
+     18.7,
+     18.77,
+     18.11,
+     18.31
+    ]
+   },
+   {
+    "symbol": "RITM",
+    "price": 8.32,
+    "spark": [
+     8.41,
+     8.41,
+     8.26,
+     8.13,
+     8.34,
+     8.21,
+     8.32
+    ]
+   },
+   {
+    "symbol": "RKLB",
+    "price": 55.84,
+    "spark": [
+     60.13,
+     55.93,
+     54.49,
+     57.14,
+     58.06,
+     56.67,
+     55.84
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "price": 144.76,
+    "spark": [
+     138.74,
+     132.01,
+     128.2,
+     135.13,
+     137.98,
+     139.22,
+     144.76
+    ]
+   },
+   {
+    "symbol": "SPYI",
+    "price": 49.19,
+    "spark": [
+     51.145,
+     50.54,
+     50.11,
+     50.35,
+     50.37,
+     49.03,
+     49.19
+    ]
+   },
+   {
+    "symbol": "SUN",
+    "price": 65.15,
+    "spark": [
+     64.78,
+     64.95,
+     64.89,
+     64.73,
+     64.69,
+     66.97,
+     65.15
+    ]
+   },
+   {
+    "symbol": "SWDSX",
+    "price": 19.34,
+    "spark": [
+     19.9,
+     19.87,
+     19.78,
+     19.88,
+     19.86,
+     19.43,
+     19.34
+    ]
+   },
+   {
+    "symbol": "SWSSX",
+    "price": 42.96,
+    "spark": [
+     45.09,
+     45.0,
+     44.23,
+     44.09,
+     44.39,
+     43.06,
+     42.96
+    ]
+   },
+   {
+    "symbol": "TFC",
+    "price": 42.15,
+    "spark": [
+     46.4,
+     46.1,
+     45.73,
+     45.13,
+     44.45,
+     42.93,
+     42.15
+    ]
+   },
+   {
+    "symbol": "UAMY",
+    "price": 2.02,
+    "spark": [
+     2.59,
+     2.39,
+     2.17,
+     2.12,
+     2.3,
+     2.15,
+     2.02
+    ]
+   },
+   {
+    "symbol": "UEC",
+    "price": 5.16,
+    "spark": [
+     6.44,
+     6.08,
+     5.91,
+     6.03,
+     6.0,
+     5.05,
+     5.16
+    ]
+   },
+   {
+    "symbol": "UUUU",
+    "price": 5.31,
+    "spark": [
+     6.35,
+     5.88,
+     5.62,
+     5.63,
+     5.67,
+     5.24,
+     5.31
+    ]
+   },
+   {
+    "symbol": "VI5TC",
+    "price": 145.2459,
+    "spark": [
+     152.2307,
+     149.9921,
+     148.4601,
+     149.1701,
+     149.1904,
+     144.843,
+     145.2459
+    ],
+    "est": true
+   },
+   {
+    "symbol": "VLO",
+    "price": 332.46,
+    "spark": [
+     356.86,
+     356.38,
+     350.93,
+     346.19,
+     347.56,
+     345.05,
+     332.46
+    ]
+   },
+   {
+    "symbol": "VRTX",
+    "price": 521.38,
+    "spark": [
+     532.75,
+     547.34,
+     546.05,
+     540.0,
+     541.07,
+     524.58,
+     521.38
+    ]
+   },
+   {
+    "symbol": "VTTHX",
+    "price": 28.36,
+    "spark": [
+     29.06,
+     28.88,
+     28.72,
+     28.78,
+     28.85,
+     28.31,
+     28.36
+    ]
+   },
+   {
+    "symbol": "XOM",
+    "price": 152.54,
+    "spark": [
+     161.37,
+     162.3,
+     162.15,
+     162.74,
+     163.31,
+     161.01,
+     152.54
+    ]
+   }
+  ]
+ },
+ "weekInBrief": [
+  {
+   "headline": "Belgian government resigns after budget talks fail",
+   "body": "Prime Minister Bart De Wever resigned Saturday after his five-party coalition failed to agree next year's budget and roughly \u20ac10 billion in cuts by 2029. King Philippe accepted the resignation and tasked the government with handling current affairs in a caretaker capacity. (CNN)",
+   "stamp": "Dec 12, 2026",
+   "url": "https://www.cnn.com/2026/12/12/europe/belgium-resigns-budget-deadlock-latam-intl?cid=external-feeds_iluminar_meta"
+  },
+  {
+   "headline": "House passes five-year farm bill with year-round E15 ethanol sales",
+   "body": "The House passed a five-year farm bill Dec. 11 by 376\u201343, permanently authorizing year-round sales of E15 ethanol gasoline and delaying nutrition-assistance funding changes for two years. The bill now goes to the Senate, where leaders face a tight deadline before the current Congress ends. (Transport Topics)",
+   "stamp": "Dec 11, 2026, 9:59 AM CT",
+   "url": "https://www.ttnews.com/articles/house-passes-farm-bill"
+  },
+  {
+   "headline": "USDA cuts corn export forecast, raises soybean export outlook",
+   "body": "USDA's December WASDE lowered 2026/27 US corn exports by 100 million bushels to 3.175 billion, raising corn ending stocks to 1.858 billion bushels. Soybean exports were raised 20 million bushels to 1.74 billion on stronger shipments, with ending stocks unchanged at 300 million. (Agri-Pulse)",
+   "stamp": "Dec 10, 2026, 12:58 PM CT",
+   "url": "https://www.agri-pulse.com/articles/25647-usda-cuts-corn-export-forecast-raises-soybean-export-outlook"
+  },
+  {
+   "headline": "Tens of thousands protest across Germany after first AfD state premier elected",
+   "body": "Tens of thousands protested Saturday in Berlin, Hamburg, Leipzig, Munich and other cities after Ulrich Siegmund was elected Saxony-Anhalt premier on Tuesday, making it Germany's first AfD-governed state. Organizer Campact reported about 130,000 participants nationwide. (dpa via deutschland.de)",
+   "stamp": "Dec 13, 2026, 2:49 AM CT",
+   "url": "https://www.deutschland.de/en/news/tens-of-thousands-protest-against-the-afd"
+  }
+ ],
+ "space": [
+  {
+   "tag": "Space",
+   "headline": "Roman Space Telescope settles into its L2 orbit, science operations begin by Jan. 1",
+   "body": "NASA's Nancy Grace Roman Space Telescope has completed its insertion burn into an orbit around Lagrange point L2, about 1.5 million kilometres from Earth \u2014 the new step since its first images were released Dec. 7 \u2014 with science operations scheduled to begin by Jan. 1, 2027. Its early billion-pixel Carina Nebula panorama shows more than 2 million stars captured in nine hours, and another early image shows the merging galaxy Fornax A. (Terra World News / NASA)",
+   "url": "https://terraworldnews.com/en/news/2026/12/13/ki-roman-teleskop-l2-erste-bilder-2026-12-13"
+  },
+  {
+   "tag": "Space",
+   "headline": "Perseverance is back on its primary radio after weeks of paused science",
+   "body": "NASA's Perseverance rover resumed normal use of its primary UHF radio on Dec. 9 after a fault that began Oct. 30 paused science operations for weeks. Engineers first restored limited science with the backup radio on Dec. 1, tested the primary radio through Mars Reconnaissance Orbiter on Dec. 3, and are now preparing to examine a new rock target. (NASA via Voyager Files)",
+   "url": "https://voyagerfilesspace.com/articles/news-2026-12-12-perseverance-radio/"
+  },
+  {
+   "tag": "Science",
+   "headline": "Tobacco plants engineered to produce the chemotherapy drug Taxol",
+   "body": "Researchers transferred more than 20 yew-tree genes into the tobacco species Nicotiana benthamiana and reconstructed the complete biological pathway for producing taxol, also called paclitaxel. The engineered plants produced the chemotherapy drug at levels comparable to yew bark, potentially providing a faster and more affordable production route once the genes can be permanently integrated into stable plants. (ScienceDaily)",
+   "url": "https://sciencedaily.com/releases/2026/12/261212075349.htm"
+  },
+  {
+   "tag": "Science",
+   "headline": "Venus' harsh surface may preserve mineral clues to a lost watery past",
+   "body": "Researchers exposed six minerals to simulated Venus surface conditions for 60 days in NASA Glenn's Extreme Environment Rig and found hydrogen fluoride transforms water-bearing minerals into stable fluorine-bearing micas, while another reaction formed magnesite. The results suggest Venus's atmosphere can preserve mineral evidence of a wetter past for future missions to detect. (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+  }
+ ],
+ "weekendStories": [
+  {
+   "tag": "Houston",
+   "headline": "$100,000 gift supports Houston's baby food bank",
+   "body": "ExxonMobil gave L.I.F.E. Houston a $100,000 Chairman's Gift to support emergency infant formula and nutrition education for Houston families in crisis. Founded in 1988, L.I.F.E. Houston is described as Houston's only food bank dedicated exclusively to babies.",
+   "source": "L.I.F.E. Houston",
+   "url": "https://www.lifehouston.org/post/exxonmobil-chairmans-gift-life-houston-infant-nutrition"
+  },
+  {
+   "tag": "Houston",
+   "headline": "Share Your Holidays fills more than 32,700 holiday-box reservations",
+   "body": "ABC13's Share Your Holidays campaign helped fulfill more than 32,700 Holiday Box reservations for families across the Houston Food Bank's 18-county service area. The campaign also raised more than $94,000 through text-to-give fundraising and $390,000 in corporate sponsorships, with fundraising continuing through Dec. 31.",
+   "source": "Houston Food Bank",
+   "url": "https://www.houstonfoodbank.org/abc13s-share-your-holidays-makes-an-impact/"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Montana ranchers paid when grizzlies appear on their land",
+   "body": "A Montana pilot program uses 27 game cameras across more than 115,000 acres to document grizzly bears and pay for their presence rather than only compensating livestock losses. In its first season, the Grizzly Payment for Presence Program paid $19,000 to a local range-riding program after documenting grizzlies on more than 30 days.",
+   "source": "Montana Free Press via The Teletext",
+   "url": "http://www.teletext.ca/world/2026/12/09/montanafreepress-new_program_pays_montana_ranchers_for_live_grizzlies_d569d58f.html"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Vilicus Farms named 2026 Organic Grower of the Year",
+   "body": "Doug Crabtree and Anna Jones-Crabtree of Vilicus Farms in northern Montana were named the 2026 Organic Grower of the Year. Their 11,200-acre operation dedicates more than 2,900 acres to pollinator-friendly habitat and has earned recognition as the world's largest Bee Better Certified farm.",
+   "source": "Farms.com",
+   "url": "https://www.farms.com/ag-industry-news/montana-farmers-win-2026-organic-grower-of-the-year-249.aspx"
+  },
+  {
+   "tag": "North Dakota",
+   "headline": "Minot cookie drive supports Air Force personnel Dec. 14\u201315",
+   "body": "Minot residents are invited to bake and donate cookies Dec. 14\u201315 for personnel at Minot Air Force Base, including first-term Airmen living in dorms and Airmen at missile alert facilities across western North Dakota. Volunteers will sort, box, and distribute the cookies to service members spending the holidays away from loved ones.",
+   "source": "Minot Area Chamber EDC",
+   "url": "https://minotchamberedc.com/news/2026-team-minot-cookie-drive-set-for-december-14-15/"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Two critically endangered Eastern bongo calves born in Jacksonville",
+   "body": "Jacksonville Zoo and Gardens welcomed two Eastern bongo calves born a day apart to mothers Cayenne and Shimba. Eastern bongos are critically endangered, with fewer than 100 thought to remain in the wild, making each zoo birth valuable to the breeding program.",
+   "source": "Action News Jax via Tazzora",
+   "url": "https://www.tazzora.com/story/jacksonville-bongo-calves"
+  },
+  {
+   "tag": "Michigan",
+   "headline": "Ancient lake sturgeon make a remarkable comeback",
+   "body": "About 600 juvenile lake sturgeon, each roughly 5 inches long, were released into Michigan's Hubbard Lake as part of a long-running restoration effort. Black Lake's adult sturgeon population has more than doubled from its late-1990s low, and in 2025 the first hatchery-raised female returned to the Black River to spawn at about 24 years old.",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Baby Masai giraffe Amelia joins the Brevard Zoo herd",
+   "body": "Amelia, a Masai giraffe calf born Dec. 1 at Brevard Zoo, began joining the outdoor herd with her mother, Tisa, on Dec. 8. She is the zoo's second Masai giraffe calf born this year, welcome news for an endangered subspecies threatened by habitat loss and poaching in Tanzania and Kenya.",
+   "source": "Florida Today via Pembroke Pines FL News",
+   "url": "https://www.pembrokepinesflnews.com/news/article318521102.html"
+  }
+ ],
+ "weather": [
+  {
+   "name": "Houston Winter Condo",
+   "detail": "ZIP 77056",
+   "conditions": "Fog",
+   "tempF": 67,
+   "icon": "fog",
+   "extra": "Humidity 98% \u00b7 Wind E 6 mph",
+   "alerts": "Dense Fog Advisory until Sun 8:00 AM CST",
+   "today": "Thundershowers, high 69\u00b0F",
+   "tonight": "Clouds early, clearing late, low 45\u00b0F",
+   "tomorrow": "Partly cloudy, high 54\u00b0F"
+  },
+  {
+   "name": "Seiver Ranch \u2014 Plains, MT",
+   "detail": "",
+   "conditions": "Cloudy",
+   "tempF": 31,
+   "icon": "clouds",
+   "extra": "Humidity 75% \u00b7 Wind SSW 8 mph",
+   "alerts": "Winter Weather Advisory Sun 5:00 AM\u2013Mon 8:00 AM MST",
+   "today": "AM snow showers, high 34\u00b0F",
+   "tonight": "Cloudy, low 31\u00b0F",
+   "tomorrow": "Cloudy, high 39\u00b0F"
+  },
+  {
+   "name": "Seiver Slough \u2014 Rugby, ND",
+   "detail": "",
+   "conditions": "Cloudy/Wind",
+   "tempF": 6,
+   "icon": "clouds",
+   "extra": "Humidity 75% \u00b7 Wind W 21 mph",
+   "alerts": "",
+   "today": "Mostly sunny/wind, high 23\u00b0F",
+   "tonight": "Partly cloudy, low 7\u00b0F",
+   "tomorrow": "Sunny, high 18\u00b0F"
+  },
+  {
+   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "detail": "",
+   "conditions": "Mostly Cloudy",
+   "tempF": 26,
+   "icon": "clouds",
+   "extra": "Humidity 68% \u00b7 Wind SW 14 mph",
+   "alerts": "Gale Warning until Sun 1:00 PM EST; Small Craft Advisory Sun 1:00 PM\u2013Mon 4:00 AM EST",
+   "today": "Cloudy/wind, high 29\u00b0F",
+   "tonight": "Partly cloudy, low 19\u00b0F",
+   "tomorrow": "Mostly sunny, high 34\u00b0F"
+  }
+ ],
+ "apod": {
+  "date": "December 13, 2026",
+  "title": "Geminid Meteors over MAGIC Telescopes",
+  "credit": "Marcin Rosadzi\u0144ski \u2014 NASA Astronomy Picture of the Day",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+  "explanation": "Meteor streaks from last December's Geminid shower, traced back to their radiant in Gemini, rain over the LST-1 and MAGIC gamma-ray telescope dishes on La Palma in this composite of thousands of exposures over five mid-December nights. The dust grains come from asteroid 3200 Phaethon, and this year's Geminids peak tonight, Dec. 13\u201314. The Milky Way's central band and Orion's nebulas complete the scene.",
+  "pageUrl": "https://apod.nasa.gov/apod/ap261213.html"
+ },
+ "comic": {
+  "title": "Metacleaner",
+  "image": "https://imgs.xkcd.com/comics/metacleaner.png",
+  "alt": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.",
+  "url": "https://xkcd.com/3334/",
+  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
+  "note": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting."
+ },
+ "aqiMap": {
+  "image": "aqi-map.jpg",
+  "stamp": "Sun Dec 13, 2026, 8:00 AM CT",
+  "credit": "AQI & wind data: Open-Meteo CAMS / Met Norway wind"
+ },
+ "accrualPick": {
+  "asOf": "Sun Dec 13, 2026, 8:10 AM CT",
+  "picks": [
+   {
+    "broker": "Schwab",
+    "symbol": "JAAA",
+    "price": "$50.58",
+    "reason": "The NASDAQ gate is closed on Friday's closes: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, Schwab parks in JAAA at $50.58 \u2014 Sean's designated Schwab safe bet, the Janus Henderson AAA CLO ETF he holds in his Schwab accounts; GOOGL is first in line when the gate opens, just 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average, ahead of PFE's quieter base 1.5% off its low."
+   },
+   {
+    "broker": "eTrade",
+    "symbol": "VUSXX",
+    "price": "$1.00",
+    "reason": "The same closed gate parks eTrade's pick in VUSXX at $1.00 \u2014 the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. ET is first in line when the gate opens, quietly basing 1.8% off its 90-day low with RSI 40.6 and 5.0% below its 50-day average at Friday's close, ahead of UEC at 2.2% off its low but 28.0% under its 50-day average."
+   },
+   {
+    "broker": "Merrill Lynch",
+    "symbol": "BIL",
+    "price": "$91.51",
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Friday 14.5% below its 90-day high and 7.1% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low with no held higher low, and Friday's 1.1% rebound still closed below the 10-day average, short of two closes above it or a +1.75% follow-through. Merrill parks in BIL at $91.51; GOOGL is first in line when the gate opens, 1.3% off its 90-day low with RSI 37.1 and 11.9% below its 50-day average at Friday's close, ahead of PFE 1.5% off its low with RSI 40.1."
+   }
+  ]
+ },
+ "deepDive": {
+  "paragraphs": [
+   "There may be a planet in our own solar system that no one has ever seen. Not a dwarf planet like Pluto, and not a rocky world like Mars, but something roughly five to ten times the mass of Earth, orbiting the Sun so far out that one year there lasts ten thousand of ours or more. Astronomers call it Planet Nine. It has never been photographed, never been tracked across the sky, and never produced a spectrum. Everything claimed for it rests on the behavior of much smaller icy bodies whose orbits appear, to some researchers, to be shepherded by an unseen gravitational hand. Other researchers look at the same small bodies and see not a planet but a mirage created by the way telescopes search. A decade after the modern hypothesis was published, that argument is still unsettled \u2014 but the instrument most likely to settle it has now begun its survey.",
+   "The story begins with Sedna. Discovered in 2003, Sedna is a reddish icy world roughly a thousand kilometers across whose orbit is unlike anything then known. It never comes closer to the Sun than about 76 times the Earth-Sun distance \u2014 one astronomical unit, or AU \u2014 and it travels out beyond 900 AU. Neptune, at 30 AU, is far too distant and too light to have placed Sedna on such an orbit and left it there. Something must have lifted Sedna's closest approach away from the giant planets, or Sedna formed somewhere else entirely and was captured. For years it was an intriguing anomaly. Then surveys found more objects like it: 2012 VP113, nicknamed Biden, with a perihelion near 80 AU, and a growing family of what are now called extreme trans-Neptunian objects, or ETNOs \u2014 bodies with very large, elongated orbits whose closest approaches keep them mostly beyond Neptune's reach.",
+   "In January 2016, Caltech astronomers Konstantin Batygin and Michael Brown published the paper that made Planet Nine famous. They examined six ETNOs with semimajor axes \u2014 half the long diameter of the orbit, a measure of its overall size \u2014 greater than 250 AU and perihelia beyond 30 AU. The six orbits were not pointing in random directions. Their perihelia, the points where each object swings closest to the Sun, clustered in roughly the same direction, and the planes of their orbits were tilted in a similar way. Batygin and Brown calculated that such alignment arising by chance was very unlikely, on the order of a few chances in a hundred thousand in their original estimate. That number has been argued about ever since, but the qualitative observation was striking: six distant objects, discovered by six different surveys on six different telescopes, seemed to be leaning the same way.",
+   "The alignment mattered because it should not last. Each ETNO's orbit slowly precesses \u2014 its orientation rotates \u2014 at a rate that depends on the size of the orbit. Left to the known planets alone, the six orientations should smear out around the circle within a few hundred million years, a small fraction of the solar system's 4.5-billion-year age. For the clustering to survive to the present, Batygin and Brown argued, something massive must be actively confining it. Their simulations showed that a planet of roughly ten Earth masses, on a wide eccentric orbit averaging perhaps 700 AU from the Sun and tilted to the plane of the known planets, would do the job: its gravity would torque the small bodies into alignment, with their perihelia pointing roughly opposite to the planet's own perihelion, a configuration dynamicists call anti-alignment. The same planet would also explain a separate puzzle, a population of objects on orbits tilted nearly perpendicular to the solar system's plane, and it might account for the slight tilt of the Sun's spin axis relative to the planets.",
+   "The proposed planet has changed shape as the data improved. In 2021, Brown and Batygin published a more rigorous statistical assessment, folding in estimates of observational bias and running large suites of simulations. They derived a mass of about 6.2 Earth masses, a semimajor axis near 380 AU, an orbital inclination around 16 degrees, and a perihelion distance near 300 AU. A 2025 analysis by Amir Siraj, Christopher Chyba, and Scott Tremaine at Princeton, working independently, also found that a planet-mass body fits the distant objects, but preferred a somewhat different orbit: about 4.4 Earth masses at a semimajor axis near 290 AU. These are not small disagreements about decimals; they are different addresses in a very large, very dark neighborhood. But they agree on the kind of object involved: a mini-Neptune, perhaps two to two-and-a-half times Earth's radius, with a rocky or icy core wrapped in a modest hydrogen-helium envelope, shining by reflected sunlight at roughly magnitude 22 \u2014 about a hundred thousand times fainter than the dimmest star visible to the naked eye.",
+   "How would such a planet get there? The leading ideas are violent. It may have formed closer to the Sun, among the giant planets, and been thrown outward by gravitational scattering during the solar system's chaotic youth, then had its orbit stabilized \u2014 its perihelion lifted away from the giants \u2014 by the gravity of the Sun's birth cluster of stars, by a passing star, or by the combined pull of a massive early disk of small bodies. Alternatively, it may have been captured from another star during a close encounter in that birth cluster, or it may have formed in place from an unusually massive outer disk, though building a several-Earth-mass core hundreds of AU from the Sun, where material is sparse and orbital periods are millennia long, is difficult. None of these origin stories is evidence for the planet; they are attempts to show that its existence would not be physically absurd. Exoplanet surveys help here in a general way: planets of five to ten Earth masses are among the most common kinds of planets around other stars, so a solar system with one more of them, exiled to the cold, is not a strange idea on its face.",
+   "The case against begins with a simple question: where were the telescopes looking? Distant objects are only detectable when they are near perihelion, closest to the Sun and therefore brightest, and surveys overwhelmingly point near the ecliptic, the plane of Earth's orbit, avoiding the crowded star fields of the Milky Way and observing at particular times of year. Those choices preferentially find objects whose perihelia happen to lie in the directions and seasons surveyed. The Outer Solar System Origins Survey, OSSOS, which ran on the Canada-France-Hawaii Telescope from 2013 to 2017 and discovered more than 800 trans-Neptunian objects, was designed specifically to measure such biases. Its team showed that their detections of large-orbit objects were consistent with an underlying population pointing in all directions, once the survey's pointing history was taken into account. Kevin Napier and collaborators reached a similar conclusion in 2021, finding the known ETNOs consistent with a uniform distribution at modest significance. In this telling, the clustering is a selection effect: we found aligned objects because alignment is what our searches were tuned to find.",
+   "Batygin, Brown, and their collaborators answer that the bias corrections are themselves model-dependent, and that when the full set of distant objects is analyzed with their methods, the clustering remains significant at better than 99 percent confidence. In 2024, Batygin, Alessandro Morbidelli, Brown, and David Nesvorny added a different line of argument, looking not at the clustered ETNOs but at long-period objects that cross Neptune's orbit on nearly flat paths. Their simulations with Planet Nine reproduced that population's properties; without the planet, they reported, the match failed at roughly the five-sigma level within their framework. Skeptics reply that five sigma inside a simulation framework is only as trustworthy as the framework's assumptions about the early solar system and the survey selection function. The honest summary is that two competent groups, applying bias corrections in different ways to small samples, reach opposite conclusions. With only a few dozen relevant objects known, the statistics are fragile: adding or removing a handful of discoveries moves the significance appreciably. A 2026 reanalysis by Siraj, Chyba, and Tremaine, expanding the stable-object sample from 21 to 25, found the apsidal clustering signal weakening from about 2.7 sigma to about 1.9 sigma \u2014 suggestive, in the language of the field, but well short of proof.",
+   "New discoveries have complicated the picture in both directions. In 2025, astronomers using the Subaru Telescope announced 2023 KQ14, nicknamed Ammonite, only the fourth known sednoid \u2014 an object, like Sedna, whose perihelion is so distant that Neptune cannot be responsible for its orbit. Ammonite's orbit points in a different direction from the other three sednoids, and simulations show it has been stable for billions of years. Its discoverers concluded that if Planet Nine exists, it is probably more distant than the classic 2016 proposal, because a closer planet would have disturbed Ammonite's orbit; alternatively, Ammonite may be a fossil of an era when the outer solar system was shaped by something else, such as a passing star. Another object, 2017 OF201, announced in 2025, has an orbit that likewise sits awkwardly with some Planet Nine configurations. Each new ETNO is thus a test: the hypothesis must accommodate not just the aligned majority but the misaligned exceptions, and the allowed space for the planet's orbit narrows with every find.",
+   "Meanwhile, the direct search has been quietly eliminating territory. The Wide-field Infrared Survey Explorer and Pan-STARRS found no Planet Nine, though neither could have seen it everywhere it might hide. Combining Pan-STARRS, the Zwicky Transient Facility, and the Dark Energy Survey, searchers have ruled out roughly 78 percent of the parameter space favored by Brown and Batygin's models \u2014 the brighter, closer, and more favorably placed versions of the planet. What remains is the harder remainder: fainter, farther, or currently located in crowded or poorly surveyed parts of the sky, including regions near the galactic plane where a slow-moving magnitude-22 dot drowns among stars. The 8.2-meter Subaru Telescope, with its wide-field Hyper Suprime-Cam, has been conducting a dedicated search, and archival data keep being mined in new ways. In 2025, Terry Long Phan and colleagues searched infrared archives from IRAS, which surveyed the sky in 1983, and AKARI, which did so in 2006, for a source that had moved as a distant planet would in the intervening 23 years. Of thirteen candidate pairs, one survived inspection. Two detections, decades apart, cannot fix an orbit, and later reporting suggested the candidate's implied path differs markedly from the predicted Planet Nine orbit. It remains a candidate, not a discovery \u2014 a reminder of how many faint moving things the archives contain and how hard confirmation is.",
+   "There are also explanations that invoke no planet at all. A massive disk or ring of small bodies in the outer solar system, totaling perhaps ten Earth masses, could exert a collective gravitational torque that aligns the ETNOs through its own self-gravity; simulations by Antranik Sefilian, Jihad Touma, and others showed such a disk can produce clustering, though whether that much mass can plausibly remain out there, unseen, is debated. A primordial black hole of a few Earth masses has been proposed, which would explain the gravity while explaining the failure to see anything \u2014 an idea that is testable in principle through microlensing and accretion signatures but currently has no positive evidence. Modified-gravity proposals, in the spirit of MOND, have been applied to the ETNO data with claimed success, though they must also survive the many other tests such theories face elsewhere. And the simplest alternative remains that the clustering is a statistical fluke amplified by selection effects, and the outer solar system is merely sparse, cold, and incompletely catalogued.",
+   "What would settle the question? A direct detection would, instantly: a point of light moving against the stars at the glacial pace of an object hundreds of AU away, confirmed over multiple oppositions, with an orbit that matches the dynamical predictions. Short of that, a much larger census of ETNOs with well-understood survey biases would do nearly as well. If hundreds of distant objects turn out to be aligned, selection effects become untenable; if they point every which way, the clustering dissolves and Planet Nine with it. That census is precisely what the Vera C. Rubin Observatory is built to deliver. Rubin, on Cerro Pach\u00f3n in Chile, carries the largest digital camera ever built for astronomy and began its ten-year Legacy Survey of Space and Time on June 30, 2026. Even its early optimization imaging turned up hundreds of trans-Neptunian objects. Over the survey, Rubin is expected to multiply the known population of distant small bodies severalfold, with a pointing history recorded in exacting detail \u2014 the raw material for bias corrections that do not depend on guesswork. Rubin might also image Planet Nine itself, if it is bright enough and in the surveyed sky, though a magnitude-22 object moving a few arcseconds per hour is at the edge of what a survey optimized for other science will flag, and linking its detections across nights is a computational challenge in its own right.",
+   "So where does the balance of evidence sit at the end of 2026? The measured facts are these: a few dozen icy bodies on enormous orbits show a degree of alignment whose significance is disputed, somewhere between a one-in-twenty fluke and a one-in-a-thousand one, depending on whose bias model you trust. Simulations show a several-Earth-mass planet at a few hundred AU would maintain that alignment and reproduce other features of the outer solar system; other simulations show a massive disk, or nothing at all, might do as well. Direct searches have excluded most, but not all, of the favored hiding places. The newest sednoid points the wrong way and pushes any planet farther out. No image, spectrum, or confirmed candidate exists. NASA's public position remains that Planet Nine has not been discovered and the debate is open, which is exactly right.",
+   "That is a genuinely unusual situation in modern astronomy: a hypothesis about our own neighborhood, formulated with pencil, paper, and simulations in the tradition that found Neptune in 1846, awaiting a verdict from a survey telescope. Neptune's discovery is the encouraging precedent \u2014 Le Verrier computed where an unseen planet had to be, and Galle found it within a degree of the prediction the same night he looked. The discouraging precedent is Planet X, Percival Lowell's predicted trans-Neptunian planet, whose supposed gravitational signatures turned out to be errors, even though the search it inspired accidentally found Pluto. Planet Nine could follow either script. The difference now is that the test is actually running. Within the next several years, Rubin's catalogue should either reveal a shepherded population too aligned to be chance, reveal the planet itself, or quietly dissolve the pattern that started all this. Until then, the most accurate statement is also the most tantalizing: the outer solar system behaves, a little, as if something big is out there in the dark \u2014 and we are finally building the census that can tell us whether it is."
+  ],
+  "sources": [
+   {
+    "label": "Batygin & Brown 2016, Astronomical Journal \u2014 the original hypothesis",
+    "url": "https://en.wikipedia.org/wiki/Planet_Nine"
+   },
+   {
+    "label": "Planet Nine evidence review, updated Dec. 7, 2026",
+    "url": "https://www.andrewpeterallen.com/planet-nine"
+   },
+   {
+    "label": "Batygin & Brown 2016 evidence summary",
+    "url": "https://www.officialx.com/article/planet-nine-2016-batygin-brown-six-orbits"
+   },
+   {
+    "label": "Planet Nine overview \u2014 orbit estimates, searches, Ammonite",
+    "url": "https://www.edgepedia.org/planet-nine"
+   }
+  ],
+  "title": "Planet Nine: The World That May Be Hiding in the Dark"
+ }
+}
