@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:06:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:06:12 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,53 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-13 09:06</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-13.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Sunday, December 13, 2026: the news in brief — Belgium's government resigns, the House farm bill, the USDA crop report, and protests in Germany; oil and the Strait of Hormuz; space and science highlights; the week-ahead weather for Houston, Plains, Rugby and L'Anse, including the solar and soil moisture outlook for Plains, and a Garden Minute on winter tree care and native wildflowers; a Science and Technology Deep Dive on Planet Nine; Friday-close markets, including the gasoline and diesel crack spreads; his top equities; CD rates; and a quick AI update.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Week in Brief — 0:00–1:52</li>
+<li>Strait of Hormuz — 1:52–3:07</li>
+<li>Space and Science — 3:07–5:18</li>
+<li>Weather — 5:18–7:16</li>
+<li>Garden Minute — 7:16–8:53</li>
+<li>Science and Technology Deep Dive — 8:53–29:05</li>
+<li>Markets — 29:05–30:34</li>
+<li>Top Equities — 30:34–33:36</li>
+<li>CD Rates — 33:36–33:54</li>
+<li>AI Update — 33:54–35:02</li>
+<li>Sign-off — 35:02–35:11</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://www.cnn.com/2026/12/12/europe/belgium-resigns-budget-deadlock-latam-intl?cid=external-feeds_iluminar_meta">Belgian government resigns after budget talks fail</a></li>
+<li><a href="https://www.ttnews.com/articles/house-passes-farm-bill">House passes five-year farm bill with year-round E15 ethanol sales</a></li>
+<li><a href="https://www.agri-pulse.com/articles/25647-usda-cuts-corn-export-forecast-raises-soybean-export-outlook">USDA cuts corn export forecast, raises soybean export outlook</a></li>
+<li><a href="https://www.deutschland.de/en/news/tens-of-thousands-protest-against-the-afd">Tens of thousands protest across Germany after first AfD state premier elected</a></li>
+<li><a href="https://www.marineinsight.com/us-urges-more-ships-strait-of-hormuz-us-urges-more-strait-of-hormuz-transits/">Strait of Hormuz reporting</a></li>
+<li><a href="https://www.shipuniverse.com/news/u-s-redirects-170-commercial-ships-as-hormuz-traffic-remains-80-below-normal/">Strait of Hormuz reporting</a></li>
+<li><a href="https://terraworldnews.com/en/news/2026/12/13/ki-roman-teleskop-l2-erste-bilder-2026-12-13">Roman Space Telescope settles into its L2 orbit, science operations begin by Jan. 1</a></li>
+<li><a href="https://voyagerfilesspace.com/articles/news-2026-12-12-perseverance-radio/">Perseverance is back on its primary radio after weeks of paused science</a></li>
+<li><a href="https://sciencedaily.com/releases/2026/12/261212075349.htm">Tobacco plants engineered to produce the chemotherapy drug Taxol</a></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/12/261209060238.htm">Venus&#x27; harsh surface may preserve mineral clues to a lost watery past</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://open-meteo.com/">Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Planet_Nine">Deep Dive: Batygin &amp; Brown 2016, Astronomical Journal — the original hypothesis</a></li>
+<li><a href="https://www.andrewpeterallen.com/planet-nine">Deep Dive: Planet Nine evidence review, updated Dec. 7, 2026</a></li>
+<li><a href="https://www.officialx.com/article/planet-nine-2016-batygin-brown-six-orbits">Deep Dive: Batygin &amp; Brown 2016 evidence summary</a></li>
+<li><a href="https://www.edgepedia.org/planet-nine">Deep Dive: Planet Nine overview — orbit estimates, searches, Ammonite</a></li>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.quotelinks.com/news/vlo.html">Valero Houston refinery acquisition</a></li>
+<li><a href="https://www.ad-hoc-news.de/boerse/news/corporate-news/chevron-stock-west-qurna-2-talks-ongoing-as-shares-lose-5-54-prozent/70667185">Chevron West Qurna 2 talks ongoing</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-13.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-13.mp3" length="33781293" type="audio/mpeg"/>
+      <itunes:duration>35:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-12 09:06</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-12.jpg"/>
