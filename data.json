@@ -1,5 +1,5 @@
 {
- "version": 191,
+ "version": 192,
  "asOf": "Mon Dec 14, 2026, 2:04 PM CT",
  "breaking": [
   {
@@ -717,8 +717,8 @@
   "boxes": [
    {
     "callable": {
-     "etrade": "5.35%* Morgan Stanley (semi-annual)",
-     "fdicNote": "FDIC reminder: eTrade joint holds $11k at Morgan Stanley Private Bk (#34221) - $489k available before the $500k FDIC insurance limit",
+     "etrade": "5.25% Prime Alliance Bk",
+     "fdicNote": null,
      "green": "etrade",
      "schwab": "5.20%* Morgan Stanley (semi-annual)"
     },
