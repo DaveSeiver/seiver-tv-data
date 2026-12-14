@@ -781,12 +781,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-13 09:06",
-  "latestDate": "Sunday, December 13, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-13.mp3",
-  "duration": "35 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-14 09:07",
+  "latestDate": "Monday, December 14, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-14.mp3",
+  "duration": "11 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-13 09:06",
+    "date": "Sunday, December 13, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-13.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-13.jpg",
+    "duration": "35 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-12 09:06",
     "date": "Saturday, December 12, 2026",
@@ -807,16 +814,9 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-10.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-10.jpg",
     "duration": "12 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-09 09:19",
-    "date": "Wednesday, December 9, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-09.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-09.jpg",
-    "duration": "30 minutes"
    }
   ],
-  "latestHighlight": "Today's Deep Dive is on Planet Nine"
+  "latestHighlight": "G20 summit opens near Miami as BP sells its North Sea business"
  },
  "portfolio": {
   "mode": "24h",
