@@ -1,5 +1,5 @@
 {
- "version": 192,
+ "version": 193,
  "asOf": "Mon Dec 14, 2026, 2:04 PM CT",
  "breaking": [
   {
@@ -753,7 +753,7 @@
      "schwab": null
     },
     "noncall": {
-     "etrade": "5.25%* Versabank USA (semi-annual)",
+     "etrade": "5.25%* Poppy Bk (semi-annual)",
      "fdicNote": null,
      "green": "schwab",
      "schwab": "5.25%* Versabank USA (semi-annual)"
