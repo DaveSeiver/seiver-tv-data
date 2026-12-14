@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:06:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:03:29 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,46 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-14 09:07</title>
+      <itunes:image href="https://tv.seiver.me/podcast/cover.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Monday, December 14, 2026: breaking news — the G20 summit near Miami, Russian drones over Ukraine, a busy central-bank week, BP's North Sea sale, and a freeze watch near Houston; space and science highlights; the week-ahead weather for Houston and Plains, including the solar and soil moisture outlook for Plains, and a Garden Minute on crop rotation and frost heave; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:47</li>
+<li>Space and Science — 1:47–3:44</li>
+<li>Weather — 3:44–4:50</li>
+<li>Garden Minute — 4:50–6:20</li>
+<li>Markets — 6:20–7:44</li>
+<li>Top Equities — 7:44–10:43</li>
+<li>CD Rates — 10:43–11:02</li>
+<li>Sign-off — 11:02–11:15</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://wdsm710.com/2026/12/14/trump-gathers-world-leaders-in-south-florida-for-g20-summit/">G20 summit opens near Miami with trade, war and peace on the agenda</a></li>
+<li><a href="https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/">Russia launches 123 drones at Ukraine overnight; one dead, at least nine hurt</a></li>
+<li><a href="https://www.morningstar.com/news/dow-jones/202612141226/us-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions">U.S. futures rise ahead of Oracle earnings and a busy central-bank week</a></li>
+<li><a href="https://oilprice.com/Company-News/BP-to-Sell-North-Sea-Business-to-Serica-Energy-for-Up-to-36-Billion.html">BP agrees to sell UK North Sea business to Serica for up to $3.6 billion</a></li>
+<li><a href="https://www.weathertally.com/stories/houston-freeze-watch-december-15-2026/">Freeze watch north and west of Houston for Tuesday morning, lows near 28</a></li>
+<li><a href="https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6">Europe&#x27;s MetOp-SG-B1 weather satellite set for Ariane 6 launch Dec. 18</a></li>
+<li><a href="https://www.skyatnightmagazine.com/news/the-artemis-ii-rocket-ripped-a-hole-in-our-planets-atmosphere">Artemis II launch tore record disturbances in Earth&#x27;s ionosphere, study finds</a></li>
+<li><a href="https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html">Physicists track electrons moving through water at attosecond precision</a></li>
+<li><a href="https://sciencedaily.com/releases/2026/12/261213035434.htm">Hypersonic impact turns diamond composite partly to graphite, absorbing the blow</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://open-meteo.com/">Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://www.ad-hoc-news.de/boerse/news/corporate-news/pfizer-stock-reports-strong-elrexfio-phase-3-results-at-ash/70671057">Pfizer ELREXFIO phase 3 results</a></li>
+<li><a href="https://torvanta.ai/research/daily-2026-12-13">Micron reports Thursday</a></li>
+<li><a href="https://www.panews.io/articles/01a274a3-fda6-76dc-b617-24cf0f0dd3cb">Apple&#x27;s reported 2027 product wave</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-14.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-14.mp3" length="10811565" type="audio/mpeg"/>
+      <itunes:duration>11:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-13 09:06</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-13.jpg"/>
