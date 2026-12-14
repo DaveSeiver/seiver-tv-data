@@ -1,5 +1,5 @@
 {
- "version": 194,
+ "version": 195,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -318,7 +318,7 @@
    "price": "$198.76",
    "change": "-0.62%",
    "dir": "down",
-   "blurb": "Air Liquide closed essentially flat in Paris Monday at \u20ac184.82, down a cent from Friday, ahead of Thursday's ECB decision, where a quarter-point hike is widely expected. At the ECB's Dec. 14 reference rate of 1.0754 dollars per euro, down from 1.0820 Friday, that converts to about $198.76 a share, a 0.6% dollar decline. Mizuho raised its target to \u20ac215 last week and kept Outperform.",
+   "blurb": "Air Liquide closed essentially flat in Paris Monday at €184.82, down a cent from Friday, ahead of Thursday's ECB decision, where a quarter-point hike is widely expected. At the ECB's Dec. 14 reference rate of 1.0754 dollars per euro, down from 1.0820 Friday, that converts to about $198.76 a share, a 0.6% dollar decline. Mizuho raised its target to €215 last week and kept Outperform.",
    "spark": [
     194.26,
     195.0,
@@ -328,7 +328,7 @@
     184.84,
     184.82
    ],
-   "subTag": "\u20ac184.82 \u00d7 1.0754 (ECB Dec 14)",
+   "subTag": "€184.82 × 1.0754 (ECB Dec 14)",
    "yieldTag": null,
    "pct": "-0.62%"
   },
@@ -738,9 +738,9 @@
      "schwab": "5.25% Buckeye State Bk"
     },
     "noncall": {
-     "etrade": "4.85% Genoa Bkg Co",
+     "etrade": "5.15%* Capital One (semi-annual)",
      "fdicNote": null,
-     "green": "schwab",
+     "green": "etrade",
      "schwab": "5.00% First Natl Bk of America"
     },
     "term": "5-Year CDs"
@@ -762,13 +762,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Wed, Dec 9, 2026 \u00b7 eTrade Mon, Dec 14, 2026"
+  "ratesAsOf": "Schwab Wed, Dec 9, 2026 · eTrade Mon, Dec 14, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "New since the afternoon build: Iran's Revolutionary Guards Navy raised its Monday claim to eight tankers hit by mines in the strait, saying two more vessels under U.S. air escort exploded north of Ghanem Island while trying to exit the channel \u2014 a claim no maritime authority has independently verified. U.S. Central Command answered Monday evening by calling its enforcement of the blockade of Iranian ports \"ironclad,\" saying its aircraft patrol the strait around the clock to protect commercial vessels in international sea lanes and that 170 commercial vessels trying to sail to or from an Iranian port have been redirected since July. Essentially no Iranian crude is getting past that blockade \u2014 Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking \u2014 while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (Al Jazeera live coverage; CENTCOM; Reuters; Kpler; IMF)",
+    "body": "New since the afternoon build: Iran's Revolutionary Guards Navy raised its Monday claim to eight tankers hit by mines in the strait, saying two more vessels under U.S. air escort exploded north of Ghanem Island while trying to exit the channel — a claim no maritime authority has independently verified. U.S. Central Command answered Monday evening by calling its enforcement of the blockade of Iranian ports \"ironclad,\" saying its aircraft patrol the strait around the clock to protect commercial vessels in international sea lanes and that 170 commercial vessels trying to sail to or from an Iranian port have been redirected since July. Essentially no Iranian crude is getting past that blockade — Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (Al Jazeera live coverage; CENTCOM; Reuters; Kpler; IMF)",
     "sources": [
      "https://aljazeerapoint.pages.dev/amp/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
      "https://www.reuters.com/commentary/reuters-open-interest/gulf-oil-exports-stall-iran-expands-tanker-strike-range-2026-12-14/"
@@ -2990,13 +2990,13 @@
  "space": [
   {
    "headline": "SpaceX sets Dec. 20 target for Starship Flight 16 and a first double catch",
-   "body": "SpaceX said Monday it is targeting Sunday, Dec. 20, at 3 p.m. CT for Starship Flight 16 from Starbase, pending regulatory approval, with further attempts Dec. 21 and 22 \u2014 the first firm date after Booster 23's full-duration static fire over the weekend. The flight would try to catch both the Super Heavy booster, about six and a half minutes after liftoff, and the ship itself roughly 22.5 hours later, while releasing 24 Starlink V3 satellites. (The Tech Signal; SpaceX)",
+   "body": "SpaceX said Monday it is targeting Sunday, Dec. 20, at 3 p.m. CT for Starship Flight 16 from Starbase, pending regulatory approval, with further attempts Dec. 21 and 22 — the first firm date after Booster 23's full-duration static fire over the weekend. The flight would try to catch both the Super Heavy booster, about six and a half minutes after liftoff, and the ship itself roughly 22.5 hours later, while releasing 24 Starlink V3 satellites. (The Tech Signal; SpaceX)",
    "tag": "Space",
    "url": "https://thetechsignal.co/2026/12/14/starship-flight-16-december-20/"
   },
   {
    "headline": "Two of NASA's next three private astronaut missions have no ride to the station",
-   "body": "SpaceX confirmed Monday that Axiom Space and Voyager Technologies have no signed Crew Dragon contracts for their NASA private astronaut missions, leaving only Vast Space \u2014 which signed in December 2024 \u2014 with confirmed transportation to the International Space Station. Axiom's Ax-5 was due in the first half of 2027 and has no named crew, while NASA says it is holding station schedule time next year and providers must secure their own rides. (Ars Technica via The Sun Report)",
+   "body": "SpaceX confirmed Monday that Axiom Space and Voyager Technologies have no signed Crew Dragon contracts for their NASA private astronaut missions, leaving only Vast Space — which signed in December 2024 — with confirmed transportation to the International Space Station. Axiom's Ax-5 was due in the first half of 2027 and has no named crew, while NASA says it is holding station schedule time next year and providers must secure their own rides. (Ars Technica via The Sun Report)",
    "tag": "Space",
    "url": "https://thesunreport.com/article/two-of-nasa-s-next-three-private-astronaut-missions-lack-rides-to-orbit-594383/"
   },
@@ -3007,7 +3007,7 @@
    "url": "https://www.afhu.org/2026/12/14/scientists-discover-that-a-six-degree-difference-in-shape-can-change-the-size-of-molecular-rings/"
   },
   {
-   "headline": "Infected cells can't make antiviral proteins \u2014 so they die fast instead",
+   "headline": "Infected cells can't make antiviral proteins — so they die fast instead",
    "body": "Harvard Medical School researchers found that cells infected with herpes simplex virus-1 make almost no proteins of their own, including antiviral ones, overturning a long-held picture of the earliest immune response. The shutdown lets the short-lived, death-blocking protein c-FLIP decay, so inflammation's TNF-alpha signal kills infected cells quickly and slows viral spread, the team reports Monday in Proceedings of the National Academy of Sciences. (MedicalXpress; Harvard Medical School)",
    "tag": "Science",
    "url": "https://medicalxpress.com/news/2026-12-infected-cells-faster-protein-shutdown.html"
@@ -3018,55 +3018,55 @@
    "alerts": "",
    "conditions": "Clear",
    "detail": "ZIP 77056",
-   "extra": "Humidity 50% \u00b7 Wind NW 18 mph",
+   "extra": "Humidity 50% · Wind NW 18 mph",
    "icon": "sun",
    "name": "Houston Winter Condo",
    "tempF": 54,
-   "today": "Mostly sunny, high 54\u00b0F",
-   "tomorrow": "Sunny, high 55\u00b0F",
-   "tonight": "Mostly clear, low 37\u00b0F"
+   "today": "Mostly sunny, high 54°F",
+   "tomorrow": "Sunny, high 55°F",
+   "tonight": "Mostly clear, low 37°F"
   },
   {
    "alerts": "",
    "conditions": "Cloudy",
    "detail": "",
-   "extra": "Humidity 78% \u00b7 Wind calm",
+   "extra": "Humidity 78% · Wind calm",
    "icon": "clouds",
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "tempF": 35,
-   "today": "Cloudy, high 43\u00b0F",
-   "tomorrow": "AM snow, high 41\u00b0F",
-   "tonight": "Cloudy, light rain late, low 36\u00b0F"
+   "today": "Cloudy, high 43°F",
+   "tomorrow": "AM snow, high 41°F",
+   "tonight": "Cloudy, light rain late, low 36°F"
   },
   {
    "alerts": "",
    "conditions": "Clear",
    "detail": "",
-   "extra": "Humidity 44% \u00b7 Wind NW 10 mph",
+   "extra": "Humidity 44% · Wind NW 10 mph",
    "icon": "sun",
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "tempF": 16,
-   "today": "Sunny, high 19\u00b0F",
-   "tomorrow": "Fog, then partly sunny, high 31\u00b0F",
-   "tonight": "Mostly clear, low 3\u00b0F"
+   "today": "Sunny, high 19°F",
+   "tomorrow": "Fog, then partly sunny, high 31°F",
+   "tonight": "Mostly clear, low 3°F"
   },
   {
    "alerts": "",
    "conditions": "Mostly Cloudy",
    "detail": "",
-   "extra": "Humidity 64% \u00b7 Wind WSW 9 mph",
+   "extra": "Humidity 64% · Wind WSW 9 mph",
    "icon": "clouds",
-   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "name": "Seiver Lodge — L’Anse, MI",
    "tempF": 28,
-   "today": "Mostly cloudy, high 34\u00b0F",
-   "tomorrow": "Chance snow showers, high 26\u00b0F",
-   "tonight": "Chance snow showers, low 18\u00b0F"
+   "today": "Mostly cloudy, high 34°F",
+   "tomorrow": "Chance snow showers, high 26°F",
+   "tonight": "Chance snow showers, low 18°F"
   }
  ],
  "apod": {
-  "credit": "ESA/Gaia/DPAC \u2014 NASA Astronomy Picture of the Day",
+  "credit": "ESA/Gaia/DPAC — NASA Astronomy Picture of the Day",
   "date": "December 9, 2026",
-  "explanation": "A frame from ESA's Gaia visualization, featured as NASA's Astronomy Picture of the Day on Dec. 9, 2026, showing the Milky Way strung with twinkling lights \u2014 each of 963 dots a star system where Gaia caught a potential exoplanet transiting in front of its star. Over 5.5 years Gaia revealed 9,600 potential planets across the Milky Way and Magellanic Clouds, most by the astrometry wobble method, against only about 6,500 exoplanets confirmed by all methods since 1992.",
+  "explanation": "A frame from ESA's Gaia visualization, featured as NASA's Astronomy Picture of the Day on Dec. 9, 2026, showing the Milky Way strung with twinkling lights — each of 963 dots a star system where Gaia caught a potential exoplanet transiting in front of its star. Over 5.5 years Gaia revealed 9,600 potential planets across the Milky Way and Magellanic Clouds, most by the astrometry wobble method, against only about 6,500 exoplanets confirmed by all methods since 1992.",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=960&fit=clip",
   "pageUrl": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
   "title": "Gaia Discovers Thousands of Potential Exoplanets"
@@ -3083,19 +3083,19 @@
     "broker": "Schwab",
     "symbol": "JAAA",
     "price": "$50.59",
-    "reason": "The NASDAQ gate is closed on Monday's closes: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.59, until the gate opens."
+    "reason": "The NASDAQ gate is closed on Monday's closes: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.59, until the gate opens."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
+    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.52",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.52, until a confirmed bottom opens the gate."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.52, until a confirmed bottom opens the gate."
    }
   ]
  }
