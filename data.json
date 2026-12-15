@@ -1,5 +1,5 @@
 {
- "version": 197,
+ "version": 198,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -756,7 +756,7 @@
      "etrade": "5.25%* Poppy Bk (semi-annual)",
      "fdicNote": null,
      "green": "schwab",
-     "schwab": "5.25%* Versabank USA (semi-annual)"
+     "schwab": "5.25%* Poppy Bk (semi-annual)"
     },
     "term": "10-Year CDs"
    }
