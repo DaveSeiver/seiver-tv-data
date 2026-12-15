@@ -1,5 +1,5 @@
 {
- "version": 209,
+ "version": 210,
  "asOf": "Tue Dec 15, 2026, 2:07 PM CT",
  "breaking": [
   {
@@ -318,7 +318,7 @@
    "price": "$198.11",
    "change": "-0.13%",
    "dir": "down",
-   "blurb": "Air Liquide eased 0.1% in Paris Tuesday to \u20ac184.58, holding near recent levels ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 15 reference rate of 1.0733 dollars per euro, that converts to about $198.11 a share. Mizuho raised its target to \u20ac215 last week and kept its Outperform rating on the industrial-gas leader.",
+   "blurb": "Air Liquide eased 0.1% in Paris Tuesday to €184.58, holding near recent levels ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 15 reference rate of 1.0733 dollars per euro, that converts to about $198.11 a share. Mizuho raised its target to €215 last week and kept its Outperform rating on the industrial-gas leader.",
    "spark": [
     195.0,
     193.86,
@@ -328,7 +328,7 @@
     184.82,
     184.58
    ],
-   "subTag": "\u20ac184.58 \u00d7 1.0733 (ECB Dec 15)",
+   "subTag": "€184.58 × 1.0733 (ECB Dec 15)",
    "yieldTag": null,
    "pct": "-0.13%"
   },
@@ -762,18 +762,18 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Dec 14, 2026 \u00b7 eTrade Mon, Dec 14, 2026"
+  "ratesAsOf": "Schwab Mon, Dec 14, 2026 · eTrade Mon, Dec 14, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "A late UKMTO report issued today adds another Monday incident to the strait\u2019s tally: an outbound bulk carrier was struck by an unknown projectile 17 nautical miles northeast of Khasab, Oman, on Dec. 14 while leaving the Gulf, with the crew\u2019s status unconfirmed and no environmental harm reported. Essentially no Iranian crude is getting past the U.S. blockade \u2014 Iran\u2019s seaborne oil exports were effectively zero by December, per IMF data matching Kpler\u2019s tracking \u2014 while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (UKMTO; Anadolu Agency; Reuters; Kpler; IMF)",
+    "body": "A late UKMTO report issued today adds another Monday incident to the strait’s tally: an outbound bulk carrier was struck by an unknown projectile 17 nautical miles northeast of Khasab, Oman, on Dec. 14 while leaving the Gulf, with the crew’s status unconfirmed and no environmental harm reported. Essentially no Iranian crude is getting past the U.S. blockade — Iran’s seaborne oil exports were effectively zero by December, per IMF data matching Kpler’s tracking — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (UKMTO; Anadolu Agency; Reuters; Kpler; IMF)",
     "sources": [
      "https://crew-board.net/news/hormuz-gulf-ship-attacks-mid-october-2026",
      "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
     ],
-    "closingSentenceBasis": "New since the 10:07 AM CT build\u2019s coverage: UKMTO Warning 247-26 (shared Dec. 15, 12:21 UTC, reported late) \u2014 outbound bulk carrier struck by unknown projectile Dec. 14, 17 nm NE of Khasab, crew status unconfirmed, no environmental harm reported (UKMTO via Crewboard, corroborated by Anadolu Agency reporting). Morning builds covered Nakilat Al Kharsaah hit Monday, UKMTO projectile west of Khasab, and the IRGC mine claim dismissed by CENTCOM; no other material new Hormuz development found since 10:07 AM CT, and an uncorroborated single-source LPG-tanker claim was not used. Closing sentence reuses the latest qualifying oil-only figures, no newer qualifying figures found: Iranian seaborne exports effectively zero by December (IMF data matching Kpler tracking) vs non-Iranian crude flows ~10.5 mbd Dec to date, down from 11.8 mbd Nov (Kpler via Reuters Dec. 14). No transit counts, no Brent/WTI prices."
+    "closingSentenceBasis": "New since the 10:07 AM CT build’s coverage: UKMTO Warning 247-26 (shared Dec. 15, 12:21 UTC, reported late) — outbound bulk carrier struck by unknown projectile Dec. 14, 17 nm NE of Khasab, crew status unconfirmed, no environmental harm reported (UKMTO via Crewboard, corroborated by Anadolu Agency reporting). Morning builds covered Nakilat Al Kharsaah hit Monday, UKMTO projectile west of Khasab, and the IRGC mine claim dismissed by CENTCOM; no other material new Hormuz development found since 10:07 AM CT, and an uncorroborated single-source LPG-tanker claim was not used. Closing sentence reuses the latest qualifying oil-only figures, no newer qualifying figures found: Iranian seaborne exports effectively zero by December (IMF data matching Kpler tracking) vs non-Iranian crude flows ~10.5 mbd Dec to date, down from 11.8 mbd Nov (Kpler via Reuters Dec. 14). No transit counts, no Brent/WTI prices."
    }
   ],
   "stats": ""
@@ -2629,40 +2629,6 @@
     ]
    },
    {
-    "symbol": "SUN",
-    "price": 63.63,
-    "spark": [
-     64.705,
-     64.735,
-     64.81,
-     64.86,
-     64.98,
-     65.105,
-     64.99,
-     64.9,
-     64.905,
-     64.875,
-     64.8,
-     64.2778,
-     63.83,
-     64.235,
-     64.07,
-     64.06,
-     63.91,
-     63.91,
-     63.59,
-     64.01,
-     64.01,
-     63.855,
-     63.805,
-     63.75,
-     63.85,
-     63.795,
-     63.635,
-     63.63
-    ]
-   },
-   {
     "symbol": "SWDSX",
     "price": 19.18,
     "spark": [
@@ -2969,8 +2935,8 @@
    "url": "https://www.reuters.com/markets/funds/imf-set-approve-fresh-funding-ukraine-december-22-2026-12-15/"
   },
   {
-   "headline": "Record US LNG shipments push European gas below \u20ac70",
-   "body": "The Dutch TTF benchmark fell 6.4% Monday to \u20ac69.90 per megawatt-hour, its lowest since Sept. 30, as record US liquefied natural gas shipments and milder weather outweighed low storage. The US exported a record 12.06 million tonnes of LNG in November, about 77% of it to Europe. (MineralPrices.com)",
+   "headline": "Record US LNG shipments push European gas below €70",
+   "body": "The Dutch TTF benchmark fell 6.4% Monday to €69.90 per megawatt-hour, its lowest since Sept. 30, as record US liquefied natural gas shipments and milder weather outweighed low storage. The US exported a record 12.06 million tonnes of LNG in November, about 77% of it to Europe. (MineralPrices.com)",
    "stamp": "Dec. 15, 2026",
    "url": "https://mineralprices.com/articles/european-gas-below-70-record-us-lng-low-storage/"
   },
@@ -2995,13 +2961,13 @@
    "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html"
   },
   {
-   "body": "NASA announced Dec. 15 that the four Crew-13 astronauts aboard the International Space Station will relocate their SpaceX Dragon spacecraft on Monday, Dec. 21, undocking from Harmony\u2019s forward port at 6:20 a.m. EST and redocking at its space-facing port about 40 minutes later. The move frees the forward port for upcoming visiting-vehicle operations, specifically preparations for Boeing\u2019s uncrewed Starliner-1 flight, which could launch as early as January 2027. Crew-13 launched Oct. 1 and is scheduled to return to Earth in spring 2027 after a handover with Crew-14. (NASA)",
+   "body": "NASA announced Dec. 15 that the four Crew-13 astronauts aboard the International Space Station will relocate their SpaceX Dragon spacecraft on Monday, Dec. 21, undocking from Harmony’s forward port at 6:20 a.m. EST and redocking at its space-facing port about 40 minutes later. The move frees the forward port for upcoming visiting-vehicle operations, specifically preparations for Boeing’s uncrewed Starliner-1 flight, which could launch as early as January 2027. Crew-13 launched Oct. 1 and is scheduled to return to Earth in spring 2027 after a handover with Crew-14. (NASA)",
    "headline": "Crew-13 Dragon to move docking ports Dec. 21, clearing the way for Starliner-1",
    "tag": "Space",
    "url": "https://cdsnews.com/article/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation-592112/"
   },
   {
-   "body": "Mimivirus, one of the largest viruses known, has the lowest mutation rate ever measured in a virus \u2014 roughly 28 times lower than the previous record held by herpes simplex virus type 1 \u2014 researchers at Virginia Tech and Arizona State University reported Dec. 15 in the Proceedings of the National Academy of Sciences. Across 50 populations put through 60 successive rounds of infection in amoebae, the team found just 18 single-letter DNA changes and two small insertions or deletions, where hundreds of mutations had been expected. The result sheds light on what governs genetic stability and evolutionary change in giant viruses. (Phys.org; PNAS)",
+   "body": "Mimivirus, one of the largest viruses known, has the lowest mutation rate ever measured in a virus — roughly 28 times lower than the previous record held by herpes simplex virus type 1 — researchers at Virginia Tech and Arizona State University reported Dec. 15 in the Proceedings of the National Academy of Sciences. Across 50 populations put through 60 successive rounds of infection in amoebae, the team found just 18 single-letter DNA changes and two small insertions or deletions, where hundreds of mutations had been expected. The result sheds light on what governs genetic stability and evolutionary change in giant viruses. (Phys.org; PNAS)",
    "headline": "Giant virus sets a new record for the lowest mutation rate ever measured",
    "tag": "Science",
    "url": "https://phys.org/news/2026-12-giant-virus-mutation.html"
@@ -3020,53 +2986,53 @@
    "tempF": 58,
    "conditions": "Sunny",
    "icon": "sun",
-   "extra": "Humidity 24% \u00b7 Wind NW 11 mph",
+   "extra": "Humidity 24% · Wind NW 11 mph",
    "alerts": "",
-   "today": "Sunny, high 57\u00b0F",
-   "tonight": "Clear, low 40\u00b0F",
-   "tomorrow": "Mostly sunny, high 67\u00b0F"
+   "today": "Sunny, high 57°F",
+   "tonight": "Clear, low 40°F",
+   "tomorrow": "Mostly sunny, high 67°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "",
    "tempF": 42,
    "conditions": "Showers in the Vicinity",
    "icon": "rain",
-   "extra": "Humidity 66% \u00b7 Wind SW 15 mph",
+   "extra": "Humidity 66% · Wind SW 15 mph",
    "alerts": "",
-   "today": "Showers, high 42\u00b0F",
-   "tonight": "Partly cloudy, low 26\u00b0F",
-   "tomorrow": "Partly cloudy, high 37\u00b0F"
+   "today": "Showers, high 42°F",
+   "tonight": "Partly cloudy, low 26°F",
+   "tomorrow": "Partly cloudy, high 37°F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "",
    "tempF": 32,
    "conditions": "Fair",
    "icon": "sun",
-   "extra": "Humidity 58% \u00b7 Wind S 16 mph",
+   "extra": "Humidity 58% · Wind S 16 mph",
    "alerts": "",
-   "today": "Snow showers, high 32\u00b0F",
-   "tonight": "Cloudy, low 23\u00b0F",
-   "tomorrow": "Cloudy and windy, high 32\u00b0F"
+   "today": "Snow showers, high 32°F",
+   "tonight": "Cloudy, low 23°F",
+   "tomorrow": "Cloudy and windy, high 32°F"
   },
   {
-   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "name": "Seiver Lodge — L’Anse, MI",
    "detail": "",
    "tempF": 26,
    "conditions": "Cloudy",
    "icon": "clouds",
-   "extra": "Humidity 71% \u00b7 Wind W 5 mph",
+   "extra": "Humidity 71% · Wind W 5 mph",
    "alerts": "",
-   "today": "Cloudy, high 26\u00b0F",
-   "tonight": "Partly cloudy, low 13\u00b0F",
-   "tomorrow": "Mostly cloudy, high 30\u00b0F"
+   "today": "Cloudy, high 26°F",
+   "tonight": "Partly cloudy, low 13°F",
+   "tomorrow": "Mostly cloudy, high 30°F"
   }
  ],
  "apod": {
-  "credit": "ESA/Webb, NASA & CSA, M. Reiter \u2014 ESA/Webb Picture of the Month",
+  "credit": "ESA/Webb, NASA & CSA, M. Reiter — ESA/Webb Picture of the Month",
   "date": "December 15, 2026",
-  "explanation": "This ESA/Webb close-up from the December Picture of the Month shows a shining protostar embedded in an orange globule of cold gas in the Carina Nebula, about 7,500 light-years away. The young star glows brilliant gold amid intricate wisps of gas and dust, still gathering material from its surroundings while expelling some of it in powerful outflows. Webb\u2019s infrared vision reveals these structures in one of the Milky Way\u2019s most spectacular stellar nurseries, near the massive star WR 25.",
+  "explanation": "This ESA/Webb close-up from the December Picture of the Month shows a shining protostar embedded in an orange globule of cold gas in the Carina Nebula, about 7,500 light-years away. The young star glows brilliant gold amid intricate wisps of gas and dust, still gathering material from its surroundings while expelling some of it in powerful outflows. Webb’s infrared vision reveals these structures in one of the Milky Way’s most spectacular stellar nurseries, near the massive star WR 25.",
   "image": "https://cdn.esawebb.org/archives/images/screen/potm2611c.jpg",
   "pageUrl": "https://esawebb.org/images/potm2611c/",
   "title": "Protostar shining out from its gaseous cocoon"
@@ -3083,19 +3049,19 @@
     "broker": "Schwab",
     "symbol": "JAAA",
     "price": "$50.59",
-    "reason": "The NASDAQ gate is closed on Monday's closes: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.59, until the gate opens."
+    "reason": "The NASDAQ gate is closed on Monday's closes: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.59, until the gate opens."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
+    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.53",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
    }
   ]
  },
@@ -3196,12 +3162,12 @@
   ],
   "forwards": [
    {
-    "label": "3\u21925 yr",
+    "label": "3→5 yr",
     "cd": 5.23,
     "treasury": 4.7
    },
    {
-    "label": "5\u219210 yr",
+    "label": "5→10 yr",
     "cd": 5.35,
     "treasury": 5.02
    }
