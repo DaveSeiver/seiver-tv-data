@@ -846,16 +846,16 @@
           return r;
         }
         function fmt(v){ return typeof v==="number" ? v.toFixed(3).replace(/0+$/,"").replace(/\.$/,".0")+"%" : "\u2014"; }
-        tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"UST pred",cls:"num"},{t:"Spread",cls:"num"}], "head"));
+        tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"UST pred",cls:"num"},{t:"Pred err",cls:"num"}], "head"));
         yc.points.filter(function(p){ return [9,18,48].indexOf(p.months)<0; }).forEach(function(p){
-          var bp = typeof p.schwab==="number" ? Math.round((p.schwab-p.treasury)*100) : null;
+          var bp = typeof p.predicted==="number" ? Math.round((p.predicted-p.treasury)*100) : null;
           tbl.appendChild(ycRow([
             {t:p.label},
             {t:fmt(p.schwab), cls:"num cdv"},
             {t:fmt(p.etrade), cls:"num"},
             {t:(p.interp?"~":"")+p.treasury.toFixed(2)+"%", cls:"num"},
             {t:typeof p.predicted==="number"?p.predicted.toFixed(2)+"%":"\u2014", cls:"num"},
-            {t:bp===null?"\u2014":"+"+bp+" bp", cls:"num"}
+            {t:bp===null?"\u2014":(bp>0?"+"+bp:bp)+" bp", cls:"num"}
           ]));
         });
         if (yc.forwards && yc.forwards.length){
@@ -869,7 +869,7 @@
         flex.appendChild(tbl);
         wrap.appendChild(flex);
         var cap = el('<p class="yc-cap"></p>');
-        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; spread is Schwab minus Treasury, and ~ marks Treasury tenors interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
+        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; pred err is UST pred minus the actual Treasury yield, and ~ marks Treasury tenors interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
           + (yc.observations ? " (observation #"+yc.observations+")" : "") + ".";
         wrap.appendChild(cap);
