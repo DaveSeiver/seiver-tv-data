@@ -785,11 +785,16 @@
           ["schwab","etrade","treasury"].forEach(function(k){ if (typeof p[k]==="number") vals.push(p[k]); });
         });
         var lo=Math.min.apply(null,vals)-0.18, hi=Math.max.apply(null,vals)+0.18;
-        var mmin=Math.log2(yc.points[0].months), mmax=Math.log2(yc.points[yc.points.length-1].months);
-        function X(m){ return PL+(Math.log2(m)-mmin)/(mmax-mmin)*(W-PL-PR); }
+        /* Displayed tenors only, evenly spaced across the axis;
+           9 Mo / 18 Mo / 4 Yr stay in the data archive but off the chart. */
+        var cpts=yc.points.filter(function(p){ return [9,18,48].indexOf(p.months)<0; });
+        function X(m){
+          var i=cpts.findIndex(function(p){ return p.months===m; });
+          return PL+i/(cpts.length-1)*(W-PL-PR);
+        }
         function Y(v){ return PT+(hi-v)/(hi-lo)*(H-PT-PB); }
         function line(key,color,dash){
-          var pts=yc.points.filter(function(p){ return typeof p[key]==="number"; })
+          var pts=cpts.filter(function(p){ return typeof p[key]==="number"; })
             .map(function(p){ return X(p.months).toFixed(1)+","+Y(p[key]).toFixed(1); }).join(" ");
           return '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2.5"'
             +(dash?' stroke-dasharray="6 4"':'')+' stroke-linejoin="round" stroke-linecap="round"></polyline>';
@@ -800,7 +805,7 @@
               +'<text x="'+(PL-6)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end" font-size="11" fill="var(--muted)">'+g.toFixed(2)+'</text>';
         }
         svg+=line("treasury","var(--muted)",true)+line("etrade","var(--up)",false)+line("schwab","var(--accent)",false);
-        yc.points.forEach(function(p,i){
+        cpts.forEach(function(p,i){
           /* No markers at 9 Mo / 18 Mo / 4 Yr -- those tenors only shape
              the lines, matching the table and axis. */
           if ([9,18,48].indexOf(p.months)<0){
@@ -820,7 +825,7 @@
           if ([9,18,48].indexOf(p.months)<0)
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
         });
-        var last=yc.points[yc.points.length-1];
+        var last=cpts[cpts.length-1];
         svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.schwab)+4).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--accent-ink)">Schwab</text>'
             +'<text x="'+(W-PR+8)+'" y="'+(Y(last.etrade)-8).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--up)">eTrade</text>'
             +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" fill="var(--muted)">UST</text>';
