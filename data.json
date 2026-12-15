@@ -1,5 +1,5 @@
 {
- "version": 200,
+ "version": 201,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -3101,75 +3101,85 @@
  },
  "yieldCurve": {
   "asOf": "Mon, Dec 14, 2026",
-  "source": "Schwab highest-yielding non-callable CDs",
   "points": [
    {
     "label": "1 Mo",
     "months": 1,
-    "cd": 4.541,
+    "schwab": 4.541,
+    "etrade": null,
     "treasury": 4.29
    },
    {
     "label": "3 Mo",
     "months": 3,
-    "cd": 4.68,
+    "schwab": 4.68,
+    "etrade": 4.6,
     "treasury": 4.39
    },
    {
     "label": "6 Mo",
     "months": 6,
-    "cd": 4.858,
+    "schwab": 4.858,
+    "etrade": 4.8,
     "treasury": 4.58
    },
    {
     "label": "9 Mo",
     "months": 9,
-    "cd": 4.935,
+    "schwab": 4.935,
+    "etrade": 4.9,
     "treasury": 4.64,
     "interp": true
    },
    {
     "label": "1 Yr",
     "months": 12,
-    "cd": 4.95,
+    "schwab": 4.95,
+    "etrade": 5.0,
     "treasury": 4.69
    },
    {
     "label": "18 Mo",
     "months": 18,
-    "cd": 4.95,
+    "schwab": 4.95,
+    "etrade": null,
     "treasury": 4.71,
     "interp": true
    },
    {
     "label": "2 Yr",
     "months": 24,
-    "cd": 4.95,
+    "schwab": 4.95,
+    "etrade": 5.25,
     "treasury": 4.72
    },
    {
     "label": "3 Yr",
     "months": 36,
-    "cd": 5.0,
+    "schwab": 5.0,
+    "etrade": 5.4,
     "treasury": 4.7
    },
    {
     "label": "4 Yr",
     "months": 48,
-    "cd": 5.15,
+    "schwab": 5.15,
+    "etrade": null,
     "treasury": 4.7,
     "interp": true
    },
    {
     "label": "5 Yr",
     "months": 60,
-    "cd": 5.05,
+    "schwab": 5.05,
+    "etrade": 5.625,
     "treasury": 4.7
    },
    {
     "label": "10 Yr",
     "months": 120,
-    "cd": 5.25,
+    "schwab": 5.25,
+    "etrade": 5.25,
     "treasury": 4.86
    }
   ],
