@@ -1,5 +1,5 @@
 {
- "version": 195,
+ "version": 196,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -720,13 +720,13 @@
      "etrade": "5.25% Prime Alliance Bk",
      "fdicNote": null,
      "green": "etrade",
-     "schwab": "5.20%* Morgan Stanley (semi-annual)"
+     "schwab": "5.15% Buckeye State Bk"
     },
     "noncall": {
      "etrade": "5.05% Wells Fargo",
      "fdicNote": null,
      "green": "etrade",
-     "schwab": "5.00% Wells Fargo"
+     "schwab": "5.00%* Goldman Sachs Bk (semi-annual)"
     },
     "term": "3-Year CDs"
    },
@@ -762,7 +762,7 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Wed, Dec 9, 2026 · eTrade Mon, Dec 14, 2026"
+  "ratesAsOf": "Schwab Mon, Dec 14, 2026 · eTrade Mon, Dec 14, 2026"
  },
  "hormuz": {
   "items": [
