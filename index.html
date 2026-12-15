@@ -141,7 +141,6 @@
       .yc-row.head{border-top:none;font-size:11px;font-weight:700;letter-spacing:.1em;
         color:var(--accent-ink);text-transform:uppercase}
       .yc-row .num{text-align:right;font-variant-numeric:tabular-nums}
-      .yc-row .cdv{font-weight:700;color:var(--accent-ink)}
       .yc-fwd{margin-top:8px;font-size:13px;color:var(--ink)}
       .yc-cap{margin:8px 0 2px;font-size:12.5px;color:var(--muted);line-height:1.45}
 
@@ -851,7 +850,7 @@
           var bp = typeof p.predicted==="number" ? Math.round((p.predicted-p.treasury)*100) : null;
           tbl.appendChild(ycRow([
             {t:p.label},
-            {t:fmt(p.schwab), cls:"num cdv"},
+            {t:fmt(p.schwab), cls:"num"},
             {t:fmt(p.etrade), cls:"num"},
             {t:(p.interp?"~":"")+p.treasury.toFixed(2)+"%", cls:"num"},
             {t:typeof p.predicted==="number"?p.predicted.toFixed(2)+"%":"\u2014", cls:"num"},
