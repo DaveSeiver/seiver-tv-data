@@ -877,7 +877,7 @@
         flex.appendChild(tbl);
         wrap.appendChild(flex);
         var cap = el('<p class="yc-cap"></p>');
-        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; pred err is UST pred minus the actual Treasury yield, and ~ marks Treasury tenors interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
+        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; pred err is UST pred minus the actual Treasury yield, and ~ marks Treasury terms interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
           + (yc.observations ? " (observation #"+yc.observations+")" : "") + ".";
         wrap.appendChild(cap);
