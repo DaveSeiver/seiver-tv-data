@@ -136,7 +136,7 @@
       .yc-chart{flex:2.3 1 480px;min-width:300px}
       .yc-chart svg{width:100%;height:auto;display:block}
       .yc-table{flex:1 1 252px;min-width:238px;font-size:12.5px}
-      .yc-row{display:grid;grid-template-columns:48px 1fr 1fr 1fr 62px;column-gap:6px;padding:2px 0;
+      .yc-row{display:grid;grid-template-columns:44px 1fr 1fr 1fr 1fr 58px;column-gap:6px;padding:2px 0;
         border-top:1px solid var(--line);align-items:baseline}
       .yc-row.head{border-top:none;font-size:11px;font-weight:700;letter-spacing:.1em;
         color:var(--accent-ink);text-transform:uppercase}
@@ -782,7 +782,7 @@
         var flex = el('<div class="yc-flex"></div>');
         var W=700,H=260,PL=44,PR=64,PT=26,PB=30;
         var vals=[]; yc.points.forEach(function(p){
-          ["schwab","etrade","treasury"].forEach(function(k){ if (typeof p[k]==="number") vals.push(p[k]); });
+          ["schwab","etrade","treasury","predicted"].forEach(function(k){ if (typeof p[k]==="number") vals.push(p[k]); });
         });
         var lo=Math.min.apply(null,vals)-0.18, hi=Math.max.apply(null,vals)+0.18;
         /* Displayed tenors only, evenly spaced across the axis;
@@ -804,7 +804,7 @@
           svg+='<line x1="'+PL+'" y1="'+Y(g).toFixed(1)+'" x2="'+(W-PR)+'" y2="'+Y(g).toFixed(1)+'" stroke="var(--line)" stroke-width="1"></line>'
               +'<text x="'+(PL-6)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end" font-size="11" fill="var(--muted)">'+g.toFixed(2)+'</text>';
         }
-        svg+=line("treasury","var(--muted)",true)+line("etrade","var(--up)",false)+line("schwab","var(--accent)",false);
+        svg+=line("predicted","var(--warn-ink)",true)+line("treasury","var(--muted)",true)+line("etrade","var(--up)",false)+line("schwab","var(--accent)",false);
         cpts.forEach(function(p,i){
           /* No markers at 9 Mo / 18 Mo / 4 Yr -- those tenors only shape
              the lines, matching the table and axis. */
@@ -828,7 +828,8 @@
         var last=cpts[cpts.length-1];
         svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.schwab)+4).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--accent-ink)">Schwab</text>'
             +'<text x="'+(W-PR+8)+'" y="'+(Y(last.etrade)-8).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--up)">eTrade</text>'
-            +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" fill="var(--muted)">UST</text>';
+            +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" fill="var(--muted)">UST</text>'
+            +(typeof last.predicted==="number"?'<text x="'+(W-PR+8)+'" y="'+(Y(last.predicted)+18).toFixed(1)+'" font-size="11.5" fill="var(--warn-ink)">UST pred</text>':'');
         svg+='</svg>';
         var chartDiv = el('<div class="yc-chart"></div>');
         chartDiv.innerHTML = svg;
@@ -845,7 +846,7 @@
           return r;
         }
         function fmt(v){ return typeof v==="number" ? v.toFixed(3).replace(/0+$/,"").replace(/\.$/,".0")+"%" : "\u2014"; }
-        tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"Spread",cls:"num"}], "head"));
+        tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"UST pred",cls:"num"},{t:"Spread",cls:"num"}], "head"));
         yc.points.filter(function(p){ return [9,18,48].indexOf(p.months)<0; }).forEach(function(p){
           var bp = typeof p.schwab==="number" ? Math.round((p.schwab-p.treasury)*100) : null;
           tbl.appendChild(ycRow([
@@ -853,6 +854,7 @@
             {t:fmt(p.schwab), cls:"num cdv"},
             {t:fmt(p.etrade), cls:"num"},
             {t:(p.interp?"~":"")+p.treasury.toFixed(2)+"%", cls:"num"},
+            {t:typeof p.predicted==="number"?p.predicted.toFixed(2)+"%":"\u2014", cls:"num"},
             {t:bp===null?"\u2014":"+"+bp+" bp", cls:"num"}
           ]));
         });
@@ -867,7 +869,7 @@
         flex.appendChild(tbl);
         wrap.appendChild(flex);
         var cap = el('<p class="yc-cap"></p>');
-        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; spread is Schwab minus Treasury, and ~ marks Treasury tenors interpolated between published par rates. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
+        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; spread is Schwab minus Treasury, and ~ marks Treasury tenors interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
           + (yc.observations ? " (observation #"+yc.observations+")" : "") + ".";
         wrap.appendChild(cap);
