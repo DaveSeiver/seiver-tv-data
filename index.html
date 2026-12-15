@@ -762,12 +762,15 @@
       })();
 
 
-      /* Bank-implied yield curve -- median non-callable brokered CD yield
-         (Schwab + eTrade grids, Texas-eligible; callable and step-up CDs
-         excluded) vs U.S. Treasury par yield at 3/5/10 years, with the
-         implied forward rates embedded in CD prices. Updated only when
-         new CD grids are posted; refresh builds carry yieldCurve forward
-         untouched, like cdRates. */
+      /* Bank-implied yield curve -- highest non-callable brokered CD APY
+         per term (Schwab + eTrade; callable and step-up CDs excluded) vs
+         U.S. Treasury par yield, 1 month to 10 years, with the implied
+         forward rates embedded in CD prices. Updated only when new CD
+         data is posted; refresh builds carry yieldCurve forward
+         untouched, like cdRates. Points carry months + label; the chart
+         x-axis is log-scaled in months so the short end stays readable.
+         Treasury values at 9 Mo / 18 Mo / 4 Yr are interpolated between
+         published par tenors (flagged interp:true, shown with ~). */
       (function(){
         var host = document.getElementById("yieldCurve");
         var yc = D.yieldCurve;
@@ -776,39 +779,41 @@
         var wrap = el('<div class="yc-wrap"></div>');
         wrap.appendChild(el('<div class="yc-title">Bank-Implied Yield Curve</div>'));
         var flex = el('<div class="yc-flex"></div>');
-        /* Chart: two lines, x = tenor years (linear), y = yield %. */
-        var W=560,H=230,PL=44,PR=54,PT=26,PB=30;
+        var W=620,H=240,PL=44,PR=54,PT=26,PB=30;
         var vals=[]; yc.points.forEach(function(p){ vals.push(p.cd,p.treasury); });
         var lo=Math.min.apply(null,vals)-0.18, hi=Math.max.apply(null,vals)+0.18;
-        var tmin=yc.points[0].tenor, tmax=yc.points[yc.points.length-1].tenor;
-        function X(t){ return PL+(t-tmin)/(tmax-tmin)*(W-PL-PR); }
+        var mmin=Math.log2(yc.points[0].months), mmax=Math.log2(yc.points[yc.points.length-1].months);
+        function X(m){ return PL+(Math.log2(m)-mmin)/(mmax-mmin)*(W-PL-PR); }
         function Y(v){ return PT+(hi-v)/(hi-lo)*(H-PT-PB); }
         function line(key,color,dash){
-          var pts=yc.points.map(function(p){ return X(p.tenor).toFixed(1)+","+Y(p[key]).toFixed(1); }).join(" ");
+          var pts=yc.points.map(function(p){ return X(p.months).toFixed(1)+","+Y(p[key]).toFixed(1); }).join(" ");
           return '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2.5"'
             +(dash?' stroke-dasharray="6 4"':'')+' stroke-linejoin="round" stroke-linecap="round"></polyline>';
         }
         var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Bank-implied yield curve chart">';
-        /* y gridlines every 0.25% */
         for (var g=Math.ceil(lo*4)/4; g<=hi; g+=0.25){
           svg+='<line x1="'+PL+'" y1="'+Y(g).toFixed(1)+'" x2="'+(W-PR)+'" y2="'+Y(g).toFixed(1)+'" stroke="var(--line)" stroke-width="1"></line>'
               +'<text x="'+(PL-6)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end" font-size="11" fill="var(--muted)">'+g.toFixed(2)+'</text>';
         }
         svg+=line("treasury","var(--muted)",true)+line("cd","var(--accent)",false);
-        yc.points.forEach(function(p){
-          svg+='<circle cx="'+X(p.tenor).toFixed(1)+'" cy="'+Y(p.cd).toFixed(1)+'" r="4" fill="var(--accent)"></circle>'
-              +'<circle cx="'+X(p.tenor).toFixed(1)+'" cy="'+Y(p.treasury).toFixed(1)+'" r="4" fill="var(--muted)"></circle>'
-              +'<text x="'+X(p.tenor).toFixed(1)+'" y="'+(Y(p.cd)-10).toFixed(1)+'" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--accent-ink)">'+p.cd.toFixed(2)+'%</text>'
-              +'<text x="'+X(p.tenor).toFixed(1)+'" y="'+(Y(p.treasury)+18).toFixed(1)+'" text-anchor="middle" font-size="12" fill="var(--muted)">'+p.treasury.toFixed(2)+'%</text>'
-              +'<text x="'+X(p.tenor).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">'+p.tenor+' yr</text>';
+        yc.points.forEach(function(p,i){
+          svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.cd).toFixed(1)+'" r="3.5" fill="var(--accent)"></circle>'
+              +'<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.treasury).toFixed(1)+'" r="3.5" fill="var(--muted)"></circle>';
+          /* Value labels only on alternate points to avoid crowding;
+             every tenor is labelled on the axis and in the table. */
+          if (i%2===0 || i===yc.points.length-1){
+            svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.cd)-9).toFixed(1)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--accent-ink)">'+p.cd.toFixed(2)+'%</text>'
+                +'<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.treasury)+16).toFixed(1)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+p.treasury.toFixed(2)+'%</text>';
+          }
+          svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
         });
-        svg+='<text x="'+(W-PR+8)+'" y="'+(Y(yc.points[yc.points.length-1].cd)+4).toFixed(1)+'" font-size="12" font-weight="700" fill="var(--accent-ink)">CD</text>'
-            +'<text x="'+(W-PR+8)+'" y="'+(Y(yc.points[yc.points.length-1].treasury)+4).toFixed(1)+'" font-size="12" fill="var(--muted)">UST</text>';
+        var last=yc.points[yc.points.length-1];
+        svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.cd)+4).toFixed(1)+'" font-size="12" font-weight="700" fill="var(--accent-ink)">CD</text>'
+            +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="12" fill="var(--muted)">UST</text>';
         svg+='</svg>';
         var chartDiv = el('<div class="yc-chart"></div>');
         chartDiv.innerHTML = svg;
         flex.appendChild(chartDiv);
-        /* Table */
         var tbl = el('<div class="yc-table"></div>');
         function ycRow(cells, cls){
           var r = el('<div class="yc-row'+(cls?' '+cls:'')+'"></div>');
@@ -820,13 +825,13 @@
           });
           return r;
         }
-        tbl.appendChild(ycRow([{t:"Tenor"},{t:"CD median",cls:"num"},{t:"Treasury",cls:"num"},{t:"Spread",cls:"num"}], "head"));
+        tbl.appendChild(ycRow([{t:"Term"},{t:"CD high",cls:"num"},{t:"Treasury",cls:"num"},{t:"Spread",cls:"num"}], "head"));
         yc.points.forEach(function(p){
           var bp = Math.round((p.cd-p.treasury)*100);
           tbl.appendChild(ycRow([
-            {t:p.tenor+" yr"},
-            {t:p.cd.toFixed(2)+"%", cls:"num cdv"},
-            {t:p.treasury.toFixed(2)+"%", cls:"num"},
+            {t:p.label},
+            {t:p.cd.toFixed(3).replace(/0+$/,"").replace(/\.$/,".0")+"%", cls:"num cdv"},
+            {t:(p.interp?"~":"")+p.treasury.toFixed(2)+"%", cls:"num"},
             {t:"+"+bp+" bp", cls:"num"}
           ]));
         });
@@ -841,7 +846,7 @@
         flex.appendChild(tbl);
         wrap.appendChild(flex);
         var cap = el('<p class="yc-cap"></p>');
-        cap.textContent = "Median non-callable brokered CD yield from the Schwab and eTrade grids above (Texas-eligible; callable and step-up CDs excluded) against the U.S. Treasury par yield. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD grids are posted"
+        cap.textContent = "Highest non-callable brokered CD APY per term ("+(yc.source||"Schwab and eTrade")+") against the U.S. Treasury par yield; ~ marks Treasury tenors interpolated between published par rates. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
           + (yc.observations ? " (observation #"+yc.observations+")" : "") + ".";
         wrap.appendChild(cap);
