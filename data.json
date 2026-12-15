@@ -1,5 +1,5 @@
 {
- "version": 198,
+ "version": 199,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -3098,5 +3098,41 @@
     "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Monday 15.5% below its 90-day high and 7.9% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with no held higher low, and Monday's 1.2% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.52, until a confirmed bottom opens the gate."
    }
   ]
+ },
+ "yieldCurve": {
+  "asOf": "Mon, Dec 14, 2026",
+  "points": [
+   {
+    "tenor": 3,
+    "cd": 5.0,
+    "treasury": 4.7,
+    "n": 7
+   },
+   {
+    "tenor": 5,
+    "cd": 5.05,
+    "treasury": 4.7,
+    "n": 7
+   },
+   {
+    "tenor": 10,
+    "cd": 5.25,
+    "treasury": 4.86,
+    "n": 3
+   }
+  ],
+  "forwards": [
+   {
+    "label": "3→5 yr",
+    "cd": 5.13,
+    "treasury": 4.7
+   },
+   {
+    "label": "5→10 yr",
+    "cd": 5.45,
+    "treasury": 5.02
+   }
+  ],
+  "observations": 1
  }
 }
