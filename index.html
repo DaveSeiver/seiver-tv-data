@@ -762,8 +762,8 @@
       })();
 
 
-      /* Bank-implied yield curve -- highest brokered CD APY per term
-         (Schwab non-callable; eTrade all new issues incl. callable) vs
+      /* Bank-implied yield curve -- Schwab highest non-callable APY and
+         eTrade average new-issue APY per term vs
          U.S. Treasury par yield, 1 month to 10 years, with implied
          forwards from the Schwab non-callable 3/5/10 points. Updated
          only when new CD data is posted; refresh builds carry
@@ -867,7 +867,7 @@
         flex.appendChild(tbl);
         wrap.appendChild(flex);
         var cap = el('<p class="yc-cap"></p>');
-        cap.textContent = "Highest brokered CD APY per term \u2014 Schwab non-callable, eTrade all new issues (callable included, hence the higher 3- and 5-year points) \u2014 against the U.S. Treasury par yield; spread is Schwab minus Treasury, and ~ marks Treasury tenors interpolated between published par rates. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
+        cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; spread is Schwab minus Treasury, and ~ marks Treasury tenors interpolated between published par rates. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
           + (yc.observations ? " (observation #"+yc.observations+")" : "") + ".";
         wrap.appendChild(cap);
