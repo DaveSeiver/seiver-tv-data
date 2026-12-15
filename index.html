@@ -801,11 +801,15 @@
         }
         svg+=line("treasury","var(--muted)",true)+line("etrade","var(--up)",false)+line("schwab","var(--accent)",false);
         yc.points.forEach(function(p,i){
-          if (typeof p.schwab==="number")
-            svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.schwab).toFixed(1)+'" r="3.5" fill="var(--accent)"></circle>';
-          if (typeof p.etrade==="number")
-            svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.etrade).toFixed(1)+'" r="3.5" fill="var(--up)"></circle>';
-          svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.treasury).toFixed(1)+'" r="3.5" fill="var(--muted)"></circle>';
+          /* No markers at 9 Mo / 18 Mo / 4 Yr -- those tenors only shape
+             the lines, matching the table and axis. */
+          if ([9,18,48].indexOf(p.months)<0){
+            if (typeof p.schwab==="number")
+              svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.schwab).toFixed(1)+'" r="3.5" fill="var(--accent)"></circle>';
+            if (typeof p.etrade==="number")
+              svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.etrade).toFixed(1)+'" r="3.5" fill="var(--up)"></circle>';
+            svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.treasury).toFixed(1)+'" r="3.5" fill="var(--muted)"></circle>';
+          }
           /* Value labels at Now (shortest point), 1, 3, 5 and 10 years. */
           if ([1,12,36,60,120].indexOf(p.months)>=0 && typeof p.schwab==="number"){
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.schwab)-9).toFixed(1)+'" text-anchor="middle" font-size="12" font-weight="700" fill="var(--accent-ink)">'+p.schwab.toFixed(2)+'%</text>'
