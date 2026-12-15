@@ -836,7 +836,7 @@
         }
         function fmt(v){ return typeof v==="number" ? v.toFixed(3).replace(/0+$/,"").replace(/\.$/,".0")+"%" : "\u2014"; }
         tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"Spread",cls:"num"}], "head"));
-        yc.points.forEach(function(p){
+        yc.points.filter(function(p){ return [9,18,48].indexOf(p.months)<0; }).forEach(function(p){
           var bp = typeof p.schwab==="number" ? Math.round((p.schwab-p.treasury)*100) : null;
           tbl.appendChild(ycRow([
             {t:p.label},
