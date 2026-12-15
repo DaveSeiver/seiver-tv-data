@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:03:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:04:32 GMT</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,48 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-15 09:05</title>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-15.jpg"/>
+      <description><![CDATA[<p>Sean's catch-up for Tuesday, December 15, 2026: breaking news — the Russia-Ukraine prisoner exchange, Oracle results and November producer prices, Nvidia halting China chip shipments, Venezuela prisoner releases, and Texas teen limits for Facebook and Instagram; space and science highlights; the week-ahead weather for Houston and Plains, including the solar and soil moisture outlook for Plains, and a Garden Minute on stored harvest checks and windbreak planning; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p>
+<p><strong>In this episode</strong></p>
+<ul>
+<li>Breaking Stories — 0:00–1:48</li>
+<li>Space and Science — 1:48–3:50</li>
+<li>Weather — 3:50–5:05</li>
+<li>Garden Minute — 5:05–6:23</li>
+<li>Markets — 6:23–7:52</li>
+<li>Top Equities — 7:52–10:45</li>
+<li>CD Rates — 10:45–11:03</li>
+<li>Sign-off — 11:03–11:17</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://www.cnn.com/2026/12/15/world/russia-ukraine-prisoner-swap-intl?cid=external-feeds_iluminar_meta">Russia and Ukraine begin war&#x27;s largest prisoner exchange at Belarus border</a></li>
+<li><a href="https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/">US stock futures rebound Tuesday ahead of November producer prices</a></li>
+<li><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">Nvidia halts China shipments of AI chips that comply with US export rules</a></li>
+<li><a href="https://www.reflector.com/news/national/venezuela-releases-some-prisoners-after-rodr-guez-announces-pardons-for-more-than-1-000-people/article_a44e5efa-9e26-55fd-8fc8-5719d5d7e6d0.html">Venezuela begins releasing prisoners after pardons for more than 1,000 people</a></li>
+<li><a href="https://www.thehouston.org/news/instagram-facebook-face-new-texas-teen-limits-in-105b-meta-settlement">Instagram and Facebook face new Texas teen limits in $1.05 billion Meta settlement</a></li>
+<li><a href="https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/">November producer prices fall 0.1 percent</a></li>
+<li><a href="https://www.reuters.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-2026-12-15/">Oracle results ease AI funding worries</a></li>
+<li><a href="https://www.thespacereview.com/article/5377/1">ESA ministers meet in Rome today on Europe&#x27;s own crewed spacecraft</a></li>
+<li><a href="https://voyagerfilesspace.com/articles/news-2026-12-15-polsir-ice-clouds/">NASA&#x27;s twin PolSIR CubeSats get their ice-cloud instruments installed</a></li>
+<li><a href="https://vibemathlab.com/news/beal-conjecture-fermat-last-theorem-openai-lean-claim-2026-12">OpenAI claims a proof of Beal&#x27;s conjecture, with a Lean formalization</a></li>
+<li><a href="https://medicalxpress.com/news/2026-12-thought-unique-individual-cancer-cell.html">Cancer-fighting T cell sequences turn out to be shared across people</a></li>
+<li><a href="https://www.weather.gov/">Week-ahead forecasts and alerts — National Weather Service</a></li>
+<li><a href="https://open-meteo.com/">Plains solar and soil moisture — Open-Meteo</a></li>
+<li><a href="https://finance.yahoo.com/">Markets and prices — Yahoo Finance</a></li>
+<li><a href="https://starpath.global/news/rocket-lab-wins-591-million-viasat-order-for-160-flatellite-satellite-buses/">Rocket Lab wins $591 million Viasat satellite bus order</a></li>
+<li><a href="https://kalkine.com/news/announcements/pfizer-issues-2027-guidance-in-december-15-filing">Pfizer issues 2027 guidance</a></li>
+<li><a href="https://news.pro.gold/en/n/6725601">Apple Houston Mac mini shipments</a></li>
+<li><a href="https://tv.seiver.me/">The stories in this episode on Seiver TV</a></li>
+</ul>]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-15.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-15.mp3" length="10844205" type="audio/mpeg"/>
+      <itunes:duration>11:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-14 09:07</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-14.jpg"/>
