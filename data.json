@@ -1,5 +1,5 @@
 {
- "version": 196,
+ "version": 197,
  "asOf": "Mon Dec 14, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -735,13 +735,13 @@
      "etrade": "5.60%* Morgan Stanley (semi-annual)",
      "fdicNote": "FDIC reminder: eTrade joint holds $11k at Morgan Stanley Private Bk (#34221) - $489k available before the $500k FDIC insurance limit",
      "green": "etrade",
-     "schwab": "5.25% Buckeye State Bk"
+     "schwab": "5.30%* Morgan Stanley (semi-annual)"
     },
     "noncall": {
      "etrade": "5.15%* Capital One (semi-annual)",
      "fdicNote": null,
      "green": "etrade",
-     "schwab": "5.00% First Natl Bk of America"
+     "schwab": "5.05%* Goldman Sachs Bk (semi-annual)"
     },
     "term": "5-Year CDs"
    },
