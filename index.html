@@ -143,7 +143,8 @@
       .yc-row .num{text-align:right;font-variant-numeric:tabular-nums}
       .yc-row .predv{font-weight:700;color:var(--up)}
       .yc-row .ustv{font-weight:700;color:var(--accent-ink)}
-      .yc-row .errv{font-weight:700;color:var(--down)}
+      .yc-row .errpos{font-weight:700;color:var(--up)}
+      .yc-row .errneg{font-weight:700;color:var(--down)}
       .yc-fwd{margin-top:8px;font-size:13px;color:var(--ink)}
       .yc-cap{margin:8px 0 2px;font-size:12.5px;color:var(--muted);line-height:1.45}
 
@@ -897,7 +898,7 @@
           if (typeof p.predicted==="number" && [3,9,18,48].indexOf(p.months)<0){
             var gap = Math.round((p.predicted-p.treasury)*100);
             if (gap!==0)
-              svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.predicted)-10).toFixed(1)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--up)">'+(gap>0?"+"+gap:gap)+' bp</text>';
+              svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.predicted)-10).toFixed(1)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="'+(gap>0?"var(--up)":"var(--down)")+'">'+(gap>0?"+"+gap:gap)+' bp</text>';
           }
           if ([3,9,18,48].indexOf(p.months)<0)
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
@@ -932,7 +933,7 @@
             {t:fmt(p.etrade), cls:"num"},
             {t:(p.interp?"~":"")+p.treasury.toFixed(2)+"%", cls:"num ustv"},
             {t:typeof p.predicted==="number"?p.predicted.toFixed(2)+"%":"\u2014", cls:"num predv"},
-            {t:bp===null?"\u2014":(bp>0?"+"+bp:bp)+" bp", cls:"num"+(bp!==null&&bp!==0?" errv":"")}
+            {t:bp===null?"\u2014":(bp>0?"+"+bp:bp)+" bp", cls:"num"+(bp===null||bp===0?"":(bp>0?" errpos":" errneg"))}
           ]));
         });
         if (yc.forwards && yc.forwards.length){
