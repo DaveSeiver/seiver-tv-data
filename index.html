@@ -940,6 +940,7 @@
             {t:bp===null?"\u2014":(bp>0?"+"+bp:bp)+" bp", cls:"num"+(bp===null||bp===0?"":(bp>0?" errpos":" errneg"))}
           ]));
         });
+        var maeSpark = null;
         if (yc.forwards && yc.forwards.length){
           var fwd = el('<div class="yc-fwd"></div>');
           var parts = yc.forwards.map(function(f){
@@ -957,7 +958,7 @@
           /* MAE trend sparkline (Sean, Dec 16 2026): one point per scored
              observation, lower is better. */
           if (yc.maeHistory && yc.maeHistory.length>=2){
-            var mh = yc.maeHistory, SW=600, SH=44, SP=6;
+            var mh = yc.maeHistory, SW=900, SH=80, SP=8;
             var mn = Math.min.apply(null,mh), mx = Math.max.apply(null,mh);
             if (mx-mn<1){ mx+=0.5; mn=Math.max(0,mn-0.5); }
             var pts = mh.map(function(v,i){
@@ -971,12 +972,13 @@
               + '<polyline points="'+pts+'" fill="none" stroke="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"></polyline>'
               + '<circle cx="'+lastPt[0]+'" cy="'+lastPt[1]+'" r="3" fill="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'"></circle></svg>';
             spark.className = "yc-spark yc-spark-wide";
-            fwd.appendChild(spark);
+            maeSpark = spark;
           }
           tbl.appendChild(fwd);
         }
         flex.appendChild(tbl);
         wrap.appendChild(flex);
+        if (maeSpark) wrap.appendChild(maeSpark);
         var cap = el('<p class="yc-cap"></p>');
         cap.textContent = "Highest Schwab non-callable CD APY and average eTrade new-issue CD APY per term, against the U.S. Treasury par yield; pred err is UST pred minus the actual Treasury yield, and ~ marks Treasury terms interpolated between published par rates. UST pred is the model\u2019s predicted Treasury yield \u2014 Schwab high minus the trailing median CD-over-Treasury spread from prior observations \u2014 plotted and tabulated against the actual Treasury yield so the model can be scored as observations accumulate. Banks price CDs off their own forward-rate models plus a funding spread, so the CD curve approximates where bank models see rates heading. Updated when new CD data is posted"
           + (yc.asOf ? " \u2014 as of "+yc.asOf : "")
