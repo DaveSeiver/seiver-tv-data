@@ -1,5 +1,5 @@
 {
- "version": 212,
+ "version": 213,
  "asOf": "Wed Dec 16, 2026, 7:06 AM CT",
  "breaking": [
   {
@@ -318,7 +318,7 @@
    "price": "$195.28",
    "change": "-1.43%",
    "dir": "down",
-   "blurb": "Air Liquide slipped 1.4% in early Paris trading Wednesday to about \u20ac181.94, extending Tuesday's small dip ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 15 reference rate of 1.0733 dollars per euro, that converts to about $195.28 a share. Mizuho's \u20ac215 target and Outperform rating still frame the industrial-gas leader's upside case.",
+   "blurb": "Air Liquide slipped 1.4% in early Paris trading Wednesday to about €181.94, extending Tuesday's small dip ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 15 reference rate of 1.0733 dollars per euro, that converts to about $195.28 a share. Mizuho's €215 target and Outperform rating still frame the industrial-gas leader's upside case.",
    "spark": [
     193.86,
     192.96,
@@ -328,7 +328,7 @@
     184.58,
     181.94
    ],
-   "subTag": "\u20ac181.94 \u00d7 1.0733 (ECB Dec 15)",
+   "subTag": "€181.94 × 1.0733 (ECB Dec 15)",
    "yieldTag": null,
    "pct": "-1.43%"
   },
@@ -762,13 +762,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Dec 14, 2026 \u00b7 eTrade Mon, Dec 14, 2026"
+  "ratesAsOf": "Schwab Mon, Dec 14, 2026 · eTrade Mon, Dec 14, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "Iran escalated its threats against the U.S. naval blockade overnight, with Supreme National Security Council secretary Mohsen Rezaei saying Dec. 16 that practical measures to break the blockade are under way and will proceed in stages, and armed-forces strategic studies chief Ahmad Reza Pourdastan telling Fars that initial measures have begun, no vessel should pass the strait without Iranian approval, and pre-emptive operations against U.S. ships could begin in the near future; no new UKMTO attack warning in the strait had been reported since yesterday's build, and the Iranian claims have not been independently confirmed. Essentially no Iranian crude is getting past the U.S. blockade \u2014 Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking \u2014 while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (Seoul Economic Daily via Fars; Khabr; UKMTO; Reuters; Kpler; IMF)",
+    "body": "Iran escalated its threats against the U.S. naval blockade overnight, with Supreme National Security Council secretary Mohsen Rezaei saying Dec. 16 that practical measures to break the blockade are under way and will proceed in stages, and armed-forces strategic studies chief Ahmad Reza Pourdastan telling Fars that initial measures have begun, no vessel should pass the strait without Iranian approval, and pre-emptive operations against U.S. ships could begin in the near future; no new UKMTO attack warning in the strait had been reported since yesterday's build, and the Iranian claims have not been independently confirmed. Essentially no Iranian crude is getting past the U.S. blockade — Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (Seoul Economic Daily via Fars; Khabr; UKMTO; Reuters; Kpler; IMF)",
     "sources": [
      "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships",
      "https://khabr.pk/en/news/iran-says-staged-steps-to-break-us-naval-blockade",
@@ -2965,7 +2965,7 @@
   {
    "tag": "Science",
    "headline": "Laser squeeze creates eight-coordinated silicate at exoplanet-interior pressures",
-   "body": "Researchers reported Dec. 15 in Nature Communications that they ramp-compressed forsterite, Mg2SiO4, a primary constituent of planetary mantles, to 1.04 terapascals \u2014 about 10.4 million atmospheres \u2014 using a high-powered laser at the National Ignition Facility. Nanosecond X-ray diffraction showed the mineral adopts a thorium phosphide-type structure in which, unlike all other known silicate minerals, silicon is in eight-fold coordination with oxygen. The new phase informs models of the composition and evolution of large rocky exoplanet interiors, where such pressures occur deep inside. (Nature Communications)",
+   "body": "Researchers reported Dec. 15 in Nature Communications that they ramp-compressed forsterite, Mg2SiO4, a primary constituent of planetary mantles, to 1.04 terapascals — about 10.4 million atmospheres — using a high-powered laser at the National Ignition Facility. Nanosecond X-ray diffraction showed the mineral adopts a thorium phosphide-type structure in which, unlike all other known silicate minerals, silicon is in eight-fold coordination with oxygen. The new phase informs models of the composition and evolution of large rocky exoplanet interiors, where such pressures occur deep inside. (Nature Communications)",
    "url": "https://www.nature.com/articles/s41467-026-80669-4"
   },
   {
@@ -2988,47 +2988,47 @@
    "tempF": 44,
    "conditions": "Clear",
    "icon": "sun",
-   "extra": "Humidity 62% \u00b7 Wind SSE 6 mph",
+   "extra": "Humidity 62% · Wind SSE 6 mph",
    "alerts": "",
-   "today": "Mostly sunny, high 67\u00b0F",
-   "tonight": "Mostly clear, low 46\u00b0F",
-   "tomorrow": "Mostly sunny, high 62\u00b0F"
+   "today": "Mostly sunny, high 67°F",
+   "tonight": "Mostly clear, low 46°F",
+   "tomorrow": "Mostly sunny, high 62°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "",
    "tempF": 27,
    "conditions": "Partly cloudy",
    "icon": "partly",
-   "extra": "Humidity 90% \u00b7 Wind calm",
+   "extra": "Humidity 90% · Wind calm",
    "alerts": "",
-   "today": "Mostly cloudy, high 36\u00b0F",
-   "tonight": "Snow showers early, low 29\u00b0F",
-   "tomorrow": "Cloudy, high 39\u00b0F"
+   "today": "Mostly cloudy, high 36°F",
+   "tonight": "Snow showers early, low 29°F",
+   "tomorrow": "Cloudy, high 39°F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "",
    "tempF": 34,
    "conditions": "Cloudy and windy",
    "icon": "clouds",
-   "extra": "Humidity 87% \u00b7 Wind WNW 22 mph",
+   "extra": "Humidity 87% · Wind WNW 22 mph",
    "alerts": "",
-   "today": "Cloudy and windy, high 34\u00b0F",
-   "tonight": "Cloudy, low 17\u00b0F",
-   "tomorrow": "Cloudy, high 25\u00b0F"
+   "today": "Cloudy and windy, high 34°F",
+   "tonight": "Cloudy, low 17°F",
+   "tomorrow": "Cloudy, high 25°F"
   },
   {
-   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "name": "Seiver Lodge — L’Anse, MI",
    "detail": "",
    "tempF": 14,
    "conditions": "Clear",
    "icon": "sun",
-   "extra": "Humidity 73% \u00b7 Wind S 2 mph",
-   "alerts": "Small Craft Advisory Wed 8:00 PM EST\u2013Thu 4:00 AM EST",
-   "today": "Partly cloudy, high 30\u00b0F",
-   "tonight": "Snow showers late, low 24\u00b0F",
-   "tomorrow": "Snow showers, high 32\u00b0F"
+   "extra": "Humidity 73% · Wind S 2 mph",
+   "alerts": "Small Craft Advisory Wed 8:00 PM EST–Thu 4:00 AM EST",
+   "today": "Partly cloudy, high 30°F",
+   "tonight": "Snow showers late, low 24°F",
+   "tomorrow": "Snow showers, high 32°F"
   }
  ],
  "apod": {
@@ -3051,24 +3051,24 @@
     "broker": "Schwab",
     "symbol": "JAAA",
     "price": "$50.60",
-    "reason": "The NASDAQ gate is closed on Tuesday's closes: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.60, until the gate opens."
+    "reason": "The NASDAQ gate is closed on Tuesday's closes: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.60, until the gate opens."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
+    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.53",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
    }
   ]
  },
  "yieldCurve": {
-  "asOf": "Tue, Dec 15, 2026",
+  "asOf": "Wed, Dec 16, 2026",
   "points": [
    {
     "label": "1 Mo",
@@ -3082,7 +3082,7 @@
     "label": "3 Mo",
     "months": 3,
     "schwab": 4.68,
-    "etrade": 4.467,
+    "etrade": 4.475,
     "treasury": 4.39,
     "predicted": 4.39
    },
@@ -3090,7 +3090,7 @@
     "label": "6 Mo",
     "months": 6,
     "schwab": 4.858,
-    "etrade": 4.633,
+    "etrade": 4.64,
     "treasury": 4.58,
     "predicted": 4.58
    },
@@ -3098,7 +3098,7 @@
     "label": "9 Mo",
     "months": 9,
     "schwab": 4.935,
-    "etrade": 4.764,
+    "etrade": 4.775,
     "treasury": 4.64,
     "interp": true,
     "predicted": 4.64
@@ -3107,7 +3107,7 @@
     "label": "1 Yr",
     "months": 12,
     "schwab": 4.95,
-    "etrade": 4.808,
+    "etrade": 4.817,
     "treasury": 4.69,
     "predicted": 4.69
    },
@@ -3124,7 +3124,7 @@
     "label": "2 Yr",
     "months": 24,
     "schwab": 5.0,
-    "etrade": 5.011,
+    "etrade": 4.994,
     "treasury": 4.72,
     "predicted": 4.77
    },
@@ -3132,7 +3132,7 @@
     "label": "3 Yr",
     "months": 36,
     "schwab": 5.1,
-    "etrade": 5.156,
+    "etrade": 5.138,
     "treasury": 4.7,
     "predicted": 4.8
    },
@@ -3149,7 +3149,7 @@
     "label": "5 Yr",
     "months": 60,
     "schwab": 5.15,
-    "etrade": 5.329,
+    "etrade": 5.263,
     "treasury": 4.7,
     "predicted": 4.8
    },
@@ -3164,12 +3164,12 @@
   ],
   "forwards": [
    {
-    "label": "3\u21925 yr",
+    "label": "3→5 yr",
     "cd": 5.23,
     "treasury": 4.7
    },
    {
-    "label": "5\u219210 yr",
+    "label": "5→10 yr",
     "cd": 5.35,
     "treasury": 5.02
    }
