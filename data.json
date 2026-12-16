@@ -1,5 +1,5 @@
 {
- "version": 220,
+ "version": 221,
  "asOf": "Wed Dec 16, 2026, 10:04 AM CT",
  "breaking": [
   {
@@ -318,7 +318,7 @@
    "price": "$194.68",
    "change": "-1.46%",
    "dir": "down",
-   "blurb": "Air Liquide fell about 1.5% in Paris Wednesday morning to roughly \u20ac181.88, extending a soft week ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 16 reference rate of 1.0704 dollars per euro, that converts to about $194.69 a share. Mizuho's \u20ac215 target and Outperform rating still frame the industrial-gas leader's upside case.",
+   "blurb": "Air Liquide fell about 1.5% in Paris Wednesday morning to roughly €181.88, extending a soft week ahead of Thursday's European Central Bank decision, where a quarter-point hike is widely expected. At the ECB's Dec. 16 reference rate of 1.0704 dollars per euro, that converts to about $194.69 a share. Mizuho's €215 target and Outperform rating still frame the industrial-gas leader's upside case.",
    "spark": [
     193.86,
     192.96,
@@ -328,7 +328,7 @@
     184.58,
     181.88
    ],
-   "subTag": "\u20ac181.88 \u00d7 1.0704 (ECB Dec 16)",
+   "subTag": "€181.88 × 1.0704 (ECB Dec 16)",
    "yieldTag": null,
    "pct": "-1.46%"
   },
@@ -455,6 +455,24 @@
    "subTag": "Yield published Dec 15 (Schwab)",
    "yieldTag": "7-day yield 3.94%",
    "pct": ""
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "link": "https://finance.yahoo.com/quote/NET",
+   "risk": 4,
+   "price": "$345.70",
+   "change": "+0.63%",
+   "dir": "up",
+   "blurb": "Cloudflare trades near $346 after jumping 10.3% Tuesday on a seven-year agreement worth more than $8.6 billion with an unnamed leading U.S. AI company, alongside raised full-year guidance. Q3 revenue grew 39.2% to $783 million as AI-driven attacks lift demand for its web security, bot management, and zero-trust services. The stock is up about 75% this year and trades near 44 times trailing sales.",
+   "spark": [
+    332.5,
+    343.54,
+    345.7
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.63%"
   },
   {
    "ticker": "NVDA",
@@ -762,13 +780,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Mon, Dec 14, 2026 \u00b7 eTrade Wed, Dec 16, 2026"
+  "ratesAsOf": "Schwab Mon, Dec 14, 2026 · eTrade Wed, Dec 16, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "Fresh attacks on Gulf shipping were reported Wednesday: UKMTO said an unidentified projectile struck a tanker about 96 nautical miles east of Ras Al Khafji, Saudi Arabia, at 0555 GMT on Dec. 16, hitting its port quarter and starting an engine-room fire in the central Gulf north of the strait, with authorities investigating and no crew details released, while Iraq said two foreign oil tankers were targeted by drones in a loading zone west of Basra port, with damage and any disruption to loadings unreported. Separately, Iran's navy claimed an oil tanker that had switched off its positioning systems and entered a forbidden area struck a naval mine in the eastern Strait of Hormuz, caught fire, and was left unable to move; Iran named neither the vessel nor its flag, the claim is unconfirmed, and no matching UKMTO warning had been found. Essentially no Iranian crude is getting past the U.S. blockade \u2014 Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking \u2014 while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (UKMTO via Reuters/Anadolu; Iraq Security Media Cell via Gulf News; Xinhua; Trend/Tasnim; Kpler; IMF)",
+    "body": "Fresh attacks on Gulf shipping were reported Wednesday: UKMTO said an unidentified projectile struck a tanker about 96 nautical miles east of Ras Al Khafji, Saudi Arabia, at 0555 GMT on Dec. 16, hitting its port quarter and starting an engine-room fire in the central Gulf north of the strait, with authorities investigating and no crew details released, while Iraq said two foreign oil tankers were targeted by drones in a loading zone west of Basra port, with damage and any disruption to loadings unreported. Separately, Iran's navy claimed an oil tanker that had switched off its positioning systems and entered a forbidden area struck a naval mine in the eastern Strait of Hormuz, caught fire, and was left unable to move; Iran named neither the vessel nor its flag, the claim is unconfirmed, and no matching UKMTO warning had been found. Essentially no Iranian crude is getting past the U.S. blockade — Iran's seaborne oil exports were effectively zero by December, per IMF data matching Kpler's tracking — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far this month, down from 11.8 million in November, according to Kpler. (UKMTO via Reuters/Anadolu; Iraq Security Media Cell via Gulf News; Xinhua; Trend/Tasnim; Kpler; IMF)",
     "sources": [
      "https://crudequant.com/news/projectile-sets-tanker-ablaze-off-saudi-arabia-as-brent-gains-2-8/",
      "http://chinaview.cn/20261216/05ea7cfafdee4ca08ad027534e2836b4/c.html"
@@ -2961,7 +2979,7 @@
   {
    "tag": "Science",
    "headline": "Removing one protein from immune cells strengthens anti-tumor attack in mice",
-   "body": "An international team co-led by University of Basel researchers reported Dec. 15 in Nature that a protein called PI5P4K\u03b3 acts as a molecular brake on dendritic cells, the immune cells that present tumor fragments to T cells so they can recognize and attack cancer. Removing the gene for the protein specifically from dendritic cells made certain dendritic cells more common in tumors, strengthened the T-cell response, and slowed tumor growth in mice, an effect that disappeared when the insulin receptor was also removed, revealing an unexpected link to insulin signaling. A compound that selectively breaks down PI5P4K\u03b3 likewise strengthened antitumor immunity in mice, and a different compound targeting the same protein is now in an early clinical trial in people with solid tumors. (MedicalXpress; Nature)",
+   "body": "An international team co-led by University of Basel researchers reported Dec. 15 in Nature that a protein called PI5P4Kγ acts as a molecular brake on dendritic cells, the immune cells that present tumor fragments to T cells so they can recognize and attack cancer. Removing the gene for the protein specifically from dendritic cells made certain dendritic cells more common in tumors, strengthened the T-cell response, and slowed tumor growth in mice, an effect that disappeared when the insulin receptor was also removed, revealing an unexpected link to insulin signaling. A compound that selectively breaks down PI5P4Kγ likewise strengthened antitumor immunity in mice, and a different compound targeting the same protein is now in an early clinical trial in people with solid tumors. (MedicalXpress; Nature)",
    "url": "https://medicalxpress.com/news/2026-12-protein-immune-cells-tumors.html"
   },
   {
@@ -2973,7 +2991,7 @@
   {
    "tag": "Science",
    "headline": "Rare skull fossils reveal 'pit bull among raptors' in Alberta",
-   "body": "Researchers reported Dec. 16 in the Canadian Journal of Earth Sciences that two fossil skull bones found near Drumheller, Alberta, likely belonged to Atrociraptor marshalli, a raptor dinosaur previously known only from jaw fragments found in the mid-1990s. The bones, from the top of the skull above the eyes and preserved in the roughly 70-million-year-old Horseshoe Canyon Formation, show a broader, more robust skull with large forward-facing eyes and a deep snout lined with backward-curved teeth. The Canada\u2013Japan team says the features may have allowed a stronger bite or firmer grip, and that recognizing the Drumheller bones helped identify other robust-raptor material from northwestern Alberta, showing such species were widespread 70 to 73 million years ago. (Phys.org; Canadian Journal of Earth Sciences)",
+   "body": "Researchers reported Dec. 16 in the Canadian Journal of Earth Sciences that two fossil skull bones found near Drumheller, Alberta, likely belonged to Atrociraptor marshalli, a raptor dinosaur previously known only from jaw fragments found in the mid-1990s. The bones, from the top of the skull above the eyes and preserved in the roughly 70-million-year-old Horseshoe Canyon Formation, show a broader, more robust skull with large forward-facing eyes and a deep snout lined with backward-curved teeth. The Canada–Japan team says the features may have allowed a stronger bite or firmer grip, and that recognizing the Drumheller bones helped identify other robust-raptor material from northwestern Alberta, showing such species were widespread 70 to 73 million years ago. (Phys.org; Canadian Journal of Earth Sciences)",
    "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html"
   }
  ],
@@ -2984,47 +3002,47 @@
    "tempF": 60,
    "conditions": "Sunny",
    "icon": "sun",
-   "extra": "Humidity 41% \u00b7 Wind SSE 12 mph",
+   "extra": "Humidity 41% · Wind SSE 12 mph",
    "alerts": "",
-   "today": "Sunny, high 67\u00b0F",
-   "tonight": "Mostly clear, low 46\u00b0F",
-   "tomorrow": "Mostly sunny, high 62\u00b0F"
+   "today": "Sunny, high 67°F",
+   "tonight": "Mostly clear, low 46°F",
+   "tomorrow": "Mostly sunny, high 62°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "",
    "tempF": 24,
    "conditions": "Partly cloudy",
    "icon": "partly",
-   "extra": "Humidity 97% \u00b7 Wind NNW 6 mph",
+   "extra": "Humidity 97% · Wind NNW 6 mph",
    "alerts": "",
-   "today": "Mostly cloudy, high 38\u00b0F",
-   "tonight": "Snow showers, low 29\u00b0F",
-   "tomorrow": "Cloudy, high 39\u00b0F"
+   "today": "Mostly cloudy, high 38°F",
+   "tonight": "Snow showers, low 29°F",
+   "tomorrow": "Cloudy, high 39°F"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "",
    "tempF": 31,
    "conditions": "Cloudy and windy",
    "icon": "clouds",
-   "extra": "Humidity 79% \u00b7 Wind WNW 23 mph",
+   "extra": "Humidity 79% · Wind WNW 23 mph",
    "alerts": "",
-   "today": "Cloudy and windy, high 33\u00b0F",
-   "tonight": "Cloudy, low 17\u00b0F",
-   "tomorrow": "AM clouds, PM sun, high 25\u00b0F"
+   "today": "Cloudy and windy, high 33°F",
+   "tonight": "Cloudy, low 17°F",
+   "tomorrow": "AM clouds, PM sun, high 25°F"
   },
   {
-   "name": "Seiver Lodge \u2014 L\u2019Anse, MI",
+   "name": "Seiver Lodge — L’Anse, MI",
    "detail": "",
    "tempF": 23,
    "conditions": "Sunny",
    "icon": "sun",
-   "extra": "Humidity 66% \u00b7 Wind SSW 7 mph",
-   "alerts": "Small Craft Advisory Wed 8:00 PM EST\u2013Thu 4:00 AM EST",
-   "today": "Mostly cloudy, high 29\u00b0F",
-   "tonight": "Snow showers late, low 24\u00b0F",
-   "tomorrow": "Snow showers, high 31\u00b0F"
+   "extra": "Humidity 66% · Wind SSW 7 mph",
+   "alerts": "Small Craft Advisory Wed 8:00 PM EST–Thu 4:00 AM EST",
+   "today": "Mostly cloudy, high 29°F",
+   "tonight": "Snow showers late, low 24°F",
+   "tomorrow": "Snow showers, high 31°F"
   }
  ],
  "apod": {
@@ -3047,19 +3065,19 @@
     "broker": "Schwab",
     "symbol": "JAAA",
     "price": "$50.60",
-    "reason": "The NASDAQ gate is closed on Tuesday's closes: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.60, until the gate opens."
+    "reason": "The NASDAQ gate is closed on Tuesday's closes: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. With no confirmed bottom, the Schwab pick parks in the safe bet, JAAA (Janus Henderson AAA CLO ETF) at $50.60, until the gate opens."
    },
    {
     "broker": "eTrade",
     "symbol": "VUSXX",
     "price": "$1.00",
-    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
+    "reason": "The same closed gate parks the eTrade pick in the safe bet, VUSXX at $1.00: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The pick stays parked until a confirmed bottom opens the gate."
    },
    {
     "broker": "Merrill Lynch",
     "symbol": "BIL",
     "price": "$91.53",
-    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present \u2014 the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
+    "reason": "The gate stays closed at Merrill Lynch too: the NASDAQ closed Tuesday 16.3% below its 90-day high and 8.4% under its 50-day average, so it is in a correction, and neither bottom confirmation is present — the latest swing low (Nov. 20) sits below the prior swing low (Nov. 5) with the index only 2.2% above it, and Tuesday's 0.9% drop closed below the 10-day average, short of two closes above it or a +1.75% follow-through. The Merrill Lynch pick parks in the safe bet, BIL at $91.53, until a confirmed bottom opens the gate."
    }
   ]
  },
@@ -3160,12 +3178,12 @@
   ],
   "forwards": [
    {
-    "label": "3\u21925 yr",
+    "label": "3→5 yr",
     "cd": 5.23,
     "treasury": 4.66
    },
    {
-    "label": "5\u219210 yr",
+    "label": "5→10 yr",
     "cd": 5.35,
     "treasury": 5.02
    }
@@ -3189,9 +3207,9 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) \u00b7 ~24GB",
+   "size": "74B (9B active) · ~24GB",
    "speed": "~84"
   },
   {
@@ -3203,20 +3221,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) \u00b7 ~20GB",
-   "speed": "~40\u201376"
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "size": "120B (12B active) · ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "hw": "NVIDIA GPU — DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -3225,43 +3243,43 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "size": "117B (5.1B active) · ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   },
   {
    "model": "ZAYA1.5-8B-Diffusion",
    "maker": "Zyphra",
-   "size": "8.8B (1.3B active) \u00b7 9.5B checkpoint",
+   "size": "8.8B (1.3B active) · 9.5B checkpoint",
    "score": 6.3,
-   "speed": "\u2014",
+   "speed": "—",
    "context": "131K",
    "release": "2026-12-10",
    "license": "Apache 2.0",
    "hw": "NVIDIA GPU (DGX Spark listed) / AMD MI355X",
    "run": "vLLM (custom zaya image; WSL2 on Windows) / Transformers; community GGUF",
-   "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding \u2014 but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.",
+   "notes": "This week's efficiency datapoint: a 1.3B-active Apache model claiming 61.1% SWE-bench Verified (vendor-reported, unverified) via self-speculative diffusion decoding — but context sits exactly at the 128K floor, it is text-only, and the fast path needs Zyphra's custom vLLM image, so it is a subagent-class brain, not the main one.",
    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
   },
   {
    "model": "Amazon Ergo 1.0",
    "maker": "Amazon (FMR)",
-   "size": "1.1T (55B active) \u00b7 626GB (4-bit)",
+   "size": "1.1T (55B active) · 626GB (4-bit)",
    "score": 5.0,
-   "speed": "\u2014",
+   "speed": "—",
    "context": "1M",
    "release": "2026-12-01",
    "license": "Amazon Ergo Open-Weights License",
    "hw": "Multi-GPU server (Trainium3 optimized)",
    "run": "vLLM / SGLang (no Ollama/llama.cpp at launch)",
-   "notes": "The week's big US open release \u2014 frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
+   "notes": "The week's big US open release — frontier agent scores (DeepSWE 74.2%, vendor-reported) and a 1M context, but a 626GB minimum download means it cannot run on any mini-class box: the capability bar, not a brain for this project.",
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   }
  ],
@@ -3277,7 +3295,7 @@
    "storage": "2TB Gen5 NVMe",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found \u2014 storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -3289,7 +3307,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "AI Workstation 300",
@@ -3301,7 +3319,7 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 11 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "buildStack": {
@@ -3309,13 +3327,13 @@
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "\u2605 Frontrunner \u2014 watching price",
+    "status": "★ Frontrunner — watching price",
     "cost": "$5,999"
    },
    {
     "piece": "Fast storage",
     "pick": "2TB PCIe Gen5 NVMe included with frontrunner",
-    "status": "SSD-mapped tables \u00b7 recheck Dec 2027 box",
+    "status": "SSD-mapped tables · recheck Dec 2027 box",
     "cost": "$0 extra"
    },
    {
@@ -3344,7 +3362,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -3371,11 +3389,11 @@
  },
  "readiness": {
   "score": 76,
-  "headline": "Day 1 is set \u2014 Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. The box exists and the speed is there; the brain is one tier shy.",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 Spark-Open-class capability still needs a ~700GB box \u00b7 memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "Trigger is Dec 1, 2027 \u2014 buy the best Windows mini-class box then, plus fast storage for SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 76/100 \u2014 about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
+  "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. The box exists and the speed is there; the brain is one tier shy.",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · Spark-Open-class capability still needs a ~700GB box · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, plus fast storage for SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 76/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
   "mission": {
-   "phase": "Phase 1 \u2014 Watch & benchmark",
+   "phase": "Phase 1 — Watch & benchmark",
    "triggerDate": "2027-12-01",
    "day1Date": "2028-01-01",
    "fullReady": "Q4 2028",
@@ -3434,9 +3452,9 @@
     }
    ],
    "moved": [
-    "Benchmark bar set: DeepSeek-V4.1-Flash-1214, Terminal-Bench 4.1 61.1 Max / ~51 High \u2014 bar only, never a model row",
+    "Benchmark bar set: DeepSeek-V4.1-Flash-1214, Terminal-Bench 4.1 61.1 Max / ~51 High — bar only, never a model row",
     "SSD-mapped lookup adopted: tables page off fast NVMe, RAM holds the backbone",
-    "Dates locked: Dec 1, 2027 trigger \u00b7 Jan 1, 2028 Day 1 \u00b7 January 2028 parallel run"
+    "Dates locked: Dec 1, 2027 trigger · Jan 1, 2028 Day 1 · January 2028 parallel run"
    ],
    "next": [
     "A US open model closing the agent-benchmark gap at runnable effort",
@@ -3444,9 +3462,9 @@
     "Hands-on Windows serving proof for the favorite stack"
    ],
    "benchmark": {
-    "label": "Bar to clear \u2014 DeepSeek-V4.1-Flash-1214",
+    "label": "Bar to clear — DeepSeek-V4.1-Flash-1214",
     "score": "61.1 Max / ~51 High",
-    "note": "Terminal-Bench 4.1. Bar only \u2014 never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
+    "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
    }
   }
  }
