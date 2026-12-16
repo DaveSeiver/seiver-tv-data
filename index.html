@@ -908,7 +908,8 @@
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
         });
         var last=cpts[cpts.length-1];
-        svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.schwab)+4).toFixed(1)+'" font-size="11.5" fill="#7d8aa0">Schwab</text>'
+        var lastSchwab=cpts.filter(function(p){return typeof p.schwab==="number";}).pop();
+        svg+=(lastSchwab?'<text x="'+(W-PR+8)+'" y="'+(Y(lastSchwab.schwab)+4).toFixed(1)+'" font-size="11.5" fill="#7d8aa0">Schwab</text>':'')
             +'<text x="'+(W-PR+8)+'" y="'+(Y(last.etrade)-8).toFixed(1)+'" font-size="11.5" fill="#9a9587">eTrade</text>'
             +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--accent-ink)">UST</text>'
             +(typeof last.predicted==="number"?'<text x="'+(W-PR+8)+'" y="'+(Y(last.predicted)+18).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--up)">UST pred</text>':'');
