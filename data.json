@@ -1,5 +1,5 @@
 {
- "version": 218,
+ "version": 219,
  "asOf": "Wed Dec 16, 2026, 7:06 AM CT",
  "breaking": [
   {
@@ -717,7 +717,7 @@
   "boxes": [
    {
     "callable": {
-     "etrade": "5.25% Prime Alliance Bk",
+     "etrade": "5.40%* JPMorgan Chase (annual)",
      "fdicNote": null,
      "green": "etrade",
      "schwab": "5.15% Buckeye State Bk"
