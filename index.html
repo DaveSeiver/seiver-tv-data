@@ -148,6 +148,8 @@
       .yc-fwd{margin-top:8px;font-size:13px;color:var(--ink)}
       .yc-spark{display:inline-block;vertical-align:middle}
       .yc-spark-wide{display:block;width:100%;margin-top:6px}
+      .yc-mae-up{font-weight:700;color:var(--down)}
+      .yc-mae-down{font-weight:700;color:var(--up)}
       .yc-cap{margin:8px 0 2px;font-size:12.5px;color:var(--muted);line-height:1.45}
 
       .fdic-breakdown .fdic-line{padding:1px 0;border-top:1px solid var(--line)}
@@ -945,8 +947,13 @@
           });
           var maePts = yc.points.filter(function(p){ return [3,9,18,48].indexOf(p.months)<0 && typeof p.predicted==="number"; });
           var mae = maePts.length ? maePts.reduce(function(a,p){ return a+Math.abs(Math.round((p.predicted-p.treasury)*100)); },0)/maePts.length : null;
-          fwd.textContent = "Implied forwards (Schwab non-callable) \u2014 " + parts.join(" \u00b7 ") + "."
-            + (mae!==null ? " Mean absolute pred err " + mae.toFixed(1) + " bp" + (typeof yc.predErrMaePrev==="number" ? " (previous observation " + yc.predErrMaePrev.toFixed(1) + " bp)" : "") + "." : "");
+          var maeWorse = mae!==null && typeof yc.predErrMaePrev==="number" && mae>yc.predErrMaePrev;
+          fwd.textContent = "Implied forwards (Schwab non-callable) \u2014 " + parts.join(" \u00b7 ") + ".";
+          if (mae!==null){
+            var maeSpan = el('<span class="'+(maeWorse?"yc-mae-up":"yc-mae-down")+'"></span>');
+            maeSpan.textContent = " Current Mean absolute pred error = " + mae.toFixed(1) + " bp (see trend below).";
+            fwd.appendChild(maeSpan);
+          }
           /* MAE trend sparkline (Sean, Dec 16 2026): one point per scored
              observation, lower is better. */
           if (yc.maeHistory && yc.maeHistory.length>=2){
@@ -961,8 +968,8 @@
             var lastPt = pts.split(" ").pop().split(",");
             var spark = el('<span class="yc-spark"></span>');
             spark.innerHTML = '<svg width="100%" height="'+SH+'" viewBox="0 0 '+SW+' '+SH+'" preserveAspectRatio="none" role="img" aria-label="Mean absolute pred err trend">'
-              + '<polyline points="'+pts+'" fill="none" stroke="var(--up)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"></polyline>'
-              + '<circle cx="'+lastPt[0]+'" cy="'+lastPt[1]+'" r="3" fill="var(--up)"></circle></svg>';
+              + '<polyline points="'+pts+'" fill="none" stroke="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"></polyline>'
+              + '<circle cx="'+lastPt[0]+'" cy="'+lastPt[1]+'" r="3" fill="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'"></circle></svg>';
             spark.className = "yc-spark yc-spark-wide";
             fwd.appendChild(spark);
           }
