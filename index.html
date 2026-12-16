@@ -941,7 +941,10 @@
           var parts = yc.forwards.map(function(f){
             return f.label+" forward: CD-implied "+f.cd.toFixed(2)+"% vs Treasury "+f.treasury.toFixed(2)+"%";
           });
-          fwd.textContent = "Implied forwards (Schwab non-callable) \u2014 " + parts.join(" \u00b7 ") + ".";
+          var maePts = yc.points.filter(function(p){ return [3,9,18,48].indexOf(p.months)<0 && typeof p.predicted==="number"; });
+          var mae = maePts.length ? maePts.reduce(function(a,p){ return a+Math.abs(Math.round((p.predicted-p.treasury)*100)); },0)/maePts.length : null;
+          fwd.textContent = "Implied forwards (Schwab non-callable) \u2014 " + parts.join(" \u00b7 ") + "."
+            + (mae!==null ? " Mean absolute pred err " + mae.toFixed(1) + " bp" + (typeof yc.predErrMaePrev==="number" ? " (previous observation " + yc.predErrMaePrev.toFixed(1) + " bp)" : "") + "." : "");
           tbl.appendChild(fwd);
         }
         flex.appendChild(tbl);
