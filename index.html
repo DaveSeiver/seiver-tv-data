@@ -336,6 +336,48 @@
       .ready-bar{height:10px; background:var(--panel2); border:1px solid var(--line);}
       .ready-fill{height:100%; background:var(--up); width:0;}
       .ready-line{margin-top:8px; font-size:13px;}
+      /* Aisha Local mission band (readiness.mission; Dec 16, 2026) */
+      .msn-phase{display:inline-block; margin-top:12px; padding:3px 10px; border:1.5px solid var(--accent);
+        border-radius:999px; font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+        color:var(--accent-ink);}
+      .msn-chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;}
+      .msn-chip{flex:1 1 180px; min-width:0; border:1px solid var(--line); border-top:3px solid var(--accent);
+        background:var(--panel2); padding:8px 12px;}
+      .msn-chip .n{display:block; font-size:26px; font-weight:800; line-height:1.1; color:var(--accent-ink);}
+      .msn-chip .t{display:block; font-size:12.5px; color:var(--muted); margin-top:2px;}
+      .msn-chip.go{border-top-color:var(--up);}
+      .msn-chip.go .n{color:var(--up);}
+      .msn-timeline{display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:14px;}
+      .msn-mile{flex:1 1 130px; min-width:0; border-top:3px solid var(--line); padding-top:6px;}
+      .msn-mile .d{display:block; font-size:12px; font-weight:800; letter-spacing:.04em; color:var(--muted);}
+      .msn-mile .l{display:block; font-size:13px; margin-top:1px;}
+      .msn-mile.active{border-top-color:var(--up);}
+      .msn-mile.active .d{color:var(--up);}
+      .msn-mile.active .l{font-weight:700;}
+      .msn-label{font-size:11px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;
+        color:var(--muted); margin:14px 0 6px;}
+      .msn-lanes{display:grid; grid-template-columns:1fr 1fr; gap:8px 22px;}
+      .msn-lane{min-width:0;}
+      .msn-lane .lr{display:flex; justify-content:space-between; align-items:baseline; gap:8px;}
+      .msn-lane .ln{font-size:13.5px; font-weight:700;}
+      .msn-lane .ls{font-size:16px; font-weight:800;}
+      .msn-lane .lb{height:8px; background:var(--panel2); border:1px solid var(--line); margin-top:3px;}
+      .msn-lane .lf{height:100%; width:0;}
+      .msn-lane .lt{font-size:12.5px; color:var(--muted); margin-top:3px;}
+      .msn-lane.c0 .ls{color:#7c3aed;} .msn-lane.c0 .lf{background:#7c3aed;}
+      .msn-lane.c1 .ls{color:var(--up);} .msn-lane.c1 .lf{background:var(--up);}
+      .msn-lane.c2 .ls{color:#1d6fb8;} .msn-lane.c2 .lf{background:#1d6fb8;}
+      .msn-lane.c3 .ls{color:var(--accent-ink);} .msn-lane.c3 .lf{background:var(--accent);}
+      .msn-cols{display:grid; grid-template-columns:1fr 1fr; gap:0 22px;}
+      .msn-cols ul{list-style:none; margin:0; padding:0;}
+      .msn-cols li{font-size:13px; line-height:1.45; padding-left:18px; position:relative; margin-bottom:5px;}
+      .msn-moved li::before{content:"\2713"; position:absolute; left:0; font-weight:800; color:var(--up);}
+      .msn-next li::before{content:"\2192"; position:absolute; left:0; font-weight:800; color:var(--accent-ink);}
+      .msn-bench{margin-top:14px; padding:10px 14px; background:var(--best-bg);
+        border-left:4px solid var(--up); font-size:13.5px; line-height:1.5;}
+      .msn-bench .bl{font-weight:800;}
+      .msn-bench .bs{font-weight:800; color:var(--up); white-space:nowrap;}
+      @media (max-width:760px){.msn-lanes,.msn-cols{grid-template-columns:1fr;}}
     </style>
   </head>
   <body>
@@ -466,8 +508,47 @@
       </section>
 
       <!-- WEATHER -->
-      <!-- Weekend editions only: the week in AI models, just before
-           Weather. Shown only when the build carries aiModels data. -->
+      <!-- Weekend editions (or a weekday aiUpdatePreview one-off):
+           Aisha Local mission band, leading the AI sections before
+           THE WEEK IN AI MODELS. Shown only when the build carries
+           readiness data; the mission detail renders only when
+           readiness.mission is present. -->
+      <section id="sec-ready" aria-labelledby="h-ready" hidden>
+        <h2 class="sec" id="h-ready">AISHA LOCAL &mdash; ROAD TO DAY 1</h2>
+        <div class="ready-card">
+          <div class="ready-top">
+            <div class="ready-score"><span id="readyScore">\u2013</span><span class="ready-of">/100</span></div>
+            <div class="ready-main">
+              <div class="ready-head" id="readyHead"></div>
+              <div class="ready-bar"><div class="ready-fill" id="readyFill"></div></div>
+            </div>
+          </div>
+          <div id="missionBody" hidden>
+            <div><span class="msn-phase" id="msnPhase"></span></div>
+            <div class="msn-chips" id="msnChips"></div>
+            <div class="msn-timeline" id="msnTimeline"></div>
+            <div class="msn-label">Progress lanes &mdash; the editorial read behind the composite, not measured benchmarks</div>
+            <div class="msn-lanes" id="msnLanes"></div>
+            <div class="msn-cols">
+              <div>
+                <div class="msn-label">Moved this week</div>
+                <ul class="msn-moved" id="msnMoved"></ul>
+              </div>
+              <div>
+                <div class="msn-label">Next unlocks</div>
+                <ul class="msn-next" id="msnNext"></ul>
+              </div>
+            </div>
+            <div class="msn-bench" id="msnBench" hidden></div>
+          </div>
+          <div class="ready-line"><strong>Still lacking:</strong> <span id="readyLacking"></span></div>
+          <div class="ready-line"><strong id="readyTodayLabel">Pull the trigger today:</strong> <span id="readyToday"></span></div>
+        </div>
+      </section>
+
+      <!-- Weekend editions only: the week in AI models, below the
+           mission band. Shown only when the build carries aiModels
+           data (or on an aiUpdatePreview weekday one-off). -->
       <section id="sec-ai" aria-labelledby="h-ai" hidden>
         <h2 class="sec" id="h-ai">THE WEEK IN AI MODELS</h2>
         <div class="aimx-wrap"><table class="aimx" id="aiMatrix"></table></div>
@@ -488,23 +569,6 @@
         <h2 class="sec" id="h-build">THE BUILD &mdash; PIECES OF THE LOCAL AGENT</h2>
         <div class="aimx-wrap"><table class="aimx bsx" id="buildMatrix"></table></div>
         <div class="bsx-foot" id="buildFoot"></div>
-      </section>
-
-      <!-- Weekend editions only: project readiness band under both
-           matrices. Shown only when the build carries readiness data. -->
-      <section id="sec-ready" aria-labelledby="h-ready" hidden>
-        <h2 class="sec" id="h-ready">LOCALLY HOSTED AI PROJECT READINESS</h2>
-        <div class="ready-card">
-          <div class="ready-top">
-            <div class="ready-score"><span id="readyScore">\u2013</span><span class="ready-of">/100</span></div>
-            <div class="ready-main">
-              <div class="ready-head" id="readyHead"></div>
-              <div class="ready-bar"><div class="ready-fill" id="readyFill"></div></div>
-            </div>
-          </div>
-          <div class="ready-line"><strong>Still lacking:</strong> <span id="readyLacking"></span></div>
-          <div class="ready-line"><strong>Pull the trigger today:</strong> <span id="readyToday"></span></div>
-        </div>
       </section>
 
       <!-- Sunday editions only: the weekly science deep dive, just
@@ -598,16 +662,21 @@
       ["sec-stories","sec-comic"].forEach(function(id){
         var s = document.getElementById(id); if (s) s.hidden = !weekend;
       });
+      /* AI sections show on weekend editions, or on a weekday
+         one-off carrying aiUpdatePreview:true (the four AI sections
+         only — finance sections, stories, comic and deep dive keep
+         their normal edition gating). */
+      var showAI = weekend || D.aiUpdatePreview === true;
       var aiSec = document.getElementById("sec-ai");
-      if (aiSec) aiSec.hidden = !(weekend && D.aiModels && D.aiModels.length);
+      if (aiSec) aiSec.hidden = !(showAI && D.aiModels && D.aiModels.length);
       var hwSec = document.getElementById("sec-hw");
-      if (hwSec) hwSec.hidden = !(weekend && D.aiHardware && D.aiHardware.length);
+      if (hwSec) hwSec.hidden = !(showAI && D.aiHardware && D.aiHardware.length);
       var bsSec = document.getElementById("sec-build");
-      if (bsSec) bsSec.hidden = !(weekend && D.buildStack && D.buildStack.pieces && D.buildStack.pieces.length);
+      if (bsSec) bsSec.hidden = !(showAI && D.buildStack && D.buildStack.pieces && D.buildStack.pieces.length);
       var rdSec = document.getElementById("sec-ready");
-      if (rdSec) rdSec.hidden = !(weekend && D.readiness && typeof D.readiness.score === "number");
+      if (rdSec) rdSec.hidden = !(showAI && D.readiness && typeof D.readiness.score === "number");
       var ddSec = document.getElementById("sec-deepdive");
-      if (ddSec) ddSec.hidden = !(D.deepDive && D.deepDive.paragraphs && D.deepDive.paragraphs.length);
+      if (ddSec) ddSec.hidden = !(weekend && D.deepDive && D.deepDive.paragraphs && D.deepDive.paragraphs.length);
       var pcSec = document.getElementById("sec-podcast");
       if (pcSec) pcSec.hidden = !(D.podcast && D.podcast.rss);
       var pfSec = document.getElementById("sec-portfolio");
@@ -1255,8 +1324,12 @@
         if (foot && D.buildStack) foot.textContent = D.buildStack.footer || "";
       })();
 
-      /* Weekend — project readiness band (0-100): how close the
-         locally hosted AI agent project is to pull-the-trigger. */
+      /* Aisha Local mission band (0-100 readiness composite): leads
+         the AI sections. readiness.mission is optional — without it
+         the band renders exactly as the old readiness card did.
+         Countdowns are computed here from the mission dates so they
+         stay fresh between builds. All mission DOM is built with
+         createElement/textContent. */
       (function(){
         var r = D.readiness; if (!r || typeof r.score !== "number") return;
         var s = Math.max(0, Math.min(100, Math.round(r.score)));
@@ -1265,6 +1338,76 @@
         document.getElementById("readyHead").textContent = r.headline || "";
         document.getElementById("readyLacking").textContent = r.lacking || "";
         document.getElementById("readyToday").textContent = r.today || "";
+        var m = r.mission;
+        if (!m) return;
+        function ce(tag, cls, text){ var n = document.createElement(tag); if (cls) n.setAttribute("class", cls); if (text != null) n.textContent = text; return n; }
+        var body = document.getElementById("missionBody");
+        if (!body) return;
+        body.hidden = false;
+        var lbl = document.getElementById("readyTodayLabel");
+        if (lbl) lbl.textContent = "The trigger:";
+        document.getElementById("msnPhase").textContent = m.phase || "";
+        var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        function daysUntil(iso){
+          var p = String(iso || "").split("-");
+          if (p.length !== 3) return null;
+          var target = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+          var now = new Date();
+          var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+          return Math.round((target - today) / 86400000);
+        }
+        function prettyDate(iso){
+          var p = String(iso || "").split("-");
+          if (p.length !== 3) return iso || "";
+          return MONTHS[+p[1] - 1] + " " + (+p[2]) + ", " + p[0];
+        }
+        var chips = document.getElementById("msnChips");
+        function chip(cls, big, small){
+          var c = ce("div", "msn-chip" + (cls ? " " + cls : ""));
+          c.appendChild(ce("span", "n", big));
+          c.appendChild(ce("span", "t", small));
+          chips.appendChild(c);
+        }
+        var dTrig = daysUntil(m.triggerDate), dDay1 = daysUntil(m.day1Date);
+        if (dTrig != null) chip("", dTrig + " days", "to the trigger \u00b7 " + prettyDate(m.triggerDate) + " \u2014 buy the box + storage");
+        if (dDay1 != null) chip("go", dDay1 + " days", "to Day 1 \u00b7 " + prettyDate(m.day1Date) + " \u2014 Aisha Local starts work");
+        if (m.fullReady) chip("", m.fullReady, "100% readiness target \u2014 stated separately from Day 1");
+        var tl = document.getElementById("msnTimeline");
+        (m.milestones || []).forEach(function(ms){
+          var item = ce("div", "msn-mile" + (ms.state === "active" ? " active" : ""));
+          item.appendChild(ce("span", "d", (ms.state === "active" ? "\u25cf " : "\u25cb ") + (ms.date || "")));
+          item.appendChild(ce("span", "l", ms.label || ""));
+          tl.appendChild(item);
+        });
+        var lanes = document.getElementById("msnLanes");
+        (m.lanes || []).forEach(function(ln, i){
+          var lane = ce("div", "msn-lane c" + (i % 4));
+          var row = ce("div", "lr");
+          row.appendChild(ce("span", "ln", ln.label || ""));
+          var ls = Math.max(0, Math.min(100, Math.round(ln.score || 0)));
+          row.appendChild(ce("span", "ls", ls));
+          lane.appendChild(row);
+          var bar = ce("div", "lb");
+          var fill = ce("div", "lf");
+          fill.style.width = ls + "%";
+          bar.appendChild(fill);
+          lane.appendChild(bar);
+          lane.appendChild(ce("div", "lt", ln.status || ""));
+          lanes.appendChild(lane);
+        });
+        function fillList(id, items){
+          var ul = document.getElementById(id);
+          (items || []).forEach(function(t){ ul.appendChild(ce("li", null, t)); });
+        }
+        fillList("msnMoved", m.moved);
+        fillList("msnNext", m.next);
+        if (m.benchmark) {
+          var bench = document.getElementById("msnBench");
+          bench.hidden = false;
+          bench.appendChild(ce("span", "bl", (m.benchmark.label || "Benchmark bar") + ": "));
+          bench.appendChild(ce("span", "bs", m.benchmark.score || ""));
+          if (m.benchmark.note) bench.appendChild(document.createTextNode(" \u2014 " + m.benchmark.note));
+        }
       })();
 
       /* Sunday — Science Deep Dive: the week's long-form science
