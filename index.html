@@ -147,6 +147,7 @@
       .yc-row .errneg{font-weight:700;color:var(--down)}
       .yc-fwd{margin-top:8px;font-size:13px;color:var(--ink)}
       .yc-spark{display:inline-block;vertical-align:middle}
+      .yc-spark-wide{display:block;width:100%;margin-top:6px}
       .yc-cap{margin:8px 0 2px;font-size:12.5px;color:var(--muted);line-height:1.45}
 
       .fdic-breakdown .fdic-line{padding:1px 0;border-top:1px solid var(--line)}
@@ -949,7 +950,7 @@
           /* MAE trend sparkline (Sean, Dec 16 2026): one point per scored
              observation, lower is better. */
           if (yc.maeHistory && yc.maeHistory.length>=2){
-            var mh = yc.maeHistory, SW=130, SH=30, SP=4;
+            var mh = yc.maeHistory, SW=600, SH=44, SP=6;
             var mn = Math.min.apply(null,mh), mx = Math.max.apply(null,mh);
             if (mx-mn<1){ mx+=0.5; mn=Math.max(0,mn-0.5); }
             var pts = mh.map(function(v,i){
@@ -959,10 +960,10 @@
             }).join(" ");
             var lastPt = pts.split(" ").pop().split(",");
             var spark = el('<span class="yc-spark"></span>');
-            spark.innerHTML = '<svg width="'+SW+'" height="'+SH+'" viewBox="0 0 '+SW+' '+SH+'" role="img" aria-label="Mean absolute pred err trend">'
-              + '<polyline points="'+pts+'" fill="none" stroke="var(--up)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline>'
+            spark.innerHTML = '<svg width="100%" height="'+SH+'" viewBox="0 0 '+SW+' '+SH+'" preserveAspectRatio="none" role="img" aria-label="Mean absolute pred err trend">'
+              + '<polyline points="'+pts+'" fill="none" stroke="var(--up)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"></polyline>'
               + '<circle cx="'+lastPt[0]+'" cy="'+lastPt[1]+'" r="3" fill="var(--up)"></circle></svg>';
-            fwd.appendChild(document.createTextNode(" "));
+            spark.className = "yc-spark yc-spark-wide";
             fwd.appendChild(spark);
           }
           tbl.appendChild(fwd);
