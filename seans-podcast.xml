@@ -7,7 +7,7 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science &amp; Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:10:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:23:29 +0000</lastBuildDate>
     <itunes:author>Aisha</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,16 @@
       <title>Sean's Podcast</title>
       <link>https://tv.seiver.me/</link>
     </image>
+    <item>
+      <title>Sean's Podcast 2026-12-17 09:13</title>
+      <description><![CDATA[<p>Sean's catch-up for Thursday, December 17, 2026: breaking news — EU leaders open Ukraine's final accession talks, the Bank of England holds rates, TSMC's Texas chip plant, the House defense bill vote, and Montana winter storm watches; space and science highlights; the week-ahead weather for Houston and Plains, including the solar and soil moisture outlook for Plains, and a Garden Minute on seed-starting lights and ordering spring stock; this morning's opening markets, including the gasoline and diesel crack spreads; his top equities with the latest news; and the top CD yields at Schwab and eTrade.</p><p>Sections:</p><ul><li>Breaking Stories — 0:00–2:03</li><li>Space and Science — 2:03–4:40</li><li>Weather — 4:40–5:51</li><li>Garden Minute — 5:51–6:57</li><li>Markets — 6:57–8:28</li><li>Top Equities — 8:28–11:35</li><li>CD Rates — 11:35–11:53</li><li>Sign-off — 11:53–12:05</li></ul><p>Sources:</p><ul><li><a href="https://www.euinsider.eu/news/eu-summit-ukraine-clusters-loan-january-zelensky-2026">EU leaders agree to open Ukraine's final accession talks by year-end as Hungary and Slovakia drop vetoes</a></li><li><a href="https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/">Bank of England unexpectedly holds rates at 4% in 5-4 vote, warns February hike possible</a></li><li><a href="https://pr.tsmc.com/english/news/3364">TSMC confirms $22.6 billion advanced chip fab in Brazos County, Texas</a></li><li><a href="https://aysnews.com/article/house-rejects-ndaa-third-time-205-216-defense-bill-65-year-streak">House rejects $1.15 trillion defense bill for third time, 205-216, putting 65-year streak at risk</a></li><li><a href="https://gooddaykalispell.com/news/2026-12-17/winter-storm">Winter storm watches posted for northwest Montana as prolonged storm heads in late Thursday</a></li><li><a href="https://starshipdesk.com/launch/">Starship Flight 16 still targets Sunday as Booster 23 returns to Mega Bay</a></li><li><a href="https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/">Falcon 9 launches classified USSF-491 data-network mission from Vandenberg</a></li><li><a href="https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb">Soil antibiotic saskemycin kills tuberculosis bacteria at a ribosome site no drug uses</a></li><li><a href="https://www.einpresswire.com/article-print/962989680/largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-25-000-neurons">Largest 3D wiring map of the mouse brain reconstructs 25,000 neurons</a></li><li><a href="https://aireon.com/rocket-lab-completes-iridium-acquisition/">Rocket Lab completes Iridium acquisition</a></li><li><a href="https://beinsure.com/news/micron-stock-surges-7-9-after-8-5-bn-apple-deal/">Micron shares surge after Apple memory deal</a></li><li><a href="https://www.morningstar.com/news/dow-jones/202612169777/dow-jones-top-company-headlines-at-9-pm-et-google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-trump">Google $1 billion FTC settlement headlines</a></li><li><a href="https://tv.seiver.me/">Stories on Seiver TV</a></li></ul>]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tv.seiver.me/podcast/seans-podcast-2026-12-17.mp3</guid>
+      <enclosure url="https://tv.seiver.me/podcast/seans-podcast-2026-12-17.mp3" length="11593773" type="audio/mpeg"/>
+      <itunes:duration>12:05</itunes:duration>
+      <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-17.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sean's Podcast 2026-12-16 09:05</title>
       <itunes:image href="https://tv.seiver.me/podcast/ep-art-2026-12-16.jpg"/>
