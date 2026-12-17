@@ -1082,7 +1082,7 @@
         var head = document.getElementById("h-portfolio");
         if (head) head.textContent = (D.portfolio.mode === "24h") ? "WALL STREET TODAY" : "WALL STREET WEEK IN REVIEW";
         var sub = document.getElementById("portfolioSub");
-        if (sub) sub.textContent = "Prices as of " + (D.portfolio.asOf || "the latest close") + (D.portfolio.mode === "24h" ? "; Trends for the last 24 hours." : "; Trends for the last 7 trading days.");
+        if (sub) sub.textContent = "Prices as of " + (D.portfolio.asOf || "the latest close") + (D.portfolio.mode === "4h" ? "; Trends for the last 4 hours." : D.portfolio.mode === "24h" ? "; Trends for the last 24 hours." : "; Trends for the last 7 trading days.");
         var trendLabel = (D.portfolio.mode === "24h") ? "last 24 hours" : "last 7 days";
         function pfSpark(cell){
           if (!cell.spark || cell.spark.length < 2) return '';
