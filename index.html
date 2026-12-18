@@ -335,6 +335,8 @@
       .accr-head{font-weight:700;}
       .accr-sym{color:var(--accent-ink); font-weight:800;}
       .accr-reason{color:var(--muted); margin-top:2px;}
+      .accr-secondary{border-top:1px dashed var(--line); margin-top:8px; padding-top:6px;}
+      .accr-secondary .accr-head{font-weight:600;}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -1010,10 +1012,25 @@
             r.textContent = pk.reason;
             card.appendChild(r);
           }
+          if (pk.secondary && pk.secondary.symbol){
+            var sec = el('<div class="accr-secondary"></div>');
+            var shead = el('<div class="accr-head"></div>');
+            shead.appendChild(document.createTextNode("Secondary pick for " + pk.broker + ": "));
+            var ssym = el('<span class="accr-sym"></span>');
+            ssym.textContent = pk.secondary.symbol + (pk.secondary.price ? " \u2014 " + pk.secondary.price : "");
+            shead.appendChild(ssym);
+            sec.appendChild(shead);
+            if (pk.secondary.reason){
+              var sr = el('<div class="accr-reason"></div>');
+              sr.textContent = pk.secondary.reason;
+              sec.appendChild(sr);
+            }
+            card.appendChild(sec);
+          }
           host.appendChild(card);
         });
         var asOf = document.getElementById("accrualAsOf");
-        if (asOf && ap.asOf) asOf.textContent = "Picks as of " + ap.asOf + ". In a NASDAQ correction, equity picks trigger only on a confirmed bottom — otherwise the safe bet wins. Otherwise ranked by distance off the 90-day low, Relative Strength Index, and position vs the 50-day average, with a quality tilt toward dividend yield over cash and a rising long-term trend.";
+        if (asOf && ap.asOf) asOf.textContent = "Picks as of " + ap.asOf + ". In a NASDAQ correction, equity picks trigger only on a confirmed bottom — otherwise the safe bet wins. Otherwise ranked by distance off the 90-day low, Relative Strength Index, and position vs the 50-day average, with a quality tilt toward dividend yield over cash and a rising long-term trend. Each brokerage also shows a secondary pick, the next name in the same ranking.";
       })();
 
       /* Equities Watchlist — 392px chips in data order, duplicated once
