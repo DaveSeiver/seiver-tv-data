@@ -682,9 +682,11 @@
       ["sec-markets","sec-cds","sec-watch","sec-hormuz"].forEach(function(id){
         var s = document.getElementById(id); if (s) s.hidden = weekend;
       });
-      ["sec-stories","sec-comic","sec-xword"].forEach(function(id){
+      ["sec-stories","sec-comic"].forEach(function(id){
         var s = document.getElementById(id); if (s) s.hidden = !weekend;
       });
+      var xwSec=document.getElementById("sec-xword");
+      if(xwSec) xwSec.hidden = !(weekend || /[?&]xword/.test(location.search));
       /* AI sections show on weekend editions, or on a weekday
          one-off carrying aiUpdatePreview:true (the four AI sections
          only — finance sections, stories, comic and deep dive keep
