@@ -199,6 +199,15 @@
       .story .k{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent-ink);text-transform:uppercase}
       .story .when{margin-top:8px;font-size:12px;color:var(--muted)}
       .hormuz-stats{margin-top:10px}
+      
+      #xwWrap{display:flex;gap:24px;flex-wrap:wrap}
+      #xwGrid{display:grid;gap:2px}
+      .xw-cell{position:relative;width:34px;height:34px;background:var(--card,#1a2233);border:1px solid var(--line,#334)}
+      .xw-cell input{width:100%;height:100%;background:transparent;border:0;color:var(--ink,#fff);text-align:center;font-size:18px;font-weight:700;text-transform:uppercase;outline:none}
+      .xw-cell .num{position:absolute;top:1px;left:2px;font-size:9px;color:var(--muted,#9aa)}
+      .xw-cell.right input{color:#2ecc71}.xw-cell.wrong input{color:#e74c3c}
+      .xw-clues{min-width:240px;flex:1}.xw-clues li{margin:4px 0;cursor:pointer}
+      .xw-btns button{margin:8px 8px 0 0;padding:6px 14px;cursor:pointer}
       #comicCard img{width:auto;max-width:100%;max-height:720px;margin:0 auto}
       #comicCard figcaption{text-align:left}
       #hormuzBody{grid-template-columns:1fr}
@@ -504,6 +513,11 @@
         <div class="apod" id="comicCard"></div>
       </section>
 
+      
+      <section id="sec-xword" aria-labelledby="h-xword" hidden>
+        <h2 class="sec" id="h-xword">SATURDAY CROSSWORD</h2>
+        <div id="xwWrap"></div>
+      </section>
       <section id="sec-hormuz" aria-labelledby="h-hormuz">
         <h2 class="sec" id="h-hormuz">STRAIT OF HORMUZ &amp; OIL</h2>
         <div id="hormuzBody"></div>
@@ -668,7 +682,7 @@
       ["sec-markets","sec-cds","sec-watch","sec-hormuz"].forEach(function(id){
         var s = document.getElementById(id); if (s) s.hidden = weekend;
       });
-      ["sec-stories","sec-comic"].forEach(function(id){
+      ["sec-stories","sec-comic","sec-xword"].forEach(function(id){
         var s = document.getElementById(id); if (s) s.hidden = !weekend;
       });
       /* AI sections show on weekend editions, or on a weekday
@@ -1177,6 +1191,56 @@
         if (c.note) cap.appendChild(el('<p class="desc">'+esc(c.note)+'</p>'));
         fig.appendChild(cap);
         card.appendChild(fig);
+      })();
+
+
+      /* Weekend — interactive crossword (data.crossword) */
+      (function(){
+        var X=D.crossword; if(!X||!X.grid) return;
+        var host=document.getElementById("xwWrap"); if(!host) return;
+        host.innerHTML="";
+        var R=X.grid.length, C=Math.max.apply(null,X.grid.map(function(r){return r.length;}));
+        var nums={}, n=0;
+        X.entries.slice().sort(function(a,b){return a.row-b.row||a.col-b.col;}).forEach(function(e){
+          var k=e.row+","+e.col; if(!nums[k]) nums[k]=++n; e.num=nums[k];
+        });
+        var grid=document.createElement("div"); grid.id="xwGrid";
+        grid.style.gridTemplateColumns="repeat("+C+",34px)";
+        var inputs={};
+        for(var r=0;r<R;r++)for(var c=0;c<C;c++){
+          var ch=(X.grid[r][c]||" ");
+          var cell=document.createElement("div");
+          if(ch===" "){cell.style.visibility="hidden";grid.appendChild(cell);continue;}
+          cell.className="xw-cell";
+          if(nums[r+","+c]){var sp=document.createElement("span");sp.className="num";sp.textContent=nums[r+","+c];cell.appendChild(sp);}
+          var inp=document.createElement("input");inp.maxLength=1;inp.dataset.ans=ch;inp.dataset.r=r;inp.dataset.c=c;
+          inp.addEventListener("input",function(){this.value=this.value.toUpperCase().replace(/[^A-Z]/g,"");this.parentNode.classList.remove("right","wrong");
+            if(this.value){var nx=inputs[(+this.dataset.r)+","+(+this.dataset.c+1)]||inputs[(+this.dataset.r+1)+","+this.dataset.c];if(nx)nx.focus();}});
+          cell.appendChild(inp);grid.appendChild(cell);inputs[r+","+c]=inp;
+        }
+        host.appendChild(grid);
+        var clues=document.createElement("div");clues.className="xw-clues";
+        [["Across","A"],["Down","D"]].forEach(function(pair){
+          var h=document.createElement("h3");h.textContent=pair[0];clues.appendChild(h);
+          var ul=document.createElement("ul");
+          X.entries.filter(function(e){return e.dir===pair[1];}).sort(function(a,b){return a.num-b.num;}).forEach(function(e){
+            var li=document.createElement("li");li.textContent=e.num+". "+e.clue+" ("+e.word.length+")";
+            li.onclick=function(){var t=inputs[e.row+","+e.col];if(t)t.focus();};
+            ul.appendChild(li);
+          });
+          clues.appendChild(ul);
+        });
+        var btns=document.createElement("div");btns.className="xw-btns";
+        var msg=document.createElement("p");
+        function mkBtn(label,fn){var b=document.createElement("button");b.textContent=label;b.onclick=fn;btns.appendChild(b);}
+        mkBtn("Check",function(){var ok=0,tot=0;Object.keys(inputs).forEach(function(k){var i=inputs[k];tot++;
+          i.parentNode.classList.remove("right","wrong");
+          if(i.value){if(i.value===i.dataset.ans){i.parentNode.classList.add("right");ok++;}else i.parentNode.classList.add("wrong");}});
+          msg.textContent=ok===tot?"Solved! Every square correct.":ok+" of "+tot+" squares correct.";});
+        mkBtn("Reveal",function(){Object.keys(inputs).forEach(function(k){inputs[k].value=inputs[k].dataset.ans;});msg.textContent="Answers revealed.";});
+        mkBtn("Clear",function(){Object.keys(inputs).forEach(function(k){inputs[k].value="";inputs[k].parentNode.classList.remove("right","wrong");});msg.textContent="";});
+        clues.appendChild(btns);clues.appendChild(msg);
+        host.appendChild(clues);
       })();
 
       /* Week in Brief */
