@@ -707,7 +707,7 @@
       var pfSec = document.getElementById("sec-portfolio");
       if (pfSec) pfSec.hidden = !(D.portfolio && D.portfolio.cells && D.portfolio.cells.length);
       var acSec = document.getElementById("sec-accrual");
-      if (acSec) acSec.hidden = !(D.accrualPick && D.accrualPick.picks && D.accrualPick.picks.length);
+      if (acSec) acSec.hidden = weekend || !(D.accrualPick && D.accrualPick.picks && D.accrualPick.picks.length);
 
       var aqiSec = document.getElementById("sec-aqimap");
       if (aqiSec && D.aqiMap && D.aqiMap.image) {
