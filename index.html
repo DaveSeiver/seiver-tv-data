@@ -686,7 +686,7 @@
         var s = document.getElementById(id); if (s) s.hidden = !weekend;
       });
       var xwSec=document.getElementById("sec-xword");
-      if(xwSec) xwSec.hidden = !(weekend || /[?&]xword/.test(location.search));
+      if(xwSec) xwSec.hidden = !(D.crossword && D.crossword.grid);
       /* AI sections show on weekend editions, or on a weekday
          one-off carrying aiUpdatePreview:true (the four AI sections
          only — finance sections, stories, comic and deep dive keep
