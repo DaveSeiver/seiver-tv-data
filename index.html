@@ -200,14 +200,14 @@
       .story .when{margin-top:8px;font-size:12px;color:var(--muted)}
       .hormuz-stats{margin-top:10px}
       
-      #xwWrap{display:flex;gap:24px;flex-wrap:wrap}
+      #xwWrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
       #xwGrid{display:grid;gap:2px}
-      .xw-cell{position:relative;width:34px;height:34px;background:var(--card,#1a2233);border:1px solid var(--line,#334)}
+      .xw-cell{position:relative;width:30px;height:30px;background:var(--card,#1a2233);border:1px solid var(--line,#334)}
       .xw-cell input{width:100%;height:100%;background:transparent;border:0;color:var(--ink,#fff);text-align:center;font-size:18px;font-weight:700;text-transform:uppercase;outline:none}
       .xw-cell .num{position:absolute;top:1px;left:2px;font-size:9px;color:var(--muted,#9aa)}
-      .xw-black{background:#0a0e16;border:1px solid var(--line,#334);width:34px;height:34px}
+      .xw-black{background:#0a0e16;border:1px solid var(--line,#334);width:30px;height:30px}
       .xw-cell.right input{color:#2ecc71}.xw-cell.wrong input{color:#e74c3c}
-      .xw-clues{min-width:240px;flex:1}.xw-clues li{margin:4px 0;cursor:pointer}
+      .xw-clues{flex:1;min-width:320px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;font-size:13.5px;line-height:1.35}.xw-clues h3{margin:0 0 6px;font-size:15px}.xw-clues ul{margin:0;padding-left:18px}.xw-clues li{margin:2px 0;cursor:pointer}.xw-clues .xw-btns{grid-column:1/-1}
       .xw-btns button{margin:8px 8px 0 0;padding:6px 14px;cursor:pointer}
       #comicCard img{width:auto;max-width:100%;max-height:720px;margin:0 auto}
       #comicCard figcaption{text-align:left}
@@ -1208,7 +1208,7 @@
           var k=e.row+","+e.col; if(!nums[k]) nums[k]=++n; e.num=nums[k];
         });
         var grid=document.createElement("div"); grid.id="xwGrid";
-        grid.style.gridTemplateColumns="repeat("+C+",34px)";
+        grid.style.gridTemplateColumns="repeat("+C+",30px)";
         var inputs={};
         for(var r=0;r<R;r++)for(var c=0;c<C;c++){
           var ch=(X.grid[r][c]||" ");
@@ -1224,14 +1224,15 @@
         host.appendChild(grid);
         var clues=document.createElement("div");clues.className="xw-clues";
         [["Across","A"],["Down","D"]].forEach(function(pair){
-          var h=document.createElement("h3");h.textContent=pair[0];clues.appendChild(h);
+          var col=document.createElement("div");
+          var h=document.createElement("h3");h.textContent=pair[0];col.appendChild(h);
           var ul=document.createElement("ul");
           X.entries.filter(function(e){return e.dir===pair[1];}).sort(function(a,b){return a.num-b.num;}).forEach(function(e){
             var li=document.createElement("li");li.textContent=e.num+". "+e.clue+" ("+e.word.length+")";
             li.onclick=function(){var t=inputs[e.row+","+e.col];if(t)t.focus();};
             ul.appendChild(li);
           });
-          clues.appendChild(ul);
+          col.appendChild(ul);clues.appendChild(col);
         });
         var btns=document.createElement("div");btns.className="xw-btns";
         var msg=document.createElement("p");
