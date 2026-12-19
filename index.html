@@ -1201,6 +1201,9 @@
       (function(){
         var X=D.crossword; if(!X||!X.grid) return;
         var host=document.getElementById("xwWrap"); if(!host) return;
+        var hd=document.getElementById("h-xword");
+        if(hd&&X.theme){var day=new Date().getDay()===0?"SUNDAY":"SATURDAY";
+          hd.textContent=day+" CROSSWORD \u2013 \u201C"+X.theme+"\u201D";}
         host.innerHTML="";
         var R=X.grid.length, C=Math.max.apply(null,X.grid.map(function(r){return r.length;}));
         var nums={}, n=0;
