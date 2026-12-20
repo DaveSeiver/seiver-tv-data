@@ -1,1 +1,2366 @@
-{"version": 313, "asOf": "Sun Dec 20, 2026, 8:00 AM CT", "breaking": [{"tag": "World", "headline": "Romania blames Russia for drone strikes on three merchant ships; F-16s shoot down another drone", "fact": "President Nicusor Dan said Saturday the drones that hit three commercial ships Friday in or near Romanian waters near the Sulina Canal were 'without a doubt' Russian, launched from Crimea, and Romanian F-16s shot down a drone that entered Romanian airspace Saturday afternoon. The ships were bound for Danube river ports, the key export route for Ukrainian grain; fires were extinguished and crews were reported safe or accounted for, though accounts of one captain's status differed. (Reuters; Associated Press)", "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"}, {"tag": "US", "headline": "Senate blocks annual defense bill 56-42, ending 65-year streak of passage", "fact": "The Senate failed early Sunday to advance the roughly $1 trillion National Defense Authorization Act, falling four votes short of the 60 needed and ending, for now, Congress's 65-year record of passing the annual package. Democrats led the opposition over restraining further offensive military action against Iran; the chamber then adjourned for the year, leaving troop pay raises and Pentagon policy to the incoming Congress in January. (Associated Press)", "url": "https://www.csi.com/news/world/story/0001/20261220/a05558a7b161da1850f05771858df0cc"}, {"tag": "US", "headline": "China ships gallium to the US for the first time since 2023, customs data show", "fact": "Customs data released Sunday show China exported 505 kilograms of unwrought and wrought gallium to the United States in November, its first shipment since June 2023, after export controls in 2023 and an effective ban in December 2024 that Beijing suspended in November 2025. Total Chinese gallium exports surged 783% in November to 7.509 metric tons; licensing remains in place and further US cargoes are not confirmed. (Reuters)", "url": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/"}], "markets": [{"label": "S&P 500", "value": "7,301.33", "change": "+104.73", "pct": "+1.46%", "dir": "up", "spark": [7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 7404.2, 7401.26, 7405.98, 7297.07, 7222.54, 7257.08, 7258.07, 7046.57, 7066.17, 6984.58, 6893.46, 6974.08, 7196.6, 7301.33]}, {"label": "NASDAQ", "value": "24,888.18", "change": "+468.00", "pct": "+1.92%", "dir": "up", "spark": [24579.43, 25253.14, 25065.87, 25466.19, 25366.09, 25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 24800.05, 24689.01, 24773.02, 24186.78, 23826.04, 24026.11, 24063.38, 23334.34, 23587.96, 23308.75, 23106.43, 23448.5, 24420.18, 24888.18]}, {"label": "Dow Jones", "value": "49,574.63", "change": "+600.84", "pct": "+1.23%", "dir": "up", "spark": [51285.73, 52389.75, 52231.89, 52486.49, 52297.09, 52347.55, 51608.17, 50759.42, 50198.17, 49097.06, 48147.33, 49595.31, 50018.7, 50182.95, 50774.94, 50823.73, 50935.33, 51257.32, 51156.87, 50760.79, 50420.61, 50738.8, 50735.17, 49148.59, 48993.88, 48499.55, 47713.51, 47916.42, 48973.79, 49574.63]}, {"label": "VIX", "value": "17.39", "change": "-2.99", "pct": "-14.67%", "dir": "down", "spark": [19.92, 19.46, 17.49, 18.7, 19.3, 22.91, 25.46, 24.56, 28.44, 35.89, 26.62, 26.36, 28.29, 26.8, 23.81, 21.96, 19.26, 18.38, 18.46, 21.67, 23.26, 21.83, 20.73, 26.23, 23.25, 24.61, 25.4, 23.77, 20.38, 17.39]}, {"label": "10-Yr Treasury", "value": "4.98%", "change": "+0.01", "pct": "+0.16%", "dir": "up", "spark": [4.86, 4.86, 4.98, 5.0, 5.1, 5.15, 5.12, 5.1, 5.07, 5.05, 4.91, 4.92, 4.9, 4.85, 4.94, 4.92, 5.05, 5.08, 5.08, 5.02, 5.0, 5.0, 4.94, 4.93, 4.88, 4.86, 4.84, 4.89, 4.97, 4.98]}, {"label": "WTI Crude", "value": "$81.05", "change": "-0.46", "pct": "-0.56%", "dir": "down", "spark": [90.83, 86.85, 86.04, 86.53, 88.74, 88.56, 85.72, 86.01, 83.26, 83.21, 83.98, 80.17, 82.05, 83.68, 83.08, 82.4, 86.41, 86.99, 84.36, 83.15, 81.59, 82.29, 82.01, 81.91, 77.2, 77.52, 76.08, 78.34, 81.51, 81.05]}, {"label": "Brent Crude", "value": "$88.23", "change": "-1.43", "pct": "-1.59%", "dir": "down", "spark": [98.32, 92.57, 91.49, 92.76, 95.82, 95.84, 92.44, 93.14, 91.95, 91.98, 92.57, 89.37, 91.4, 94.61, 95.44, 95.66, 94.79, 95.33, 92.94, 91.63, 89.89, 90.75, 89.7, 90.18, 84.77, 84.78, 83.17, 86.18, 89.66, 88.23]}], "marketsNote": "", "watchlist": [{"ticker": "AIL.F", "name": "Air Liquide", "link": "https://finance.yahoo.com/quote/AI.PA", "risk": 2, "price": "$195.01", "change": "+0.41%", "dir": "up", "blurb": "Air Liquide rose 0.4% in Paris Friday to close at €182.18, steadying after Wednesday's sharper fall and Thursday's flat session. The euro quote converts at the ECB's Dec. 18 reference rate of 1.0704 dollars. Industrial-gas demand and European energy costs remain the swing factors, with investors watching whether the shares can reclaim levels held before this week's pullback into the holiday stretch.", "spark": [186.62, 184.84, 184.82, 184.58, 181.64, 181.44, 182.18], "subTag": "€182.18 × 1.0704 (ECB Dec 18)", "yieldTag": null, "pct": "+0.41%"}, {"ticker": "ANT", "name": "Anthropic", "link": "https://finance.yahoo.com/quote/ANT", "risk": 4, "price": "$155.07", "change": "+12.78%", "dir": "up", "blurb": "Antero Midstream surged 12.8% Friday to $155.07, capping a powerful three-day run as natural-gas names caught a strong bid into the options-expiry close. Gathering and compression volumes tied to Marcellus and Utica output remain the earnings engine, and the distribution yield keeps income buyers engaged. After a move this large, watch gas prices and profit-taking into the holiday week ahead.", "spark": [116.2, 121.64, 123.21, 129.22, 131.4, 137.5, 155.07], "subTag": null, "yieldTag": null, "pct": "+12.78%"}, {"ticker": "BIL", "name": "SPDR Bloomberg 1-3 Mo T-Bill", "link": "https://finance.yahoo.com/quote/BIL", "risk": 0, "price": "$91.57", "change": "+0.03%", "dir": "up", "blurb": "BIL closed at $91.57 Friday, essentially flat as one-to-three-month Treasury bills anchor the front end of the curve. Its distribution yield near 3.69% tracks bill rates, which have steadied while longer Treasury yields pushed higher this week. With the 10-year near 4.98%, bills offer a quiet yield with minimal price movement into the holiday stretch ahead for cash holders.", "spark": [91.48, 91.51, 91.52, 91.53, 91.54, 91.54, 91.57], "subTag": "$0.30 dist., ex Dec 1", "yieldTag": "Dist. yield 3.69%", "pct": "+0.03%"}, {"ticker": "ETON", "name": "Eton Pharmaceuticals", "link": "https://finance.yahoo.com/quote/ETON", "risk": 4, "price": "$74.02", "change": "+5.22%", "dir": "up", "blurb": "Eton Pharmaceuticals jumped 5.2% Friday to $74.02, extending Thursday's 5.5% gain in a strong week for the specialty drugmaker. Its portfolio of rare-disease and hospital products remains the growth story, with new launches the key driver to watch. After two big sessions, watch volume and any regulatory or commercial updates for follow-through into the holiday week and January.", "spark": [61.69, 61.85, 63.33, 67.11, 66.65, 70.35, 74.02], "subTag": "", "yieldTag": "", "pct": "+5.22%"}, {"ticker": "GOOGL", "name": "Alphabet", "link": "https://finance.yahoo.com/quote/GOOGL", "risk": 3, "price": "$282.49", "change": "+0.92%", "dir": "up", "blurb": "Alphabet rose 0.9% Friday to $282.49, holding most of Thursday's 5.2% surge as the broader market rallied for a third straight session. Search advertising, YouTube and cloud growth remain the drivers, with AI spending scrutiny still the main debate. Watch whether the shares consolidate near these levels or fade as holiday trading thins next week after the record expiration.", "spark": [271.98, 268.85, 266.59, 262.57, 266.0, 279.92, 282.49], "subTag": null, "yieldTag": null, "pct": "+0.92%"}, {"ticker": "LLY", "name": "Eli Lilly", "link": "https://finance.yahoo.com/quote/LLY", "risk": 3, "price": "$1,315.00", "change": "-0.75%", "dir": "down", "blurb": "Eli Lilly slipped 0.8% Friday to $1,315.00, extending Thursday's small dip even as the broader market rose for a third session. The obesity and diabetes franchise remains the growth engine, and a rival combination drug approval sharpened the competitive question. Watch prescription trends and capacity expansion updates for signs Lilly keeps its lead in the category into 2027.", "spark": [1369.98, 1374.86, 1363.35, 1347.48, 1331.11, 1325.0, 1315.0], "subTag": null, "yieldTag": null, "pct": "-0.75%"}, {"ticker": "LNG", "name": "Cheniere Energy", "link": "https://finance.yahoo.com/quote/LNG", "risk": 3, "price": "$306.63", "change": "+0.31%", "dir": "up", "blurb": "Cheniere Energy rose 0.3% Friday to $306.63, adding to Thursday's gain as LNG deal-making stayed brisk across the Gulf Coast. New long-term supply agreements and expansion trains underpin the growth story, while European gas prices support cargo economics. Watch feedgas demand and contract announcements for the next leg of the move in the shares from here into January.", "spark": [320.84, 309.21, 314.0, 304.16, 300.97, 305.67, 306.63], "subTag": null, "yieldTag": null, "pct": "+0.31%"}, {"ticker": "SWVXX", "name": "Schwab Value Advantage MF", "link": "https://finance.yahoo.com/quote/SWVXX", "risk": 1, "price": "$1.00", "change": "", "dir": "up", "blurb": "SWVXX holds its stable $1.00 price with a 7-day yield of 3.98% published Dec. 17 by Schwab. Money-fund yields have eased gradually as front-end rates settle, but the fund still pays a competitive rate on idle cash balances. Watch weekly yield prints for whether the drift lower continues into the new year. The yield resets with bill rates and moves slowly compared with bond funds.", "spark": null, "subTag": "Yield published Dec 17 (Schwab)", "yieldTag": "7-day yield 3.98%", "pct": ""}, {"ticker": "NET", "name": "Cloudflare", "link": "https://finance.yahoo.com/quote/NET", "risk": 4, "price": "$374.83", "change": "+2.40%", "dir": "up", "blurb": "Cloudflare rose 2.4% Friday to $374.83, extending Thursday's 5.0% gain as cybersecurity names rallied together into the close. Demand for edge networking and security services remains the growth story, with AI-driven traffic a tailwind. After two strong sessions, watch whether momentum holds or profit-taking sets in at these levels as holiday trading thins out next week.", "spark": [330.87, 309.43, 311.54, 343.54, 348.51, 366.05, 374.83], "subTag": null, "yieldTag": null, "pct": "+2.40%"}, {"ticker": "NVDA", "name": "Nvidia", "link": "https://finance.yahoo.com/quote/NVDA", "risk": 3, "price": "$141.22", "change": "+2.50%", "dir": "up", "blurb": "Nvidia rose 2.5% Friday to $141.22, building on Thursday's 11.8% surge as the chip rebound broadened despite Micron's softer outlook. Reported Anthropic financing to buy Nvidia chips remains a demand signal, and export-control headlines have quieted this week. Watch whether the shares hold Thursday's breakout level as the market heads into thinner holiday trading next week.", "spark": [125.57, 127.53, 123.62, 119.22, 123.28, 137.77, 141.22], "subTag": null, "yieldTag": null, "pct": "+2.50%"}, {"ticker": "PANW", "name": "Palo Alto Networks", "link": "https://finance.yahoo.com/quote/PANW", "risk": 3, "price": "$487.45", "change": "+4.61%", "dir": "up", "blurb": "Palo Alto Networks closed Friday at $487.45, up 4.6%, after Wedbush named it a top cybersecurity pick for 2027 and Wells Fargo raised its target to $540. Fiscal Q1 revenue rose 39% and next-gen security ARR jumped 66%, with guidance raised. AI-agent security and post-quantum encryption upgrades are the 2027 tailwinds. Valuation is rich after a 165% year; watch February earnings.", "spark": [455.87, 439.12, 439.82, 430.13, 439.64, 455.27, 487.45], "subTag": "", "yieldTag": "", "pct": "+4.61%"}, {"ticker": "PFE", "name": "Pfizer", "link": "https://finance.yahoo.com/quote/PFE", "risk": 2, "price": "$25.79", "change": "-0.85%", "dir": "down", "blurb": "Pfizer eased 0.8% Friday to $25.79, giving back a little of Thursday's 2.0% gain while the broader market climbed for a third day. The dividend and pipeline rebuild remain the investment case as post-pandemic revenue comparisons normalize. Watch oncology and vaccine updates, plus cost-cutting progress, for evidence the earnings base is stabilizing into 2027 for shareholders.", "spark": [28.05, 27.82, 27.96, 26.59, 25.5, 26.01, 25.79], "subTag": null, "yieldTag": null, "pct": "-0.85%"}, {"ticker": "RKLB", "name": "Rocket Lab", "link": "https://finance.yahoo.com/quote/RKLB", "risk": 4, "price": "$59.93", "change": "+5.60%", "dir": "up", "blurb": "Rocket Lab jumped 5.6% Friday to $59.93, extending Thursday's 5.5% gain as space names rode the week's risk-on tape higher. Electron launches, the HASTE hypersonic test program and Neutron development remain the catalysts. Watch launch cadence and Neutron milestones, which drive the valuation debate more than quarterly numbers, plus backlog growth and contract wins ahead.", "spark": [56.67, 55.84, 56.92, 57.02, 53.79, 56.75, 59.93], "subTag": null, "yieldTag": null, "pct": "+5.60%"}, {"ticker": "RITM", "name": "Rithm Capital", "link": "https://finance.yahoo.com/quote/RITM", "risk": 4, "price": "$8.31", "change": "+3.23%", "dir": "up", "blurb": "Rithm Capital rose 3.2% Friday to $8.31, building on Thursday's 3.6% gain in a strong week for income names. The mortgage REIT and asset-manager mix benefits when rate volatility calms, and the dividend yield remains the draw for income holders. With the 10-year Treasury near 4.98%, watch book-value updates and servicing income for confirmation of the trend into January.", "spark": [8.21, 8.32, 8.37, 8.09, 7.77, 8.05, 8.31], "subTag": null, "yieldTag": null, "pct": "+3.23%"}, {"ticker": "SPCX", "name": "SpaceX", "link": "https://finance.yahoo.com/quote/SPCX", "risk": 4, "price": "$154.00", "change": "+1.04%", "dir": "up", "blurb": "SpaceX shares rose 1.0% Friday to $154.00, ahead of Sunday's Starship Flight 16 double-catch attempt from Starbase. Starlink growth and launch cadence remain the core story, with Booster 23 now lowered onto the Pad 2 mount. Watch Sunday's 3:00 p.m. Central window and whether both stages are caught for the first time in one flight on Sunday afternoon at Starbase, Texas.", "spark": [139.22, 144.76, 146.95, 149.25, 147.21, 152.41, 154.0], "subTag": null, "yieldTag": null, "pct": "+1.04%"}, {"ticker": "TFC", "name": "Truist Financial", "link": "https://finance.yahoo.com/quote/TFC", "risk": 3, "price": "$42.10", "change": "+0.53%", "dir": "up", "blurb": "Truist Financial rose 0.5% Friday to $42.10, extending Thursday's 2.6% gain as bank shares joined the third-day rally. Net interest income, deposit costs and credit quality remain the swing factors for the Southeast lender. Watch loan growth and capital return plans, with the dividend yield supporting the shares on pullbacks. Expense discipline remains another investor focus.", "spark": [42.93, 42.15, 41.16, 40.27, 40.81, 41.88, 42.1], "subTag": null, "yieldTag": null, "pct": "+0.53%"}, {"ticker": "UAMY", "name": "U.S. Antimony", "link": "https://finance.yahoo.com/quote/UAMY", "risk": 5, "price": "$2.17", "change": "+9.05%", "dir": "up", "blurb": "United States Antimony jumped 9.0% Friday to $2.17 after Thursday's 7.0% gain, as critical-minerals names stayed strongly bid into the close. Antimony supply outside China and defense demand remain the story for the small Montana producer. The shares are volatile, so watch volume and any contract or production news for follow-through. Thin trading can exaggerate moves either way.", "spark": [2.15, 2.02, 1.9, 1.89, 1.86, 1.99, 2.17], "subTag": null, "yieldTag": null, "pct": "+9.05%"}, {"ticker": "UEC", "name": "Uranium Energy", "link": "https://finance.yahoo.com/quote/UEC", "risk": 5, "price": "$5.70", "change": "+3.45%", "dir": "up", "blurb": "Uranium Energy Corp. added 3.4% Friday to $5.70 after Thursday's 7.0% surge, holding and extending the week's strong gain. Uranium prices, U.S. production restarts and utility contracting remain the drivers for the sector. Watch spot uranium and any policy support for domestic supply, which tend to move the shares quickly. Inventory and U.S. mining assets add leverage.", "spark": [5.05, 5.16, 5.37, 5.17, 5.15, 5.51, 5.7], "subTag": null, "yieldTag": null, "pct": "+3.45%"}, {"ticker": "VI5TC", "name": "Vanguard Inst 500 Index", "link": null, "risk": 3, "price": "$150.08 (est.)", "change": "+1.46%", "dir": "up", "blurb": "VI5TC is estimated about 1.5% higher Friday, tracking the S&P 500's close at 7,301.33 in the third straight rally session. The estimate anchors to the index level, so it moves with the broad market rather than its own trading. Watch the S&P 500 into the holiday week, which will set the next published value for the fund after tonight's pricing run is complete for the weekend.", "spark": [144.84, 145.25, 143.57, 141.7, 143.35, 147.93, 150.08], "subTag": "S&P 500-anchored estimate", "yieldTag": null, "pct": "+1.46%"}, {"ticker": "VLO", "name": "Valero Energy", "link": "https://finance.yahoo.com/quote/VLO", "risk": 3, "price": "$357.36", "change": "+2.84%", "dir": "up", "blurb": "Valero Energy climbed 2.8% Friday to $357.36, extending Thursday's 4.2% gain as refining names rallied into the close. Crack spreads and Gulf Coast export demand remain the earnings drivers, even as crude eased Friday after the week's jump. Watch product inventories and refinery utilization for whether margins stay supportive into the new year ahead for Gulf Coast refiners.", "spark": [345.05, 332.46, 331.09, 327.2, 333.48, 347.49, 357.36], "subTag": null, "yieldTag": null, "pct": "+2.84%"}, {"ticker": "VTTHX", "name": "Vanguard Target 2035", "link": "https://finance.yahoo.com/quote/VTTHX", "risk": 3, "price": "$28.54", "change": "+1.57%", "dir": "up", "blurb": "VTTHX last priced at a $28.54 net asset value on Dec. 17, up about 1.6% on the day as stocks surged in Thursday's rally. As a target-date fund it prices once daily after the close, so Friday's market gains will show in tonight's NAV. Watch the equity-bond mix drift as yields near 5% compete with stock returns. Its glide path shifts toward bonds over time, dampening swings.", "spark": [28.85, 28.31, 28.36, 28.19, 27.97, 28.1, 28.54], "subTag": "NAV as of Dec 17", "yieldTag": null, "pct": "+1.57%"}, {"ticker": "VUSXX", "name": "Vanguard Treasury MMF", "link": "https://finance.yahoo.com/quote/VUSXX", "risk": 0, "price": "$1.00", "change": "", "dir": "up", "blurb": "VUSXX holds its stable $1.00 price with a 7-day SEC yield of 4.09% published Dec. 17 by Vanguard. The Treasury money fund remains among the higher-yielding cash options while bill rates stay elevated this month. Watch weekly yield prints for whether the rate holds above 4% into the new year. Interest is exempt from state and local income tax for taxable accounts in higher-tax states.", "spark": null, "subTag": "Yield published Dec 17 (Vanguard)", "yieldTag": "7-day yield 4.09%", "pct": ""}], "cdRates": {"boxes": [{"callable": {"etrade": "5.40%* JPMorgan Chase (annual)", "fdicNote": null, "green": "etrade", "schwab": "5.20%* JPMorgan Chase (annual)"}, "noncall": {"etrade": "5.05% Wells Fargo", "fdicNote": null, "green": "etrade", "schwab": "5.00% Wells Fargo"}, "term": "3-Year CDs"}, {"callable": {"etrade": "5.625%* JPMorgan Chase (annual)", "fdicNote": null, "green": "etrade", "schwab": "5.40%* JPMorgan Chase (annual)"}, "noncall": {"etrade": "5.20%* Morgan Stanley Bk (semi-annual)", "fdicNote": null, "green": "etrade", "schwab": "5.15%* Morgan Stanley Bk (semi-annual)"}, "term": "5-Year CDs"}, {"callable": {"etrade": "5.40% Jonesboro State Bk", "fdicNote": null, "green": "etrade", "schwab": "5.25%* BMO Bk (quarterly)"}, "noncall": {"etrade": "5.25%* Versabank (semi-annual)", "fdicNote": null, "green": "schwab", "schwab": "5.25%* Poppy Bk (semi-annual)"}, "term": "10-Year CDs"}], "footnote": "", "ratesAsOf": "Schwab Fri, Dec 18, 2026 · eTrade Fri, Dec 18, 2026"}, "hormuz": {"items": [{"headline": "Latest from the Strait", "body": "CENTCOM said Friday the main transit lanes through the strait are mine-free, directly countering the Revolutionary Guards’ unverified claim that two more tankers struck mines north of Khasab, while Iran’s security chief said its forces have orders to break the U.S. blockade in stages on a predetermined timeline — threats CENTCOM called hollow and not new. Essentially no Iranian crude is getting past the U.S. blockade — Kpler records no Iranian crude or condensate loadings since late August — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far in December, down from 11.8 million in November, according to Kpler. (Reuters; Al Jazeera; Kpler)", "sources": ["https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/"], "closingSentenceBasis": "New since Fri 2PM CT build: CENTCOM main lanes mine-free countering IRGC mine claim (Reuters Dec 18); Rezaei staged blockade-break orders, CENTCOM hollow/not new (Al Jazeera Dec 18). No newer qualifying oil figures; closing sentence on still-latest Kpler pair, corroborated in Dec 18 reporting: no Iranian loadings since late August; non-Iranian ~10.5 mbd Dec-to-date vs 11.8 Nov. Strictly barrels/flows, no prices. AI-in-math: Science Breakthrough of Year ran in Space. Picture: NASA Image of Day Dec 18 Space Station Festivities, title/image absent from 30-day exclusions, featured image alt verified."}], "stats": ""}, "podcast": {"name": "Sean's Podcast", "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.", "rss": "https://tv.seiver.me/seans-podcast.xml", "latestTitle": "Sean's Podcast 2026-12-20 09:06", "latestDate": "Sunday, December 20, 2026", "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-20.mp3", "duration": "30 minutes", "cover": "https://tv.seiver.me/podcast/cover.jpg", "recent": [{"title": "Sean's Podcast 2026-12-19 09:07", "date": "Saturday, December 19, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-19.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-19.jpg", "duration": "32 minutes"}, {"title": "Sean's Podcast 2026-12-18 09:39", "date": "Friday, December 18, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-18.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-18.jpg", "duration": "14 minutes"}, {"title": "Sean's Podcast 2026-12-17 09:13", "date": "Thursday, December 17, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-17.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-17.jpg", "duration": "12 minutes"}, {"title": "Sean's Podcast 2026-12-16 09:05", "date": "Wednesday, December 16, 2026", "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-16.mp3", "art": "https://tv.seiver.me/podcast/ep-art-2026-12-16.jpg", "duration": "29 minutes"}], "latestHighlight": "Today's Deep Dive is on P versus NP"}, "portfolio": {"mode": "7d", "asOf": "Fri, Dec 18, 2026 close", "cells": [{"symbol": "S&P 500", "price": 7301.3301, "spark": [7046.5698, 7066.1699, 6984.5801, 6893.46, 6974.0801, 7196.6001, 7301.3301], "index": true, "lead": true}, {"symbol": "DOW", "price": 49574.6289, "spark": [49148.5898, 48993.8789, 48499.5508, 47713.5117, 47916.4219, 48973.7891, 49574.6289], "index": true, "lead": true}, {"symbol": "NASDAQ", "price": 24888.1797, "spark": [23334.3398, 23587.9609, 23308.75, 23106.4297, 23448.5, 24420.1797, 24888.1797], "index": true, "lead": true}, {"symbol": "GOLD", "price": 3677.8999, "spark": [3745.8, 3743.7, 3689.6001, 3738.1001, 3638.8, 3734.6001, 3677.8999], "lead": true}, {"symbol": "GASOLINE CRACK", "price": 21.7592, "spark": [22.187, 21.7646, 20.6466, 20.9694, 22.7456, 21.8982, 21.7592], "lead": true}, {"symbol": "DIESEL CRACK", "price": 58.6772, "spark": [58.7942, 58.0106, 55.1202, 55.5606, 57.8114, 58.9506, 58.6772], "lead": true}, {"symbol": "EUR/USD", "price": 1.0669, "spark": [1.0762, 1.0785, 1.0743, 1.076, 1.0672, 1.0731, 1.0669], "fx": true, "lead": true}, {"symbol": "BITCOIN", "price": 47265.1719, "spark": [47585.7734, 45696.6406, 44234.3945, 43988.5391, 44772.5352, 45702.8281, 47265.1719], "lead": true}, {"symbol": "AAPL", "price": 337.76, "spark": [341.43, 338.65, 332.67, 327.68, 326.57, 328.73, 337.76]}, {"symbol": "AIL.F", "price": 195.0055, "spark": [199.758, 197.8527, 197.8313, 197.5744, 194.4275, 194.2134, 195.0055]}, {"symbol": "AMGN", "price": 475.54, "spark": [471.67, 472.32, 474.83, 464.08, 466.91, 471.95, 475.54]}, {"symbol": "AMZN", "price": 264.38, "spark": [249.89, 252.39, 253.28, 250.87, 250.29, 259.43, 264.38]}, {"symbol": "ANT", "price": 155.07, "spark": [116.2, 121.64, 123.21, 129.22, 131.4, 137.5, 155.07]}, {"symbol": "ARGT", "price": 72.04, "spark": [68.25, 68.98, 68.8, 69.6, 69.51, 71.53, 72.04]}, {"symbol": "AUGO", "price": 66.49, "spark": [67.73, 70.42, 66.15, 64.88, 65.6, 66.73, 66.49]}, {"symbol": "BEP", "price": 36.37, "spark": [33.44, 33.53, 35.0, 34.81, 34.47, 34.73, 36.37]}, {"symbol": "CEG", "price": 273.67, "spark": [233.16, 225.93, 235.7, 242.28, 252.0, 268.03, 273.67]}, {"symbol": "CVX", "price": 200.57, "spark": [210.08, 198.47, 196.88, 191.42, 192.81, 196.74, 200.57]}, {"symbol": "ET", "price": 19.05, "spark": [19.16, 18.72, 18.73, 18.21, 18.49, 18.68, 19.05]}, {"symbol": "ETON", "price": 74.02, "spark": [61.69, 61.85, 63.33, 67.11, 66.65, 70.35, 74.02]}, {"symbol": "FSLR", "price": 149.51, "spark": [140.74, 144.56, 143.36, 138.19, 140.54, 148.21, 149.51]}, {"symbol": "GE", "price": 339.44, "spark": [335.0, 346.19, 338.4, 329.15, 320.2, 331.85, 339.44]}, {"symbol": "GOOGL", "price": 282.49, "spark": [271.98, 268.85, 266.59, 262.57, 266.0, 279.92, 282.49]}, {"symbol": "GOOGM", "price": 42.42, "spark": [40.64, 40.38, 40.17, 39.72, 40.08, 42.08, 42.42]}, {"symbol": "GOOW", "price": 43.07, "spark": [41.48, 40.933, 40.14, 39.29, 40.028, 42.42, 43.07]}, {"symbol": "JAAA", "price": 50.59, "spark": [50.55, 50.58, 50.59, 50.6, 50.59, 50.59, 50.59]}, {"symbol": "JEPI", "price": 56.24, "spark": [55.13, 55.23, 54.75, 54.03, 54.52, 55.66, 56.24]}, {"symbol": "JEPQ", "price": 55.09, "spark": [52.21, 52.86, 52.24, 51.83, 52.74, 54.54, 55.09]}, {"symbol": "LLY", "price": 1315.0, "spark": [1369.98, 1374.86, 1363.35, 1347.48, 1331.11, 1325.0, 1315.0]}, {"symbol": "LNG", "price": 306.63, "spark": [320.84, 309.21, 314.0, 304.16, 300.97, 305.67, 306.63]}, {"symbol": "MINT", "price": 100.56, "spark": [100.46, 100.51, 100.51, 100.5, 100.53, 100.52, 100.56]}, {"symbol": "MP", "price": 35.11, "spark": [36.29, 35.23, 34.0, 33.18, 32.52, 33.2, 35.11]}, {"symbol": "MRNA", "price": 240.76, "spark": [238.7, 235.11, 227.175, 218.63, 220.83, 242.05, 240.76]}, {"symbol": "MU", "price": 806.37, "spark": [709.77, 756.75, 739.65, 743.26, 801.79, 859.81, 806.37]}, {"symbol": "NET", "price": 374.83, "spark": [330.87, 309.43, 311.54, 343.54, 348.51, 366.05, 374.83]}, {"symbol": "NVDA", "price": 141.22, "spark": [125.57, 127.53, 123.62, 119.22, 123.28, 137.77, 141.22]}, {"symbol": "PFE", "price": 25.79, "spark": [28.05, 27.82, 27.96, 26.59, 25.5, 26.01, 25.79]}, {"symbol": "QQQI", "price": 50.07, "spark": [47.57, 48.12, 47.59, 47.2, 47.52, 49.38, 50.07]}, {"symbol": "QQQY", "price": 19.24, "spark": [18.11, 18.31, 18.08, 17.94, 18.25, 18.96, 19.24]}, {"symbol": "RITM", "price": 8.31, "spark": [8.21, 8.32, 8.37, 8.09, 7.77, 8.05, 8.31]}, {"symbol": "RKLB", "price": 59.93, "spark": [56.67, 55.84, 56.92, 57.02, 53.79, 56.75, 59.93]}, {"symbol": "SPCX", "price": 154.0, "spark": [139.22, 144.76, 146.95, 149.25, 147.21, 152.41, 154.0]}, {"symbol": "SPYI", "price": 50.27, "spark": [49.03, 49.19, 48.67, 48.07, 48.08, 49.6, 50.27]}, {"symbol": "SWDSX", "price": 18.93, "spark": [19.43, 19.34, 19.18, 18.26, 18.33, 18.66, 18.93]}, {"symbol": "SWSSX", "price": 41.13, "spark": [43.06, 42.96, 42.54, 41.98, 39.9, 40.83, 41.13]}, {"symbol": "TFC", "price": 42.1, "spark": [42.93, 42.15, 41.16, 40.27, 40.81, 41.88, 42.1]}, {"symbol": "UAMY", "price": 2.17, "spark": [2.15, 2.02, 1.9, 1.89, 1.86, 1.99, 2.17]}, {"symbol": "UEC", "price": 5.7, "spark": [5.05, 5.16, 5.37, 5.17, 5.15, 5.51, 5.7]}, {"symbol": "UUUU", "price": 5.91, "spark": [5.24, 5.31, 5.46, 5.19, 5.14, 5.58, 5.91]}, {"symbol": "VI5TC", "price": 150.0797, "spark": [144.843, 145.2459, 143.5688, 141.6958, 143.353, 147.9269, 150.0797], "est": true}, {"symbol": "VLO", "price": 357.36, "spark": [345.05, 332.46, 331.09, 327.2, 333.48, 347.49, 357.36]}, {"symbol": "VRTX", "price": 524.96, "spark": [524.58, 521.38, 529.5, 519.85, 516.94, 528.35, 524.96]}, {"symbol": "VTTHX", "price": 28.71, "spark": [28.31, 28.36, 28.19, 27.97, 28.1, 28.54, 28.71]}, {"symbol": "XOM", "price": 154.31, "spark": [161.01, 152.54, 151.23, 146.63, 146.9, 150.13, 154.31]}]}, "weekInBrief": [{"headline": "Anthropic closes above $2 trillion for the first time ahead of Nasdaq-100 entry", "body": "Anthropic shares jumped 12.8% Friday to a record $155.07, lifting its market value to about $2.07 trillion on shares outstanding — only the eighth US company ever to close above $2 trillion, about a month after going public at a $1.1 trillion valuation. The stock joins the Nasdaq-100 before Monday's open, forcing index-tracking funds to buy. (Dow Jones Market Data; MarketWatch)", "stamp": "Dec 18, 2026", "url": "https://www.morningstar.com/news/marketwatch/20261218392/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion"}, {"headline": "CBO lifts growth forecast to 2.6% for 2026 on AI investment and consumer spending", "body": "The Congressional Budget Office on Friday raised projected real GDP growth to 2.6% in 2026, from 2.2% in February, with 2.2% in both 2027 and 2028, crediting robust consumer spending and AI-related investment in data centers, power infrastructure, equipment and software. CBO also sees higher inflation and interest rates than in February, and flags AI's economic impact and the Iran conflict as the big uncertainties. (Congressional Budget Office)", "stamp": "Dec 18, 2026", "url": "https://www.cbo.gov/publication/63032"}, {"headline": "Amazon reportedly plans 12 small nuclear reactors at Vistra's Beaver Valley plant", "body": "Regulatory filings reported Saturday show Amazon weighing up to 12 X-energy Xe-100 small modular reactors, about 960 megawatts, at Vistra's Beaver Valley nuclear plant in Pennsylvania, plus a 20-year deal to buy power from the site's existing 1,800 megawatts. None of the companies confirmed the plan and no timeline was disclosed, so for now it is a documented proposal, not a contract. (Bloomberg; POWER)", "stamp": "Dec 19, 2026", "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"}, {"headline": "High fuel costs eat into Houston's city budget, with a domino effect on roads and bridges", "body": "Houston's roughly 13,000 municipal vehicles mostly still run on gasoline or diesel, and the fleet department is covering fuel overages from other budget areas as prices stay above last year — regular gasoline about 50 cents a gallon higher and diesel about $1.50 higher, per AAA. METRO has been partly shielded by shifting buses to compressed natural gas, while pricier diesel also raises road and bridge material costs. (NPR)", "stamp": "Dec 19, 2026", "url": "https://www.islapublic.org/2026-12-19/high-fuel-costs-are-eating-into-city-budgets-which-has-a-domino-effect"}], "space": [{"tag": "Space", "headline": "Starship Flight 16 launch day: window opens 3:00 PM Central at Starbase", "body": "Launch day is here: the 75-minute Flight 16 window opens at 3:00 p.m. Central today from Pad 2, with Ship 43 carrying 24 Starlink V3 satellites atop Booster 23 and tower catches planned for both stages, the ship's attempt coming about 22.5 hours after liftoff. Boca Chica Beach closes at 10:30 a.m., forecasters call for cloudy skies with a chance of showers and patchy fog, and backup attempts are set for Dec. 21 and 22. (SpaceX; NASASpaceflight)", "url": "https://thespaceroad.com/articles/is-starship-flight-16-ready/"}, {"tag": "Space", "headline": "A stepping stone to amino acids turns up in Titan's atmosphere", "body": "Astronomers using ALMA have definitively detected methanimine in Titan's atmosphere, at 0.1 to 1 part per billion in the mesosphere — the first stable imine found there and a possible precursor on chemical routes to glycine, the simplest amino acid, and adenine, a DNA base. No amino acid or sign of life was detected; the result, published Dec. 14 in The Astrophysical Journal Letters, sharpens models of Titan's prebiotic chemistry ahead of the Dragonfly mission in the 2030s. (National Radio Astronomy Observatory)", "url": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/"}, {"tag": "Science", "headline": "100 new gravitational-wave signals bring the catalog to nearly 500", "body": "The LIGO-Virgo-KAGRA collaboration has released GWTC-6.0, adding 100 newly confirmed events from the final part of its fourth observing run and bringing total detections since 2015 to 490. Among them are black holes around 100 solar masses or more, two mergers with negative effective spin, one of the clearest signals ever recorded, and the most precisely localized source yet, within three square degrees of sky. (LIGO Caltech)", "url": "https://www.ligo.caltech.edu/MIT/news/ligo20261216"}, {"tag": "Science", "headline": "A battery you swallow like spaghetti could power implants for a day", "body": "Fudan University researchers report in Science a thin, flexible 'battery noodle' of zinc and gold in gelatin and alginate that is swallowed, plugs magnetically into a device in the digestive tract, powers it for about a day, then breaks down. In rats, mice and pigs a daily noodle powered devices treating reflux and slow stomach emptying and even paced a heart from the esophagus; human trials have not begun and daily zinc intake is a concern. (Science)", "url": "https://www.cedx.org/news/wire/894f0f650e81bfc8"}], "weather": [{"name": "Houston Winter Condo", "detail": "ZIP 77056", "conditions": "Mostly Cloudy", "tempF": 57, "icon": "clouds", "extra": "Humidity 88% · Wind ESE 9 mph", "alerts": "", "today": "Chance rain showers, high 65°F", "tonight": "Chance rain showers then patchy fog, low 58°F", "tomorrow": "Chance rain showers, high 71°F"}, {"name": "Seiver Ranch — Plains, MT", "detail": "", "conditions": "Snow", "tempF": 31, "icon": "snow", "extra": "Humidity 100% · Wind calm", "alerts": "Winter Storm Warning until Mon 5:00 AM MST", "today": "Snow, high 33°F", "tonight": "Chance freezing rain, low 28°F", "tomorrow": "Light snow likely, high 34°F"}, {"name": "Seiver Slough — Rugby, ND", "detail": "", "conditions": "Mostly Sunny", "tempF": 18, "icon": "sun", "extra": "Humidity 86% · Wind W 10 mph", "alerts": "", "today": "Mostly sunny, high 32°F", "tonight": "Mostly cloudy, low 19°F", "tomorrow": "Cloudy, high 32°F"}, {"name": "Seiver Lodge — L’Anse, MI", "detail": "", "conditions": "Clear", "tempF": 28, "icon": "sun", "extra": "Humidity 69% · Wind W 14 mph", "alerts": "", "today": "Mostly sunny, high 36°F", "tonight": "Mostly cloudy, low 26°F", "tomorrow": "Partly sunny, high 34°F"}], "apod": {"credit": "Aaron Wilhelm — NASA Astronomy Picture of the Day", "date": "December 20, 2026", "explanation": "Does the Sun always set in the same direction? No — this composite shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, camera facing west with north to the right. The Sun sets furthest south of west on the December solstice and furthest north of west on the June solstice; tomorrow is the December solstice, the Northern Hemisphere's day of least sunlight, after which daylight hours increase every day until June.", "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip", "pageUrl": "https://apod.nasa.gov/apod/ap261220.html", "title": "Solstice: A Year of California Sunsets"}, "aqiMap": {"image": "aqi-map.jpg", "stamp": "Sun Dec 20, 2026, 7:00 AM CT", "credit": "AQI & wind data: Open-Meteo (CAMS / NOAA)"}, "accrualPick": {"asOf": "Sun Dec 20, 2026, 8:00 AM CT", "picks": [{"broker": "Schwab", "symbol": "PFE", "price": "$25.79", "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.", "secondary": {"symbol": "ET", "price": "$19.05", "reason": "ET at $19.05 sits 4.6% off its 90-day low with a Relative Strength Index of 49.5, 2.3% below its 50-day average and 3.8% below its 200-day average, carrying a 7.3% dividend yield — a steadier income setup, less washed out than the primary."}}, {"broker": "eTrade", "symbol": "PFE", "price": "$25.79", "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.", "secondary": {"symbol": "ET", "price": "$19.05", "reason": "ET at $19.05 sits 4.6% off its 90-day low with a Relative Strength Index of 49.5, 2.3% below its 50-day average and 3.8% below its 200-day average, carrying a 7.3% dividend yield — a steadier income setup, less washed out than the primary."}}, {"broker": "Merrill Lynch", "symbol": "PFE", "price": "$25.79", "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.", "secondary": {"symbol": "GOOGL", "price": "$282.49", "reason": "GOOGL at $282.49 sits 7.6% off its 90-day low with a Relative Strength Index of 49.4, 5.0% below its 50-day average and 15.5% below its 200-day average; its 0.3% dividend yield is thin, so it ranks on setup rather than income."}}]}, "yieldCurve": {"asOf": "Fri, Dec 18, 2026", "points": [{"label": "1 Mo", "months": 1, "schwab": 4.543, "etrade": null, "treasury": 4.31, "predicted": 4.35}, {"label": "3 Mo", "months": 3, "schwab": 4.525, "etrade": 4.45, "treasury": 4.42, "predicted": 4.29}, {"label": "6 Mo", "months": 6, "schwab": 4.704, "etrade": 4.5, "treasury": 4.61, "predicted": 4.48}, {"label": "9 Mo", "months": 9, "schwab": 4.828, "etrade": 4.779, "treasury": 4.68, "interp": true, "predicted": 4.53}, {"label": "1 Yr", "months": 12, "schwab": 4.85, "etrade": 4.833, "treasury": 4.74, "predicted": 4.62}, {"label": "18 Mo", "months": 18, "schwab": 4.95, "etrade": null, "treasury": 4.78, "interp": true, "predicted": 4.67}, {"label": "2 Yr", "months": 24, "schwab": 5.0, "etrade": 4.939, "treasury": 4.81, "predicted": 4.71}, {"label": "3 Yr", "months": 36, "schwab": 5.1, "etrade": 5.1, "treasury": 4.82, "predicted": 4.7}, {"label": "4 Yr", "months": 48, "schwab": 5.15, "etrade": null, "treasury": 4.82, "interp": true, "predicted": 4.7}, {"label": "5 Yr", "months": 60, "schwab": 5.15, "etrade": 5.237, "treasury": 4.82, "predicted": 4.7}, {"label": "10 Yr", "months": 120, "schwab": 5.25, "etrade": 5.325, "treasury": 4.98, "predicted": 4.88}], "forwards": [{"label": "3→5 yr", "cd": 5.23, "treasury": 4.82}, {"label": "5→10 yr", "cd": 5.35, "treasury": 5.14}], "observations": 5, "predErrMaePrev": 9.1, "maeHistory": [3.6, 5.7, 9.1, 10.4]}, "crossword": {"grid": ["###SILVER#####", "####S#########", "####OXYGEN##P#", "#N##T###L###R#", "#I##O##NEUTRON", "#COPPER#C###T#", "#K##E###T###O#", "NEON#HYDROGEN#", "#L##B###O#O###", "###CARBON#LEAD", "####S#####D###", "###XENON######"], "entries": [{"word": "SILVER", "row": 0, "col": 3, "dir": "A", "clue": "Element 47, the shiny metal of coins and mirrors"}, {"word": "ISOTOPE", "row": 0, "col": 4, "dir": "D", "clue": "Same element, different neutron count"}, {"word": "OXYGEN", "row": 2, "col": 4, "dir": "A", "clue": "Element 8, about a fifth of the air"}, {"word": "PROTON", "row": 2, "col": 12, "dir": "D", "clue": "Positively charged particle in the nucleus"}, {"word": "NICKEL", "row": 3, "col": 1, "dir": "D", "clue": "Element 28, namesake of the five-cent coin"}, {"word": "NEUTRON", "row": 4, "col": 7, "dir": "A", "clue": "Neutral particle that steadies the nucleus"}, {"word": "COPPER", "row": 5, "col": 1, "dir": "A", "clue": "Element 29, the wiring metal"}, {"word": "ELECTRON", "row": 2, "col": 8, "dir": "D", "clue": "Negatively charged particle in the shell"}, {"word": "NEON", "row": 7, "col": 0, "dir": "A", "clue": "Element 10, the sign-maker's gas"}, {"word": "HYDROGEN", "row": 7, "col": 5, "dir": "A", "clue": "Element 1, lightest of all"}, {"word": "GOLD", "row": 7, "col": 10, "dir": "D", "clue": "Element 79, the eternal safe haven"}, {"word": "BASE", "row": 8, "col": 4, "dir": "D", "clue": "Alkali, opposite of an acid"}, {"word": "CARBON", "row": 9, "col": 3, "dir": "A", "clue": "Element 6, backbone of organic chemistry"}, {"word": "LEAD", "row": 9, "col": 10, "dir": "A", "clue": "Element 82, dense and dull gray"}, {"word": "XENON", "row": 11, "col": 3, "dir": "A", "clue": "Element 54, a noble gas for lamps"}], "theme": "PERIODIC TABLE"}, "edition": "weekend", "weekendStories": [{"tag": "Houston", "headline": "West Houston gas giveaway pairs $12,000 in free fuel with a toy drive", "body": "Shaquill and Shauntrell Griffin joined Council Member Edward Pollard on Saturday at a Westheimer gas station to give away about $12,000 in gasoline, up to $50 per driver, alongside a toy drive and Christmas tree giveaway. Organizers hope to make the gas giveaway an annual tradition and expand the tree giveaway next year.", "source": "We Are Houston", "url": "https://wehouston.org/news/2026/12/19/griffin-pollard-gas-giveaway-west-houston"}, {"tag": "Houston", "headline": "Holiday Experience brings free toys, food and gifts to 300-plus Houston children", "body": "Social Good in Action hosted its 12th Annual Holiday Experience on Saturday, a free event providing toys, food and gifts to more than 300 children and families, backed by sponsors including Walmart, Amazon, H-E-B and PNC. The Houston nonprofit, founded in 2009 by an Aldine ISD educator, accepted donations through Friday.", "source": "Social Good in Action", "url": "https://sgiausa.org/2026/12/06/social-good-in-action-hosts-12th-annual-holiday-experience-free-toys-food-and-gifts-for-300-houston-children/"}, {"tag": "Plains, MT", "headline": "Plains veterans retire 134 worn flags in annual Pearl Harbor Day ceremony", "body": "Veterans from Horse Plains VFW Post 3596 gathered Dec. 7 at the Plains VFW building for the post's annual flag retirement ceremony, honorably retiring 134 worn or damaged flags, including 120 American flags, two 13-star Betsy Ross flags, three POW/MIA flags and six Montana state flags. Nine veterans took part, new commander Tracy Muse read opening remarks, and Greg Davis performed taps.", "source": "Valley Press / Mineral Independent", "url": "https://vp-mi.com/news/2026/dec/16/local-veterans-honor-national-symbol-at-flag-retirement-ceremony/"}, {"tag": "North Dakota", "headline": "Sober Ride vouchers help North Dakotans get home safely through the holidays", "body": "ND Sober Ride is offering $10 ride vouchers through Lyft and Uber from Dec. 19 through Jan. 2, or while codes last, as part of the state's holiday safe-driving push. The transportation department announced the vouchers Dec. 16, alongside extra patrols running into late January.", "source": "North Dakota DOT", "url": "https://www.dot.nd.gov/news?trk=organization_guest_main-feed-card-text&page=0"}, {"tag": "L'Anse, MI", "headline": "Baraga County moves toward a first-responder training conference", "body": "The Baraga County Board of Commissioners took up a proposal at its Dec. 14 meeting in L'Anse to form a planning committee for a one-day regional conference on autism response, mental-health crisis response and first-responder wellness. The plan includes developing a budget and pursuing funding for the training.", "source": "Citizen Portal", "url": "https://citizenportal.ai/articles/12961059/michigan/baraga-county/baraga-county-seeks-planning-approval-for-first-responder-training-conference"}, {"tag": "Good News", "headline": "MacKenzie Scott gives $1.075 billion to fight hunger across the United States", "body": "Feeding America announced Dec. 15 that MacKenzie Scott gave $1 billion in unrestricted funds to be spread across every eligible partner food bank in its network — more than 250 food banks and some 60,000 pantries and meal programs — plus $75 million for the national organization. It is the largest gift in Feeding America's history and Scott's largest publicly disclosed donation.", "source": "Feeding America", "url": "https://www.billionaires.africa/2026/12/16/american-billionaire-mackenzie-scott-gives-1-075-billion-to-us-food-bank-network/"}, {"tag": "Animals", "headline": "Crater Lake's rare Mazama newts bred in human care for the first time", "body": "Oregon Zoo's conservation lab achieved the first successful captive breeding of the Mazama newt in 2026, an amphibian found only in Crater Lake and threatened by introduced crayfish and fish; 26 juveniles were reported developing in captivity in November. The goal is to release offspring back into the lake, even as federal protection is proposed for the species.", "source": "Oregon Zoo", "url": "https://3minuteread.com/news/5c043149-72fc-4008-9494-cfec78fc7c18"}, {"tag": "Animals", "headline": "A coyote makes the first full crossing of the world's largest wildlife bridge", "body": "Cameras documented a coyote traveling across both structures of the Wallis Annenberg Wildlife Crossing on Dec. 9, the first recorded complete journey over the 10-lane Highway 101 bridge that opened Dec. 2 in Agoura Hills. The $114 million crossing reconnects the Santa Monica Mountains with wild lands to the north for mountain lions and other wildlife.", "source": "National Park Service", "url": "https://news.jynxstudios.com/science/wallis-annenberg-wildlife-crossing-highway-101-opens/"}], "comic": {"title": "Self-Description", "image": "https://imgs.xkcd.com/comics/self_description.png", "alt": "The contents of any one panel are dependent on the contents of every panel including itself. The graph of panel dependencies is complete and bidirectional, and each node has a loop. The mouseover text has two hundred and forty-two characters.", "url": "https://xkcd.com/688/", "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com", "note": "The contents of any one panel are dependent on the contents of every panel including itself. The graph of panel dependencies is complete and bidirectional, and each node has a loop. The mouseover text has two hundred and forty-two characters."}, "aiModels": [{"model": "Nemotron 3.5 Bolt 74B", "maker": "NVIDIA", "fav": true, "score": 8.4, "context": "Up to 256K", "release": "2026-10-15", "license": "OpenMDW-1.1", "hw": "NVIDIA GPU (Spark-class)", "run": "llama.cpp (GGUF) / vLLM", "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB", "size": "74B (9B active) · ~24GB", "speed": "~84"}, {"model": "Muse Glimmer 1.5", "maker": "Meta", "size": "29.6B dense · ~22GB (INT4/NVFP4)", "score": 8.2, "speed": "—", "context": "Up to 1M (4-bit KV)", "release": "2026-12-18", "license": "Apache 2.0", "hw": "GPU / unified memory, 32GB+ class", "run": "llama.cpp / vLLM / SGLang / muse-inference", "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model — Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.", "url": "https://research.meta.ai/blog/muse-glimmer-1-5"}, {"model": "Inkling 2 Mini", "maker": "Thinking Machines Lab", "score": 8.1, "context": "Up to 1M (advertised)", "release": "2026-11-20", "license": "Apache 2.0", "hw": "GPU / unified memory, 32GB+ class", "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch", "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "size": "26.4B (3.4B active) · ~20GB", "speed": "~40–76"}, {"model": "Nemotron 3 Super 120B", "maker": "NVIDIA", "size": "120B (12B active) · ~80GB NVFP4", "score": 7.8, "context": "Up to 1M (256K default)", "release": "2026-03-11", "license": "NVIDIA Nemotron Open Model License", "hw": "NVIDIA GPU — DGX Spark documented", "run": "vLLM / SGLang (WSL2 on Windows); community GGUF", "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", "speed": "~33"}, {"model": "gpt-oss-120b", "maker": "OpenAI", "size": "117B (5.1B active) · ~65GB", "score": 7.4, "context": "128K", "release": "2025-08-05", "license": "Apache 2.0", "hw": "GPU / unified memory, 80GB class", "run": "Ollama / LM Studio / vLLM", "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.", "url": "https://huggingface.co/openai/gpt-oss-120b", "speed": "~60"}], "aiHardware": [{"box": "Surface RTX Spark Dev Box", "maker": "Microsoft", "fav": true, "score": 8.6, "chip": "NVIDIA N1X (RTX Spark)", "memory": "128GB unified", "bandwidth": "~300 GB/s", "storage": "2TB Gen5 NVMe", "os": "Windows 11 Pro", "price": "$5,999", "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."}, {"box": "Framework Desktop 192GB", "maker": "Framework", "score": 7.9, "chip": "AMD Ryzen AI Max+ PRO 495", "memory": "192GB unified", "bandwidth": "~273 GB/s", "storage": "Configurable", "os": "Windows 11 (DIY install)", "price": "$6,799 DIY", "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."}, {"box": "Creator Edition Desktop", "maker": "Dell", "score": 7.6, "chip": "NVIDIA N1X (RTX Spark)", "memory": "128GB unified", "bandwidth": "~300 GB/s", "storage": "2TB", "os": "Windows 11 Pro", "price": "$7,590", "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box — a support hedge, not a capability gain.", "url": "https://www.dell.com/en-us/shop/desktop-computers/sr/desktops"}, {"box": "AI Workstation 300", "maker": "Corsair", "score": 7.0, "chip": "AMD Ryzen AI Max+ 395", "memory": "128GB (96GB to GPU)", "bandwidth": "256 GB/s", "storage": "1TB", "os": "Windows 11 Home", "price": "$3,999.99", "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 19 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."}], "readiness": {"score": 77, "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A new US open model narrowed the brain gap this week — projected to be at 100% around Q4-2028", "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · the benchmark bar still stands well above every US candidate at runnable effort · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on", "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, plus fast storage for SSD-mapped tables. Buying today's stack instead (~$7,759: Dev Box $5,999 + 4TB Gen5 SSD upgrade $1,359.99 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.", "mission": {"phase": "Phase 1 — Watch & benchmark", "triggerDate": "2027-12-01", "day1Date": "2028-01-01", "fullReady": "Q4 2028", "milestones": [{"date": "Now", "label": "Benchmark US open models", "state": "active"}, {"date": "Dec 1, 2027", "label": "Buy the box + storage", "state": "upcoming"}, {"date": "Dec 2027", "label": "Build month", "state": "upcoming"}, {"date": "Jan 1, 2028", "label": "Aisha Local Day 1", "state": "upcoming"}, {"date": "Jan 2028", "label": "Parallel run", "state": "upcoming"}, {"date": "Q4 2028", "label": "100% readiness target", "state": "upcoming"}], "lanes": [{"label": "Brain", "score": 65, "status": "Narrowing — Glimmer 1.5 landed Dec 18"}, {"label": "Box", "score": 84, "status": "Exists today; price/memory still improving"}, {"label": "Harness", "score": 88, "status": "Mostly off-the-shelf engineering"}, {"label": "Build plan", "score": 76, "status": "Pieces chosen; assembly waits for Dec 2027"}], "moved": ["Meta Muse Glimmer 1.5 released Dec 18: Apache 2.0, 1M context in 32GB, bundled draft model — new No. 2 brain, still under the benchmark bar", "Dell Creator Edition Desktop priced at $7,590 — second US Windows box on the frontrunner's silicon", "4TB Gen5 SSD upgrade priced into THE BUILD at $1,359.99 (Samsung 9100 PRO; shortage pricing, re-priced at the Dec 2027 buy)"], "next": ["A US open model closing the agent-benchmark gap at runnable effort", "A >128GB or cheaper Windows mini-class box", "Hands-on Windows serving proof for the favorite stack"], "benchmark": {"label": "Bar to clear — DeepSeek-V4.1-Flash-1214", "score": "61.1 Max / ~51 High", "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."}}}, "buildStack": {"pieces": [{"piece": "Hardware", "pick": "Surface RTX Spark Dev Box (Microsoft)", "status": "★ Frontrunner — watching price", "cost": "$5,999"}, {"piece": "Fast storage", "pick": "Samsung 9100 PRO 4TB PCIe Gen5 NVMe (upgrade)", "status": "SSD-mapped tables · single-slot fit unconfirmed · recheck Dec 2027 box", "cost": "$1,359.99"}, {"piece": "Operating system", "pick": "Windows 11 Pro", "status": "Comes with the box", "cost": "Included"}, {"piece": "Brain, always-on", "pick": "Nemotron 3.5 Bolt 74B", "status": "Running favorite", "cost": "$0"}, {"piece": "Brain, deep think", "pick": "Nemotron 3 Super 120B", "status": "Chosen", "cost": "$0"}, {"piece": "Model serving", "pick": "Ollama to start, llama.cpp beneath", "status": "Learning route", "cost": "$0"}, {"piece": "Math engine", "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP", "status": "Confirmed Nov 24, 2026", "cost": "~$400 once"}, {"piece": "Agent harness", "pick": "OpenClaw / Hermes class", "status": "To build & learn", "cost": "$0"}, {"piece": "Memory", "pick": "Local files + local search", "status": "To build", "cost": "$0"}, {"piece": "Safeguards", "pick": "Approval gates + sandboxed tools", "status": "To build", "cost": "$0"}], "footer": "Known total: ~$7,759 one-time. Subscriptions: $0. Tokens: $0."}, "deepDive": {"title": "P vs NP: Is Checking an Answer Really Easier Than Finding One?", "paragraphs": ["It is the most famous question in computer science, and it can be stated in one sentence: if a problem's answer can be checked quickly, can the answer also be found quickly? Sudoku is the everyday version. Hand someone a completed grid and verifying it takes seconds — every row, column and box contains the digits one through nine. Finding that grid from a hard starting puzzle can take far longer, and nobody knows a method that is guaranteed to finish quickly for every puzzle of every size. P versus NP asks whether that gap between checking and finding is real, or merely a failure of imagination that five decades of clever people have not yet seen through.", "The letters name two classes of yes-or-no problems. P is the class that a computer can solve in polynomial time, meaning the running time grows like some power of the input size — n squared, n cubed, and so on — rather than exploding exponentially. Sorting a list, finding a shortest path in a road network, and multiplying large numbers all live in P. NP is the class whose yes answers come with a certificate that can be checked in polynomial time. The completed Sudoku grid is a certificate. So is a route through a set of cities shorter than a stated distance, or a set of numbers that sum to a target. Every problem in P is automatically in NP, because a machine that can solve a problem can certainly check a proposed answer by solving it. The question is whether NP contains anything beyond P.", "Stephen Cook posed the question precisely in 1971, and Leonid Levin arrived at the same ideas independently in the Soviet Union. Cook's deeper contribution was the notion of NP-completeness. He showed that one particular problem, Boolean satisfiability — deciding whether a logical formula can be made true by assigning true and false to its variables — is as hard as every problem in NP, in the sense that any NP problem can be translated into it efficiently. A fast algorithm for satisfiability would therefore be a fast algorithm for everything in NP. A year later Richard Karp showed that 21 classic combinatorial problems share this property, and the catalog of NP-complete problems has since grown to many thousands: traveling salesman, graph coloring, knapsack, scheduling, protein folding in simplified models, and much of the machinery of logistics and chip design.", "That universality is what makes the problem both tantalizing and forbidding. To prove P equals NP, it would suffice to exhibit one fast algorithm for one NP-complete problem. To prove they differ, one must show that every conceivable algorithm for, say, satisfiability fails to be fast on some inputs — a statement about all possible programs, including ones nobody has thought of. Most complexity theorists believe the classes differ; a widely cited 2019 poll found roughly 80 percent expecting P not equal to NP. But belief is not proof, and the history of mathematics warns against confusing the two. In 2000 the Clay Mathematics Institute named P versus NP one of its seven Millennium Prize Problems, with a million dollars for a correct proof in either direction. It remains unclaimed.", "The stakes are usually described through cryptography, and rightly. Modern public-key encryption rests on problems that are easy to check and believed hard to solve: given two large primes, multiplying them is trivial, but factoring their product back apart is, as far as anyone knows, infeasible at cryptographic sizes. If P equaled NP with a practical algorithm, that asymmetry would collapse, and with it much of the security of banking, messaging and digital signatures. The same collapse would, however, cut the other way for science and engineering. Protein structure prediction, optimal circuit layout, weather-model optimization and the search for mathematical proofs themselves are all, in suitable formulations, NP-style searches. A world with P equal to NP would be a world where finding is as easy as checking — where, as some theorists put it, every problem whose solution can be recognized can also be solved, and creative search becomes routine.", "There are important caveats before anyone panics or celebrates. Polynomial time is a mathematical idealization, not a guarantee of practical speed: an algorithm running in time n to the hundredth power is polynomial and utterly useless. A proof that P equals NP might come with no usable algorithm at all, or one whose constants make it slower than brute force for every input anyone cares about. Conversely, P not equal to NP would not by itself certify that any particular cryptosystem is safe, because NP-completeness is a worst-case notion, while cryptography needs hardness on typical, randomly generated instances. Factoring, notably, is not known to be NP-complete; it sits in a curious middle ground, and a quantum computer running Shor's algorithm would factor efficiently regardless of how P versus NP turns out.", "Why has the problem resisted solution for more than fifty years? Part of the answer is that the obvious proof techniques have been shown, one by one, to be incapable of settling it. In the 1970s, relativization results showed that arguments treating computation as a black box cannot separate P from NP, because there are oracles — hypothetical helper devices — relative to which the classes are equal, and others relative to which they differ. In the 1980s and 1990s, natural proofs showed that a broad family of circuit lower-bound arguments, if they worked, would also break pseudorandom generators that cryptographers believe exist. In the 2000s, algebrization ruled out another large class of techniques. Each barrier result is a kind of map of dead ends: any successful proof must use ideas that evade all three.", "Progress has come instead from the sides. Researchers have proved separations in restricted models of computation, shown that certain algorithms cannot beat known bounds, and developed the theory of average-case complexity, approximation algorithms that guarantee near-optimal answers, and parameterized algorithms that are fast when some aspect of the input is small. Industry, meanwhile, does not wait for the theorem. SAT solvers now dispatch industrial instances with millions of variables by exploiting structure that worst-case theory ignores, and the same is true of modern optimization software. The practical lesson of NP-completeness turned out to be not despair but triage: recognizing a problem as NP-complete tells an engineer to stop hunting for a perfect general algorithm and start hunting for structure, approximation, or heuristics that work on the instances that actually arise.", "The problem also sits inside a larger landscape of unanswered questions about computation. It is known that P is contained in NP, NP in PSPACE, and PSPACE in EXP, and at least one of those inclusions must be strict, but nobody knows which. Ladner's theorem says that if P differs from NP, then NP contains problems that are neither in P nor NP-complete — a whole intermediate continent whose most famous suspected resident is graph isomorphism. There is even the possibility, considered seriously by some logicians, that P versus NP is independent of the standard axioms of mathematics, provable neither way within them, though that would itself be a profound result with strange consequences for the existence of fast algorithms.", "Artificial intelligence has lately given the old question a new accent. Machine-learning systems are, in effect, heuristic search engines over enormous spaces of candidate answers, and formal proof assistants such as Lean have turned verification into a mechanical act: a proof either checks or it does not. That combination — generate candidates freely, verify them rigorously — is exactly the NP pattern, industrialized. It does not solve P versus NP, because the generators come with no guarantee of speed or success on hard instances. But it has shifted the practical frontier of what can be found by search, and it has sharpened the theoretical question of what, precisely, the remaining hardness consists in.", "Concrete numbers show why the distinction matters. Consider the traveling salesman problem with just 20 cities. The number of possible round trips is about 6 times 10 to the 16th power; a computer checking a billion routes per second would need roughly two years to try them all. Add ten more cities and the count multiplies by a factor of about 100 billion. Yet verifying any single proposed route is trivial: add up 20 distances and compare with the target. Clever algorithms do far better than brute force — dynamic programming solves 20 cities easily, and modern solvers have found provably optimal tours through tens of thousands of cities by pruning the search with mathematical bounds. But every known exact method still grows exponentially in the worst case, and the gap between 30 cities and 300 remains a chasm that no one has bridged in general.", "NP-completeness also explains a pattern that puzzles newcomers: problems that look unrelated turn out to be the same problem in disguise. Scheduling exams so that no student has two at once, coloring a map so adjacent regions differ, packing boxes into trucks, and deciding whether a set of clauses can all be satisfied are, computationally, one problem wearing different clothes. Karp's 1972 paper made this vivid by chaining reductions from satisfiability through clique, vertex cover, Hamiltonian cycle and a dozen more. Each reduction is a translation manual: solve one, and you have solved all. That is why a single fast algorithm would cascade through logistics, design automation, bioinformatics and artificial intelligence at once — and why fifty years of failure across so many different-looking problems is itself evidence, though not proof, that no such algorithm exists.", "The quantum chapter deserves its own paragraph, because it is often confused with this one. Quantum computers are not known to solve NP-complete problems quickly; the class of problems they solve efficiently, BQP, is believed to sit strictly between P and NP, containing factoring and quantum simulation but not satisfiability. Grover's algorithm speeds up unstructured search only quadratically, turning an exponential search into a somewhat smaller exponential search. So even a flawless, large-scale quantum computer would leave P versus NP exactly where it found it, while still breaking RSA encryption through Shor's algorithm. The two threats to cryptography are different in kind: one is a new machine, the other would be a new theorem about all machines.", "There is a human story here as well. Cook was a young professor at the University of Toronto when he presented his result in 1971; Levin, working in Moscow, published his version in 1973, in a mathematical culture where the same ideas had grown from different roots. The problem's fame spread through Garey and Johnson's 1979 book Computers and Intractability, which taught a generation of engineers to recognize NP-completeness on sight. Claimed proofs arrive regularly and collapse under scrutiny; a much-discussed 2010 attempt by Vinay Deolalikar, initially taken seriously by some experts, was found to contain gaps within weeks. The community's skepticism is not snobbery. It is the accumulated experience that this problem has humbled every straightforward approach, and that any real solution will likely arrive with new mathematics attached.", "So the honest summary, as of this Sunday, is short. Nobody has found a fast algorithm for any NP-complete problem, and nobody has proved that none exists. The million dollars sits unclaimed, the cryptographers proceed on the assumption that finding is harder than checking, and the engineers proceed by exploiting structure wherever they can find it. P versus NP endures because it asks something deep about the nature of problem-solving itself: whether the flash of recognizing a right answer is fundamentally easier than the labor of producing one. Until someone proves otherwise, the evidence of fifty years says that it is.", "A final thought on why the question grips people outside computer science. Checking is the posture of the critic, the editor, the referee and the auditor; finding is the posture of the author, the inventor and the explorer. P versus NP asks whether, at the deepest level of formal problem-solving, those two postures are really different in power, or whether every act of recognition secretly contains a method of creation. Mathematics has surprised us before — non-Euclidean geometry, incompleteness, the undecidability of the halting problem all overturned comfortable intuitions. Until a proof arrives, the working assumption of the digital world is that creation is harder, and that assumption, encoded in every password and padlock icon, is doing a great deal of quiet work."], "sources": [{"label": "Clay Mathematics Institute — P vs NP", "url": "https://www.claymath.org/millennium/p-vs-np/"}, {"label": "P versus NP problem — overview", "url": "https://en.wikipedia.org/wiki/P_=_NP_problem"}, {"label": "P versus NP problem — Algorithm notes", "url": "https://algorithm.tamnd.com/p-versus-np-problem/"}, {"label": "P versus NP Explained", "url": "https://pictorx.com/about-p-versus-np"}]}}
+{
+ "version": 314,
+ "asOf": "Sun Dec 20, 2026, 5:06 PM CT",
+ "breaking": [
+  {
+   "tag": "World",
+   "headline": "Ukraine says new strikes have fully halted transport across the Crimean Bridge",
+   "fact": "Kyiv's General Staff said Sunday a multi-stage operation landed more than 20 strikes on the Kerch Bridge's railway section, damaging an arch, a support pillar, a structural joint and tracks, and that all transport links to occupied Crimea are now completely halted. Russia had not publicly commented on Sunday's strikes. (Reuters)",
+   "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+  },
+  {
+   "tag": "US",
+   "headline": "Senate approves short-term FISA Section 702 extension 73-25, sending it to the president",
+   "fact": "The Senate early Sunday gave final congressional approval to extending the warrantless foreign-surveillance authority through June 17, 2027, after the House passed it 333-88 on Wednesday. The bill adds no new warrant requirement for searches involving Americans' communications and conditions the extension on releasing a classified surveillance-court ruling within 45 days. (Associated Press)",
+   "url": "https://www.wvlt.tv/2026/12/20/us-spy-powers-set-temporary-extension-congress-gives-final-approval/"
+  },
+  {
+   "tag": "World",
+   "headline": "China signals a more proactive fiscal policy for 2027, without naming a deficit target",
+   "fact": "Senior economic policymaker Han Wenxiu told a Beijing forum Sunday that China will keep necessary spending intensity, set appropriate deficit and debt levels, and support key sectors next year, while calling moderate price rises and orderly yuan appreciation positives. The hard numbers are not expected until the National People's Congress in March, and Monday brings the loan prime rate decision, widely expected to hold at 3.0% and 3.5%. (CCTV via state media)",
+   "url": "https://www.financialmarkets.com/article/china-signals-a-more-generous-2027-budget-but-leaves-the-deficit-target-unstated"
+  }
+ ],
+ "markets": [
+  {
+   "label": "S&P 500",
+   "value": "7,301.33",
+   "change": "+104.73",
+   "pct": "+1.46%",
+   "dir": "up",
+   "spark": [
+    7376.86,
+    7549.94,
+    7520.93,
+    7619.38,
+    7592.4,
+    7561.67,
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17,
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6,
+    7301.33
+   ]
+  },
+  {
+   "label": "NASDAQ",
+   "value": "24,888.18",
+   "change": "+468.00",
+   "pct": "+1.92%",
+   "dir": "up",
+   "spark": [
+    24579.43,
+    25253.14,
+    25065.87,
+    25466.19,
+    25366.09,
+    25136.27,
+    24509.76,
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.21,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43,
+    23448.5,
+    24420.18,
+    24888.18
+   ]
+  },
+  {
+   "label": "Dow Jones",
+   "value": "49,574.63",
+   "change": "+600.84",
+   "pct": "+1.23%",
+   "dir": "up",
+   "spark": [
+    51285.73,
+    52389.75,
+    52231.89,
+    52486.49,
+    52297.09,
+    52347.55,
+    51608.17,
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50774.94,
+    50823.73,
+    50935.33,
+    51257.32,
+    51156.87,
+    50760.79,
+    50420.61,
+    50738.8,
+    50735.17,
+    49148.59,
+    48993.88,
+    48499.55,
+    47713.51,
+    47916.42,
+    48973.79,
+    49574.63
+   ]
+  },
+  {
+   "label": "VIX",
+   "value": "17.39",
+   "change": "-2.99",
+   "pct": "-14.67%",
+   "dir": "down",
+   "spark": [
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25,
+    24.61,
+    25.4,
+    23.77,
+    20.38,
+    17.39
+   ]
+  },
+  {
+   "label": "10-Yr Treasury",
+   "value": "4.98%",
+   "change": "+0.01",
+   "pct": "+0.16%",
+   "dir": "up",
+   "spark": [
+    4.86,
+    4.86,
+    4.98,
+    5.0,
+    5.1,
+    5.15,
+    5.12,
+    5.1,
+    5.07,
+    5.05,
+    4.91,
+    4.92,
+    4.9,
+    4.85,
+    4.94,
+    4.92,
+    5.05,
+    5.08,
+    5.08,
+    5.02,
+    5.0,
+    5.0,
+    4.94,
+    4.93,
+    4.88,
+    4.86,
+    4.84,
+    4.89,
+    4.97,
+    4.98
+   ]
+  },
+  {
+   "label": "WTI Crude",
+   "value": "$81.05",
+   "change": "-0.46",
+   "pct": "-0.56%",
+   "dir": "down",
+   "spark": [
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    77.2,
+    77.52,
+    76.08,
+    78.34,
+    81.51,
+    81.05
+   ]
+  },
+  {
+   "label": "Brent Crude",
+   "value": "$88.23",
+   "change": "-1.43",
+   "pct": "-1.59%",
+   "dir": "down",
+   "spark": [
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    83.17,
+    86.18,
+    89.66,
+    88.23
+   ]
+  }
+ ],
+ "marketsNote": "",
+ "watchlist": [
+  {
+   "ticker": "AIL.F",
+   "name": "Air Liquide",
+   "link": "https://finance.yahoo.com/quote/AI.PA",
+   "risk": 2,
+   "price": "$195.01",
+   "change": "+0.41%",
+   "dir": "up",
+   "blurb": "Air Liquide rose 0.4% in Paris Friday to close at €182.18, steadying after Wednesday's sharper fall and Thursday's flat session. The euro quote converts at the ECB's Dec. 18 reference rate of 1.0704 dollars. Industrial-gas demand and European energy costs remain the swing factors, with investors watching whether the shares can reclaim levels held before this week's pullback into the holiday stretch.",
+   "spark": [
+    186.62,
+    184.84,
+    184.82,
+    184.58,
+    181.64,
+    181.44,
+    182.18
+   ],
+   "subTag": "€182.18 × 1.0704 (ECB Dec 18)",
+   "yieldTag": null,
+   "pct": "+0.41%"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "link": "https://finance.yahoo.com/quote/ANT",
+   "risk": 4,
+   "price": "$155.07",
+   "change": "+12.78%",
+   "dir": "up",
+   "blurb": "Antero Midstream surged 12.8% Friday to $155.07, capping a powerful three-day run as natural-gas names caught a strong bid into the options-expiry close. Gathering and compression volumes tied to Marcellus and Utica output remain the earnings engine, and the distribution yield keeps income buyers engaged. After a move this large, watch gas prices and profit-taking into the holiday week ahead.",
+   "spark": [
+    116.2,
+    121.64,
+    123.21,
+    129.22,
+    131.4,
+    137.5,
+    155.07
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+12.78%"
+  },
+  {
+   "ticker": "BIL",
+   "name": "SPDR Bloomberg 1-3 Mo T-Bill",
+   "link": "https://finance.yahoo.com/quote/BIL",
+   "risk": 0,
+   "price": "$91.57",
+   "change": "+0.03%",
+   "dir": "up",
+   "blurb": "BIL closed at $91.57 Friday, essentially flat as one-to-three-month Treasury bills anchor the front end of the curve. Its distribution yield near 3.69% tracks bill rates, which have steadied while longer Treasury yields pushed higher this week. With the 10-year near 4.98%, bills offer a quiet yield with minimal price movement into the holiday stretch ahead for cash holders.",
+   "spark": [
+    91.48,
+    91.51,
+    91.52,
+    91.53,
+    91.54,
+    91.54,
+    91.57
+   ],
+   "subTag": "$0.30 dist., ex Dec 1",
+   "yieldTag": "Dist. yield 3.69%",
+   "pct": "+0.03%"
+  },
+  {
+   "ticker": "ETON",
+   "name": "Eton Pharmaceuticals",
+   "link": "https://finance.yahoo.com/quote/ETON",
+   "risk": 4,
+   "price": "$74.02",
+   "change": "+5.22%",
+   "dir": "up",
+   "blurb": "Eton Pharmaceuticals jumped 5.2% Friday to $74.02, extending Thursday's 5.5% gain in a strong week for the specialty drugmaker. Its portfolio of rare-disease and hospital products remains the growth story, with new launches the key driver to watch. After two big sessions, watch volume and any regulatory or commercial updates for follow-through into the holiday week and January.",
+   "spark": [
+    61.69,
+    61.85,
+    63.33,
+    67.11,
+    66.65,
+    70.35,
+    74.02
+   ],
+   "subTag": "",
+   "yieldTag": "",
+   "pct": "+5.22%"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "link": "https://finance.yahoo.com/quote/GOOGL",
+   "risk": 3,
+   "price": "$282.49",
+   "change": "+0.92%",
+   "dir": "up",
+   "blurb": "Alphabet rose 0.9% Friday to $282.49, holding most of Thursday's 5.2% surge as the broader market rallied for a third straight session. Search advertising, YouTube and cloud growth remain the drivers, with AI spending scrutiny still the main debate. Watch whether the shares consolidate near these levels or fade as holiday trading thins next week after the record expiration.",
+   "spark": [
+    271.98,
+    268.85,
+    266.59,
+    262.57,
+    266.0,
+    279.92,
+    282.49
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.92%"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "link": "https://finance.yahoo.com/quote/LLY",
+   "risk": 3,
+   "price": "$1,315.00",
+   "change": "-0.75%",
+   "dir": "down",
+   "blurb": "Eli Lilly slipped 0.8% Friday to $1,315.00, extending Thursday's small dip even as the broader market rose for a third session. The obesity and diabetes franchise remains the growth engine, and a rival combination drug approval sharpened the competitive question. Watch prescription trends and capacity expansion updates for signs Lilly keeps its lead in the category into 2027.",
+   "spark": [
+    1369.98,
+    1374.86,
+    1363.35,
+    1347.48,
+    1331.11,
+    1325.0,
+    1315.0
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-0.75%"
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "link": "https://finance.yahoo.com/quote/LNG",
+   "risk": 3,
+   "price": "$306.63",
+   "change": "+0.31%",
+   "dir": "up",
+   "blurb": "Cheniere Energy rose 0.3% Friday to $306.63, adding to Thursday's gain as LNG deal-making stayed brisk across the Gulf Coast. New long-term supply agreements and expansion trains underpin the growth story, while European gas prices support cargo economics. Watch feedgas demand and contract announcements for the next leg of the move in the shares from here into January.",
+   "spark": [
+    320.84,
+    309.21,
+    314.0,
+    304.16,
+    300.97,
+    305.67,
+    306.63
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.31%"
+  },
+  {
+   "ticker": "SWVXX",
+   "name": "Schwab Value Advantage MF",
+   "link": "https://finance.yahoo.com/quote/SWVXX",
+   "risk": 1,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "SWVXX holds its stable $1.00 price with a 7-day yield of 3.98% published Dec. 17 by Schwab. Money-fund yields have eased gradually as front-end rates settle, but the fund still pays a competitive rate on idle cash balances. Watch weekly yield prints for whether the drift lower continues into the new year. The yield resets with bill rates and moves slowly compared with bond funds.",
+   "spark": null,
+   "subTag": "Yield published Dec 17 (Schwab)",
+   "yieldTag": "7-day yield 3.98%",
+   "pct": ""
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "link": "https://finance.yahoo.com/quote/NET",
+   "risk": 4,
+   "price": "$374.83",
+   "change": "+2.40%",
+   "dir": "up",
+   "blurb": "Cloudflare rose 2.4% Friday to $374.83, extending Thursday's 5.0% gain as cybersecurity names rallied together into the close. Demand for edge networking and security services remains the growth story, with AI-driven traffic a tailwind. After two strong sessions, watch whether momentum holds or profit-taking sets in at these levels as holiday trading thins out next week.",
+   "spark": [
+    330.87,
+    309.43,
+    311.54,
+    343.54,
+    348.51,
+    366.05,
+    374.83
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+2.40%"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "link": "https://finance.yahoo.com/quote/NVDA",
+   "risk": 3,
+   "price": "$141.22",
+   "change": "+2.50%",
+   "dir": "up",
+   "blurb": "Nvidia rose 2.5% Friday to $141.22, building on Thursday's 11.8% surge as the chip rebound broadened despite Micron's softer outlook. Reported Anthropic financing to buy Nvidia chips remains a demand signal, and export-control headlines have quieted this week. Watch whether the shares hold Thursday's breakout level as the market heads into thinner holiday trading next week.",
+   "spark": [
+    125.57,
+    127.53,
+    123.62,
+    119.22,
+    123.28,
+    137.77,
+    141.22
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+2.50%"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "link": "https://finance.yahoo.com/quote/PANW",
+   "risk": 3,
+   "price": "$487.45",
+   "change": "+4.61%",
+   "dir": "up",
+   "blurb": "Palo Alto Networks closed Friday at $487.45, up 4.6%, after Wedbush named it a top cybersecurity pick for 2027 and Wells Fargo raised its target to $540. Fiscal Q1 revenue rose 39% and next-gen security ARR jumped 66%, with guidance raised. AI-agent security and post-quantum encryption upgrades are the 2027 tailwinds. Valuation is rich after a 165% year; watch February earnings.",
+   "spark": [
+    455.87,
+    439.12,
+    439.82,
+    430.13,
+    439.64,
+    455.27,
+    487.45
+   ],
+   "subTag": "",
+   "yieldTag": "",
+   "pct": "+4.61%"
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "link": "https://finance.yahoo.com/quote/PFE",
+   "risk": 2,
+   "price": "$25.79",
+   "change": "-0.85%",
+   "dir": "down",
+   "blurb": "Pfizer eased 0.8% Friday to $25.79, giving back a little of Thursday's 2.0% gain while the broader market climbed for a third day. The dividend and pipeline rebuild remain the investment case as post-pandemic revenue comparisons normalize. Watch oncology and vaccine updates, plus cost-cutting progress, for evidence the earnings base is stabilizing into 2027 for shareholders.",
+   "spark": [
+    28.05,
+    27.82,
+    27.96,
+    26.59,
+    25.5,
+    26.01,
+    25.79
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "-0.85%"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "link": "https://finance.yahoo.com/quote/RKLB",
+   "risk": 4,
+   "price": "$59.93",
+   "change": "+5.60%",
+   "dir": "up",
+   "blurb": "Rocket Lab jumped 5.6% Friday to $59.93, extending Thursday's 5.5% gain as space names rode the week's risk-on tape higher. Electron launches, the HASTE hypersonic test program and Neutron development remain the catalysts. Watch launch cadence and Neutron milestones, which drive the valuation debate more than quarterly numbers, plus backlog growth and contract wins ahead.",
+   "spark": [
+    56.67,
+    55.84,
+    56.92,
+    57.02,
+    53.79,
+    56.75,
+    59.93
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+5.60%"
+  },
+  {
+   "ticker": "RITM",
+   "name": "Rithm Capital",
+   "link": "https://finance.yahoo.com/quote/RITM",
+   "risk": 4,
+   "price": "$8.31",
+   "change": "+3.23%",
+   "dir": "up",
+   "blurb": "Rithm Capital rose 3.2% Friday to $8.31, building on Thursday's 3.6% gain in a strong week for income names. The mortgage REIT and asset-manager mix benefits when rate volatility calms, and the dividend yield remains the draw for income holders. With the 10-year Treasury near 4.98%, watch book-value updates and servicing income for confirmation of the trend into January.",
+   "spark": [
+    8.21,
+    8.32,
+    8.37,
+    8.09,
+    7.77,
+    8.05,
+    8.31
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+3.23%"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "link": "https://finance.yahoo.com/quote/SPCX",
+   "risk": 4,
+   "price": "$154.00",
+   "change": "+1.04%",
+   "dir": "up",
+   "blurb": "SpaceX shares rose 1.0% Friday to $154.00, ahead of Sunday's Starship Flight 16 double-catch attempt from Starbase. Starlink growth and launch cadence remain the core story, with Booster 23 now lowered onto the Pad 2 mount. Watch Sunday's 3:00 p.m. Central window and whether both stages are caught for the first time in one flight on Sunday afternoon at Starbase, Texas.",
+   "spark": [
+    139.22,
+    144.76,
+    146.95,
+    149.25,
+    147.21,
+    152.41,
+    154.0
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+1.04%"
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "link": "https://finance.yahoo.com/quote/TFC",
+   "risk": 3,
+   "price": "$42.10",
+   "change": "+0.53%",
+   "dir": "up",
+   "blurb": "Truist Financial rose 0.5% Friday to $42.10, extending Thursday's 2.6% gain as bank shares joined the third-day rally. Net interest income, deposit costs and credit quality remain the swing factors for the Southeast lender. Watch loan growth and capital return plans, with the dividend yield supporting the shares on pullbacks. Expense discipline remains another investor focus.",
+   "spark": [
+    42.93,
+    42.15,
+    41.16,
+    40.27,
+    40.81,
+    41.88,
+    42.1
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+0.53%"
+  },
+  {
+   "ticker": "UAMY",
+   "name": "U.S. Antimony",
+   "link": "https://finance.yahoo.com/quote/UAMY",
+   "risk": 5,
+   "price": "$2.17",
+   "change": "+9.05%",
+   "dir": "up",
+   "blurb": "United States Antimony jumped 9.0% Friday to $2.17 after Thursday's 7.0% gain, as critical-minerals names stayed strongly bid into the close. Antimony supply outside China and defense demand remain the story for the small Montana producer. The shares are volatile, so watch volume and any contract or production news for follow-through. Thin trading can exaggerate moves either way.",
+   "spark": [
+    2.15,
+    2.02,
+    1.9,
+    1.89,
+    1.86,
+    1.99,
+    2.17
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+9.05%"
+  },
+  {
+   "ticker": "UEC",
+   "name": "Uranium Energy",
+   "link": "https://finance.yahoo.com/quote/UEC",
+   "risk": 5,
+   "price": "$5.70",
+   "change": "+3.45%",
+   "dir": "up",
+   "blurb": "Uranium Energy Corp. added 3.4% Friday to $5.70 after Thursday's 7.0% surge, holding and extending the week's strong gain. Uranium prices, U.S. production restarts and utility contracting remain the drivers for the sector. Watch spot uranium and any policy support for domestic supply, which tend to move the shares quickly. Inventory and U.S. mining assets add leverage.",
+   "spark": [
+    5.05,
+    5.16,
+    5.37,
+    5.17,
+    5.15,
+    5.51,
+    5.7
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+3.45%"
+  },
+  {
+   "ticker": "VI5TC",
+   "name": "Vanguard Inst 500 Index",
+   "link": null,
+   "risk": 3,
+   "price": "$150.08 (est.)",
+   "change": "+1.46%",
+   "dir": "up",
+   "blurb": "VI5TC is estimated about 1.5% higher Friday, tracking the S&P 500's close at 7,301.33 in the third straight rally session. The estimate anchors to the index level, so it moves with the broad market rather than its own trading. Watch the S&P 500 into the holiday week, which will set the next published value for the fund after tonight's pricing run is complete for the weekend.",
+   "spark": [
+    144.84,
+    145.25,
+    143.57,
+    141.7,
+    143.35,
+    147.93,
+    150.08
+   ],
+   "subTag": "S&P 500-anchored estimate",
+   "yieldTag": null,
+   "pct": "+1.46%"
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "link": "https://finance.yahoo.com/quote/VLO",
+   "risk": 3,
+   "price": "$357.36",
+   "change": "+2.84%",
+   "dir": "up",
+   "blurb": "Valero Energy climbed 2.8% Friday to $357.36, extending Thursday's 4.2% gain as refining names rallied into the close. Crack spreads and Gulf Coast export demand remain the earnings drivers, even as crude eased Friday after the week's jump. Watch product inventories and refinery utilization for whether margins stay supportive into the new year ahead for Gulf Coast refiners.",
+   "spark": [
+    345.05,
+    332.46,
+    331.09,
+    327.2,
+    333.48,
+    347.49,
+    357.36
+   ],
+   "subTag": null,
+   "yieldTag": null,
+   "pct": "+2.84%"
+  },
+  {
+   "ticker": "VTTHX",
+   "name": "Vanguard Target 2035",
+   "link": "https://finance.yahoo.com/quote/VTTHX",
+   "risk": 3,
+   "price": "$28.54",
+   "change": "+1.57%",
+   "dir": "up",
+   "blurb": "VTTHX last priced at a $28.54 net asset value on Dec. 17, up about 1.6% on the day as stocks surged in Thursday's rally. As a target-date fund it prices once daily after the close, so Friday's market gains will show in tonight's NAV. Watch the equity-bond mix drift as yields near 5% compete with stock returns. Its glide path shifts toward bonds over time, dampening swings.",
+   "spark": [
+    28.85,
+    28.31,
+    28.36,
+    28.19,
+    27.97,
+    28.1,
+    28.54
+   ],
+   "subTag": "NAV as of Dec 17",
+   "yieldTag": null,
+   "pct": "+1.57%"
+  },
+  {
+   "ticker": "VUSXX",
+   "name": "Vanguard Treasury MMF",
+   "link": "https://finance.yahoo.com/quote/VUSXX",
+   "risk": 0,
+   "price": "$1.00",
+   "change": "",
+   "dir": "up",
+   "blurb": "VUSXX holds its stable $1.00 price with a 7-day SEC yield of 4.09% published Dec. 17 by Vanguard. The Treasury money fund remains among the higher-yielding cash options while bill rates stay elevated this month. Watch weekly yield prints for whether the rate holds above 4% into the new year. Interest is exempt from state and local income tax for taxable accounts in higher-tax states.",
+   "spark": null,
+   "subTag": "Yield published Dec 17 (Vanguard)",
+   "yieldTag": "7-day yield 4.09%",
+   "pct": ""
+  }
+ ],
+ "cdRates": {
+  "boxes": [
+   {
+    "callable": {
+     "etrade": "5.40%* JPMorgan Chase (annual)",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.20%* JPMorgan Chase (annual)"
+    },
+    "noncall": {
+     "etrade": "5.05% Wells Fargo",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.00% Wells Fargo"
+    },
+    "term": "3-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.625%* JPMorgan Chase (annual)",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.40%* JPMorgan Chase (annual)"
+    },
+    "noncall": {
+     "etrade": "5.20%* Morgan Stanley Bk (semi-annual)",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.15%* Morgan Stanley Bk (semi-annual)"
+    },
+    "term": "5-Year CDs"
+   },
+   {
+    "callable": {
+     "etrade": "5.40% Jonesboro State Bk",
+     "fdicNote": null,
+     "green": "etrade",
+     "schwab": "5.25%* BMO Bk (quarterly)"
+    },
+    "noncall": {
+     "etrade": "5.25%* Versabank (semi-annual)",
+     "fdicNote": null,
+     "green": "schwab",
+     "schwab": "5.25%* Poppy Bk (semi-annual)"
+    },
+    "term": "10-Year CDs"
+   }
+  ],
+  "footnote": "",
+  "ratesAsOf": "Schwab Fri, Dec 18, 2026 · eTrade Fri, Dec 18, 2026"
+ },
+ "hormuz": {
+  "items": [
+   {
+    "headline": "Latest from the Strait",
+    "body": "CENTCOM said Friday the main transit lanes through the strait are mine-free, directly countering the Revolutionary Guards’ unverified claim that two more tankers struck mines north of Khasab, while Iran’s security chief said its forces have orders to break the U.S. blockade in stages on a predetermined timeline — threats CENTCOM called hollow and not new. Essentially no Iranian crude is getting past the U.S. blockade — Kpler records no Iranian crude or condensate loadings since late August — while non-Iranian crude flows through the strait averaged about 10.5 million barrels a day so far in December, down from 11.8 million in November, according to Kpler. (Reuters; Al Jazeera; Kpler)",
+    "sources": [
+     "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/"
+    ],
+    "closingSentenceBasis": "New since Fri 2PM CT build: CENTCOM main lanes mine-free countering IRGC mine claim (Reuters Dec 18); Rezaei staged blockade-break orders, CENTCOM hollow/not new (Al Jazeera Dec 18). No newer qualifying oil figures; closing sentence on still-latest Kpler pair, corroborated in Dec 18 reporting: no Iranian loadings since late August; non-Iranian ~10.5 mbd Dec-to-date vs 11.8 Nov. Strictly barrels/flows, no prices. AI-in-math: Science Breakthrough of Year ran in Space. Picture: NASA Image of Day Dec 18 Space Station Festivities, title/image absent from 30-day exclusions, featured image alt verified."
+   }
+  ],
+  "stats": ""
+ },
+ "podcast": {
+  "name": "Sean's Podcast",
+  "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
+  "rss": "https://tv.seiver.me/seans-podcast.xml",
+  "latestTitle": "Sean's Podcast 2026-12-20 09:06",
+  "latestDate": "Sunday, December 20, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-20.mp3",
+  "duration": "30 minutes",
+  "cover": "https://tv.seiver.me/podcast/cover.jpg",
+  "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-19 09:07",
+    "date": "Saturday, December 19, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-19.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-19.jpg",
+    "duration": "32 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-18 09:39",
+    "date": "Friday, December 18, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-18.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-18.jpg",
+    "duration": "14 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-17 09:13",
+    "date": "Thursday, December 17, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-17.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-17.jpg",
+    "duration": "12 minutes"
+   },
+   {
+    "title": "Sean's Podcast 2026-12-16 09:05",
+    "date": "Wednesday, December 16, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-16.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-16.jpg",
+    "duration": "29 minutes"
+   }
+  ],
+  "latestHighlight": "Today's Deep Dive is on P versus NP"
+ },
+ "portfolio": {
+  "mode": "7d",
+  "asOf": "Fri, Dec 18, 2026 close",
+  "cells": [
+   {
+    "symbol": "S&P 500",
+    "price": 7301.3301,
+    "spark": [
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "DOW",
+    "price": 49574.6289,
+    "spark": [
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "NASDAQ",
+    "price": 24888.1797,
+    "spark": [
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797
+    ],
+    "index": true,
+    "lead": true
+   },
+   {
+    "symbol": "GOLD",
+    "price": 3677.8999,
+    "spark": [
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "GASOLINE CRACK",
+    "price": 21.7592,
+    "spark": [
+     22.187,
+     21.7646,
+     20.6466,
+     20.9694,
+     22.7456,
+     21.8982,
+     21.7592
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "DIESEL CRACK",
+    "price": 58.6772,
+    "spark": [
+     58.7942,
+     58.0106,
+     55.1202,
+     55.5606,
+     57.8114,
+     58.9506,
+     58.6772
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "EUR/USD",
+    "price": 1.0669,
+    "spark": [
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0669
+    ],
+    "fx": true,
+    "lead": true
+   },
+   {
+    "symbol": "BITCOIN",
+    "price": 47265.1719,
+    "spark": [
+     47585.7734,
+     45696.6406,
+     44234.3945,
+     43988.5391,
+     44772.5352,
+     45702.8281,
+     47265.1719
+    ],
+    "lead": true
+   },
+   {
+    "symbol": "AAPL",
+    "price": 337.76,
+    "spark": [
+     341.43,
+     338.65,
+     332.67,
+     327.68,
+     326.57,
+     328.73,
+     337.76
+    ]
+   },
+   {
+    "symbol": "AIL.F",
+    "price": 195.0055,
+    "spark": [
+     199.758,
+     197.8527,
+     197.8313,
+     197.5744,
+     194.4275,
+     194.2134,
+     195.0055
+    ]
+   },
+   {
+    "symbol": "AMGN",
+    "price": 475.54,
+    "spark": [
+     471.67,
+     472.32,
+     474.83,
+     464.08,
+     466.91,
+     471.95,
+     475.54
+    ]
+   },
+   {
+    "symbol": "AMZN",
+    "price": 264.38,
+    "spark": [
+     249.89,
+     252.39,
+     253.28,
+     250.87,
+     250.29,
+     259.43,
+     264.38
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "price": 155.07,
+    "spark": [
+     116.2,
+     121.64,
+     123.21,
+     129.22,
+     131.4,
+     137.5,
+     155.07
+    ]
+   },
+   {
+    "symbol": "ARGT",
+    "price": 72.04,
+    "spark": [
+     68.25,
+     68.98,
+     68.8,
+     69.6,
+     69.51,
+     71.53,
+     72.04
+    ]
+   },
+   {
+    "symbol": "AUGO",
+    "price": 66.49,
+    "spark": [
+     67.73,
+     70.42,
+     66.15,
+     64.88,
+     65.6,
+     66.73,
+     66.49
+    ]
+   },
+   {
+    "symbol": "BEP",
+    "price": 36.37,
+    "spark": [
+     33.44,
+     33.53,
+     35.0,
+     34.81,
+     34.47,
+     34.73,
+     36.37
+    ]
+   },
+   {
+    "symbol": "CEG",
+    "price": 273.67,
+    "spark": [
+     233.16,
+     225.93,
+     235.7,
+     242.28,
+     252.0,
+     268.03,
+     273.67
+    ]
+   },
+   {
+    "symbol": "CVX",
+    "price": 200.57,
+    "spark": [
+     210.08,
+     198.47,
+     196.88,
+     191.42,
+     192.81,
+     196.74,
+     200.57
+    ]
+   },
+   {
+    "symbol": "ET",
+    "price": 19.05,
+    "spark": [
+     19.16,
+     18.72,
+     18.73,
+     18.21,
+     18.49,
+     18.68,
+     19.05
+    ]
+   },
+   {
+    "symbol": "ETON",
+    "price": 74.02,
+    "spark": [
+     61.69,
+     61.85,
+     63.33,
+     67.11,
+     66.65,
+     70.35,
+     74.02
+    ]
+   },
+   {
+    "symbol": "FSLR",
+    "price": 149.51,
+    "spark": [
+     140.74,
+     144.56,
+     143.36,
+     138.19,
+     140.54,
+     148.21,
+     149.51
+    ]
+   },
+   {
+    "symbol": "GE",
+    "price": 339.44,
+    "spark": [
+     335.0,
+     346.19,
+     338.4,
+     329.15,
+     320.2,
+     331.85,
+     339.44
+    ]
+   },
+   {
+    "symbol": "GOOGL",
+    "price": 282.49,
+    "spark": [
+     271.98,
+     268.85,
+     266.59,
+     262.57,
+     266.0,
+     279.92,
+     282.49
+    ]
+   },
+   {
+    "symbol": "GOOGM",
+    "price": 42.42,
+    "spark": [
+     40.64,
+     40.38,
+     40.17,
+     39.72,
+     40.08,
+     42.08,
+     42.42
+    ]
+   },
+   {
+    "symbol": "GOOW",
+    "price": 43.07,
+    "spark": [
+     41.48,
+     40.933,
+     40.14,
+     39.29,
+     40.028,
+     42.42,
+     43.07
+    ]
+   },
+   {
+    "symbol": "JAAA",
+    "price": 50.59,
+    "spark": [
+     50.55,
+     50.58,
+     50.59,
+     50.6,
+     50.59,
+     50.59,
+     50.59
+    ]
+   },
+   {
+    "symbol": "JEPI",
+    "price": 56.24,
+    "spark": [
+     55.13,
+     55.23,
+     54.75,
+     54.03,
+     54.52,
+     55.66,
+     56.24
+    ]
+   },
+   {
+    "symbol": "JEPQ",
+    "price": 55.09,
+    "spark": [
+     52.21,
+     52.86,
+     52.24,
+     51.83,
+     52.74,
+     54.54,
+     55.09
+    ]
+   },
+   {
+    "symbol": "LLY",
+    "price": 1315.0,
+    "spark": [
+     1369.98,
+     1374.86,
+     1363.35,
+     1347.48,
+     1331.11,
+     1325.0,
+     1315.0
+    ]
+   },
+   {
+    "symbol": "LNG",
+    "price": 306.63,
+    "spark": [
+     320.84,
+     309.21,
+     314.0,
+     304.16,
+     300.97,
+     305.67,
+     306.63
+    ]
+   },
+   {
+    "symbol": "MINT",
+    "price": 100.56,
+    "spark": [
+     100.46,
+     100.51,
+     100.51,
+     100.5,
+     100.53,
+     100.52,
+     100.56
+    ]
+   },
+   {
+    "symbol": "MP",
+    "price": 35.11,
+    "spark": [
+     36.29,
+     35.23,
+     34.0,
+     33.18,
+     32.52,
+     33.2,
+     35.11
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "price": 240.76,
+    "spark": [
+     238.7,
+     235.11,
+     227.175,
+     218.63,
+     220.83,
+     242.05,
+     240.76
+    ]
+   },
+   {
+    "symbol": "MU",
+    "price": 806.37,
+    "spark": [
+     709.77,
+     756.75,
+     739.65,
+     743.26,
+     801.79,
+     859.81,
+     806.37
+    ]
+   },
+   {
+    "symbol": "NET",
+    "price": 374.83,
+    "spark": [
+     330.87,
+     309.43,
+     311.54,
+     343.54,
+     348.51,
+     366.05,
+     374.83
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "price": 141.22,
+    "spark": [
+     125.57,
+     127.53,
+     123.62,
+     119.22,
+     123.28,
+     137.77,
+     141.22
+    ]
+   },
+   {
+    "symbol": "PFE",
+    "price": 25.79,
+    "spark": [
+     28.05,
+     27.82,
+     27.96,
+     26.59,
+     25.5,
+     26.01,
+     25.79
+    ]
+   },
+   {
+    "symbol": "QQQI",
+    "price": 50.07,
+    "spark": [
+     47.57,
+     48.12,
+     47.59,
+     47.2,
+     47.52,
+     49.38,
+     50.07
+    ]
+   },
+   {
+    "symbol": "QQQY",
+    "price": 19.24,
+    "spark": [
+     18.11,
+     18.31,
+     18.08,
+     17.94,
+     18.25,
+     18.96,
+     19.24
+    ]
+   },
+   {
+    "symbol": "RITM",
+    "price": 8.31,
+    "spark": [
+     8.21,
+     8.32,
+     8.37,
+     8.09,
+     7.77,
+     8.05,
+     8.31
+    ]
+   },
+   {
+    "symbol": "RKLB",
+    "price": 59.93,
+    "spark": [
+     56.67,
+     55.84,
+     56.92,
+     57.02,
+     53.79,
+     56.75,
+     59.93
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "price": 154.0,
+    "spark": [
+     139.22,
+     144.76,
+     146.95,
+     149.25,
+     147.21,
+     152.41,
+     154.0
+    ]
+   },
+   {
+    "symbol": "SPYI",
+    "price": 50.27,
+    "spark": [
+     49.03,
+     49.19,
+     48.67,
+     48.07,
+     48.08,
+     49.6,
+     50.27
+    ]
+   },
+   {
+    "symbol": "SWDSX",
+    "price": 18.93,
+    "spark": [
+     19.43,
+     19.34,
+     19.18,
+     18.26,
+     18.33,
+     18.66,
+     18.93
+    ]
+   },
+   {
+    "symbol": "SWSSX",
+    "price": 41.13,
+    "spark": [
+     43.06,
+     42.96,
+     42.54,
+     41.98,
+     39.9,
+     40.83,
+     41.13
+    ]
+   },
+   {
+    "symbol": "TFC",
+    "price": 42.1,
+    "spark": [
+     42.93,
+     42.15,
+     41.16,
+     40.27,
+     40.81,
+     41.88,
+     42.1
+    ]
+   },
+   {
+    "symbol": "UAMY",
+    "price": 2.17,
+    "spark": [
+     2.15,
+     2.02,
+     1.9,
+     1.89,
+     1.86,
+     1.99,
+     2.17
+    ]
+   },
+   {
+    "symbol": "UEC",
+    "price": 5.7,
+    "spark": [
+     5.05,
+     5.16,
+     5.37,
+     5.17,
+     5.15,
+     5.51,
+     5.7
+    ]
+   },
+   {
+    "symbol": "UUUU",
+    "price": 5.91,
+    "spark": [
+     5.24,
+     5.31,
+     5.46,
+     5.19,
+     5.14,
+     5.58,
+     5.91
+    ]
+   },
+   {
+    "symbol": "VI5TC",
+    "price": 150.0797,
+    "spark": [
+     144.843,
+     145.2459,
+     143.5688,
+     141.6958,
+     143.353,
+     147.9269,
+     150.0797
+    ],
+    "est": true
+   },
+   {
+    "symbol": "VLO",
+    "price": 357.36,
+    "spark": [
+     345.05,
+     332.46,
+     331.09,
+     327.2,
+     333.48,
+     347.49,
+     357.36
+    ]
+   },
+   {
+    "symbol": "VRTX",
+    "price": 524.96,
+    "spark": [
+     524.58,
+     521.38,
+     529.5,
+     519.85,
+     516.94,
+     528.35,
+     524.96
+    ]
+   },
+   {
+    "symbol": "VTTHX",
+    "price": 28.71,
+    "spark": [
+     28.31,
+     28.36,
+     28.19,
+     27.97,
+     28.1,
+     28.54,
+     28.71
+    ]
+   },
+   {
+    "symbol": "XOM",
+    "price": 154.31,
+    "spark": [
+     161.01,
+     152.54,
+     151.23,
+     146.63,
+     146.9,
+     150.13,
+     154.31
+    ]
+   }
+  ]
+ },
+ "weekInBrief": [
+  {
+   "headline": "Wednesday's PCE inflation print is the last big test before the Fed's January meeting",
+   "body": "November personal income and outlays land Wednesday at 8:30 a.m. Eastern with the PCE price index, the Fed's preferred inflation gauge, alongside the third estimate of third-quarter GDP and durable-goods orders. Economists expect core PCE up 0.2% on the month and 3.3% from a year earlier, unchanged from October; futures put roughly an 85% chance on another quarter-point Fed hike on January 27, so a core reading rounding to 3.4% would cement that pricing while 3.2% or less would bring relief in a thin holiday market. (Bureau of Economic Analysis schedule; CME FedWatch)",
+   "stamp": "Dec 20, 2026",
+   "url": "https://www.ainvest.com/news/wall-streets-christmas-week-the-ai-boom-is-now-the-feds-inflation-problem-2612/"
+  },
+  {
+   "headline": "Congress passes a sweeping college-sports overhaul, 71-27 in the Senate",
+   "body": "The Protect College Sports Act cleared the Senate early Sunday and heads to the president, setting national rules for athlete compensation, name-image-likeness deals and transfers, with limited antitrust protection for colleges and associations. Schools could spend roughly $49 million a year per school on athletes under the caps and retention allowances, international athletes are capped at 20% of a varsity roster from July 2029, and coach buyouts are limited. (Associated Press)",
+   "stamp": "Dec 20, 2026",
+   "url": "https://www.nbcsportsbayarea.com/news/congress-approves-overhaul-college-sports-sends-it-to-trump/1989871/"
+  },
+  {
+   "headline": "Japan keeps a week-long megaquake advisory in place after a magnitude 7.4 Hokkaido quake",
+   "body": "Friday night's offshore quake off eastern Hokkaido caused no tsunami danger and little damage, but the Meteorological Agency issued a subsequent-earthquake advisory for 182 municipalities in seven prefectures through December 25. Officials put the chance of a magnitude 8-class quake within the week at about 1%, up from the usual 0.1% — an advisory to recheck preparations, not a prediction or an evacuation order; trains and airports were operating normally Sunday. (Japan Meteorological Agency; Kyodo News)",
+   "stamp": "Dec 20, 2026",
+   "url": "https://businessmirror.com.ph/2026/12/20/japan-alerts-after-hokkaido-quake/"
+  },
+  {
+   "headline": "Hong Kong's IPO boom stalls with more than 600 deals still in the queue",
+   "body": "Listings raised $52.8 billion in Hong Kong this year, the most since 2010, but fourth-quarter proceeds have slumped to just over $3 billion from $22.4 billion in the prior three months, the slowest fourth quarter since 2012. More than 600 companies still have applications pending — including Moonshot AI, Baidu's Kunlunxin and Alibaba's T-Head — as falling valuations, cooler AI sentiment and slower regulatory approvals constrain 2027 issuance. (Bloomberg data via Investing.com)",
+   "stamp": "Dec 20, 2026",
+   "url": "https://finwire.io/news/stock-markets-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings"
+  }
+ ],
+ "space": [
+  {
+   "tag": "Space",
+   "headline": "Starship Flight 16 scrubbed Sunday by a ground propellant leak; retry Monday",
+   "body": "SpaceX called off today's Flight 16 attempt with about 21 minutes left in the countdown after a leak in the ground-side propellant loading system, detanking Booster 23 and Ship 43 at Starbase. The 75-minute window was due to open at 3:00 p.m. Central for the first attempt to catch both stages on one flight, with 24 Starlink V3 satellites aboard; backup windows remain Monday and Tuesday at the same time, then a stand-down until January 4 if neither flies. (SpaceX webcast)",
+   "url": "https://theapexwire.com/science/spacex-scrubs-starship-flight-16-propellant-leak/"
+  },
+  {
+   "tag": "Science",
+   "headline": "OpenAI claims a Lean-checked proof of part of a Millennium Prize problem",
+   "body": "Early Sunday OpenAI published four manuscripts totaling nearly 2,500 pages claiming the rank half of the Birch and Swinnerton-Dyer conjecture, one of the Clay Institute's seven Millennium Prize Problems, produced by an unnamed internal model. A Lean formalization passed independent machine checks run by MIT's Andrew Sutherland, who cautioned the checks cover the formalized statements and do not by themselves settle the prize; no peer review or Clay acceptance has followed yet, and the exact leading coefficient remains undetermined. (OpenAI mathematics repository)",
+   "url": "https://blog.mpdev.dev/en/artigo/openai-birch-swinnerton-dyer-rank-conjecture-lean-dec2026"
+  },
+  {
+   "tag": "Space",
+   "headline": "Dragonfly gets the instrument that will read Titan's ground beneath its skids",
+   "body": "NASA reported December 18 that engineers at Johns Hopkins Applied Physics Laboratory integrated the DraGNS gamma-ray and neutron spectrometer into the Dragonfly rotorcraft in late November. Its gamma-ray sensor sits on a landing skid exposed to Titan's minus-290-degree air, using the cold as its own refrigerator, to characterize the surface at each landing site; the neutron source component follows in spring 2027, ahead of a July 2028 launch and late-2034 arrival. (NASA)",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+  },
+  {
+   "tag": "Science",
+   "headline": "Lab-grown foxfire makes wood glow for years",
+   "body": "Swiss researchers at Empa infected blocks of ash, beech, Norway maple and Scots pine with the bioluminescent fungus Desarmillaria tabescens, and the wood reached peak blue-green brightness in three to four months, with pieces kept glowing for more than two years through rehydration. The team even fashioned a glowing necklace; the catch is that the fungus slowly eats the wood and dies if it dries out, so practical glowing furniture remains a laboratory result for now. (Matter & Light)",
+   "url": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html?deviceType=mobile"
+  }
+ ],
+ "weather": [
+  {
+   "name": "Houston Winter Condo",
+   "detail": "ZIP 77056",
+   "conditions": "Light Rain and Fog",
+   "tempF": 61,
+   "icon": "rain",
+   "extra": "Humidity 94% · Wind ESE 9 mph",
+   "alerts": "",
+   "today": "Chance rain showers, high 65°F",
+   "tonight": "Chance rain showers then patchy fog, low 59°F",
+   "tomorrow": "Areas of fog then chance rain showers, high 70°F"
+  },
+  {
+   "name": "Seiver Ranch — Plains, MT",
+   "detail": "",
+   "conditions": "Cloudy",
+   "tempF": 33,
+   "icon": "clouds",
+   "extra": "Humidity 91% · Wind calm",
+   "alerts": "Winter Storm Warning until Mon 8:00 AM MST; Winter Weather Advisory until Tue 8:00 AM MST",
+   "today": "Cloudy, high 33°F",
+   "tonight": "Rain and snow, low 28°F",
+   "tomorrow": "Light snow, high 34°F"
+  },
+  {
+   "name": "Seiver Slough — Rugby, ND",
+   "detail": "",
+   "conditions": "Partly Sunny",
+   "tempF": 27,
+   "icon": "partly",
+   "extra": "Humidity 63% · Wind W 9 mph",
+   "alerts": "",
+   "today": "Partly sunny, high 35°F",
+   "tonight": "Mostly cloudy, low 18°F",
+   "tomorrow": "Slight chance light snow then cloudy, high 31°F"
+  },
+  {
+   "name": "Seiver Lodge — L’Anse, MI",
+   "detail": "",
+   "conditions": "Mostly Cloudy",
+   "tempF": 32,
+   "icon": "clouds",
+   "extra": "Humidity 72% · Wind W 14 mph",
+   "alerts": "",
+   "today": "Mostly sunny, high 36°F",
+   "tonight": "Mostly cloudy, low 24°F",
+   "tomorrow": "Partly sunny, high 35°F"
+  }
+ ],
+ "apod": {
+  "credit": "Mark E. Killion — NASA Astronomy Picture of the Day",
+  "date": "November 19, 2026",
+  "explanation": "The Horsehead Nebula, about 1,500 light-years away in Orion, is a dark cloud of dust roughly five light-years tall silhouetted against the red hydrogen glow behind it, with the Flame Nebula's orange filaments at left near the bright star Sigma Orionis. The image was gathered over nearly six hours at the Utah Desert Remote Observatories while the astrophotographer controlled the telescope remotely from Illinois, more than 2,000 kilometers away.",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Horsehead_Nebula_Killion.jpg?w=1024&h=819&fit=clip",
+  "pageUrl": "https://apod.nasa.gov/apod/ap261119.html",
+  "title": "The Horsehead and Flame Nebulas"
+ },
+ "aqiMap": {
+  "image": "aqi-map.jpg",
+  "stamp": "Sun Dec 20, 2026, 4:00 PM CT",
+  "credit": "AQI & wind data: Open-Meteo CAMS / Met Norway wind"
+ },
+ "accrualPick": {
+  "asOf": "Sun Dec 20, 2026, 5:06 PM CT",
+  "picks": [
+   {
+    "broker": "Schwab",
+    "symbol": "PFE",
+    "price": "$25.79",
+    "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.",
+    "secondary": {
+     "symbol": "ET",
+     "price": "$19.05",
+     "reason": "ET at $19.05 sits 4.6% off its 90-day low with a Relative Strength Index of 49.5, 2.3% below its 50-day average and 3.8% below its 200-day average, carrying a 7.3% dividend yield — a steadier income setup, less washed out than the primary."
+    }
+   },
+   {
+    "broker": "eTrade",
+    "symbol": "PFE",
+    "price": "$25.79",
+    "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.",
+    "secondary": {
+     "symbol": "ET",
+     "price": "$19.05",
+     "reason": "ET at $19.05 sits 4.6% off its 90-day low with a Relative Strength Index of 49.5, 2.3% below its 50-day average and 3.8% below its 200-day average, carrying a 7.3% dividend yield — a steadier income setup, less washed out than the primary."
+    }
+   },
+   {
+    "broker": "Merrill Lynch",
+    "symbol": "PFE",
+    "price": "$25.79",
+    "reason": "The NASDAQ gate opened at Friday's close: the index finished 9.8% below its 90-day high and 0.6% under its 50-day average, still a correction, but both bottom confirmations are now present — the Dec. 15 swing low held above the Nov. 20 low with the index 7.7% above it, and two straight closes above the 10-day average. PFE at $25.79 is the deepest setup in the pool: just 1.1% off its 90-day low, Relative Strength Index 30.3, 10.4% below its 50-day average, with a 6.6% dividend yield above cash, though still 4.8% below its 200-day average.",
+    "secondary": {
+     "symbol": "GOOGL",
+     "price": "$282.49",
+     "reason": "GOOGL at $282.49 sits 7.6% off its 90-day low with a Relative Strength Index of 49.4, 5.0% below its 50-day average and 15.5% below its 200-day average; its 0.3% dividend yield is thin, so it ranks on setup rather than income."
+    }
+   }
+  ]
+ },
+ "yieldCurve": {
+  "asOf": "Fri, Dec 18, 2026",
+  "points": [
+   {
+    "label": "1 Mo",
+    "months": 1,
+    "schwab": 4.543,
+    "etrade": null,
+    "treasury": 4.31,
+    "predicted": 4.35
+   },
+   {
+    "label": "3 Mo",
+    "months": 3,
+    "schwab": 4.525,
+    "etrade": 4.45,
+    "treasury": 4.42,
+    "predicted": 4.29
+   },
+   {
+    "label": "6 Mo",
+    "months": 6,
+    "schwab": 4.704,
+    "etrade": 4.5,
+    "treasury": 4.61,
+    "predicted": 4.48
+   },
+   {
+    "label": "9 Mo",
+    "months": 9,
+    "schwab": 4.828,
+    "etrade": 4.779,
+    "treasury": 4.68,
+    "interp": true,
+    "predicted": 4.53
+   },
+   {
+    "label": "1 Yr",
+    "months": 12,
+    "schwab": 4.85,
+    "etrade": 4.833,
+    "treasury": 4.74,
+    "predicted": 4.62
+   },
+   {
+    "label": "18 Mo",
+    "months": 18,
+    "schwab": 4.95,
+    "etrade": null,
+    "treasury": 4.78,
+    "interp": true,
+    "predicted": 4.67
+   },
+   {
+    "label": "2 Yr",
+    "months": 24,
+    "schwab": 5.0,
+    "etrade": 4.939,
+    "treasury": 4.81,
+    "predicted": 4.71
+   },
+   {
+    "label": "3 Yr",
+    "months": 36,
+    "schwab": 5.1,
+    "etrade": 5.1,
+    "treasury": 4.82,
+    "predicted": 4.7
+   },
+   {
+    "label": "4 Yr",
+    "months": 48,
+    "schwab": 5.15,
+    "etrade": null,
+    "treasury": 4.82,
+    "interp": true,
+    "predicted": 4.7
+   },
+   {
+    "label": "5 Yr",
+    "months": 60,
+    "schwab": 5.15,
+    "etrade": 5.237,
+    "treasury": 4.82,
+    "predicted": 4.7
+   },
+   {
+    "label": "10 Yr",
+    "months": 120,
+    "schwab": 5.25,
+    "etrade": 5.325,
+    "treasury": 4.98,
+    "predicted": 4.88
+   }
+  ],
+  "forwards": [
+   {
+    "label": "3→5 yr",
+    "cd": 5.23,
+    "treasury": 4.82
+   },
+   {
+    "label": "5→10 yr",
+    "cd": 5.35,
+    "treasury": 5.14
+   }
+  ],
+  "observations": 5,
+  "predErrMaePrev": 9.1,
+  "maeHistory": [
+   3.6,
+   5.7,
+   9.1,
+   10.4
+  ]
+ },
+ "crossword": {
+  "grid": [
+   "###SILVER#####",
+   "####S#########",
+   "####OXYGEN##P#",
+   "#N##T###L###R#",
+   "#I##O##NEUTRON",
+   "#COPPER#C###T#",
+   "#K##E###T###O#",
+   "NEON#HYDROGEN#",
+   "#L##B###O#O###",
+   "###CARBON#LEAD",
+   "####S#####D###",
+   "###XENON######"
+  ],
+  "entries": [
+   {
+    "word": "SILVER",
+    "row": 0,
+    "col": 3,
+    "dir": "A",
+    "clue": "Element 47, the shiny metal of coins and mirrors"
+   },
+   {
+    "word": "ISOTOPE",
+    "row": 0,
+    "col": 4,
+    "dir": "D",
+    "clue": "Same element, different neutron count"
+   },
+   {
+    "word": "OXYGEN",
+    "row": 2,
+    "col": 4,
+    "dir": "A",
+    "clue": "Element 8, about a fifth of the air"
+   },
+   {
+    "word": "PROTON",
+    "row": 2,
+    "col": 12,
+    "dir": "D",
+    "clue": "Positively charged particle in the nucleus"
+   },
+   {
+    "word": "NICKEL",
+    "row": 3,
+    "col": 1,
+    "dir": "D",
+    "clue": "Element 28, namesake of the five-cent coin"
+   },
+   {
+    "word": "NEUTRON",
+    "row": 4,
+    "col": 7,
+    "dir": "A",
+    "clue": "Neutral particle that steadies the nucleus"
+   },
+   {
+    "word": "COPPER",
+    "row": 5,
+    "col": 1,
+    "dir": "A",
+    "clue": "Element 29, the wiring metal"
+   },
+   {
+    "word": "ELECTRON",
+    "row": 2,
+    "col": 8,
+    "dir": "D",
+    "clue": "Negatively charged particle in the shell"
+   },
+   {
+    "word": "NEON",
+    "row": 7,
+    "col": 0,
+    "dir": "A",
+    "clue": "Element 10, the sign-maker's gas"
+   },
+   {
+    "word": "HYDROGEN",
+    "row": 7,
+    "col": 5,
+    "dir": "A",
+    "clue": "Element 1, lightest of all"
+   },
+   {
+    "word": "GOLD",
+    "row": 7,
+    "col": 10,
+    "dir": "D",
+    "clue": "Element 79, the eternal safe haven"
+   },
+   {
+    "word": "BASE",
+    "row": 8,
+    "col": 4,
+    "dir": "D",
+    "clue": "Alkali, opposite of an acid"
+   },
+   {
+    "word": "CARBON",
+    "row": 9,
+    "col": 3,
+    "dir": "A",
+    "clue": "Element 6, backbone of organic chemistry"
+   },
+   {
+    "word": "LEAD",
+    "row": 9,
+    "col": 10,
+    "dir": "A",
+    "clue": "Element 82, dense and dull gray"
+   },
+   {
+    "word": "XENON",
+    "row": 11,
+    "col": 3,
+    "dir": "A",
+    "clue": "Element 54, a noble gas for lamps"
+   }
+  ],
+  "theme": "PERIODIC TABLE"
+ },
+ "edition": "weekend",
+ "weekendStories": [
+  {
+   "tag": "Houston",
+   "headline": "Giving Machines return to Greater Houston for a fifth holiday season",
+   "body": "The Light the World Giving Machines are back through January 2, letting visitors donate $5 to $150 toward food, clean water, medical care, school supplies and even goats and beehives instead of buying snacks. The Sugar Land Town Square stop runs through today, then the machines move to Hughes Landing in The Woodlands on December 22; the sponsor covers operating costs so nonprofits receive 100% of donations, including six Houston-area charities.",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261201446989/en/Light-the-World-Giving-Machine-Initiative-Returns-to-Greater-Houston-for-Fifth-Year-of-Holiday-Giving"
+  },
+  {
+   "tag": "Montana",
+   "headline": "A foot and a half of weekend snow puts Lookout Pass at 44 trails",
+   "body": "Lookout Pass on the Montana-Idaho line reported 19 inches of new snow at the summit in 24 hours by Saturday evening, with 44 of 59 trails and four chairlifts open for Sunday and heavy snow forecast to continue into the week. The ski area opened December 12 after a storm delivered the base it needed, Santa posed for photos on opening weekend, and a dress-like-Santa $20 lift ticket day is set for December 23.",
+   "source": "Lookout Pass Ski & Recreation Area",
+   "url": "https://skilookout.com/powderwatch/ski-conditions-2026-12-19-170506/"
+  },
+  {
+   "tag": "Texas",
+   "headline": "Powderhorn wildlife area grows by 7,500 acres of coastal prairie",
+   "body": "Texas Parks and Wildlife and The Conservation Fund have added the former West Powderhorn Ranch to Powderhorn Wildlife Management Area on Matagorda Bay, a nearly 50% expansion protecting rare intact native coastal prairie. The new Coloma Creek Unit conserves 6.8 miles of creek draining toward Powderhorn Lake, in a landscape that shelters whooping cranes, northern aplomado falcons and eastern black rails; a public opening date has not yet been announced.",
+   "source": "Texas Parks and Wildlife Department",
+   "url": "https://tpwd.texas.gov/newsmedia/releases/?req=20261215a"
+  },
+  {
+   "tag": "Michigan",
+   "headline": "A new film tells the Keweenaw Heartlands story as public ownership grows",
+   "body": "The Keweenaw Community Foundation released a film this week on the Heartlands, days after the December 3 ribbon-cutting celebrating nearly 10,000 acres transferred from The Nature Conservancy into Michigan DNR ownership as Keweenaw Point State Lands. About 22,500 acres remain in interim conservancy ownership while funding is pursued, and a publicly elected local authority board begins work in January to give the community its voice in the land's future.",
+   "source": "Keweenaw Community Foundation",
+   "url": "https://www.keweenawcommunityfoundation.org/news/keweenaw-heartlands-december-2026"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Superior library turned into a Storybook Christmas on Saturday",
+   "body": "The Mineral County Public Library in Superior hosted a free Storybook Christmas on Saturday with hayrides, face painting, photos with Santa, crafts and door prizes, while the county Helpline handed out toys, clothes and hygiene products next door. Adults entered the prize drawing with a nonperishable food donation for the library pantry, and proceeds support the children's summer reading program.",
+   "source": "Valley Press / Mineral Independent",
+   "url": "https://vp-mi.com/news/2026/dec/09/library-plans-storybook-christmas-event/"
+  },
+  {
+   "tag": "Animals",
+   "headline": "Cape buffalo return to Zambia's Lower Luano after decades away",
+   "body": "Forty-five Cape buffalo were released into Zambia's Lower Luano Game Management Area on December 12, completing the first phase of Operation Return of the Wild alongside 46 puku antelope released in September. The Zambian-led effort brought together the Department of National Parks and Wildlife, traditional leaders, safari operators, veterinary professionals and donors to restore species absent from the area for decades.",
+   "source": "Shepherds of Wildlife",
+   "url": "https://shepherdsofwildlife.org/blogs/news/operation-return-of-the-wild-success"
+  },
+  {
+   "tag": "Nature",
+   "headline": "Argentina protects a vast Parana wetland as park and water reserve",
+   "body": "Santa Fe province has created the Jaaukanigas Provincial Park and Water Reserve, covering roughly 1,280 square kilometers of islands, streams and wetlands connected to the Parana River. The area hosts more than 700 vertebrate species including 344 bird species, and its previously unprotected public islands were exposed to unregulated burning; the law pairs an 8,000-hectare provincial park with a 120,000-hectare water reserve.",
+   "source": "Fix The News",
+   "url": "https://fixthenews.com/s/santa-fe-protects-1-280-km2-wetland-as-provincial-park-and-a98105"
+  },
+  {
+   "tag": "Montana",
+   "headline": "Montana closes its 12 Days of Giving with a call for blood donors",
+   "body": "Governor Greg Gianforte wrapped up the sixth annual 12 Days of Giving campaign on December 17 by encouraging eligible Montanans to donate blood through the American Red Cross of Montana. The dozen days highlighted Toys for Tots, a state food drive, veterans' services, organ donation and youth mentorship programs across the state, with the governor contributing quarters of his annual salary to several of the causes.",
+   "source": "Montana Governor's Office",
+   "url": "https://news.mt.gov/Governors-Office/Governor-Gianforte-Encourages-Montanans-To-Give-the-Lifesaving-Gift-of-Blood-Donation.html"
+  }
+ ],
+ "comic": {
+  "title": "Duty Calls",
+  "image": "https://imgs.xkcd.com/comics/duty_calls.png",
+  "alt": "What do you want me to do? LEAVE? Then they'll keep being wrong!",
+  "url": "https://xkcd.com/386/",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "note": "What do you want me to do? LEAVE? Then they'll keep being wrong!"
+ },
+ "aiModels": [
+  {
+   "model": "Nemotron 3.5 Bolt 74B",
+   "maker": "NVIDIA",
+   "fav": true,
+   "score": 8.4,
+   "context": "Up to 256K",
+   "release": "2026-10-15",
+   "license": "OpenMDW-1.1",
+   "hw": "NVIDIA GPU (Spark-class)",
+   "run": "llama.cpp (GGUF) / vLLM",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+   "size": "74B (9B active) · ~24GB",
+   "speed": "~84"
+  },
+  {
+   "model": "Muse Glimmer 1.5",
+   "maker": "Meta",
+   "size": "29.6B dense · ~22GB (INT4/NVFP4)",
+   "score": 8.2,
+   "speed": "—",
+   "context": "Up to 1M (4-bit KV)",
+   "release": "2026-12-18",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 32GB+ class",
+   "run": "llama.cpp / vLLM / SGLang / muse-inference",
+   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model — Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "maker": "Thinking Machines Lab",
+   "score": 8.1,
+   "context": "Up to 1M (advertised)",
+   "release": "2026-11-20",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 32GB+ class",
+   "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
+  },
+  {
+   "model": "Nemotron 3 Super 120B",
+   "maker": "NVIDIA",
+   "size": "120B (12B active) · ~80GB NVFP4",
+   "score": 7.8,
+   "context": "Up to 1M (256K default)",
+   "release": "2026-03-11",
+   "license": "NVIDIA Nemotron Open Model License",
+   "hw": "NVIDIA GPU — DGX Spark documented",
+   "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
+   "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "speed": "~33"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "maker": "OpenAI",
+   "size": "117B (5.1B active) · ~65GB",
+   "score": 7.4,
+   "context": "128K",
+   "release": "2025-08-05",
+   "license": "Apache 2.0",
+   "hw": "GPU / unified memory, 80GB class",
+   "run": "Ollama / LM Studio / vLLM",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "url": "https://huggingface.co/openai/gpt-oss-120b",
+   "speed": "~60"
+  }
+ ],
+ "aiHardware": [
+  {
+   "box": "Surface RTX Spark Dev Box",
+   "maker": "Microsoft",
+   "fav": true,
+   "score": 8.6,
+   "chip": "NVIDIA N1X (RTX Spark)",
+   "memory": "128GB unified",
+   "bandwidth": "~300 GB/s",
+   "storage": "2TB Gen5 NVMe",
+   "os": "Windows 11 Pro",
+   "price": "$5,999",
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+  },
+  {
+   "box": "Framework Desktop 192GB",
+   "maker": "Framework",
+   "score": 7.9,
+   "chip": "AMD Ryzen AI Max+ PRO 495",
+   "memory": "192GB unified",
+   "bandwidth": "~273 GB/s",
+   "storage": "Configurable",
+   "os": "Windows 11 (DIY install)",
+   "price": "$6,799 DIY",
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+  },
+  {
+   "box": "Creator Edition Desktop",
+   "maker": "Dell",
+   "score": 7.6,
+   "chip": "NVIDIA N1X (RTX Spark)",
+   "memory": "128GB unified",
+   "bandwidth": "~300 GB/s",
+   "storage": "2TB",
+   "os": "Windows 11 Pro",
+   "price": "$7,590",
+   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box — a support hedge, not a capability gain.",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/sr/desktops"
+  },
+  {
+   "box": "AI Workstation 300",
+   "maker": "Corsair",
+   "score": 7.0,
+   "chip": "AMD Ryzen AI Max+ 395",
+   "memory": "128GB (96GB to GPU)",
+   "bandwidth": "256 GB/s",
+   "storage": "1TB",
+   "os": "Windows 11 Home",
+   "price": "$3,999.99",
+   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 19 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+  }
+ ],
+ "readiness": {
+  "score": 77,
+  "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A new US open model narrowed the brain gap this week — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · the benchmark bar still stands well above every US candidate at runnable effort · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, plus fast storage for SSD-mapped tables. Buying today's stack instead (~$7,759: Dev Box $5,999 + 4TB Gen5 SSD upgrade $1,359.99 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
+  "mission": {
+   "phase": "Phase 1 — Watch & benchmark",
+   "triggerDate": "2027-12-01",
+   "day1Date": "2028-01-01",
+   "fullReady": "Q4 2028",
+   "milestones": [
+    {
+     "date": "Now",
+     "label": "Benchmark US open models",
+     "state": "active"
+    },
+    {
+     "date": "Dec 1, 2027",
+     "label": "Buy the box + storage",
+     "state": "upcoming"
+    },
+    {
+     "date": "Dec 2027",
+     "label": "Build month",
+     "state": "upcoming"
+    },
+    {
+     "date": "Jan 1, 2028",
+     "label": "Aisha Local Day 1",
+     "state": "upcoming"
+    },
+    {
+     "date": "Jan 2028",
+     "label": "Parallel run",
+     "state": "upcoming"
+    },
+    {
+     "date": "Q4 2028",
+     "label": "100% readiness target",
+     "state": "upcoming"
+    }
+   ],
+   "lanes": [
+    {
+     "label": "Brain",
+     "score": 65,
+     "status": "Narrowing — Glimmer 1.5 landed Dec 18"
+    },
+    {
+     "label": "Box",
+     "score": 84,
+     "status": "Exists today; price/memory still improving"
+    },
+    {
+     "label": "Harness",
+     "score": 88,
+     "status": "Mostly off-the-shelf engineering"
+    },
+    {
+     "label": "Build plan",
+     "score": 76,
+     "status": "Pieces chosen; assembly waits for Dec 2027"
+    }
+   ],
+   "moved": [
+    "Meta Muse Glimmer 1.5 released Dec 18: Apache 2.0, 1M context in 32GB, bundled draft model — new No. 2 brain, still under the benchmark bar",
+    "Dell Creator Edition Desktop priced at $7,590 — second US Windows box on the frontrunner's silicon",
+    "4TB Gen5 SSD upgrade priced into THE BUILD at $1,359.99 (Samsung 9100 PRO; shortage pricing, re-priced at the Dec 2027 buy)"
+   ],
+   "next": [
+    "A US open model closing the agent-benchmark gap at runnable effort",
+    "A >128GB or cheaper Windows mini-class box",
+    "Hands-on Windows serving proof for the favorite stack"
+   ],
+   "benchmark": {
+    "label": "Bar to clear — DeepSeek-V4.1-Flash-1214",
+    "score": "61.1 Max / ~51 High",
+    "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
+   }
+  }
+ },
+ "buildStack": {
+  "pieces": [
+   {
+    "piece": "Hardware",
+    "pick": "Surface RTX Spark Dev Box (Microsoft)",
+    "status": "★ Frontrunner — watching price",
+    "cost": "$5,999"
+   },
+   {
+    "piece": "Fast storage",
+    "pick": "Samsung 9100 PRO 4TB PCIe Gen5 NVMe (upgrade)",
+    "status": "SSD-mapped tables · single-slot fit unconfirmed · recheck Dec 2027 box",
+    "cost": "$1,359.99"
+   },
+   {
+    "piece": "Operating system",
+    "pick": "Windows 11 Pro",
+    "status": "Comes with the box",
+    "cost": "Included"
+   },
+   {
+    "piece": "Brain, always-on",
+    "pick": "Nemotron 3.5 Bolt 74B",
+    "status": "Running favorite",
+    "cost": "$0"
+   },
+   {
+    "piece": "Brain, deep think",
+    "pick": "Nemotron 3 Super 120B",
+    "status": "Chosen",
+    "cost": "$0"
+   },
+   {
+    "piece": "Model serving",
+    "pick": "Ollama to start, llama.cpp beneath",
+    "status": "Learning route",
+    "cost": "$0"
+   },
+   {
+    "piece": "Math engine",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "status": "Confirmed Nov 24, 2026",
+    "cost": "~$400 once"
+   },
+   {
+    "piece": "Agent harness",
+    "pick": "OpenClaw / Hermes class",
+    "status": "To build & learn",
+    "cost": "$0"
+   },
+   {
+    "piece": "Memory",
+    "pick": "Local files + local search",
+    "status": "To build",
+    "cost": "$0"
+   },
+   {
+    "piece": "Safeguards",
+    "pick": "Approval gates + sandboxed tools",
+    "status": "To build",
+    "cost": "$0"
+   }
+  ],
+  "footer": "Known total: ~$7,759 one-time. Subscriptions: $0. Tokens: $0."
+ },
+ "deepDive": {
+  "title": "P vs NP: Is Checking an Answer Really Easier Than Finding One?",
+  "paragraphs": [
+   "It is the most famous question in computer science, and it can be stated in one sentence: if a problem's answer can be checked quickly, can the answer also be found quickly? Sudoku is the everyday version. Hand someone a completed grid and verifying it takes seconds — every row, column and box contains the digits one through nine. Finding that grid from a hard starting puzzle can take far longer, and nobody knows a method that is guaranteed to finish quickly for every puzzle of every size. P versus NP asks whether that gap between checking and finding is real, or merely a failure of imagination that five decades of clever people have not yet seen through.",
+   "The letters name two classes of yes-or-no problems. P is the class that a computer can solve in polynomial time, meaning the running time grows like some power of the input size — n squared, n cubed, and so on — rather than exploding exponentially. Sorting a list, finding a shortest path in a road network, and multiplying large numbers all live in P. NP is the class whose yes answers come with a certificate that can be checked in polynomial time. The completed Sudoku grid is a certificate. So is a route through a set of cities shorter than a stated distance, or a set of numbers that sum to a target. Every problem in P is automatically in NP, because a machine that can solve a problem can certainly check a proposed answer by solving it. The question is whether NP contains anything beyond P.",
+   "Stephen Cook posed the question precisely in 1971, and Leonid Levin arrived at the same ideas independently in the Soviet Union. Cook's deeper contribution was the notion of NP-completeness. He showed that one particular problem, Boolean satisfiability — deciding whether a logical formula can be made true by assigning true and false to its variables — is as hard as every problem in NP, in the sense that any NP problem can be translated into it efficiently. A fast algorithm for satisfiability would therefore be a fast algorithm for everything in NP. A year later Richard Karp showed that 21 classic combinatorial problems share this property, and the catalog of NP-complete problems has since grown to many thousands: traveling salesman, graph coloring, knapsack, scheduling, protein folding in simplified models, and much of the machinery of logistics and chip design.",
+   "That universality is what makes the problem both tantalizing and forbidding. To prove P equals NP, it would suffice to exhibit one fast algorithm for one NP-complete problem. To prove they differ, one must show that every conceivable algorithm for, say, satisfiability fails to be fast on some inputs — a statement about all possible programs, including ones nobody has thought of. Most complexity theorists believe the classes differ; a widely cited 2019 poll found roughly 80 percent expecting P not equal to NP. But belief is not proof, and the history of mathematics warns against confusing the two. In 2000 the Clay Mathematics Institute named P versus NP one of its seven Millennium Prize Problems, with a million dollars for a correct proof in either direction. It remains unclaimed.",
+   "The stakes are usually described through cryptography, and rightly. Modern public-key encryption rests on problems that are easy to check and believed hard to solve: given two large primes, multiplying them is trivial, but factoring their product back apart is, as far as anyone knows, infeasible at cryptographic sizes. If P equaled NP with a practical algorithm, that asymmetry would collapse, and with it much of the security of banking, messaging and digital signatures. The same collapse would, however, cut the other way for science and engineering. Protein structure prediction, optimal circuit layout, weather-model optimization and the search for mathematical proofs themselves are all, in suitable formulations, NP-style searches. A world with P equal to NP would be a world where finding is as easy as checking — where, as some theorists put it, every problem whose solution can be recognized can also be solved, and creative search becomes routine.",
+   "There are important caveats before anyone panics or celebrates. Polynomial time is a mathematical idealization, not a guarantee of practical speed: an algorithm running in time n to the hundredth power is polynomial and utterly useless. A proof that P equals NP might come with no usable algorithm at all, or one whose constants make it slower than brute force for every input anyone cares about. Conversely, P not equal to NP would not by itself certify that any particular cryptosystem is safe, because NP-completeness is a worst-case notion, while cryptography needs hardness on typical, randomly generated instances. Factoring, notably, is not known to be NP-complete; it sits in a curious middle ground, and a quantum computer running Shor's algorithm would factor efficiently regardless of how P versus NP turns out.",
+   "Why has the problem resisted solution for more than fifty years? Part of the answer is that the obvious proof techniques have been shown, one by one, to be incapable of settling it. In the 1970s, relativization results showed that arguments treating computation as a black box cannot separate P from NP, because there are oracles — hypothetical helper devices — relative to which the classes are equal, and others relative to which they differ. In the 1980s and 1990s, natural proofs showed that a broad family of circuit lower-bound arguments, if they worked, would also break pseudorandom generators that cryptographers believe exist. In the 2000s, algebrization ruled out another large class of techniques. Each barrier result is a kind of map of dead ends: any successful proof must use ideas that evade all three.",
+   "Progress has come instead from the sides. Researchers have proved separations in restricted models of computation, shown that certain algorithms cannot beat known bounds, and developed the theory of average-case complexity, approximation algorithms that guarantee near-optimal answers, and parameterized algorithms that are fast when some aspect of the input is small. Industry, meanwhile, does not wait for the theorem. SAT solvers now dispatch industrial instances with millions of variables by exploiting structure that worst-case theory ignores, and the same is true of modern optimization software. The practical lesson of NP-completeness turned out to be not despair but triage: recognizing a problem as NP-complete tells an engineer to stop hunting for a perfect general algorithm and start hunting for structure, approximation, or heuristics that work on the instances that actually arise.",
+   "The problem also sits inside a larger landscape of unanswered questions about computation. It is known that P is contained in NP, NP in PSPACE, and PSPACE in EXP, and at least one of those inclusions must be strict, but nobody knows which. Ladner's theorem says that if P differs from NP, then NP contains problems that are neither in P nor NP-complete — a whole intermediate continent whose most famous suspected resident is graph isomorphism. There is even the possibility, considered seriously by some logicians, that P versus NP is independent of the standard axioms of mathematics, provable neither way within them, though that would itself be a profound result with strange consequences for the existence of fast algorithms.",
+   "Artificial intelligence has lately given the old question a new accent. Machine-learning systems are, in effect, heuristic search engines over enormous spaces of candidate answers, and formal proof assistants such as Lean have turned verification into a mechanical act: a proof either checks or it does not. That combination — generate candidates freely, verify them rigorously — is exactly the NP pattern, industrialized. It does not solve P versus NP, because the generators come with no guarantee of speed or success on hard instances. But it has shifted the practical frontier of what can be found by search, and it has sharpened the theoretical question of what, precisely, the remaining hardness consists in.",
+   "Concrete numbers show why the distinction matters. Consider the traveling salesman problem with just 20 cities. The number of possible round trips is about 6 times 10 to the 16th power; a computer checking a billion routes per second would need roughly two years to try them all. Add ten more cities and the count multiplies by a factor of about 100 billion. Yet verifying any single proposed route is trivial: add up 20 distances and compare with the target. Clever algorithms do far better than brute force — dynamic programming solves 20 cities easily, and modern solvers have found provably optimal tours through tens of thousands of cities by pruning the search with mathematical bounds. But every known exact method still grows exponentially in the worst case, and the gap between 30 cities and 300 remains a chasm that no one has bridged in general.",
+   "NP-completeness also explains a pattern that puzzles newcomers: problems that look unrelated turn out to be the same problem in disguise. Scheduling exams so that no student has two at once, coloring a map so adjacent regions differ, packing boxes into trucks, and deciding whether a set of clauses can all be satisfied are, computationally, one problem wearing different clothes. Karp's 1972 paper made this vivid by chaining reductions from satisfiability through clique, vertex cover, Hamiltonian cycle and a dozen more. Each reduction is a translation manual: solve one, and you have solved all. That is why a single fast algorithm would cascade through logistics, design automation, bioinformatics and artificial intelligence at once — and why fifty years of failure across so many different-looking problems is itself evidence, though not proof, that no such algorithm exists.",
+   "The quantum chapter deserves its own paragraph, because it is often confused with this one. Quantum computers are not known to solve NP-complete problems quickly; the class of problems they solve efficiently, BQP, is believed to sit strictly between P and NP, containing factoring and quantum simulation but not satisfiability. Grover's algorithm speeds up unstructured search only quadratically, turning an exponential search into a somewhat smaller exponential search. So even a flawless, large-scale quantum computer would leave P versus NP exactly where it found it, while still breaking RSA encryption through Shor's algorithm. The two threats to cryptography are different in kind: one is a new machine, the other would be a new theorem about all machines.",
+   "There is a human story here as well. Cook was a young professor at the University of Toronto when he presented his result in 1971; Levin, working in Moscow, published his version in 1973, in a mathematical culture where the same ideas had grown from different roots. The problem's fame spread through Garey and Johnson's 1979 book Computers and Intractability, which taught a generation of engineers to recognize NP-completeness on sight. Claimed proofs arrive regularly and collapse under scrutiny; a much-discussed 2010 attempt by Vinay Deolalikar, initially taken seriously by some experts, was found to contain gaps within weeks. The community's skepticism is not snobbery. It is the accumulated experience that this problem has humbled every straightforward approach, and that any real solution will likely arrive with new mathematics attached.",
+   "So the honest summary, as of this Sunday, is short. Nobody has found a fast algorithm for any NP-complete problem, and nobody has proved that none exists. The million dollars sits unclaimed, the cryptographers proceed on the assumption that finding is harder than checking, and the engineers proceed by exploiting structure wherever they can find it. P versus NP endures because it asks something deep about the nature of problem-solving itself: whether the flash of recognizing a right answer is fundamentally easier than the labor of producing one. Until someone proves otherwise, the evidence of fifty years says that it is.",
+   "A final thought on why the question grips people outside computer science. Checking is the posture of the critic, the editor, the referee and the auditor; finding is the posture of the author, the inventor and the explorer. P versus NP asks whether, at the deepest level of formal problem-solving, those two postures are really different in power, or whether every act of recognition secretly contains a method of creation. Mathematics has surprised us before — non-Euclidean geometry, incompleteness, the undecidability of the halting problem all overturned comfortable intuitions. Until a proof arrives, the working assumption of the digital world is that creation is harder, and that assumption, encoded in every password and padlock icon, is doing a great deal of quiet work."
+  ],
+  "sources": [
+   {
+    "label": "Clay Mathematics Institute — P vs NP",
+    "url": "https://www.claymath.org/millennium/p-vs-np/"
+   },
+   {
+    "label": "P versus NP problem — overview",
+    "url": "https://en.wikipedia.org/wiki/P_=_NP_problem"
+   },
+   {
+    "label": "P versus NP problem — Algorithm notes",
+    "url": "https://algorithm.tamnd.com/p-versus-np-problem/"
+   },
+   {
+    "label": "P versus NP Explained",
+    "url": "https://pictorx.com/about-p-versus-np"
+   }
+  ]
+ }
+}
