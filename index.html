@@ -507,7 +507,7 @@
       <!-- WATCHLIST -->
       <section id="sec-watch" aria-labelledby="h-watch">
         <h2 class="sec" id="h-watch">EQUITIES WATCHLIST</h2>
-        <p class="sec-sub">Tape pauses on hover. Click or tap a chip to open its Yahoo Finance quote page. Chip sparklines: last 7 trading days (the Markets boxes above show 30 days).</p>
+        <p class="sec-sub">Tape pauses on hover. Click or tap a chip to open its Yahoo Finance quote page. Chip sparklines: last 7 trading days, dotted line = 7-day average (the Markets boxes above show 30 days, dotted = 30-day average).</p>
         <div class="ticker-shell" id="tickerShell">
           <div class="ticker-track" id="tickerTrack"></div>
         </div>
@@ -774,7 +774,14 @@
             var W=160, H=34, P=2;
             /* null entries are genuine gaps (no fixing published) — the line breaks there */
             var nums = m.spark.filter(function(v){ return typeof v === "number"; });
-            var min=Math.min.apply(null,nums), max=Math.max.apply(null,nums), rng=(max-min)||1;
+            /* 30-day moving average overlay (Sean, Dec 23, 2026): dashed
+               line from m.sparkMA30, same length as spark (30-day MA
+               recomputed each session); omitted if absent/mismatched. */
+            var ma = (m.sparkMA30 && m.sparkMA30.length === m.spark.length)
+              ? m.sparkMA30.filter(function(v){ return typeof v === "number" && isFinite(v); }) : [];
+            if (ma.length < 2) ma = [];
+            var all = ma.length ? nums.concat(ma) : nums;
+            var min=Math.min.apply(null,all), max=Math.max.apply(null,all), rng=(max-min)||1;
             function X(i){ return P + i*(W-2*P)/(m.spark.length-1); }
             function Y(v){ return H-P - (v-min)/rng*(H-2*P); }
             var segs=[], cur=[];
@@ -785,6 +792,18 @@
             if (cur.length) segs.push(cur);
             var color = m.dir==="down" ? "var(--down)" : "var(--up)";
             var svg = '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">';
+            if (ma.length){
+              var msegs=[], mcur=[];
+              m.sparkMA30.forEach(function(v,i){
+                if (typeof v === "number" && isFinite(v)){ mcur.push(X(i).toFixed(1)+","+Y(v).toFixed(1)); }
+                else if (mcur.length){ msegs.push(mcur); mcur=[]; }
+              });
+              if (mcur.length) msegs.push(mcur);
+              msegs.forEach(function(sg){
+                if (sg.length < 2) return;
+                svg += '<polyline points="'+sg.join(" ")+'" fill="none" style="stroke:var(--muted)" stroke-width="1.2" stroke-dasharray="3 2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"></polyline>';
+              });
+            }
             segs.forEach(function(s){
               if (s.length < 2) return;
               var fx = s[0].split(",")[0], lx = s[s.length-1].split(",")[0];
@@ -792,7 +811,7 @@
                 + '<polyline points="'+s.join(" ")+'" fill="none" stroke="'+color+'" stroke-width="1.6"></polyline>';
             });
             svg += '</svg>';
-            sp.innerHTML = svg + '<div class="lbl">LAST 30 DAYS</div>';
+            sp.innerHTML = svg + '<div class="lbl">'+(ma.length ? '30 DAYS \u00b7 DOTTED = 30-DAY AVG' : 'LAST 30 DAYS')+'</div>';
             box.appendChild(sp);
           }
           host.appendChild(box);
@@ -1167,15 +1186,27 @@
         function spark7SVG(t){
           if (!t.spark || t.spark.length < 2) return '';
           var W=62, H=20, P=2;
-          var min=Math.min.apply(null,t.spark), max=Math.max.apply(null,t.spark), rng=(max-min)||1;
-          var pts = t.spark.map(function(v,i){
-            var x = P + i*(W-2*P)/(t.spark.length-1);
-            var y = H-P - (v-min)/rng*(H-2*P);
-            return x.toFixed(1)+","+y.toFixed(1);
-          });
+          /* 7-day moving average overlay (Sean, Dec 23, 2026): dashed
+             line from t.sparkMA7, same length as spark (MA7 recomputed
+             each session); omitted if absent/mismatched. Money funds
+             carry null spark and never reach here. */
+          var ma = (t.sparkMA7 && t.sparkMA7.length === t.spark.length)
+            ? t.sparkMA7.filter(function(v){ return typeof v === "number" && isFinite(v); }) : [];
+          if (ma.length !== t.spark.length) ma = [];
+          var all = ma.length ? t.spark.concat(ma) : t.spark;
+          var min=Math.min.apply(null,all), max=Math.max.apply(null,all), rng=(max-min)||1;
+          function ptsOf(arr){
+            return arr.map(function(v,i){
+              var x = P + i*(W-2*P)/(arr.length-1);
+              var y = H-P - (v-min)/rng*(H-2*P);
+              return x.toFixed(1)+","+y.toFixed(1);
+            });
+          }
+          var pts = ptsOf(t.spark);
           var net = t.spark[t.spark.length-1] - t.spark[0];
           var color = net > 0 ? "#3ecf7a" : (net < 0 ? "#ff6d64" : "rgba(245,239,223,.55)");
-          return '<span class="sp7" title="'+esc(t.ticker)+' — last 7 days"><svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'
+          return '<span class="sp7" title="'+esc(t.ticker)+' \u2014 last 7 days'+(ma.length ? ', dotted = 7-day average' : '')+'"><svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'
+            + (ma.length ? '<polyline points="'+ptsOf(ma).join(" ")+'" fill="none" stroke="rgba(245,239,223,.55)" stroke-width="1" stroke-dasharray="2.5 2" stroke-linejoin="round" stroke-linecap="round"></polyline>' : '')
             + '<polyline points="'+pts.join(" ")+'" fill="none" stroke="'+color+'" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"></polyline></svg></span>';
         }
         function chipHTML(t){
