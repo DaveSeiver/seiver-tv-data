@@ -1,5 +1,5 @@
 {
- "version": 388,
+ "version": 389,
  "asOf": "Wed Dec 23, 2026, 7:05 AM CT",
  "breaking": [
   {
@@ -2136,7 +2136,15 @@
     },
     "trigger": "PFE $26.33, +0.8% today, 8.2% under its 50-day average",
     "score": 8.1,
-    "prevScore": null
+    "prevScore": null,
+    "aggressive": {
+     "symbol": "GOOGL",
+     "price": "$289.92",
+     "trigger": "GOOGL $287.68, \u22120.8% today, 2.5% under its 50-day average",
+     "score": 3.6,
+     "prevScore": null,
+     "reason": "Aggressive variant tilts to growth over dividend income while the gate is open and conditions are not dire: GOOGL sits 9.6% off its 90-day low with Relative Strength Index 46.9, basing below its 50-day average after the correction. In dire conditions this variant falls back to the safe bet."
+    }
    },
    {
     "broker": "eTrade",
