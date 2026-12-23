@@ -1039,6 +1039,11 @@
           if (!o.trigger) return null;
           var t = el('<div class="accr-trigger"></div>'); t.textContent = o.trigger; return t;
         }
+        /* Rationale dedupe (Sean, Dec 23, 2026): the same symbol can win
+           several picks with identical analysis; show it in full once,
+           then "See rationale above." -- shrinks vertical space and
+           future refresh data cannot reintroduce the repeats. */
+        var seenReasons = {};
         function pickBlock(label, o, cls){
           var blk = el('<div class="' + cls + '"></div>');
           var head = el('<div class="accr-head"></div>');
@@ -1049,7 +1054,13 @@
           var sb = scoreBadge(o); if (sb) head.appendChild(sb);
           blk.appendChild(head);
           var tl = triggerLine(o); if (tl) blk.appendChild(tl);
-          if (o.reason){ var r = el('<div class="accr-reason"></div>'); r.textContent = o.reason; blk.appendChild(r); }
+          if (o.reason){
+            var r = el('<div class="accr-reason"></div>');
+            var key = (o.symbol || "") + "|" + o.reason.replace(/\s+/g, " ").trim().toLowerCase();
+            if (seenReasons[key]){ r.textContent = "See rationale above."; }
+            else { seenReasons[key] = true; r.textContent = o.reason; }
+            blk.appendChild(r);
+          }
           return blk;
         }
         if (ap.radar && ap.radar.length){
