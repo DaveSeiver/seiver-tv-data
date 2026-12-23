@@ -353,6 +353,13 @@
       .accr-score{font-weight:800;}
       .accr-radar{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent-ink); box-shadow:var(--shadow); padding:10px 14px; margin:0 0 8px;}
       .accr-radar-item{margin-top:6px;}
+      /* Radar 50-day sparkline (Sean, Dec 23, 2026): right of the text,
+         ~2 rows high, flex row so it adds no vertical space. */
+      .accr-radar-item.has-spark{display:flex; align-items:center; gap:14px;}
+      .accr-radar-text{flex:1 1 auto; min-width:0;}
+      .accr-radar-spark{flex:0 0 140px; width:140px; height:38px;}
+      .accr-radar-spark svg{display:block; width:140px; height:38px;}
+      @media (max-width:640px){.accr-radar-spark{flex-basis:84px; width:84px;} .accr-radar-spark svg{width:84px;}}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -1051,6 +1058,42 @@
            "See rationale above." for every later same-symbol pick,
            regardless of wording differences -- one canonical rationale
            per symbol per build, enforced here even if data repeats it. */
+        /* Radar sparkline: last 50 sessions from o.spark (array of closes),
+           with the 50-day moving average overlaid from o.sparkMA when
+           present (same length); hidden entirely when spark is
+           absent/short/non-numeric, so a refresh that omits it degrades
+           to the plain text block. */
+        function radarSpark(o){
+          if (!o.spark || !o.spark.length) return null;
+          var vals = o.spark.filter(function(v){ return typeof v === "number" && isFinite(v); });
+          if (vals.length < 2) return null;
+          var W=140, H=38, P=3;
+          var ma = (o.sparkMA && o.sparkMA.length === vals.length)
+            ? o.sparkMA.filter(function(v){ return typeof v === "number" && isFinite(v); }) : [];
+          if (ma.length !== vals.length) ma = [];
+          var all = ma.length ? vals.concat(ma) : vals;
+          var min=Math.min.apply(null,all), max=Math.max.apply(null,all), rng=(max-min)||1;
+          function ptsOf(arr){
+            return arr.map(function(v,i){
+              var x = P + i*(W-2*P)/(arr.length-1);
+              var y = H-P - (v-min)/rng*(H-2*P);
+              return x.toFixed(1)+","+y.toFixed(1);
+            });
+          }
+          var pts = ptsOf(vals);
+          var net = vals[vals.length-1] - vals[0];
+          var col = net > 0 ? "var(--up)" : (net < 0 ? "var(--down)" : "var(--muted)");
+          var pct = vals[0] ? (net/vals[0]*100) : 0;
+          var last = pts[pts.length-1].split(",");
+          var box = el('<div class="accr-radar-spark"></div>');
+          box.innerHTML = '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="'
+            + o.symbol + ' last ' + vals.length + ' sessions, ' + (pct>=0?"+":"") + pct.toFixed(1) + '%">'
+            + '<title>' + o.symbol + ' \u2014 last ' + vals.length + ' sessions (' + (pct>=0?"+":"") + pct.toFixed(1) + '%)</title>'
+            + (ma.length ? '<polyline points="' + ptsOf(ma).join(" ") + '" fill="none" style="stroke:var(--muted)" stroke-width="1.2" stroke-dasharray="3 2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"></polyline>' : '')
+            + '<polyline points="' + pts.join(" ") + '" fill="none" style="stroke:' + col + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline>'
+            + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.6" style="fill:' + col + '"></circle></svg>';
+          return box;
+        }
         var seenSymbols = {};
         function pickBlock(label, o, cls){
           var blk = el('<div class="' + cls + '"></div>');
@@ -1064,13 +1107,24 @@
           head.appendChild(sym);
           var sb = scoreBadge(o); if (sb) head.appendChild(sb);
           var ts = triggerSuffix(o); if (ts) head.appendChild(ts);
-          blk.appendChild(head);
+          var reasonEl = null;
           if (o.reason){
-            var r = el('<div class="accr-reason"></div>');
+            reasonEl = el('<div class="accr-reason"></div>');
             var key = (o.symbol || "").toUpperCase();
-            if (key && seenSymbols[key]){ r.textContent = "See rationale above."; }
-            else { if (key) seenSymbols[key] = true; r.textContent = o.reason; }
-            blk.appendChild(r);
+            if (key && seenSymbols[key]){ reasonEl.textContent = "See rationale above."; }
+            else { if (key) seenSymbols[key] = true; reasonEl.textContent = o.reason; }
+          }
+          var spark = (cls === "accr-radar-item") ? radarSpark(o) : null;
+          if (spark){
+            blk.className = cls + " has-spark";
+            var txt = el('<div class="accr-radar-text"></div>');
+            txt.appendChild(head);
+            if (reasonEl) txt.appendChild(reasonEl);
+            blk.appendChild(txt);
+            blk.appendChild(spark);
+          } else {
+            blk.appendChild(head);
+            if (reasonEl) blk.appendChild(reasonEl);
           }
           return blk;
         }
