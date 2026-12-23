@@ -1069,6 +1069,19 @@
             }
             card.appendChild(sec);
           }
+          if (pk.aggressive && pk.aggressive.symbol){
+            var ag = el('<div class="accr-secondary"></div>');
+            var ahead = el('<div class="accr-head"></div>');
+            ahead.appendChild(document.createTextNode("Schwab aggressive variant: "));
+            var asym = el('<span class="accr-sym"></span>');
+            asym.textContent = pk.aggressive.symbol + (pk.aggressive.price ? " \u2014 " + pk.aggressive.price : "");
+            ahead.appendChild(asym);
+            var asb = scoreBadge(pk.aggressive); if (asb) ahead.appendChild(asb);
+            ag.appendChild(ahead);
+            var atl = triggerLine(pk.aggressive); if (atl) ag.appendChild(atl);
+            if (pk.aggressive.reason){ var ar = el('<div class="accr-reason"></div>'); ar.textContent = pk.aggressive.reason; ag.appendChild(ar); }
+            card.appendChild(ag);
+          }
           host.appendChild(card);
         });
         var asOf = document.getElementById("accrualAsOf");
