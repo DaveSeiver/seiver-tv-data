@@ -357,9 +357,9 @@
          ~2 rows high, flex row so it adds no vertical space. */
       .accr-radar-item.has-spark{display:flex; align-items:center; gap:14px;}
       .accr-radar-text{flex:1 1 auto; min-width:0;}
-      .accr-radar-spark{flex:0 0 140px; width:140px; height:38px;}
-      .accr-radar-spark svg{display:block; width:140px; height:38px;}
-      @media (max-width:640px){.accr-radar-spark{flex-basis:84px; width:84px;} .accr-radar-spark svg{width:84px;}}
+      .accr-radar-spark{flex:0 0 220px; width:220px; height:38px;}
+      .accr-radar-spark svg{display:block; width:220px; height:38px;}
+      @media (max-width:640px){.accr-radar-spark{flex-basis:120px; width:120px;} .accr-radar-spark svg{width:120px;}}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -1067,7 +1067,7 @@
           if (!o.spark || !o.spark.length) return null;
           var vals = o.spark.filter(function(v){ return typeof v === "number" && isFinite(v); });
           if (vals.length < 2) return null;
-          var W=140, H=38, P=3;
+          var W=220, H=38, P=3;
           var ma = (o.sparkMA && o.sparkMA.length === vals.length)
             ? o.sparkMA.filter(function(v){ return typeof v === "number" && isFinite(v); }) : [];
           if (ma.length !== vals.length) ma = [];
