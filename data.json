@@ -1,5 +1,5 @@
 {
- "version": 391,
+ "version": 392,
  "asOf": "Wed Dec 23, 2026, 7:05 AM CT",
  "breaking": [
   {
@@ -2320,7 +2320,33 @@
     "prevScore": null
    }
   ],
-  "changed": "Since the 7:05 AM build: NASDAQ gate still open, 10.2% below its 90-day high (was 10.3%) and 0.6% under its 50-day average; PFE is up 0.8% today and still the deepest setup; no 50-day crosses, no new oversold entries, no fresh 90-day lows among the picks."
+  "changed": "Since the 7:05 AM build: NASDAQ gate still open, 10.2% below its 90-day high (was 10.3%) and 0.6% under its 50-day average; PFE is up 0.8% today and still the deepest setup; no 50-day crosses, no new oversold entries, no fresh 90-day lows among the picks.",
+  "radar": [
+   {
+    "symbol": "MRNA",
+    "price": "$242.18",
+    "reason": "Cancer drugs look to be a game changer.",
+    "trigger": "MRNA $242.18, \u22121.4% today, 5.1% above its 50-day average",
+    "score": 2.8,
+    "prevScore": null
+   },
+   {
+    "symbol": "PANW",
+    "price": "$498.36",
+    "reason": "Bet on Cybersecurity being a huge problem in the near term.",
+    "trigger": "PANW $498.36, +1.0% today, 29.3% above its 50-day average",
+    "score": 1.5,
+    "prevScore": null
+   },
+   {
+    "symbol": "SPCX",
+    "price": "$159.78",
+    "reason": "Fully reusable 2-stage rocket proven now.",
+    "trigger": "SPCX $159.78, +5.3% today, 12.7% above its 50-day average",
+    "score": 1.5,
+    "prevScore": null
+   }
+  ]
  },
  "yieldCurve": {
   "asOf": "Tue, Dec 22, 2026",
