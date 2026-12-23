@@ -347,6 +347,9 @@
       .accr-reason{color:var(--muted); margin-top:2px;}
       .accr-secondary{border-top:1px dashed var(--line); margin-top:8px; padding-top:6px;}
       .accr-secondary .accr-head{font-weight:600;}
+      .accr-changed{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent-ink); box-shadow:var(--shadow); padding:8px 14px; margin:0 0 8px;}
+      .accr-trigger{color:var(--accent-ink); font-weight:700; margin-top:2px;}
+      .accr-score{font-weight:800;}
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -1016,6 +1019,24 @@
         var host = document.getElementById("accrualPicks");
         var ap = D.accrualPick;
         if (!host || !ap || !ap.picks || !ap.picks.length) return;
+        if (ap.changed){
+          var ch = el('<div class="accr-changed"></div>');
+          var cb = el('<strong></strong>'); cb.textContent = "What changed: ";
+          ch.appendChild(cb); ch.appendChild(document.createTextNode(ap.changed));
+          host.appendChild(ch);
+        }
+        function scoreBadge(o){
+          if (o.score == null) return null;
+          var arrow = "\u2014";
+          if (o.prevScore != null) arrow = o.score > o.prevScore + 0.05 ? "\u25B2" : (o.score < o.prevScore - 0.05 ? "\u25BC" : "\u25BA");
+          var s = el('<span class="accr-score"></span>');
+          s.textContent = " \u00B7 Setup " + Number(o.score).toFixed(1) + "/10 " + arrow;
+          return s;
+        }
+        function triggerLine(o){
+          if (!o.trigger) return null;
+          var t = el('<div class="accr-trigger"></div>'); t.textContent = o.trigger; return t;
+        }
         ap.picks.forEach(function(pk){
           var card = el('<div class="accr-card"></div>');
           var head = el('<div class="accr-head"></div>');
@@ -1023,7 +1044,9 @@
           var sym = el('<span class="accr-sym"></span>');
           sym.textContent = pk.symbol + (pk.price ? " \u2014 " + pk.price : "");
           head.appendChild(sym);
+          var sb = scoreBadge(pk); if (sb) head.appendChild(sb);
           card.appendChild(head);
+          var tl = triggerLine(pk); if (tl) card.appendChild(tl);
           if (pk.reason){
             var r = el('<div class="accr-reason"></div>');
             r.textContent = pk.reason;
@@ -1036,7 +1059,9 @@
             var ssym = el('<span class="accr-sym"></span>');
             ssym.textContent = pk.secondary.symbol + (pk.secondary.price ? " \u2014 " + pk.secondary.price : "");
             shead.appendChild(ssym);
+            var ssb = scoreBadge(pk.secondary); if (ssb) shead.appendChild(ssb);
             sec.appendChild(shead);
+            var stl = triggerLine(pk.secondary); if (stl) sec.appendChild(stl);
             if (pk.secondary.reason){
               var sr = el('<div class="accr-reason"></div>');
               sr.textContent = pk.secondary.reason;
