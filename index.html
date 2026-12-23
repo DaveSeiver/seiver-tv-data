@@ -1037,55 +1037,36 @@
           if (!o.trigger) return null;
           var t = el('<div class="accr-trigger"></div>'); t.textContent = o.trigger; return t;
         }
+        function pickBlock(label, o, cls){
+          var blk = el('<div class="' + cls + '"></div>');
+          var head = el('<div class="accr-head"></div>');
+          head.appendChild(document.createTextNode(label));
+          var sym = el('<span class="accr-sym"></span>');
+          sym.textContent = o.symbol + (o.price ? " \u2014 " + o.price : "");
+          head.appendChild(sym);
+          var sb = scoreBadge(o); if (sb) head.appendChild(sb);
+          blk.appendChild(head);
+          var tl = triggerLine(o); if (tl) blk.appendChild(tl);
+          if (o.reason){ var r = el('<div class="accr-reason"></div>'); r.textContent = o.reason; blk.appendChild(r); }
+          return blk;
+        }
         ap.picks.forEach(function(pk){
           var card = el('<div class="accr-card"></div>');
-          var head = el('<div class="accr-head"></div>');
-          head.appendChild(document.createTextNode("Current Top Equity Pick for " + pk.broker + ": "));
-          var sym = el('<span class="accr-sym"></span>');
-          sym.textContent = pk.symbol + (pk.price ? " \u2014 " + pk.price : "");
-          head.appendChild(sym);
-          var sb = scoreBadge(pk); if (sb) head.appendChild(sb);
-          card.appendChild(head);
-          var tl = triggerLine(pk); if (tl) card.appendChild(tl);
-          if (pk.reason){
-            var r = el('<div class="accr-reason"></div>');
-            r.textContent = pk.reason;
-            card.appendChild(r);
-          }
-          if (pk.secondary && pk.secondary.symbol){
-            var sec = el('<div class="accr-secondary"></div>');
-            var shead = el('<div class="accr-head"></div>');
-            shead.appendChild(document.createTextNode("Secondary pick for " + pk.broker + ": "));
-            var ssym = el('<span class="accr-sym"></span>');
-            ssym.textContent = pk.secondary.symbol + (pk.secondary.price ? " \u2014 " + pk.secondary.price : "");
-            shead.appendChild(ssym);
-            var ssb = scoreBadge(pk.secondary); if (ssb) shead.appendChild(ssb);
-            sec.appendChild(shead);
-            var stl = triggerLine(pk.secondary); if (stl) sec.appendChild(stl);
-            if (pk.secondary.reason){
-              var sr = el('<div class="accr-reason"></div>');
-              sr.textContent = pk.secondary.reason;
-              sec.appendChild(sr);
+          if (pk.broker === "Schwab" && (pk.taxable || pk.nonTaxable)){
+            if (pk.taxable && pk.taxable.symbol) card.appendChild(pickBlock("Schwab \u2014 Taxable pick: ", pk.taxable, "accr-main"));
+            if (pk.nonTaxable && pk.nonTaxable.symbol){
+              var nt = pickBlock("Schwab \u2014 Non-Taxable pick: ", pk.nonTaxable, "accr-secondary");
+              card.appendChild(nt);
             }
-            card.appendChild(sec);
-          }
-          if (pk.aggressive && pk.aggressive.symbol){
-            var ag = el('<div class="accr-secondary"></div>');
-            var ahead = el('<div class="accr-head"></div>');
-            ahead.appendChild(document.createTextNode("Schwab aggressive variant: "));
-            var asym = el('<span class="accr-sym"></span>');
-            asym.textContent = pk.aggressive.symbol + (pk.aggressive.price ? " \u2014 " + pk.aggressive.price : "");
-            ahead.appendChild(asym);
-            var asb = scoreBadge(pk.aggressive); if (asb) ahead.appendChild(asb);
-            ag.appendChild(ahead);
-            var atl = triggerLine(pk.aggressive); if (atl) ag.appendChild(atl);
-            if (pk.aggressive.reason){ var ar = el('<div class="accr-reason"></div>'); ar.textContent = pk.aggressive.reason; ag.appendChild(ar); }
-            card.appendChild(ag);
+          } else {
+            card.appendChild(pickBlock("Current Top Equity Pick for " + pk.broker + ": ", pk, "accr-main"));
+            if (pk.secondary && pk.secondary.symbol)
+              card.appendChild(pickBlock("Secondary pick for " + pk.broker + ": ", pk.secondary, "accr-secondary"));
           }
           host.appendChild(card);
         });
         var asOf = document.getElementById("accrualAsOf");
-        if (asOf && ap.asOf) asOf.textContent = "Picks as of " + ap.asOf + ". In a NASDAQ correction, equity picks trigger only on a confirmed bottom — otherwise the safe bet wins. Otherwise ranked by distance off the 90-day low, Relative Strength Index, and position vs the 50-day average, with a quality tilt toward dividend yield over cash and a rising long-term trend. Each brokerage also shows a secondary pick, the next name in the same ranking.";
+        if (asOf && ap.asOf) asOf.textContent = "Picks as of " + ap.asOf + ". In a NASDAQ correction, equity picks trigger only on a confirmed bottom — otherwise the safe bet wins. Otherwise ranked by distance off the 90-day low, Relative Strength Index, and position vs the 50-day average, with a quality tilt toward dividend yield over cash and a rising long-term trend. Schwab shows a Taxable pick and a more aggressive Non-Taxable pick (the safe bet in dire conditions); eTrade and Merrill Lynch each also show a secondary pick, the next name in the same ranking.";
       })();
 
       /* Equities Watchlist — 392px chips in data order, duplicated once
