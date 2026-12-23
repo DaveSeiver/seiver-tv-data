@@ -1040,10 +1040,11 @@
           var t = el('<div class="accr-trigger"></div>'); t.textContent = o.trigger; return t;
         }
         /* Rationale dedupe (Sean, Dec 23, 2026): the same symbol can win
-           several picks with identical analysis; show it in full once,
-           then "See rationale above." -- shrinks vertical space and
-           future refresh data cannot reintroduce the repeats. */
-        var seenReasons = {};
+           several picks; show its rationale in full once, then
+           "See rationale above." for every later same-symbol pick,
+           regardless of wording differences -- one canonical rationale
+           per symbol per build, enforced here even if data repeats it. */
+        var seenSymbols = {};
         function pickBlock(label, o, cls){
           var blk = el('<div class="' + cls + '"></div>');
           var head = el('<div class="accr-head"></div>');
@@ -1056,9 +1057,9 @@
           var tl = triggerLine(o); if (tl) blk.appendChild(tl);
           if (o.reason){
             var r = el('<div class="accr-reason"></div>');
-            var key = (o.symbol || "") + "|" + o.reason.replace(/\s+/g, " ").trim().toLowerCase();
-            if (seenReasons[key]){ r.textContent = "See rationale above."; }
-            else { seenReasons[key] = true; r.textContent = o.reason; }
+            var key = (o.symbol || "").toUpperCase();
+            if (key && seenSymbols[key]){ r.textContent = "See rationale above."; }
+            else { if (key) seenSymbols[key] = true; r.textContent = o.reason; }
             blk.appendChild(r);
           }
           return blk;
