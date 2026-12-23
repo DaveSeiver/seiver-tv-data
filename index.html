@@ -10,7 +10,7 @@
       :root{
         --bg:#f4f2ec; --panel:#fffdf8; --panel2:#eceadf; --ink:#16130c; --muted:#6b6353;
         --line:#d8d2c2; --accent:#b35c00; --accent-ink:#8a4500;
-        --up:#0d7a3f; --down:#b3261e; --band:#16130c; --band-ink:#f5efdf;
+        --up:#0d7a3f; --down:#b3261e; --ticker:#00a651; --band:#16130c; --band-ink:#f5efdf;
         --chip:#fffdf8; --shadow:0 1px 3px rgba(22,19,12,.14);
         --best-bg:rgba(13,122,63,.13);
         --warn-bg:#fdecea; --warn-border:#b3261e; --warn-ink:#7a1610;
@@ -19,7 +19,7 @@
         :root{
           --bg:#0c0e11; --panel:#14171c; --panel2:#1b1f26; --ink:#e9e6dc; --muted:#9a9587;
           --line:#2c313a; --accent:#f0a13a; --accent-ink:#f5b45c;
-          --up:#3ecf7a; --down:#ff6d64; --band:#000000; --band-ink:#f5efdf;
+          --up:#3ecf7a; --down:#ff6d64; --ticker:#39ff6a; --band:#000000; --band-ink:#f5efdf;
           --chip:#171b21; --shadow:0 1px 3px rgba(0,0,0,.5);
           --best-bg:rgba(62,207,122,.18);
           --warn-bg:rgba(179,38,30,.24); --warn-border:#ff6d64; --warn-ink:#ffb3ad;
@@ -344,6 +344,7 @@
       .accr-card{background:var(--panel); border:1px solid var(--line); box-shadow:var(--shadow); padding:10px 14px; margin:0 0 8px;}
       .accr-head{font-weight:700;}
       .accr-sym{color:var(--accent-ink); font-weight:800;}
+      .accr-ticker{color:var(--ticker); font-weight:800;}
       .accr-reason{color:var(--muted); margin-top:2px;}
       .accr-secondary{border-top:1px dashed var(--line); margin-top:8px; padding-top:6px;}
       .accr-secondary .accr-head{font-weight:600;}
@@ -1056,7 +1057,10 @@
           var head = el('<div class="accr-head"></div>');
           head.appendChild(document.createTextNode(label));
           var sym = el('<span class="accr-sym"></span>');
-          sym.textContent = o.symbol + (o.price ? " \u2014 " + o.price : "");
+          var tick = el('<span class="accr-ticker"></span>');
+          tick.textContent = o.symbol;
+          sym.appendChild(tick);
+          if (o.price) sym.appendChild(document.createTextNode(" \u2014 " + o.price));
           head.appendChild(sym);
           var sb = scoreBadge(o); if (sb) head.appendChild(sb);
           var ts = triggerSuffix(o); if (ts) head.appendChild(ts);
