@@ -348,7 +348,7 @@
       .accr-secondary{border-top:1px dashed var(--line); margin-top:8px; padding-top:6px;}
       .accr-secondary .accr-head{font-weight:600;}
       .accr-changed{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent-ink); box-shadow:var(--shadow); padding:8px 14px; margin:0 0 8px;}
-      .accr-trigger{color:var(--accent-ink); font-weight:700; margin-top:2px;}
+      .accr-trigger{color:var(--accent-ink); font-weight:700;}
       .accr-score{font-weight:800;}
       .accr-radar{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent-ink); box-shadow:var(--shadow); padding:10px 14px; margin:0 0 8px;}
       .accr-radar-item{margin-top:6px;}
@@ -1032,12 +1032,18 @@
           var arrow = "\u2014";
           if (o.prevScore != null) arrow = o.score > o.prevScore + 0.05 ? "\u25B2" : (o.score < o.prevScore - 0.05 ? "\u25BC" : "\u25BA");
           var s = el('<span class="accr-score"></span>');
-          s.textContent = " \u00B7 Setup " + Number(o.score).toFixed(1) + "/10 " + arrow;
+          s.textContent = " \u00B7 Setup " + Number(o.score).toFixed(1) + "/10" + (o.prevScore != null ? " " + arrow : "");
           return s;
         }
-        function triggerLine(o){
+        /* One-line header (Sean, Dec 23, 2026): trigger remainder rides
+           on the header line instead of repeating symbol/price below. */
+        function triggerSuffix(o){
           if (!o.trigger) return null;
-          var t = el('<div class="accr-trigger"></div>'); t.textContent = o.trigger; return t;
+          var rest = String(o.trigger).replace(/^\S+\s+\$?[\d,]+(?:\.\d+)?,\s*/, "");
+          if (!rest || rest === o.trigger) rest = String(o.trigger);
+          var t = el('<span class="accr-trigger"></span>');
+          t.textContent = " \u00B7 " + rest;
+          return t;
         }
         /* Rationale dedupe (Sean, Dec 23, 2026): the same symbol can win
            several picks; show its rationale in full once, then
@@ -1053,8 +1059,8 @@
           sym.textContent = o.symbol + (o.price ? " \u2014 " + o.price : "");
           head.appendChild(sym);
           var sb = scoreBadge(o); if (sb) head.appendChild(sb);
+          var ts = triggerSuffix(o); if (ts) head.appendChild(ts);
           blk.appendChild(head);
-          var tl = triggerLine(o); if (tl) blk.appendChild(tl);
           if (o.reason){
             var r = el('<div class="accr-reason"></div>');
             var key = (o.symbol || "").toUpperCase();
