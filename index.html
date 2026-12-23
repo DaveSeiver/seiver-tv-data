@@ -1054,7 +1054,7 @@
         }
         if (ap.radar && ap.radar.length){
           var rc = el('<div class="accr-radar"></div>');
-          var rh = el('<div class="accr-head"></div>'); rh.textContent = "Highest-conviction radar (ACCRUE!)";
+          var rh = el('<div class="accr-head"></div>'); rh.textContent = "Highest-Conviction Radar";
           rc.appendChild(rh);
           ap.radar.forEach(function(rd){
             if (rd && rd.symbol) rc.appendChild(pickBlock("", rd, "accr-radar-item"));
