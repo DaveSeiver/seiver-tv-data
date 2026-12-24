@@ -1,6 +1,6 @@
 {
- "version": 419,
- "asOf": "Wed Dec 23, 2026, 5:07 PM CT",
+ "version": 420,
+ "asOf": "Wed Dec 23, 2026, 9:26 PM CT",
  "breaking": [
   {
    "tag": "World",
@@ -6745,6 +6745,18 @@
    "tomorrow": "Light snow, high 28°F"
   }
  ],
+ "germanDaily": {
+  "date": "2026-12-23",
+  "kind": "word",
+  "term": "der Weihnachtsmarkt",
+  "translation": "the Christmas market",
+  "ipa": "/ˈvaɪ̯naxt͡sˌmaʁkt/",
+  "grammar": "masculine noun · plural: die Weihnachtsmärkte",
+  "exampleDe": "Wir trinken Glühwein auf dem Weihnachtsmarkt.",
+  "exampleEn": "We drink mulled wine at the Christmas market.",
+  "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/De-Weihnachtsmarkt.ogg",
+  "audioCredit": "Audio: Wiktionary/Wikimedia Commons"
+ },
  "apod": {
   "date": "December 23, 2026",
   "title": "Happy Holidays from Seiver Ranch",
