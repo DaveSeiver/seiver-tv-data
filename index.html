@@ -395,7 +395,26 @@
       .mt td .co{display:block; font-size:12px; color:var(--muted); font-weight:400;}
       .mt td.pick{font-weight:800; color:var(--ticker); white-space:nowrap;}
       .mt td.status{min-width:170px;}
-      .mt td.thesis{min-width:220px; color:var(--muted);}
+      .mt-legend{display:flex; flex-wrap:wrap; gap:6px 18px; margin:-4px 0 10px; font-size:12.5px; color:var(--muted);}
+      .mt-legend .dot{display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:6px; vertical-align:-1px; border:1px solid rgba(0,0,0,.25);}
+      .mt-legend .dot-red{background:#c62828;} .mt-legend .dot-yellow{background:#f7c948;} .mt-legend .dot-green{background:#128a43;}
+      .mt .badge{display:inline-block; padding:2px 9px; border-radius:999px; font-weight:800; letter-spacing:.02em;}
+      .mt .badge.stage-red{background:#c62828; color:#fff;}
+      .mt .badge.stage-yellow{background:#f7c948; color:#16130c;}
+      .mt .badge.stage-green{background:#128a43; color:#fff;}
+      .mt tr.thesis-row td{border-left:5px solid var(--accent); background:var(--panel2); font-size:15px; line-height:1.5; padding:10px 14px 12px;}
+      .mt tr.thesis-row.stage-red td{border-left-color:#c62828; background:rgba(198,40,40,.07);}
+      .mt tr.thesis-row.stage-yellow td{border-left-color:#e0a800; background:rgba(247,201,72,.14);}
+      .mt tr.thesis-row.stage-green td{border-left-color:#128a43; background:rgba(18,138,67,.09);}
+      .mt td .thesis-label{font-weight:800; margin-right:6px;}
+      .mt tr.thesis-row.stage-red .thesis-label{color:#b3261e;}
+      .mt tr.thesis-row.stage-yellow .thesis-label{color:#8a6d00;}
+      .mt tr.thesis-row.stage-green .thesis-label{color:#0d7a3f;}
+      @media (prefers-color-scheme: dark){
+        .mt tr.thesis-row.stage-red .thesis-label{color:#ff6d64;}
+        .mt tr.thesis-row.stage-yellow .thesis-label{color:#f7c948;}
+        .mt tr.thesis-row.stage-green .thesis-label{color:#3ecf7a;}
+      }
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -549,6 +568,7 @@
       <section id="sec-monthly" aria-labelledby="h-monthly" hidden>
         <h2 class="sec" id="h-monthly">MONTHLY STOCK TRADE</h2>
         <p class="sec-sub" id="monthlyCaption"></p>
+        <p class="mt-legend" id="monthlyLegend"></p>
         <div class="mt-stats" id="monthlyStats"></div>
         <div class="mt-wrap"><table class="mt" id="monthlyTable"></table></div>
       </section>
@@ -1264,6 +1284,17 @@
           return n > 0 ? "up" : "down";
         }
         if (cap) cap.textContent = mt.caption || FALLBACK.caption;
+        var legend = document.getElementById("monthlyLegend");
+        if (legend) {
+          [["red","Red = early research winner"],
+           ["yellow","Yellow = most likely pick"],
+           ["green","Green = locked in, ready to pull the trigger"]].forEach(function(pair){
+            var item = ce("span", null);
+            item.appendChild(ce("span", "dot dot-" + pair[0]));
+            item.appendChild(document.createTextNode(pair[1]));
+            legend.appendChild(item);
+          });
+        }
         [["Record (W\u2013L)", stats.record, 0], ["Win rate", stats.winRate, 0],
          ["Cumulative", stats.cumulative, 1], ["Vs S&P 500", stats.vsSp500, 1],
          ["Avg win", stats.avgWin, 1], ["Avg loss", stats.avgLoss, 1],
@@ -1276,16 +1307,19 @@
         });
         var cols = [["Round","num"],["Pick",""],["Buy",""],["Entry","num"],
           ["Current / Exit","num"],["Return","num"],["S&P 500","num"],
-          ["Status",""],["Thesis",""]];
+          ["Status",""]];
         var thead = ce("thead"), trh = ce("tr");
         cols.forEach(function(c){ trh.appendChild(ce("th", c[1] || null, c[0])); });
         thead.appendChild(trh); host.appendChild(thead);
         var tbody = ce("tbody");
         mt.rounds.forEach(function(r){
           r = r || {};
+          var stage = (r.stage === "red" || r.stage === "yellow" || r.stage === "green")
+            ? r.stage : null;
           var tr = ce("tr");
           tr.appendChild(ce("td", "num", r.round == null ? "\u2014" : String(r.round)));
-          var pick = ce("td", "pick", r.ticker || "TBD");
+          var pick = ce("td", "pick");
+          pick.appendChild(ce("span", stage ? "badge stage-" + stage : null, r.ticker || "TBD"));
           if (r.company) pick.appendChild(ce("span", "co", r.company));
           tr.appendChild(pick);
           tr.appendChild(ce("td", null, r.buyDate || "\u2014"));
@@ -1294,8 +1328,14 @@
           tr.appendChild(ce("td", "num ret " + signCls(r.returnPct), r.returnPct || "\u2014"));
           tr.appendChild(ce("td", "num " + signCls(r.sp500Pct), r.sp500Pct || "\u2014"));
           tr.appendChild(ce("td", "status", r.status || "\u2014"));
-          tr.appendChild(ce("td", "thesis", r.thesis || "\u2014"));
           tbody.appendChild(tr);
+          var ttr = ce("tr", "thesis-row" + (stage ? " stage-" + stage : ""));
+          var ttd = ce("td");
+          ttd.setAttribute("colspan", String(cols.length));
+          ttd.appendChild(ce("span", "thesis-label", "Thesis:"));
+          ttd.appendChild(document.createTextNode(r.thesis || "\u2014"));
+          ttr.appendChild(ttd);
+          tbody.appendChild(ttr);
         });
         host.appendChild(tbody);
       })();
