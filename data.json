@@ -1,6 +1,6 @@
 {
- "version": 485,
- "asOf": "Fri Dec 25, 2026, 5:04 PM CT",
+ "version": 486,
+ "asOf": "Fri Dec 25, 2026, 5:37 PM CT",
  "breaking": [
   {
    "tag": "World",
@@ -6699,7 +6699,7 @@
   ]
  },
  "monthlyTrade": {
-  "caption": "One pick a month, with the objective of being up in one month: sell-or-extend at the one-month mark, two months maximum, every round scored against the S&P 500 over the same dates. Pick color shows conviction stage: red = early research winner, yellow = most likely pick, green = locked in, ready to pull the trigger.",
+  "caption": "One pick a month, with the objective of being up in one month: sell-or-extend at the one-month mark, two months maximum, every round scored against the S&P 500 over the same dates.",
   "stats": {
    "record": "0–0",
    "winRate": "—",
