@@ -1,24 +1,24 @@
 {
- "version": 495,
- "asOf": "Sun Dec 27, 2026, 8:00 AM CT",
+ "version": 496,
+ "asOf": "Sun Dec 27, 2026, 5:05 PM CT",
  "breaking": [
   {
    "tag": "World",
-   "headline": "Israel kills Hezbollah's military commander near Beirut, testing June ceasefire",
-   "fact": "Hezbollah confirmed Sunday that Bilal Abu Issa was killed in Saturday's Israeli strike south of Beirut, the closest to the capital since the June ceasefire, with two other people also killed. Israel said Abu Issa oversaw operational planning and rebuilding the group's military capacity, CNN reported.",
-   "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta"
+   "headline": "Israel pounds Lebanon's Bekaa Valley as Hezbollah buries its military chief",
+   "fact": "New Sunday strikes hit Nabi Chit and the Shaara heights in eastern Lebanon after an evacuation warning, hours before crowds buried Hezbollah commander Abu Issa near Beirut, a day after he was killed south of the capital. (Reuters via Equator Post)",
+   "url": "https://equatorpost.com/article/israel-strikes-lebanon-s-bekaa-valley-a-day-after-hezbollah-commander-killed"
   },
   {
    "tag": "US",
-   "headline": "Iraq puts forces on highest alert after militia threatens U.S. embassy area",
-   "fact": "Iran-backed Kataib Hezbollah told residents near the U.S. embassy in Baghdad to move at least 250 meters away and threatened business partners of Iraq's prime minister. Iraq responded Saturday by raising security and military readiness to the highest level nationwide, Reuters reported.",
-   "url": "https://q106fm.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
+   "headline": "Trump won't sign chip export bill, but will let it become law Jan. 1",
+   "fact": "Reversing his Dec. 24 pledge to sign, President Trump said Sunday he will neither sign nor veto the unanimously passed Export Controls Modernization Act, so its bans on top AI chip exports to China and location-verification rules take effect Jan. 1. (AP)",
+   "url": "https://apprise.news/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-898d00d1c66d"
   },
   {
-   "tag": "World",
-   "headline": "Russian drone crashes in Poland after breaching NATO airspace",
-   "fact": "A Russian drone spent about two and a half minutes in Polish airspace Saturday evening and crashed near Hrubieszow, with no injuries or damage reported. Poland's military said Ukrainian electronic warfare most likely disrupted its flight, and NATO said it was in constant contact with Warsaw, Reuters reported.",
-   "url": "https://accordmere.uk/article-russian-drone-crashes-in-poland-near-hrubieszow-warsaw-says-ukrainian-jamming-likely-sent-it-off-course-27-december-2026.html"
+   "tag": "US",
+   "headline": "Nor'easter threatens 60 million from North Carolina to Maine through Tuesday",
+   "fact": "A powerful coastal storm brings heavy rain, flash-flood risk, coastal flooding and gusts to 60 mph or more to the Mid-Atlantic and Northeast Sunday night through Tuesday, with New Jersey under a state of emergency and a foot or more of snow possible inland. (Fox Weather / AP)",
+   "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026.amp"
   }
  ],
  "markets": [
@@ -530,7 +530,7 @@
    "price": "$198.93",
    "change": "+0.61%",
    "dir": "up",
-   "blurb": "Air Liquide ended Christmas week in Paris at \u20ac186.00 Thursday, up 0.61%, worth $198.93 at the ECB's December 24 reference rate of 1.0695, with U.S. markets closed Christmas Day and reopening Monday, December 28. Industrial-gas pricing, European energy costs and January's cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through will be watched into 2027.",
+   "blurb": "Air Liquide ended Christmas week in Paris at €186.00 Thursday, up 0.61%, worth $198.93 at the ECB's December 24 reference rate of 1.0695, with U.S. markets closed Christmas Day and reopening Monday, December 28. Industrial-gas pricing, European energy costs and January's cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through will be watched into 2027.",
    "spark": [
     194.26,
     194.05,
@@ -540,7 +540,7 @@
     197.73,
     198.93
    ],
-   "subTag": "\u20ac186.00 \u00d7 1.0695 (ECB Dec 24)",
+   "subTag": "€186.00 × 1.0695 (ECB Dec 24)",
    "yieldTag": null,
    "pct": "+0.61%",
    "sparkMA7": [
@@ -1180,13 +1180,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Sat, Dec 26, 2026 \u00b7 eTrade Sat, Dec 26, 2026"
+  "ratesAsOf": "Schwab Sat, Dec 26, 2026 · eTrade Sat, Dec 26, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "New Friday: Iran's Foreign Minister Araghchi said in Uzbekistan that reopening the strait depends on a halt to U.S. attacks and an end to the war, and that the war would be over if Washington accepted Iran's conditions, with no deal or date for talks announced. That followed Thursday evening's tanker strike northeast of Al Jubail and Kuwait's Friday statement blaming armed groups inside Iraq for drone attacks on its territory. Iranian crude exports remain near zero under the U.S. blockade, while Kpler put total oil clearance through the strait at 11.9 million barrels a day in the seven days to December 22 \u2014 so essentially no Iranian oil is getting past the blockade while non-Iranian oil continues to move at roughly that volume.",
+    "body": "New Friday: Iran's Foreign Minister Araghchi said in Uzbekistan that reopening the strait depends on a halt to U.S. attacks and an end to the war, and that the war would be over if Washington accepted Iran's conditions, with no deal or date for talks announced. That followed Thursday evening's tanker strike northeast of Al Jubail and Kuwait's Friday statement blaming armed groups inside Iraq for drone attacks on its territory. Iranian crude exports remain near zero under the U.S. blockade, while Kpler put total oil clearance through the strait at 11.9 million barrels a day in the seven days to December 22 — so essentially no Iranian oil is getting past the blockade while non-Iranian oil continues to move at roughly that volume.",
     "sources": [],
     "closingSentenceBasis": "Kpler via The National Dec 25: 11.9M bpd total clearance week to Dec 22; IMF Dec 10 + Kpler Dec 11 via Rig & Refinery Dec 25: Iranian seaborne crude effectively halted. Araghchi via Iran International Dec 25 (SITREP)."
    }
@@ -2443,54 +2443,54 @@
  },
  "weekInBrief": [
   {
-   "headline": "China's industrial profit growth slows to 4.9% in November",
-   "body": "Profits at China's larger industrial firms rose 4.9% in November from a year earlier, slowing sharply from October's 20.1% gain and marking the weakest pace since August. January-November profits were up 14.8% to 7.45 trillion yuan, with electronics profits more than doubling on AI-driven demand. (Reuters)",
+   "headline": "SK hynix starts mass production of next-generation HBM4E AI memory early",
+   "body": "SK hynix said Sunday it has completed development and begun early mass production of an eight-stack, 32GB HBM4E memory chip for AI accelerators, ahead of schedule and ahead of rivals. The company claims over 16 gigabits per second per pin and 20%-plus better power efficiency than HBM4, figures not yet independently verified. (PR Newswire)",
    "stamp": "Dec 27, 2026",
-   "url": "https://ktwb.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+   "url": "https://www.gurufocus.com/news/9272773/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e"
   },
   {
-   "headline": "Wall Street enters final four sessions of 2026 with S&P 500 up 8.6% for year",
-   "body": "U.S. stocks reopen Monday after two straight winning weeks, with the S&P 500 at 7,430.93 and the Dow above 50,000 after the Christmas Eve session. The week's tests are $183 billion of Treasury note auctions Monday and Tuesday and minutes Wednesday from the Federal Reserve's December meeting. (Terra World News)",
+   "headline": "ERCOT gives qualifying Texas data centers 30 minutes to cut grid power in an emergency",
+   "body": "Texas grid operator ERCOT's interim procedure, published Dec. 22, requires large users with backup generation covering at least half their demand to stop drawing grid power within 30 minutes of an order during a Level 2 energy emergency. No customer has yet been identified as meeting the criteria, and a workshop follows Jan. 13. (TS2 / ERCOT notice)",
    "stamp": "Dec 27, 2026",
-   "url": "https://terraworldnews.com/en/news/2026/12/27/wallstreet"
+   "url": "https://ts2.tech/en/ercot-sets-30-minute-deadline-for-emergency-power-cuts-at-qualifying-texas-data-centers/"
   },
   {
-   "headline": "Montana regulators approve $265.9 million recovery for NorthWestern plant",
-   "body": "The Montana Public Service Commission voted 4-1 to let NorthWestern Energy recover $265.9 million for the Yellowstone County Generating Station, $20 million more than previously authorized but below the utility's $289 million request. Regulators estimated customer rates will rise about 1% when the change takes effect Feb. 1, 2027. (Montana Politics)",
-   "stamp": "Dec 24, 2026",
-   "url": "https://montanapolitics.org/montana-psc-approves-265-9-million-for-northwestern-plant/"
+   "headline": "Dominican Republic seizes 70,200 gallons of Cuba-bound diesel as U.S. tankers gather in Florida",
+   "body": "Dominican authorities seized 10 containers of diesel from the Comoros-flagged MV Grace at Haina port, with Cuba listed as destination and seals that did not match the manifest; two U.S. agencies assisted the inspection. Separately, flight data showed at least 20 U.S. refueling tankers redeployed to Florida over the weekend. (CNN / AFP)",
+   "stamp": "Dec 27, 2026",
+   "url": "https://www.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl?cid=external-feeds_iluminar_meta"
   },
   {
-   "headline": "ERCOT places 208 large power users seeking 72.8 gigawatts in first Batch Zero group",
-   "body": "Texas grid operator ERCOT placed 208 large power users requesting about 72.8 gigawatts into the base-load group of its Batch Zero interconnection review, out of 344 qualified large loads seeking 180 gigawatts in total. Transmission providers must report withdrawals or reductions by Jan. 29, 2027, with contested-case decisions anticipated March 31. (Lone Star Standard)",
-   "stamp": "Dec 26, 2026",
-   "url": "https://LoneStarStandard.com/ercot-places-208-large-power-users-seeking-72-8-gigawatts-in-first-batch-zero-group"
+   "headline": "Honda weighs a small stake in Nissan, tied to an EV battery venture",
+   "body": "Honda is considering buying a stake of a few percent in Nissan at Nissan's request, with Nissan possibly investing in Honda's GS Yuasa electric-vehicle battery joint venture in return, Kyodo reported. A senior Honda executive ruled out business integration, and Nissan's new business plan is due in February. (Kyodo)",
+   "stamp": "Dec 27, 2026",
+   "url": "https://mcigroup.my/mci-business/honda-weighs-acquiring-small-stake-in-nissan/"
   }
  ],
  "space": [
   {
-   "body": "In a material new development, eight manuscripts dated Dec. 25 were merged into OpenAI's public math repository on Dec. 27 claiming the strong form of the Birch and Swinnerton-Dyer conjecture, including its leading-coefficient formula for every abelian variety over every number field. That goes beyond the weaker rank result claimed Dec. 19, but no independent verification has been published yet. (Meerkat Updates, Dec. 27, 2026)",
-   "headline": "New claim: AI manuscripts now assert the strong Birch and Swinnerton-Dyer formula",
-   "tag": "Science",
-   "url": "https://meerkatupdates.com/en/posts/openai-math-strong-bsd-conjecture/"
-  },
-  {
-   "body": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began U.S. spacewalk 103 outside the International Space Station at 7:14 a.m. EST on Dec. 27 to continue replacing a failed pump module on external cooling Loop B. The station remains stable, with its second cooling loop operating normally. (NASA, Dec. 27, 2026)",
-   "headline": "Second spacewalk begins to replace station's failed cooling pump",
    "tag": "Space",
-   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+   "headline": "FAA planning notice pencils Starship's Florida debut for Jan. 27",
+   "body": "A federal air-traffic planning document marks Jan. 27, 2027 as a no-earlier-than placeholder for Starship Flight 17 from Launch Complex 39A in Florida, the Starlink 30-1 mission with Booster 24 and Ship 44. It is airspace scheduling, not a launch license or a SpaceX-confirmed date, and Ship 44 still has to travel from Texas. (Causeway Post, Dec. 27, 2026)",
+   "url": "https://causewaypost.com/story/faa-air-traffic-advisory-slips-starship-florida-debut-to-late-january-at"
   },
   {
-   "body": "Scientists studying material returned by NASA's OSIRIS-REx mission report the first extraterrestrial detection of triphosphate and organic molecules with carbon-oxygen-phosphorus bonds in asteroid Bennu. The findings complete key pieces of the prebiotic inventory behind ATP, the molecule living cells use to store and spend energy. (SciTechDaily, Dec. 27, 2026)",
-   "headline": "Asteroid Bennu sample reveals a missing chemical ingredient for life",
    "tag": "Space",
-   "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/"
+   "headline": "Artemis III Moon rocket rolls to Pad 39B on Monday for a fueling test",
+   "body": "NASA targets no earlier than 6 a.m. Eastern Monday, Dec. 28 to roll the Artemis III short stack — core stage and twin boosters, no upper stage or Orion — about 4 miles to Launch Pad 39B. A Jan. 6 tanking test will check redesigned quick-disconnect hardware that leaked hydrogen on Artemis I and II. (NASA via Voyager Files, Dec. 26, 2026)",
+   "url": "https://voyagerfilesspace.com/articles/news-2026-12-26-artemis-iii-rollout/"
   },
   {
-   "body": "Fossil teeth from northwestern India's Subathu Formation identify Lilliputia gujjarorum, an exceptionally small hoofed mammal estimated at just 300 to 500 grams. Researchers used electron microscopy and micro-CT scanning, and the species ranks among the smallest artiodactyls known. (Phys.org, Dec. 25, 2026)",
-   "headline": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
    "tag": "Science",
-   "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+   "headline": "Antelope skull found by a villager 30 years ago rewrites two extinct species into one",
+   "body": "A Spirocerus skull dug up in northern China in 1996 and only now described suggests the extinct antelope Spirocerus peii was not its own species, and that two relatives coexisted across East and Northeast Asia through much of the Pleistocene. The study appears in Quaternary International. (Phys.org, Dec. 26, 2026)",
+   "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
+  },
+  {
+   "tag": "Science",
+   "headline": "3D rebuild gives a 242-million-year-old sea reptile a far less alien face",
+   "body": "A University of Zurich-led team digitally reassembled the skull of Helveticosaurus, a Triassic marine reptile from what is now Switzerland and northern Italy, more than doubling its identified skull elements. Bone plates, gum tissue and likely fleshy lips hid most of its teeth, retiring the old monstrous grin. (Echo Harbor News, Dec. 27, 2026)",
+   "url": "https://news.echoharbor.dev/articles/scientists-rebuild-the-242-million-year-old-helveticosaurus-skull-in-3d-revealin"
   }
  ],
  "weather": [
@@ -2498,49 +2498,49 @@
    "alerts": "",
    "conditions": "Sunny",
    "detail": "ZIP 77056",
-   "extra": "Humidity 53% \u00b7 Wind NNW 14 mph, gusts 28 mph",
+   "extra": "Humidity 36% · Wind NNW 9 mph",
    "icon": "sun",
    "name": "Houston Winter Condo",
-   "tempF": 50,
-   "today": "Partly Cloudy, high 62\u00b0F",
-   "tomorrow": "Sunny, high 63\u00b0F",
-   "tonight": "Mostly Clear, low 41\u00b0F"
+   "tempF": 63,
+   "today": "Sunny, high 63°F",
+   "tomorrow": "Sunny, high 63°F",
+   "tonight": "Clear, low 41°F"
   },
   {
    "alerts": "",
    "conditions": "Cloudy",
    "detail": "",
-   "extra": "Humidity 93% \u00b7 Wind SSW 1 mph",
+   "extra": "Humidity 69% · Wind SSE 6 mph",
    "icon": "clouds",
-   "name": "Seiver Ranch \u2014 Plains, MT",
-   "tempF": 37,
-   "today": "AM Rain/Snow Showers, high 40\u00b0F",
-   "tomorrow": "Partly Cloudy, high 35\u00b0F",
-   "tonight": "Mostly Cloudy, low 21\u00b0F"
+   "name": "Seiver Ranch — Plains, MT",
+   "tempF": 41,
+   "today": "Cloudy, high 41°F",
+   "tomorrow": "Partly Cloudy, high 35°F",
+   "tonight": "Mostly Cloudy, low 21°F"
   },
   {
    "alerts": "",
-   "conditions": "Fair",
+   "conditions": "Mostly Cloudy",
    "detail": "",
-   "extra": "Humidity 86% \u00b7 Wind SSE 6 mph",
-   "icon": "sun",
-   "name": "Seiver Slough \u2014 Rugby, ND",
-   "tempF": 16,
-   "today": "Cloudy, high 34\u00b0F",
-   "tomorrow": "Partly Cloudy, high 27\u00b0F",
-   "tonight": "Mostly Cloudy, low 19\u00b0F"
+   "extra": "Humidity 56% · Wind SSW 7 mph",
+   "icon": "partly",
+   "name": "Seiver Slough — Rugby, ND",
+   "tempF": 34,
+   "today": "Mostly Cloudy, high 34°F",
+   "tomorrow": "Mostly Sunny, high 30°F",
+   "tonight": "Cloudy, low 19°F"
   },
   {
    "alerts": "",
-   "conditions": "Sunny",
+   "conditions": "Clear",
    "detail": "",
-   "extra": "Humidity 90% \u00b7 Wind S 5 mph",
+   "extra": "Humidity 79% · Wind NE 2 mph",
    "icon": "sun",
-   "name": "Seiver Lodge \u2014 L'Anse, MI",
-   "tempF": 16,
-   "today": "Sunny, high 38\u00b0F",
-   "tomorrow": "Mostly Cloudy, high 40\u00b0F",
-   "tonight": "Partly Cloudy, low 20\u00b0F"
+   "name": "Seiver Lodge — L'Anse, MI",
+   "tempF": 29,
+   "today": "Sunny, high 38°F",
+   "tomorrow": "Cloudy, high 39°F",
+   "tonight": "Partly Cloudy, low 20°F"
   }
  ],
  "germanDaily": {
@@ -2549,23 +2549,23 @@
   "date": "2026-12-27",
   "exampleDe": "Der Schnee bedeckt die Weide.",
   "exampleEn": "The snow covers the pasture.",
-  "grammar": "masculine noun \u00b7 plural: die Schnee",
-  "ipa": "/\u0283ne\u02d0/",
+  "grammar": "masculine noun · plural: die Schnee",
+  "ipa": "/ʃneː/",
   "kind": "word",
   "term": "der Schnee",
   "translation": "the snow"
  },
  "apod": {
-  "credit": "Luo Hongyang \u2014 NASA Astronomy Picture of the Day",
+  "credit": "Seiver Ranch holiday card",
   "date": "December 27, 2026",
-  "explanation": "More than a hundred Geminid meteors streak over Mangyu Waterfall in Yunnan Province, China, in stacked exposures from the night of December 14\u201315. Orion sits at lower left and the Milky Way bands across the sky, while the meteor trails trace back toward Gemini's bright stars Pollux and Castor. The Geminids are sand-sized debris shed by asteroid 3200 Phaethon.",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
-  "pageUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-  "title": "Geminid Meteors over the Mangyu Waterfall"
+  "explanation": "Happy Holidays from Seiver Ranch — an Art Deco holiday card on the snowy ranch deck. One of two Seiver Ranch holiday cards alternating in the Daily Picture through New Year's Eve.",
+  "image": "holiday-deco.jpg",
+  "pageUrl": "https://tv.seiver.me/",
+  "title": "Happy Holidays from Seiver Ranch"
  },
  "aqiMap": {
   "image": "aqi-map.jpg",
-  "stamp": "Sun Dec 27, 2026, 7:00 AM CT",
+  "stamp": "Sun Dec 27, 2026, 4:00 PM CT",
   "credit": "AQI data: Open-Meteo (CAMS); wind: Met Norway"
  },
  "accrualPick": {
@@ -2590,7 +2590,7 @@
     "nonTaxable": {
      "symbol": "GOOGL",
      "price": "$292.91",
-     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $292.91 sits 11.6% off its 90-day low with Relative Strength Index 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
+     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $292.91 sits 11.6% off its 90-day low with Relative Strength Index 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
      "trigger": "GOOGL $292.91, +1.2% today, 0.1% above its 50-day average",
      "score": 2.5,
      "prevScore": 2.5
@@ -2607,7 +2607,7 @@
     "secondary": {
      "symbol": "ET",
      "price": "$19.63",
-     "reason": "ET at $19.63 sits 7.8% off its 90-day low with a Relative Strength Index of 56.5, 1.1% above its 50-day average and 0.9% below its 200-day average, carrying a 7.0% dividend yield \u2014 a steadier income setup, less washed out than the primary.",
+     "reason": "ET at $19.63 sits 7.8% off its 90-day low with a Relative Strength Index of 56.5, 1.1% above its 50-day average and 0.9% below its 200-day average, carrying a 7.0% dividend yield — a steadier income setup, less washed out than the primary.",
      "trigger": "ET $19.63, +2.1% today, 1.1% above its 50-day average",
      "score": 4.9,
      "prevScore": 4.9
@@ -2624,7 +2624,7 @@
     "secondary": {
      "symbol": "GOOGL",
      "price": "$292.91",
-     "reason": "GOOGL at $292.91 sits 11.6% off its 90-day low with a Relative Strength Index of 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction.",
+     "reason": "GOOGL at $292.91 sits 11.6% off its 90-day low with a Relative Strength Index of 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction.",
      "trigger": "GOOGL $292.91, +1.2% today, 0.1% above its 50-day average",
      "score": 2.5,
      "prevScore": 2.5
@@ -3180,12 +3180,12 @@
   ],
   "forwards": [
    {
-    "label": "3\u21925 yr",
+    "label": "3→5 yr",
     "cd": 5.18,
     "treasury": 4.88
    },
    {
-    "label": "5\u219210 yr",
+    "label": "5→10 yr",
     "cd": 5.4,
     "treasury": 5.22
    }
@@ -3206,12 +3206,12 @@
  "monthlyTrade": {
   "caption": "One pick a month, with the objective of being up in one month: sell-or-extend at the one-month mark, two months maximum, every round scored against the S&P 500 over the same dates.",
   "stats": {
-   "record": "0\u20130",
-   "winRate": "\u2014",
-   "cumulative": "\u2014",
-   "vsSp500": "\u2014",
-   "avgWin": "\u2014",
-   "avgLoss": "\u2014",
+   "record": "0–0",
+   "winRate": "—",
+   "cumulative": "—",
+   "vsSp500": "—",
+   "avgWin": "—",
+   "avgLoss": "—",
    "extensions": "0"
   },
   "rounds": [
@@ -3221,81 +3221,81 @@
     "company": "Fifth Third Bancorp",
     "stage": "yellow",
     "buyDate": "Mon Jan 4, 2027",
-    "entry": "\u2014",
+    "entry": "—",
     "current": "$47.27 (Dec 24 close)",
-    "returnPct": "\u2014",
-    "sp500Pct": "\u2014",
-    "status": "Most likely pick \u00b7 buy Jan 4 \u00b7 sell-or-extend Feb 1 \u00b7 hard max Mar 1",
-    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92\u2013$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever \u2014 a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30\u201335bp, or 2027 guidance walked back."
+    "returnPct": "—",
+    "sp500Pct": "—",
+    "status": "Most likely pick · buy Jan 4 · sell-or-extend Feb 1 · hard max Mar 1",
+    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92–$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever — a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30–35bp, or 2027 guidance walked back."
    }
   ]
  },
  "edition": "weekend",
  "weekendStories": [
   {
-   "body": "Houston Fire Department members and the Hispanic Fire Fighters' Caucus Local 341 distributed Christmas gifts on Christmas Eve morning to 108 children from 28 families. Their Adopt a Family campaign has now brought holiday gifts to more than 4,000 children over 45 years.",
-   "headline": "Houston firefighters deliver Christmas gifts to 108 children",
-   "source": "Houston Tribune",
    "tag": "Houston",
-   "url": "https://houston-tribune.com/2026/12/25/houston-fire-department-distributes-christmas-gifts-to-108-children-from-28-families/"
+   "headline": "Houston Zoo's ResZOOlution week invites New Year promises to wildlife",
+   "body": "From Dec. 28 to Jan. 3, Houston Zoo families can pledge one simple action for animals — recycling small electronics to help gorillas, planting native seeds for birds and butterflies, or joining a habitat cleanup. Visitors can take home a clay seedball and share a photo for a chance at an animal encounter.",
+   "source": "Happy City News",
+   "url": "https://happycitynews.com/blog/make-a-promise-to-wildlife-reszoolution-week-brings-family-pledges-to-houston-zoo-dec-28-jan-3/"
   },
   {
-   "body": "Donors across Baraga, Houghton, Keweenaw and Ontonagon counties gave $1,055,250 in the Copper Country's tenth Giving Tuesday campaign, passing $1 million for the first time. With the Copper Shores Community Health Foundation adding $200,000, more than $1.25 million will go to 70 local causes, and 84% of the money came from the four counties themselves.",
-   "headline": "Copper Country Giving Tuesday tops $1 million for local causes",
-   "source": "The Delta Standard",
-   "tag": "Baraga County / Upper Peninsula",
-   "url": "https://thedeltastandard.com/story/copper-shores-giving"
-  },
-  {
-   "body": "Montana Fish, Wildlife & Parks and the Miles City chapter of Walleyes Unlimited are collecting used Christmas trees to submerge in Spotted Eagle Lake next spring. Anchored trees add hiding cover for young fish and nesting cover for some species, giving holiday trees a useful second life.",
-   "headline": "Recycled Christmas trees will become fish habitat at Spotted Eagle Lake",
-   "source": "Montana Fish, Wildlife & Parks",
-   "tag": "Montana",
-   "url": "https://fwp.mt.gov/homepage/news/2026/dec/1222-recycle-christmas-trees-at-spotted-eagle-to-improve-fish-habitat"
-  },
-  {
-   "body": "Joe's Italian Restaurant in downtown Minot prepared and handed out 1,000 free meals on Christmas Eve with help from staff, church members and community volunteers. The family restaurant plans to make the generous holiday tradition an annual event.",
-   "headline": "Minot restaurant hands out 1,000 free Christmas meals",
-   "source": "Wahpeton Current",
    "tag": "North Dakota",
-   "url": "https://wahpeton.bisoncurrent.com/article/minot-restaurant-hands-out-1-000-free-meals-for-christmas-6qw34d"
+   "headline": "Bismarck firefighters deliver Christmas toys to children in two hospitals",
+   "body": "Bismarck firefighters spent Tuesday morning delivering toys to young patients at CHI St. Alexius and Sanford Health who were spending Christmas in the hospital. About $4,500 in community donations funded the annual toy delivery project, with gifts bought locally.",
+   "source": "City of Bismarck",
+   "url": "http://www.bismarcknd.gov/m/newsflash/Home/Detail/9130"
   },
   {
-   "body": "Residents spotted five puppies abandoned along a Kerrville road in freezing weather and alerted Kerrville Pets Alive. Volunteers had the pups secure and warm at the group's S.A.F.E. Campus within an hour, in what rescuers called a Christmas miracle.",
-   "headline": "Five freezing puppies rescued in Kerrville get warm in time for Christmas",
-   "source": "Parade",
-   "tag": "Animals / Texas",
-   "url": "https://parade.com/news/texas-kerrville-pets-alive-five-puppies-dumped-old-harper-road-freezing-christmas"
+   "tag": "Michigan",
+   "headline": "Marquette Kiwanis volunteers make about 450 free Christmas meals",
+   "body": "Kiwanis Club of Marquette volunteers spent Christmas Eve preparing and packaging more than 450 free meals for neighbors, a tradition now over 40 years old. Local businesses donated food and supplies, and meals were delivered and handed out through the Salvation Army with no eligibility requirements.",
+   "source": "Daily Marquette",
+   "url": "https://dailymarquette.com/news/2026-12-25/kiwanis-meals"
   },
   {
-   "body": "The Metro Richmond Zoo announced a healthy male pygmy hippo calf born Dec. 21 to Iris and Corwin, their fourth calf and first son. The 13-pound newborn is nursing well and bonding with his mother behind the scenes, a welcome arrival for an endangered species with fewer than 2,500 mature animals in the wild.",
-   "headline": "Pygmy hippo Poppy gets a 13-pound baby brother for Christmas",
-   "source": "Parade",
+   "tag": "Michigan",
+   "headline": "Twenty-five cats abandoned in taped boxes in Detroit are safe with four rescues",
+   "body": "A woman who does outreach for stray cats found 25 cats sealed in taped boxes at Patton Park in southwest Detroit on Dec. 21 and took them all home. Four metro Detroit rescue groups then divided them up, and one volunteer is already adopting a cat he helped care for.",
+   "source": "Detroit Free Press",
+   "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/24/25-cats-found-abandoned-in-taped-up-boxes-in-detroit-are-now-safe/93373980007/"
+  },
+  {
+   "tag": "Texas",
+   "headline": "West Texas firefighters rescue more than nine puppies from a Christmas morning fire",
+   "body": "Wolfforth Fire and EMS crews rescued more than nine puppies from a burning mobile home early Christmas morning, despite propane tanks and fireworks exploding inside. A neighbor alerted firefighters that dogs were trapped in the trailer southwest of Lubbock.",
+   "source": "MN Current",
+   "url": "https://edina.mncurrent.com/article/more-than-nine-puppies-saved-from-west-texas-mobile-home-fire-on-christmas-morni-zdoa2c"
+  },
+  {
    "tag": "Animals",
-   "url": "https://parade.com/news/poppy-the-viral-pygmy-hippo-is-a-big-sister-virginia-zoo-welcomes-13-pound-baby-boy-days-before-christmas"
+   "headline": "Rewilded elephant Tagwa brings her first calf to the Voi stockades for Christmas",
+   "body": "Tagwa, rescued as an orphan in 2016 and now living wild in Kenya, arrived at the Sheldrick Wildlife Trust's Voi stockades on Dec. 24 with a baby boy the keepers named Tuffy. He is her first calf, and one of more than 100 wild-born calves of rescued elephants.",
+   "source": "Tazzora / Sheldrick Wildlife Trust",
+   "url": "https://www.tazzora.com/story/voi-tagwa-tuffy"
   },
   {
-   "body": "About 215 volunteers in the Jewish Federation of Detroit's annual Mitzvah Day spent Christmas helping 15 nonprofits, including delivering gift bags to more than 300 families in southwest Detroit. The tradition turns the holiday into a day of good deeds for neighbors of every background.",
-   "headline": "Mitzvah Day volunteers deliver Christmas gifts across southwest Detroit",
-   "source": "Dearborn.org",
-   "tag": "Community",
-   "url": "https://dearborn.org/preview/jewish-volunteers-deliver-christmas-gifts-to-hundreds-of-families-across-southwest-detroit-92100"
+   "tag": "Animals",
+   "headline": "Pregnant yaguarundi and six other animals return to the wild near Córdoba",
+   "body": "BioCórdoba and environmental police released seven rehabilitated wild animals at Colanchanga in Argentina, including a pregnant yaguarundi, four opossums and two birds. Each passed health and behavior checks showing it could live independently before release.",
+   "source": "Tazzora / La Voz",
+   "url": "https://www.tazzora.com/story/colanchanga-yaguarundi"
   },
   {
-   "body": "Volunteers with St. Vincent de Paul's Nativity of Mary Conference and VEAP distributed 8,000 pounds of food in Bloomington on Dec. 26. Each load of milk, eggs, produce and protein could feed a family of four for about four days, restocking kitchens right after the holiday.",
-   "headline": "Day after Christmas, Minnesota volunteers move 8,000 pounds of groceries",
-   "source": "The Daily Positive",
-   "tag": "Community",
-   "url": "https://www.dailypositivenow.com/stories/bloomington-8000-pounds-groceries-dec26-2026"
+   "tag": "North Dakota",
+   "headline": "Fargo Christmas Angel program reaches 48 children in its best year yet",
+   "body": "The sixth annual Christmas Angel Program in Cass County delivered wish-list gifts to 48 children, its most successful year, bringing its total to 169 children helped. Organizers also donated $400 in gift cards for emergency needs.",
+   "source": "Live Media Report",
+   "url": "https://livemediareport.com/article/cassie-schmidt-says-christmas-angel-program-reached-48-children-in-fargo/"
   }
  ],
  "comic": {
-  "alt": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
-  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
-  "image": "https://imgs.xkcd.com/comics/observatory.png",
-  "note": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
-  "title": "Observatory",
-  "url": "https://xkcd.com/3341/"
+  "title": "Helicopter Tree Trimming",
+  "image": "https://imgs.xkcd.com/comics/helicopter_tree_trimming.png",
+  "alt": "While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.",
+  "url": "https://xkcd.com/3337/",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "note": "While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that."
  },
  "aiModels": [
   {
@@ -3308,23 +3308,23 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) \u00b7 ~24GB",
+   "size": "74B (9B active) · ~24GB",
    "speed": "~84"
   },
   {
    "model": "Muse Glimmer 1.5",
    "maker": "Meta",
-   "size": "29.6B dense \u00b7 ~22GB (INT4/NVFP4)",
+   "size": "29.6B dense · ~22GB (INT4/NVFP4)",
    "score": 8.2,
-   "speed": "\u2014",
+   "speed": "—",
    "context": "Up to 1M (4-bit KV)",
    "release": "2026-12-18",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "llama.cpp / vLLM / SGLang / muse-inference",
-   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model \u2014 Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
+   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model — Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
    "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
   },
   {
@@ -3336,20 +3336,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) \u00b7 ~20GB",
-   "speed": "~40\u201376"
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "size": "120B (12B active) · ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "hw": "NVIDIA GPU — DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -3358,14 +3358,14 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "size": "117B (5.1B active) · ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   }
@@ -3382,7 +3382,7 @@
    "storage": "2TB Gen5 NVMe",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found \u2014 storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -3394,7 +3394,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "Creator Edition Desktop",
@@ -3406,7 +3406,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$7,590",
-   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box \u2014 a support hedge, not a capability gain.",
+   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box — a support hedge, not a capability gain.",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/sr/desktops"
   },
   {
@@ -3419,16 +3419,16 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 77,
-  "headline": "Day 1 is set \u2014 Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A quiet holiday week: prices held and serving support widened \u2014 projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 the benchmark bar still stands well above every US candidate at runnable effort \u00b7 memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "Trigger is Dec 1, 2027 \u2014 buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 \u2014 about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
+  "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A quiet holiday week: prices held and serving support widened — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · the benchmark bar still stands well above every US candidate at runnable effort · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
   "mission": {
-   "phase": "Phase 1 \u2014 Watch & benchmark",
+   "phase": "Phase 1 — Watch & benchmark",
    "triggerDate": "2027-12-01",
    "day1Date": "2028-01-01",
    "fullReady": "Q4 2028",
@@ -3468,7 +3468,7 @@
     {
      "label": "Brain",
      "score": 65,
-     "status": "Narrowing \u2014 Glimmer 1.5 landed Dec 18"
+     "status": "Narrowing — Glimmer 1.5 landed Dec 18"
     },
     {
      "label": "Box",
@@ -3487,7 +3487,7 @@
     }
    ],
    "moved": [
-    "Ollama's 0.40 line (through v0.40.26, Dec 24) added Muse Glimmer 1.5 support and improved Glimmer/Bolt tool calling \u2014 serving maturity, no score change",
+    "Ollama's 0.40 line (through v0.40.26, Dec 24) added Muse Glimmer 1.5 support and improved Glimmer/Bolt tool calling — serving maturity, no score change",
     "All four hardware-watch prices verified unchanged this week; no new qualifying US Windows box and no DGX Station-for-Windows price or date"
    ],
    "next": [
@@ -3496,9 +3496,9 @@
     "Hands-on Windows serving proof for the favorite stack"
    ],
    "benchmark": {
-    "label": "Bar to clear \u2014 DeepSeek-V4.1-Flash-1214",
+    "label": "Bar to clear — DeepSeek-V4.1-Flash-1214",
     "score": "61.1 Max / ~51 High",
-    "note": "Terminal-Bench 4.1. Bar only \u2014 never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
+    "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
    }
   }
  },
@@ -3507,13 +3507,13 @@
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "\u2605 Frontrunner \u2014 watching price",
+    "status": "★ Frontrunner — watching price",
     "cost": "$5,999"
    },
    {
     "piece": "Fast storage",
     "pick": "2TB PCIe Gen5 NVMe included with frontrunner",
-    "status": "SSD-mapped tables \u00b7 recheck Dec 2027 box",
+    "status": "SSD-mapped tables · recheck Dec 2027 box",
     "cost": "$0 extra"
    },
    {
@@ -3542,7 +3542,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -3586,7 +3586,7 @@
     "row": 0,
     "col": 1,
     "dir": "A",
-    "clue": "Swan with an orange bill and a black knob \u2014 the ___ swan"
+    "clue": "Swan with an orange bill and a black knob — the ___ swan"
    },
    {
     "word": "OWL",
@@ -3829,19 +3829,19 @@
   ],
   "sources": [
    {
-    "label": "DFARS final rule, Federal Register May 30, 2024 \u2014 magnet restriction and Jan. 1, 2027 date",
+    "label": "DFARS final rule, Federal Register May 30, 2024 — magnet restriction and Jan. 1, 2027 date",
     "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-30/html/2024-11513.htm"
    },
    {
-    "label": "FY2026 NDAA, Public Law 119-60, section 848 \u2014 contract-award clarification",
+    "label": "FY2026 NDAA, Public Law 119-60, section 848 — contract-award clarification",
     "url": "https://www.govinfo.gov/content/pkg/COMPS-18412/pdf/COMPS-18412.pdf"
    },
    {
-    "label": "Executive Order 14415, July 20, 2026 \u2014 restricting waivers from Jan. 1, 2027",
+    "label": "Executive Order 14415, July 20, 2026 — restricting waivers from Jan. 1, 2027",
     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/07/eo-14415.pdf"
    },
    {
-    "label": "MP Materials Q3 2026 results \u2014 NdPr output, GM magnet qualification",
+    "label": "MP Materials Q3 2026 results — NdPr output, GM magnet qualification",
     "url": "https://mpmaterials.com/news/mp-materials-reports-third-quarter-2026-results"
    },
    {
