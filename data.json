@@ -530,7 +530,7 @@
    "price": "$198.93",
    "change": "+0.61%",
    "dir": "up",
-   "blurb": "Air Liquide ended Christmas week in Paris at €186.00 Thursday, up 0.61%, worth $198.93 at the ECB's December 24 reference rate of 1.0695, with U.S. markets closed Christmas Day and reopening Monday, December 28. Industrial-gas pricing, European energy costs and January's cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through will be watched into 2027.",
+   "blurb": "Air Liquide ended Christmas week in Paris at \u20ac186.00 Thursday, up 0.61%, worth $198.93 at the ECB's December 24 reference rate of 1.0695, with U.S. markets closed Christmas Day and reopening Monday, December 28. Industrial-gas pricing, European energy costs and January's cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through will be watched into 2027.",
    "spark": [
     194.26,
     194.05,
@@ -540,7 +540,7 @@
     197.73,
     198.93
    ],
-   "subTag": "€186.00 × 1.0695 (ECB Dec 24)",
+   "subTag": "\u20ac186.00 \u00d7 1.0695 (ECB Dec 24)",
    "yieldTag": null,
    "pct": "+0.61%",
    "sparkMA7": [
@@ -1180,13 +1180,13 @@
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Sat, Dec 26, 2026 · eTrade Sat, Dec 26, 2026"
+  "ratesAsOf": "Schwab Sat, Dec 26, 2026 \u00b7 eTrade Sat, Dec 26, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "New Friday: Iran's Foreign Minister Araghchi said in Uzbekistan that reopening the strait depends on a halt to U.S. attacks and an end to the war, and that the war would be over if Washington accepted Iran's conditions, with no deal or date for talks announced. That followed Thursday evening's tanker strike northeast of Al Jubail and Kuwait's Friday statement blaming armed groups inside Iraq for drone attacks on its territory. Iranian crude exports remain near zero under the U.S. blockade, while Kpler put total oil clearance through the strait at 11.9 million barrels a day in the seven days to December 22 — so essentially no Iranian oil is getting past the blockade while non-Iranian oil continues to move at roughly that volume.",
+    "body": "New Friday: Iran's Foreign Minister Araghchi said in Uzbekistan that reopening the strait depends on a halt to U.S. attacks and an end to the war, and that the war would be over if Washington accepted Iran's conditions, with no deal or date for talks announced. That followed Thursday evening's tanker strike northeast of Al Jubail and Kuwait's Friday statement blaming armed groups inside Iraq for drone attacks on its territory. Iranian crude exports remain near zero under the U.S. blockade, while Kpler put total oil clearance through the strait at 11.9 million barrels a day in the seven days to December 22 \u2014 so essentially no Iranian oil is getting past the blockade while non-Iranian oil continues to move at roughly that volume.",
     "sources": [],
     "closingSentenceBasis": "Kpler via The National Dec 25: 11.9M bpd total clearance week to Dec 22; IMF Dec 10 + Kpler Dec 11 via Rig & Refinery Dec 25: Iranian seaborne crude effectively halted. Araghchi via Iran International Dec 25 (SITREP)."
    }
@@ -1197,12 +1197,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2026-12-25 09:03",
-  "latestDate": "Friday, December 25, 2026",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-25.mp3",
-  "duration": "10 minutes",
+  "latestTitle": "Sean's Podcast 2026-12-27 09:35",
+  "latestDate": "Sunday, December 27, 2026",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2026-12-27.mp3",
+  "duration": "35 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2026-12-25 09:03",
+    "date": "Friday, December 25, 2026",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-25.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-25.jpg",
+    "duration": "10 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-24 09:06",
     "date": "Thursday, December 24, 2026",
@@ -1223,16 +1230,9 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-22.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-22.jpg",
     "duration": "10 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-21 09:05",
-    "date": "Monday, December 21, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-21.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-21.jpg",
-    "duration": "11 minutes"
    }
   ],
-  "latestHighlight": "Ukraine Christmas ceasefire mostly holds as Kremlin rebuffs extension calls"
+  "latestHighlight": "Today's Deep Dive is on what would make U.S. rare earth equities rise"
  },
  "portfolio": {
   "mode": "7d",
@@ -2498,49 +2498,49 @@
    "alerts": "",
    "conditions": "Sunny",
    "detail": "ZIP 77056",
-   "extra": "Humidity 53% · Wind NNW 14 mph, gusts 28 mph",
+   "extra": "Humidity 53% \u00b7 Wind NNW 14 mph, gusts 28 mph",
    "icon": "sun",
    "name": "Houston Winter Condo",
    "tempF": 50,
-   "today": "Partly Cloudy, high 62°F",
-   "tomorrow": "Sunny, high 63°F",
-   "tonight": "Mostly Clear, low 41°F"
+   "today": "Partly Cloudy, high 62\u00b0F",
+   "tomorrow": "Sunny, high 63\u00b0F",
+   "tonight": "Mostly Clear, low 41\u00b0F"
   },
   {
    "alerts": "",
    "conditions": "Cloudy",
    "detail": "",
-   "extra": "Humidity 93% · Wind SSW 1 mph",
+   "extra": "Humidity 93% \u00b7 Wind SSW 1 mph",
    "icon": "clouds",
-   "name": "Seiver Ranch — Plains, MT",
+   "name": "Seiver Ranch \u2014 Plains, MT",
    "tempF": 37,
-   "today": "AM Rain/Snow Showers, high 40°F",
-   "tomorrow": "Partly Cloudy, high 35°F",
-   "tonight": "Mostly Cloudy, low 21°F"
+   "today": "AM Rain/Snow Showers, high 40\u00b0F",
+   "tomorrow": "Partly Cloudy, high 35\u00b0F",
+   "tonight": "Mostly Cloudy, low 21\u00b0F"
   },
   {
    "alerts": "",
    "conditions": "Fair",
    "detail": "",
-   "extra": "Humidity 86% · Wind SSE 6 mph",
+   "extra": "Humidity 86% \u00b7 Wind SSE 6 mph",
    "icon": "sun",
-   "name": "Seiver Slough — Rugby, ND",
+   "name": "Seiver Slough \u2014 Rugby, ND",
    "tempF": 16,
-   "today": "Cloudy, high 34°F",
-   "tomorrow": "Partly Cloudy, high 27°F",
-   "tonight": "Mostly Cloudy, low 19°F"
+   "today": "Cloudy, high 34\u00b0F",
+   "tomorrow": "Partly Cloudy, high 27\u00b0F",
+   "tonight": "Mostly Cloudy, low 19\u00b0F"
   },
   {
    "alerts": "",
    "conditions": "Sunny",
    "detail": "",
-   "extra": "Humidity 90% · Wind S 5 mph",
+   "extra": "Humidity 90% \u00b7 Wind S 5 mph",
    "icon": "sun",
-   "name": "Seiver Lodge — L'Anse, MI",
+   "name": "Seiver Lodge \u2014 L'Anse, MI",
    "tempF": 16,
-   "today": "Sunny, high 38°F",
-   "tomorrow": "Mostly Cloudy, high 40°F",
-   "tonight": "Partly Cloudy, low 20°F"
+   "today": "Sunny, high 38\u00b0F",
+   "tomorrow": "Mostly Cloudy, high 40\u00b0F",
+   "tonight": "Partly Cloudy, low 20\u00b0F"
   }
  ],
  "germanDaily": {
@@ -2549,16 +2549,16 @@
   "date": "2026-12-27",
   "exampleDe": "Der Schnee bedeckt die Weide.",
   "exampleEn": "The snow covers the pasture.",
-  "grammar": "masculine noun · plural: die Schnee",
-  "ipa": "/ʃneː/",
+  "grammar": "masculine noun \u00b7 plural: die Schnee",
+  "ipa": "/\u0283ne\u02d0/",
   "kind": "word",
   "term": "der Schnee",
   "translation": "the snow"
  },
  "apod": {
-  "credit": "Luo Hongyang — NASA Astronomy Picture of the Day",
+  "credit": "Luo Hongyang \u2014 NASA Astronomy Picture of the Day",
   "date": "December 27, 2026",
-  "explanation": "More than a hundred Geminid meteors streak over Mangyu Waterfall in Yunnan Province, China, in stacked exposures from the night of December 14–15. Orion sits at lower left and the Milky Way bands across the sky, while the meteor trails trace back toward Gemini's bright stars Pollux and Castor. The Geminids are sand-sized debris shed by asteroid 3200 Phaethon.",
+  "explanation": "More than a hundred Geminid meteors streak over Mangyu Waterfall in Yunnan Province, China, in stacked exposures from the night of December 14\u201315. Orion sits at lower left and the Milky Way bands across the sky, while the meteor trails trace back toward Gemini's bright stars Pollux and Castor. The Geminids are sand-sized debris shed by asteroid 3200 Phaethon.",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
   "pageUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
   "title": "Geminid Meteors over the Mangyu Waterfall"
@@ -2590,7 +2590,7 @@
     "nonTaxable": {
      "symbol": "GOOGL",
      "price": "$292.91",
-     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $292.91 sits 11.6% off its 90-day low with Relative Strength Index 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
+     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $292.91 sits 11.6% off its 90-day low with Relative Strength Index 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
      "trigger": "GOOGL $292.91, +1.2% today, 0.1% above its 50-day average",
      "score": 2.5,
      "prevScore": 2.5
@@ -2607,7 +2607,7 @@
     "secondary": {
      "symbol": "ET",
      "price": "$19.63",
-     "reason": "ET at $19.63 sits 7.8% off its 90-day low with a Relative Strength Index of 56.5, 1.1% above its 50-day average and 0.9% below its 200-day average, carrying a 7.0% dividend yield — a steadier income setup, less washed out than the primary.",
+     "reason": "ET at $19.63 sits 7.8% off its 90-day low with a Relative Strength Index of 56.5, 1.1% above its 50-day average and 0.9% below its 200-day average, carrying a 7.0% dividend yield \u2014 a steadier income setup, less washed out than the primary.",
      "trigger": "ET $19.63, +2.1% today, 1.1% above its 50-day average",
      "score": 4.9,
      "prevScore": 4.9
@@ -2624,7 +2624,7 @@
     "secondary": {
      "symbol": "GOOGL",
      "price": "$292.91",
-     "reason": "GOOGL at $292.91 sits 11.6% off its 90-day low with a Relative Strength Index of 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction.",
+     "reason": "GOOGL at $292.91 sits 11.6% off its 90-day low with a Relative Strength Index of 56.3, 0.1% above its 50-day average and 12.3% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction.",
      "trigger": "GOOGL $292.91, +1.2% today, 0.1% above its 50-day average",
      "score": 2.5,
      "prevScore": 2.5
@@ -3180,12 +3180,12 @@
   ],
   "forwards": [
    {
-    "label": "3→5 yr",
+    "label": "3\u21925 yr",
     "cd": 5.18,
     "treasury": 4.88
    },
    {
-    "label": "5→10 yr",
+    "label": "5\u219210 yr",
     "cd": 5.4,
     "treasury": 5.22
    }
@@ -3206,12 +3206,12 @@
  "monthlyTrade": {
   "caption": "One pick a month, with the objective of being up in one month: sell-or-extend at the one-month mark, two months maximum, every round scored against the S&P 500 over the same dates.",
   "stats": {
-   "record": "0–0",
-   "winRate": "—",
-   "cumulative": "—",
-   "vsSp500": "—",
-   "avgWin": "—",
-   "avgLoss": "—",
+   "record": "0\u20130",
+   "winRate": "\u2014",
+   "cumulative": "\u2014",
+   "vsSp500": "\u2014",
+   "avgWin": "\u2014",
+   "avgLoss": "\u2014",
    "extensions": "0"
   },
   "rounds": [
@@ -3221,12 +3221,12 @@
     "company": "Fifth Third Bancorp",
     "stage": "yellow",
     "buyDate": "Mon Jan 4, 2027",
-    "entry": "—",
+    "entry": "\u2014",
     "current": "$47.27 (Dec 24 close)",
-    "returnPct": "—",
-    "sp500Pct": "—",
-    "status": "Most likely pick · buy Jan 4 · sell-or-extend Feb 1 · hard max Mar 1",
-    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92–$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever — a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30–35bp, or 2027 guidance walked back."
+    "returnPct": "\u2014",
+    "sp500Pct": "\u2014",
+    "status": "Most likely pick \u00b7 buy Jan 4 \u00b7 sell-or-extend Feb 1 \u00b7 hard max Mar 1",
+    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92\u2013$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever \u2014 a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30\u201335bp, or 2027 guidance walked back."
    }
   ]
  },
@@ -3291,7 +3291,7 @@
  ],
  "comic": {
   "alt": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
-  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
   "image": "https://imgs.xkcd.com/comics/observatory.png",
   "note": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
   "title": "Observatory",
@@ -3308,23 +3308,23 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) · ~24GB",
+   "size": "74B (9B active) \u00b7 ~24GB",
    "speed": "~84"
   },
   {
    "model": "Muse Glimmer 1.5",
    "maker": "Meta",
-   "size": "29.6B dense · ~22GB (INT4/NVFP4)",
+   "size": "29.6B dense \u00b7 ~22GB (INT4/NVFP4)",
    "score": 8.2,
-   "speed": "—",
+   "speed": "\u2014",
    "context": "Up to 1M (4-bit KV)",
    "release": "2026-12-18",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "llama.cpp / vLLM / SGLang / muse-inference",
-   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model — Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
+   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model \u2014 Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
    "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
   },
   {
@@ -3336,20 +3336,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) · ~20GB",
-   "speed": "~40–76"
+   "size": "26.4B (3.4B active) \u00b7 ~20GB",
+   "speed": "~40\u201376"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) · ~80GB NVFP4",
+   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU — DGX Spark documented",
+   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -3358,14 +3358,14 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) · ~65GB",
+   "size": "117B (5.1B active) \u00b7 ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   }
@@ -3382,7 +3382,7 @@
    "storage": "2TB Gen5 NVMe",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found \u2014 storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -3394,7 +3394,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "Creator Edition Desktop",
@@ -3406,7 +3406,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$7,590",
-   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box — a support hedge, not a capability gain.",
+   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box \u2014 a support hedge, not a capability gain.",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/sr/desktops"
   },
   {
@@ -3419,16 +3419,16 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 77,
-  "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A quiet holiday week: prices held and serving support widened — projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · the benchmark bar still stands well above every US candidate at runnable effort · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
+  "headline": "Day 1 is set \u2014 Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A quiet holiday week: prices held and serving support widened \u2014 projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 the benchmark bar still stands well above every US candidate at runnable effort \u00b7 memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "Trigger is Dec 1, 2027 \u2014 buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 \u2014 about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
   "mission": {
-   "phase": "Phase 1 — Watch & benchmark",
+   "phase": "Phase 1 \u2014 Watch & benchmark",
    "triggerDate": "2027-12-01",
    "day1Date": "2028-01-01",
    "fullReady": "Q4 2028",
@@ -3468,7 +3468,7 @@
     {
      "label": "Brain",
      "score": 65,
-     "status": "Narrowing — Glimmer 1.5 landed Dec 18"
+     "status": "Narrowing \u2014 Glimmer 1.5 landed Dec 18"
     },
     {
      "label": "Box",
@@ -3487,7 +3487,7 @@
     }
    ],
    "moved": [
-    "Ollama's 0.40 line (through v0.40.26, Dec 24) added Muse Glimmer 1.5 support and improved Glimmer/Bolt tool calling — serving maturity, no score change",
+    "Ollama's 0.40 line (through v0.40.26, Dec 24) added Muse Glimmer 1.5 support and improved Glimmer/Bolt tool calling \u2014 serving maturity, no score change",
     "All four hardware-watch prices verified unchanged this week; no new qualifying US Windows box and no DGX Station-for-Windows price or date"
    ],
    "next": [
@@ -3496,9 +3496,9 @@
     "Hands-on Windows serving proof for the favorite stack"
    ],
    "benchmark": {
-    "label": "Bar to clear — DeepSeek-V4.1-Flash-1214",
+    "label": "Bar to clear \u2014 DeepSeek-V4.1-Flash-1214",
     "score": "61.1 Max / ~51 High",
-    "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
+    "note": "Terminal-Bench 4.1. Bar only \u2014 never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
    }
   }
  },
@@ -3507,13 +3507,13 @@
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "★ Frontrunner — watching price",
+    "status": "\u2605 Frontrunner \u2014 watching price",
     "cost": "$5,999"
    },
    {
     "piece": "Fast storage",
     "pick": "2TB PCIe Gen5 NVMe included with frontrunner",
-    "status": "SSD-mapped tables · recheck Dec 2027 box",
+    "status": "SSD-mapped tables \u00b7 recheck Dec 2027 box",
     "cost": "$0 extra"
    },
    {
@@ -3542,7 +3542,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -3586,7 +3586,7 @@
     "row": 0,
     "col": 1,
     "dir": "A",
-    "clue": "Swan with an orange bill and a black knob — the ___ swan"
+    "clue": "Swan with an orange bill and a black knob \u2014 the ___ swan"
    },
    {
     "word": "OWL",
@@ -3829,19 +3829,19 @@
   ],
   "sources": [
    {
-    "label": "DFARS final rule, Federal Register May 30, 2024 — magnet restriction and Jan. 1, 2027 date",
+    "label": "DFARS final rule, Federal Register May 30, 2024 \u2014 magnet restriction and Jan. 1, 2027 date",
     "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-30/html/2024-11513.htm"
    },
    {
-    "label": "FY2026 NDAA, Public Law 119-60, section 848 — contract-award clarification",
+    "label": "FY2026 NDAA, Public Law 119-60, section 848 \u2014 contract-award clarification",
     "url": "https://www.govinfo.gov/content/pkg/COMPS-18412/pdf/COMPS-18412.pdf"
    },
    {
-    "label": "Executive Order 14415, July 20, 2026 — restricting waivers from Jan. 1, 2027",
+    "label": "Executive Order 14415, July 20, 2026 \u2014 restricting waivers from Jan. 1, 2027",
     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/07/eo-14415.pdf"
    },
    {
-    "label": "MP Materials Q3 2026 results — NdPr output, GM magnet qualification",
+    "label": "MP Materials Q3 2026 results \u2014 NdPr output, GM magnet qualification",
     "url": "https://mpmaterials.com/news/mp-materials-reports-third-quarter-2026-results"
    },
    {
