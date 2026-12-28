@@ -1431,7 +1431,9 @@
             if(bi<0&&!c.buyPrice) bi=n-1;
             if(bi>=0){ svg.appendChild(svgEl("line",{x1:X(bi),y1:T,x2:X(bi),y2:B,"class":"mt-buy"}));
               svg.appendChild(svgEl("circle",{cx:X(bi),cy:Y(effPrice),r:10,"class":"mt-buy-dot"}));
-              svg.appendChild(svgEl("text",{x:X(bi),y:T-18,"text-anchor":"middle","class":"mt-buy-label"},
+              var nearRight = X(bi) > R-340;
+              svg.appendChild(svgEl("text",{x:nearRight?X(bi)-16:X(bi),y:nearRight?T+30:T-18,
+                "text-anchor":nearRight?"end":"middle","class":"mt-buy-label"},
                 (c.buyPrice?"BUY $":"PROVISIONAL BUY $")+Number(effPrice).toFixed(2))); }
           }
           if(c.trailingStopPrice){
