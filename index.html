@@ -415,6 +415,38 @@
         .mt tr.thesis-row.stage-yellow .thesis-label{color:#f7c948;}
         .mt tr.thesis-row.stage-green .thesis-label{color:#3ecf7a;}
       }
+
+      .mt-chart{margin-top:10px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);padding:12px 14px 8px;}
+      .mt-chart-head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:6px;}
+      .mt-chart-title{font-size:17px;font-weight:800;}
+      .mt-chart-sub{font-size:13px;color:var(--muted);}
+      .mt-chart-svg{display:block;width:100%;height:auto;}
+      .mt-future{fill:var(--ink);opacity:.05;}
+      .mt-grid{stroke:var(--line);stroke-width:1;}
+      .mt-axis{fill:var(--muted);font-size:20px;}
+      .mt-axis-strong{fill:var(--ink);font-size:20px;font-weight:700;}
+      .mt-vol{fill:#4a7fb5;opacity:.55;}
+      .mt-price{fill:none;stroke:var(--ink);stroke-width:4;stroke-linejoin:round;}
+      .mt-ma20{fill:none;stroke:#1f8ac0;stroke-width:3;stroke-linejoin:round;}
+      .mt-ma50{fill:none;stroke:#e07b00;stroke-width:3;stroke-dasharray:9 6;stroke-linejoin:round;}
+      .mt-target{stroke:#128a43;stroke-width:3;stroke-dasharray:12 8;}
+      .mt-target-label{fill:#128a43;font-size:21px;font-weight:800;}
+      .mt-buy{stroke:#d9a400;stroke-width:3;}
+      .mt-buy-dot{fill:#f7c948;stroke:var(--panel);stroke-width:3;}
+      .mt-buy-label{fill:#b38600;font-size:22px;font-weight:800;}
+      .mt-trail{stroke:#d97706;stroke-width:3;stroke-dasharray:3 6;}
+      .mt-trail-label{fill:#d97706;font-size:21px;font-weight:800;}
+      .mt-checkpoint{stroke:#8e44ad;stroke-width:3;stroke-dasharray:8 6;}
+      .mt-checkpoint-label{fill:#8e44ad;font-size:20px;font-weight:800;}
+      .mt-chart-legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--muted);padding:6px 2px 4px;}
+      .mt-lg-ma20{color:#1f8ac0;} .mt-lg-ma50{color:#e07b00;} .mt-lg-vol{color:#4a7fb5;}
+      .mt-lg-buy{color:#b38600;} .mt-lg-target{color:#128a43;} .mt-lg-trail{color:#d97706;}
+      @media (prefers-color-scheme: dark){
+        .mt-ma20{stroke:#4fc3f7;} .mt-ma50{stroke:#ff9f43;}
+        .mt-target{stroke:#35d07f;} .mt-target-label{fill:#35d07f;}
+        .mt-buy-label{fill:#ffd54d;} .mt-checkpoint{stroke:#c792ea;} .mt-checkpoint-label{fill:#c792ea;}
+        .mt-lg-ma20{color:#4fc3f7;} .mt-lg-ma50{color:#ff9f43;} .mt-lg-target{color:#35d07f;} .mt-lg-buy{color:#ffd54d;}
+      }
       .ready-top{display:flex; align-items:center; gap:16px;}
       .ready-score{font-size:46px; font-weight:800; line-height:1; color:var(--accent-ink); white-space:nowrap;}
       .ready-of{font-size:18px; font-weight:700; color:var(--muted);}
@@ -571,6 +603,7 @@
         <p class="mt-legend" id="monthlyLegend"></p>
         <div class="mt-stats" id="monthlyStats"></div>
         <div class="mt-wrap"><table class="mt" id="monthlyTable"></table></div>
+        <div class="mt-chart" id="monthlyChart"></div>
       </section>
 
       <!-- WATCHLIST -->
@@ -1338,6 +1371,93 @@
           tbody.appendChild(ttr);
         });
         host.appendChild(tbody);
+        /* Monthly trend chart (Sean, Dec 27, 2026): full width at the
+           bottom of the section. 6 months daily, 20/50-day MAs, volume,
+           future zone to checkpoint. Buy marker + +3% line appear only
+           once chart.buyPrice is set (actual buy); trailing-stop line
+           only when chart.trailingStopPrice is set. SVG via
+           createElementNS. Data: monthlyTrade.chart. */
+        (function(){
+          var hostC = document.getElementById("monthlyChart");
+          var c = mt.chart;
+          if (!hostC || !c || !c.closes || c.closes.length < 20) return;
+          var NS = "http://www.w3.org/2000/svg";
+          function svgEl(tag, attrs, text){ var n=document.createElementNS(NS,tag);
+            for (var k in attrs) n.setAttribute(k, attrs[k]);
+            if (text != null) n.textContent = text; return n; }
+          var head = ce("div","mt-chart-head");
+          head.appendChild(ce("span","mt-chart-title",
+            c.ticker + (c.company ? " — " + c.company : "") + " · 6-month trend"));
+          head.appendChild(ce("span","mt-chart-sub",
+            (c.label || "") + (c.asOf ? " · " + c.asOf : "")));
+          hostC.appendChild(head);
+          var W=1600,H=620,L=90,R=1450,T=70,B=460,VB=525;
+          var n=c.closes.length;
+          var lastDate=new Date(c.dates[n-1]+"T12:00:00");
+          var cp=c.checkpoint?new Date(c.checkpoint+"T12:00:00"):null;
+          var future=0;
+          if(cp&&cp>lastDate){ var dd=new Date(lastDate);
+            while(dd<cp){ dd.setDate(dd.getDate()+1);
+              if(dd.getDay()>0&&dd.getDay()<6) future++; } }
+          var total=n+future;
+          function X(i){ return L+(R-L)*i/(total-1); }
+          var vals=c.closes.slice();
+          [c.ma20,c.ma50].forEach(function(a){ if(a) a.forEach(function(v){ if(v!=null) vals.push(v); }); });
+          if(c.buyPrice){ vals.push(c.buyPrice); vals.push(c.buyPrice*(1+(c.targetPct||3)/100)); }
+          if(c.trailingStopPrice) vals.push(c.trailingStopPrice);
+          var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals), pad=(hi-lo)*0.08||1;
+          lo-=pad; hi+=pad;
+          function Y(v){ return B-(v-lo)/(hi-lo)*(B-T); }
+          var svg=svgEl("svg",{viewBox:"0 0 "+W+" "+H,"class":"mt-chart-svg",role:"img",
+            "aria-label":c.ticker+" 6 month price trend with 20 and 50 day moving averages"});
+          if(future>0) svg.appendChild(svgEl("rect",{x:X(n-1),y:T,width:R-X(n-1),height:B-T,"class":"mt-future"}));
+          for(var g=0;g<=5;g++){ var gv=lo+(hi-lo)*g/5, gy=Y(gv);
+            svg.appendChild(svgEl("line",{x1:L,y1:gy,x2:R,y2:gy,"class":"mt-grid"}));
+            svg.appendChild(svgEl("text",{x:L-10,y:gy+5,"text-anchor":"end","class":"mt-axis"},"$"+gv.toFixed(0))); }
+          if(c.volumes){ var vmax=Math.max.apply(null,c.volumes)||1, bw=Math.max(2,(R-L)/total*0.55);
+            c.volumes.forEach(function(v,i){ var h=v/vmax*62;
+              svg.appendChild(svgEl("rect",{x:X(i)-bw/2,y:VB-h,width:bw,height:h,"class":"mt-vol"})); }); }
+          function line(arr,cls){ if(!arr) return; var pts=[];
+            arr.forEach(function(v,i){ if(v!=null) pts.push(X(i).toFixed(1)+","+Y(v).toFixed(1)); });
+            if(pts.length>1) svg.appendChild(svgEl("polyline",{points:pts.join(" "),"class":cls})); }
+          line(c.ma50,"mt-ma50"); line(c.ma20,"mt-ma20"); line(c.closes,"mt-price");
+          if(c.buyPrice){
+            var target=c.buyPrice*(1+(c.targetPct||3)/100);
+            svg.appendChild(svgEl("line",{x1:L,y1:Y(target),x2:R,y2:Y(target),"class":"mt-target"}));
+            svg.appendChild(svgEl("text",{x:R+8,y:Y(target)+6,"class":"mt-target-label"},
+              "+"+(c.targetPct||3)+"% $"+target.toFixed(2)));
+            var bi=c.buyDate?c.dates.indexOf(c.buyDate):-1;
+            if(bi>=0){ svg.appendChild(svgEl("line",{x1:X(bi),y1:T,x2:X(bi),y2:B,"class":"mt-buy"}));
+              svg.appendChild(svgEl("circle",{cx:X(bi),cy:Y(c.buyPrice),r:10,"class":"mt-buy-dot"}));
+              svg.appendChild(svgEl("text",{x:X(bi),y:T-18,"text-anchor":"middle","class":"mt-buy-label"},
+                "BUY $"+Number(c.buyPrice).toFixed(2))); }
+          }
+          if(c.trailingStopPrice){
+            svg.appendChild(svgEl("line",{x1:L,y1:Y(c.trailingStopPrice),x2:R,y2:Y(c.trailingStopPrice),"class":"mt-trail"}));
+            svg.appendChild(svgEl("text",{x:R+8,y:Y(c.trailingStopPrice)+6,"class":"mt-trail-label"},
+              "Trail $"+Number(c.trailingStopPrice).toFixed(2)));
+          }
+          if(cp&&future>0){
+            svg.appendChild(svgEl("line",{x1:R,y1:T,x2:R,y2:B,"class":"mt-checkpoint"}));
+            svg.appendChild(svgEl("text",{x:R,y:T-18,"text-anchor":"end","class":"mt-checkpoint-label"},
+              c.checkpointLabel||"Checkpoint"));
+          }
+          svg.appendChild(svgEl("text",{x:L,y:H-18,"class":"mt-axis"},c.dates[0]+" · 6 months"));
+          svg.appendChild(svgEl("text",{x:X(n-1),y:H-18,"text-anchor":"middle","class":"mt-axis-strong"},
+            "last $"+Number(c.closes[n-1]).toFixed(2)));
+          if(cp) svg.appendChild(svgEl("text",{x:R,y:H-18,"text-anchor":"end","class":"mt-checkpoint-label"},
+            c.checkpointLabel||""));
+          hostC.appendChild(svg);
+          var legendC=ce("div","mt-chart-legend");
+          [["mt-lg-price","Price"],["mt-lg-ma20","20-day MA"],["mt-lg-ma50","50-day MA"],
+           ["mt-lg-vol","Volume"]].forEach(function(p){
+            legendC.appendChild(ce("span",p[0],"━ "+p[1])); });
+          if(c.buyPrice){ legendC.appendChild(ce("span","mt-lg-buy","● Buy"));
+            legendC.appendChild(ce("span","mt-lg-target","┅ +"+(c.targetPct||3)+"% sell line")); }
+          else legendC.appendChild(ce("span",null,"Buy marker and +3% sell line appear after the actual buy"));
+          if(c.trailingStopPrice) legendC.appendChild(ce("span","mt-lg-trail","┅ Trailing stop"));
+          hostC.appendChild(legendC);
+        })();
       })();
 
       /* Equities Watchlist — 392px chips in data order, duplicated once
