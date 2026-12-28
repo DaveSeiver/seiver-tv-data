@@ -1403,7 +1403,8 @@
           function X(i){ return L+(R-L)*i/(total-1); }
           var vals=c.closes.slice();
           [c.ma20,c.ma50].forEach(function(a){ if(a) a.forEach(function(v){ if(v!=null) vals.push(v); }); });
-          if(c.buyPrice){ vals.push(c.buyPrice); vals.push(c.buyPrice*(1+(c.targetPct||3)/100)); }
+          var effPrice=c.buyPrice||c.provisionalPrice;
+          if(effPrice){ vals.push(effPrice); vals.push(effPrice*(1+(c.targetPct||3)/100)); }
           if(c.trailingStopPrice) vals.push(c.trailingStopPrice);
           var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals), pad=(hi-lo)*0.08||1;
           lo-=pad; hi+=pad;
@@ -1421,16 +1422,17 @@
             arr.forEach(function(v,i){ if(v!=null) pts.push(X(i).toFixed(1)+","+Y(v).toFixed(1)); });
             if(pts.length>1) svg.appendChild(svgEl("polyline",{points:pts.join(" "),"class":cls})); }
           line(c.ma50,"mt-ma50"); line(c.ma20,"mt-ma20"); line(c.closes,"mt-price");
-          if(c.buyPrice){
-            var target=c.buyPrice*(1+(c.targetPct||3)/100);
+          if(effPrice){
+            var target=effPrice*(1+(c.targetPct||3)/100);
             svg.appendChild(svgEl("line",{x1:L,y1:Y(target),x2:R,y2:Y(target),"class":"mt-target"}));
             svg.appendChild(svgEl("text",{x:R+8,y:Y(target)+6,"class":"mt-target-label"},
-              "+"+(c.targetPct||3)+"% $"+target.toFixed(2)));
-            var bi=c.buyDate?c.dates.indexOf(c.buyDate):-1;
+              "+"+(c.targetPct||3)+"% $"+target.toFixed(2)+(c.buyPrice?"":" provisional")));
+            var bi=(c.buyDate||c.provisionalDate)?c.dates.indexOf(c.buyDate||c.provisionalDate):-1;
+            if(bi<0&&!c.buyPrice) bi=n-1;
             if(bi>=0){ svg.appendChild(svgEl("line",{x1:X(bi),y1:T,x2:X(bi),y2:B,"class":"mt-buy"}));
-              svg.appendChild(svgEl("circle",{cx:X(bi),cy:Y(c.buyPrice),r:10,"class":"mt-buy-dot"}));
+              svg.appendChild(svgEl("circle",{cx:X(bi),cy:Y(effPrice),r:10,"class":"mt-buy-dot"}));
               svg.appendChild(svgEl("text",{x:X(bi),y:T-18,"text-anchor":"middle","class":"mt-buy-label"},
-                "BUY $"+Number(c.buyPrice).toFixed(2))); }
+                (c.buyPrice?"BUY $":"PROVISIONAL BUY $")+Number(effPrice).toFixed(2))); }
           }
           if(c.trailingStopPrice){
             svg.appendChild(svgEl("line",{x1:L,y1:Y(c.trailingStopPrice),x2:R,y2:Y(c.trailingStopPrice),"class":"mt-trail"}));
@@ -1452,9 +1454,8 @@
           [["mt-lg-price","Price"],["mt-lg-ma20","20-day MA"],["mt-lg-ma50","50-day MA"],
            ["mt-lg-vol","Volume"]].forEach(function(p){
             legendC.appendChild(ce("span",p[0],"━ "+p[1])); });
-          if(c.buyPrice){ legendC.appendChild(ce("span","mt-lg-buy","● Buy"));
-            legendC.appendChild(ce("span","mt-lg-target","┅ +"+(c.targetPct||3)+"% sell line")); }
-          else legendC.appendChild(ce("span",null,"Buy marker and +3% sell line appear after the actual buy"));
+          if(effPrice){ legendC.appendChild(ce("span","mt-lg-buy",c.buyPrice?"● Buy":"● Provisional buy (moves to current price each refresh until the Jan 4 trigger locks it)"));
+            legendC.appendChild(ce("span","mt-lg-target","┅ +"+(c.targetPct||3)+"% sell line"+(c.buyPrice?"":" (provisional)"))); }
           if(c.trailingStopPrice) legendC.appendChild(ce("span","mt-lg-trail","┅ Trailing stop"));
           hostC.appendChild(legendC);
         })();
