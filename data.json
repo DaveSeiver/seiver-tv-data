@@ -1,5 +1,5 @@
 {
- "version": 559,
+ "version": 560,
  "asOf": "Tue Dec 29, 2026, 5:03 PM CT",
  "breaking": [
   {
@@ -1170,8 +1170,8 @@
     "noncall": {
      "etrade": "5.15%* Morgan Stanley Bk (semi-annual)",
      "fdicNote": null,
-     "green": "etrade",
-     "schwab": "5.00% Wells Fargo"
+     "green": "schwab",
+     "schwab": "5.10% Wells Fargo"
     },
     "term": "5-Year CDs"
    },
@@ -1185,14 +1185,14 @@
     "noncall": {
      "etrade": "5.25%* Poppy Bk (semi-annual)",
      "fdicNote": null,
-     "green": "schwab",
-     "schwab": "5.25%* Poppy Bk (semi-annual)"
+     "green": "etrade",
+     "schwab": "—"
     },
     "term": "10-Year CDs"
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Sat, Dec 26, 2026 · eTrade Sat, Dec 26, 2026"
+  "ratesAsOf": "Schwab Tue, Dec 29, 2026 · eTrade Sat, Dec 26, 2026"
  },
  "hormuz": {
   "items": [
