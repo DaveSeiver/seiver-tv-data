@@ -1028,8 +1028,8 @@
         });
         var lo=Math.min.apply(null,vals)-0.18, hi=Math.max.apply(null,vals)+0.18;
         /* Displayed tenors only, evenly spaced across the axis;
-           9 Mo / 18 Mo / 4 Yr stay in the data archive but off the chart. */
-        var cpts=yc.points.filter(function(p){ return [3,9,18,48].indexOf(p.months)<0; });
+           1 Mo / 3 Mo / 9 Mo / 18 Mo / 4 Yr stay off the chart (1 Mo removed Sean, Dec 30, 2026). */
+        var cpts=yc.points.filter(function(p){ return [1,3,9,18,48].indexOf(p.months)<0; });
         function X(m){
           var i=cpts.findIndex(function(p){ return p.months===m; });
           return PL+i/(cpts.length-1)*(W-PL-PR);
@@ -1048,9 +1048,9 @@
         }
         svg+=line("treasury","var(--accent)",false,3)+line("etrade","#9a9587",false,1.2)+line("schwab","#7d8aa0",false,1.2)+line("predicted","var(--up)",true,3.5);
         cpts.forEach(function(p,i){
-          /* No markers at 9 Mo / 18 Mo / 4 Yr -- those tenors only shape
+          /* No markers at 1 Mo / 3 Mo / 9 Mo / 18 Mo / 4 Yr -- those tenors only shape
              the lines, matching the table and axis. */
-          if ([3,9,18,48].indexOf(p.months)<0){
+          if ([1,3,9,18,48].indexOf(p.months)<0){
             if (typeof p.schwab==="number")
               svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.schwab).toFixed(1)+'" r="2" fill="#7d8aa0"></circle>';
             if (typeof p.etrade==="number")
@@ -1059,18 +1059,18 @@
             if (typeof p.predicted==="number")
               svg+='<circle cx="'+X(p.months).toFixed(1)+'" cy="'+Y(p.predicted).toFixed(1)+'" r="4" fill="var(--up)"></circle>';
           }
-          /* Labels only at 1 Mo, 1, 5 and 10 years (Sean, Dec 15 2026):
+          /* Labels only at 6 Mo, 1, 5 and 10 years (1 Mo removed Sean, Dec 30 2026):
              Treasury yield under its point, prediction gap (pred err, bp)
              over the prediction point. */
-          if ([1,12,60,120].indexOf(p.months)>=0)
+          if ([6,12,60,120].indexOf(p.months)>=0)
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.treasury)-10).toFixed(1)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--accent-ink)">'+p.treasury.toFixed(2)+'%</text>';
           /* Gap labels: non-zero only, wherever they fall (Sean, Dec 15 2026). */
-          if (typeof p.predicted==="number" && [3,9,18,48].indexOf(p.months)<0){
+          if (typeof p.predicted==="number" && [1,3,9,18,48].indexOf(p.months)<0){
             var gap = Math.round((p.predicted-p.treasury)*100);
             if (gap!==0)
               svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(Y(p.predicted)+18).toFixed(1)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="'+(gap>0?"var(--up)":"var(--down)")+'">'+(gap>0?"+"+gap:gap)+' bp</text>';
           }
-          if ([3,9,18,48].indexOf(p.months)<0)
+          if ([1,3,9,18,48].indexOf(p.months)<0)
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
         });
         var last=cpts[cpts.length-1];
@@ -1096,7 +1096,7 @@
         }
         function fmt(v){ return typeof v==="number" ? v.toFixed(3).replace(/0+$/,"").replace(/\.$/,".0")+"%" : "\u2014"; }
         tbl.appendChild(ycRow([{t:"Term"},{t:"Schwab",cls:"num"},{t:"eTrade",cls:"num"},{t:"Treasury",cls:"num"},{t:"UST pred",cls:"num"},{t:"Pred err",cls:"num"}], "head"));
-        yc.points.filter(function(p){ return [3,9,18,48].indexOf(p.months)<0; }).forEach(function(p){
+        yc.points.filter(function(p){ return [1,3,9,18,48].indexOf(p.months)<0; }).forEach(function(p){
           var bp = typeof p.predicted==="number" ? Math.round((p.predicted-p.treasury)*100) : null;
           tbl.appendChild(ycRow([
             {t:p.label},
@@ -1112,7 +1112,7 @@
           var parts = yc.forwards.map(function(f){
             return f.label+" forward: CD-implied "+f.cd.toFixed(2)+"% vs Treasury "+f.treasury.toFixed(2)+"%";
           });
-          var maePts = yc.points.filter(function(p){ return [3,9,18,48].indexOf(p.months)<0 && typeof p.predicted==="number"; });
+          var maePts = yc.points.filter(function(p){ return [1,3,9,18,48].indexOf(p.months)<0 && typeof p.predicted==="number"; });
           var mae = maePts.length ? maePts.reduce(function(a,p){ return a+Math.abs(Math.round((p.predicted-p.treasury)*100)); },0)/maePts.length : null;
           var maeWorse = mae!==null && typeof yc.predErrMaePrev==="number" && mae>yc.predErrMaePrev;
           fwd.textContent = "Implied forwards (Schwab non-callable) \u2014 " + parts.join(" \u00b7 ") + ".";
