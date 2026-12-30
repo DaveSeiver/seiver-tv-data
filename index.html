@@ -1430,8 +1430,11 @@
           if(effPrice){
             var target=effPrice*(1+(c.targetPct||3)/100);
             svg.appendChild(svgEl("line",{x1:L,y1:Y(target),x2:R,y2:Y(target),"class":"mt-target"}));
-            svg.appendChild(svgEl("text",{x:R+8,y:Y(target)+6,"class":"mt-target-label"},
-              "+"+(c.targetPct||3)+"% $"+target.toFixed(2)+(c.buyPrice?"":" provisional")));
+            /* Label anchored to the right edge inside the viewBox so it
+               can never truncate (Sean, Dec 30, 2026: "+3% $47.86 p"
+               ran off); "provisional" stays in the legend below. */
+            svg.appendChild(svgEl("text",{x:W-6,y:Y(target)+6,"text-anchor":"end","class":"mt-target-label"},
+              "+"+(c.targetPct||3)+"% $"+target.toFixed(2)));
             var bi=(c.buyDate||c.provisionalDate)?c.dates.indexOf(c.buyDate||c.provisionalDate):-1;
             if(bi<0&&!c.buyPrice) bi=n-1;
             if(bi>=0){ svg.appendChild(svgEl("line",{x1:X(bi),y1:T,x2:X(bi),y2:B,"class":"mt-buy"}));
@@ -1443,7 +1446,7 @@
           }
           if(c.trailingStopPrice){
             svg.appendChild(svgEl("line",{x1:L,y1:Y(c.trailingStopPrice),x2:R,y2:Y(c.trailingStopPrice),"class":"mt-trail"}));
-            svg.appendChild(svgEl("text",{x:R+8,y:Y(c.trailingStopPrice)+6,"class":"mt-trail-label"},
+            svg.appendChild(svgEl("text",{x:W-6,y:Y(c.trailingStopPrice)+6,"text-anchor":"end","class":"mt-trail-label"},
               "Trail $"+Number(c.trailingStopPrice).toFixed(2)));
           }
           if(cp&&future>0){
@@ -1454,8 +1457,9 @@
           svg.appendChild(svgEl("text",{x:L,y:H-18,"class":"mt-axis"},c.dates[0]+" · 6 months"));
           svg.appendChild(svgEl("text",{x:X(n-1),y:H-18,"text-anchor":"middle","class":"mt-axis-strong"},
             "last $"+Number(c.closes[n-1]).toFixed(2)));
-          if(cp) svg.appendChild(svgEl("text",{x:R,y:H-18,"text-anchor":"end","class":"mt-checkpoint-label"},
-            c.checkpointLabel||""));
+          /* No bottom checkpoint label (Sean, Dec 30, 2026): it
+             overlapped the "last $" label; the top label + dashed
+             line already identify the checkpoint. */
           hostC.appendChild(svg);
           var legendC=ce("div","mt-chart-legend");
           [["mt-lg-price","Price"],["mt-lg-ma20","20-day MA"],["mt-lg-ma50","50-day MA"],
