@@ -1121,11 +1121,13 @@
             fwd.appendChild(maeSpan);
           }
           /* MAE trend sparkline (Sean, Dec 16 2026): one point per scored
-             observation, lower is better. */
+             observation, lower is better. Grey dotted zero line added
+             Dec 30, 2026 (Sean) — y-domain includes 0 so it is visible. */
           if (yc.maeHistory && yc.maeHistory.length>=2){
             var mh = yc.maeHistory, SW=600, SH=44, SP=6;
-            var mn = Math.min.apply(null,mh), mx = Math.max.apply(null,mh);
-            if (mx-mn<1){ mx+=0.5; mn=Math.max(0,mn-0.5); }
+            var mn = Math.min(0,Math.min.apply(null,mh)), mx = Math.max.apply(null,mh);
+            if (mx-mn<1){ mx+=0.5; }
+            var zeroY = SP + (mx-0)/(mx-mn)*(SH-2*SP);
             var pts = mh.map(function(v,i){
               var x = SP + i/(mh.length-1)*(SW-2*SP);
               var y = SP + (mx-v)/(mx-mn)*(SH-2*SP);
@@ -1134,6 +1136,7 @@
             var lastPt = pts.split(" ").pop().split(",");
             var spark = el('<span class="yc-spark"></span>');
             spark.innerHTML = '<svg width="100%" height="'+SH+'" viewBox="0 0 '+SW+' '+SH+'" preserveAspectRatio="none" role="img" aria-label="Mean absolute pred err trend">'
+              + '<line x1="'+SP+'" y1="'+zeroY.toFixed(1)+'" x2="'+(SW-SP)+'" y2="'+zeroY.toFixed(1)+'" style="stroke:var(--muted)" stroke-width="1.2" stroke-dasharray="2 3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity="0.8"></line>'
               + '<polyline points="'+pts+'" fill="none" stroke="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"></polyline>'
               + '<circle cx="'+lastPt[0]+'" cy="'+lastPt[1]+'" r="3" fill="'+(mh[mh.length-1]>mh[mh.length-2]?"var(--down)":"var(--up)")+'"></circle></svg>';
             spark.className = "yc-spark yc-spark-wide";
