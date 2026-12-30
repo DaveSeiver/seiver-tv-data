@@ -1074,12 +1074,10 @@
             svg+='<text x="'+X(p.months).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+esc(p.label)+'</text>';
         });
         var last=cpts[cpts.length-1];
-        /* No Schwab end label (Sean, Dec 30, 2026): cluttered and not
-           next to its line when the 10 Yr point is empty; the slate
-           line color matches the Schwab table column. */
-        svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.etrade)-8).toFixed(1)+'" font-size="11.5" fill="#9a9587">eTrade</text>'
-            +'<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--accent-ink)">UST</text>'
-            +(typeof last.predicted==="number"?'<text x="'+(W-PR+8)+'" y="'+(Y(last.predicted)+18).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--up)">UST pred</text>':'');
+        /* Only the UST end label (Sean, Dec 30, 2026): Schwab, eTrade
+           and UST pred end labels removed as clutter; line colors match
+           the table columns to the right. */
+        svg+='<text x="'+(W-PR+8)+'" y="'+(Y(last.treasury)+4).toFixed(1)+'" font-size="11.5" font-weight="700" fill="var(--accent-ink)">UST</text>';
         svg+='</svg>';
         var chartDiv = el('<div class="yc-chart"></div>');
         chartDiv.innerHTML = svg;
