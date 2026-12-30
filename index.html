@@ -1013,7 +1013,10 @@
          months + label + schwab/etrade (either may be null) + treasury;
          chart x-axis is log-scaled in months. Treasury at 9 Mo / 18 Mo /
          4 Yr interpolated between published par tenors (interp:true,
-         shown with ~). */
+         shown with ~). A term with no Schwab offering persists via
+         imputation from its last real value, half-shifted by the
+         nearest shorter term (Sean, Dec 30, 2026) and renders
+         unmarked, exactly like real data. */
       (function(){
         var host = document.getElementById("yieldCurve");
         var yc = D.yieldCurve;
