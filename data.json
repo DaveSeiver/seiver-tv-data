@@ -1,6 +1,6 @@
 {
- "version": 663,
- "asOf": "Sat Jan 2, 2027, 8:19 AM CT",
+ "version": 664,
+ "asOf": "Sat Jan 2, 2027, 11:05 AM CT",
  "breaking": [
   {
    "tag": "World",
@@ -530,7 +530,7 @@
    "price": "$196.71",
    "change": "-0.32%",
    "dir": "down",
-   "blurb": "Air Liquide closed Thursday in Paris, the final Paris session of 2026, at \u20ac185.84, down 0.3%, worth $196.71 at the ECB's December 31 reference rate of 1.0585, with European markets also shut Friday for New Year's Day. Industrial-gas pricing and the January cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through get watched as 2027 trading begins Monday.",
+   "blurb": "Air Liquide closed Thursday in Paris, the final Paris session of 2026, at €185.84, down 0.3%, worth $196.71 at the ECB's December 31 reference rate of 1.0585, with European markets also shut Friday for New Year's Day. Industrial-gas pricing and the January cutoff of Russian LNG frame the winter outlook. Hydrogen investment and contract pass-through get watched as 2027 trading begins Monday.",
    "spark": [
     194.83,
     195.7,
@@ -540,7 +540,7 @@
     197.35,
     196.71
    ],
-   "subTag": "\u20ac185.84 \u00d7 1.0585 (ECB Dec 31)",
+   "subTag": "€185.84 × 1.0585 (ECB Dec 31)",
    "yieldTag": null,
    "pct": "-0.32%",
    "sparkMA7": [
@@ -1298,28 +1298,28 @@
    },
    {
     "callable": {
-     "etrade": "\u2014",
+     "etrade": "—",
      "fdicNote": null,
      "green": "schwab",
      "schwab": "5.40% Jonesboro State Bk"
     },
     "noncall": {
-     "etrade": "\u2014",
+     "etrade": "—",
      "fdicNote": null,
      "green": null,
-     "schwab": "\u2014"
+     "schwab": "—"
     },
     "term": "10-Year CDs"
    }
   ],
   "footnote": "",
-  "ratesAsOf": "Schwab Tue, Dec 29, 2026 \u00b7 eTrade Wed, Dec 30, 2026"
+  "ratesAsOf": "Schwab Tue, Dec 29, 2026 · eTrade Wed, Dec 30, 2026"
  },
  "hormuz": {
   "items": [
    {
     "headline": "Latest from the Strait",
-    "body": "Iran said Friday it will host the foreign ministers of Saudi Arabia, Egypt, Turkiye, Qatar and Pakistan in Tehran early in the coming week for regional-security talks, with bilateral meetings on the sidelines; Axios reporting carried by Al Jazeera puts the visit on Sunday, Jan. 3, though Tehran gave no exact date and the announcement is not confirmation from every invited government. Qatar's emir spoke with President Trump on Thursday about easing tensions and freedom of navigation in the strait, according to a Qatari statement. On oil volumes, essentially no Iranian crude is getting past the U.S. blockade \u2014 no Iranian crude has been loaded since Aug. 25 (U.S. Treasury, corroborated by Kpler tracking), with about 43 million barrels stranded inside the Gulf \u2014 while non-Iranian oil continued through the strait at about 11.7 million barrels a day over the seven days to Dec. 27 (Kpler)."
+    "body": "Iran said Friday it will host the foreign ministers of Saudi Arabia, Egypt, Turkiye, Qatar and Pakistan in Tehran early in the coming week for regional-security talks, with bilateral meetings on the sidelines; Axios reporting carried by Al Jazeera puts the visit on Sunday, Jan. 3, though Tehran gave no exact date and the announcement is not confirmation from every invited government. Qatar's emir spoke with President Trump on Thursday about easing tensions and freedom of navigation in the strait, according to a Qatari statement. On oil volumes, essentially no Iranian crude is getting past the U.S. blockade — no Iranian crude has been loaded since Aug. 25 (U.S. Treasury, corroborated by Kpler tracking), with about 43 million barrels stranded inside the Gulf — while non-Iranian oil continued through the strait at about 11.7 million barrels a day over the seven days to Dec. 27 (Kpler)."
    }
   ],
   "stats": ""
@@ -2601,12 +2601,12 @@
  "space": [
   {
    "headline": "AI Grand Riemann claim passes 88 independent machine checks",
-   "body": "OpenAI's Dec. 31 claim to have proved the Grand Riemann Hypothesis \u2014 extending Riemann's prime-number conjecture to a far wider family of functions \u2014 passed an independent machine check on Jan. 1, when MIT mathematician Andrew Sutherland ran 11 of the company's theorems through checking programs and all 88 checks succeeded. That verifies the Lean code proves the statement written in it; Sutherland did not assess whether that statement matches the papers, the papers have not been peer reviewed, and OpenAI notes the coded theorem leaves out a finite number of special cases. It is a major AI-in-mathematics milestone awaiting specialist judgment, not yet settled mathematics. Source: Meridian, Jan. 1.",
+   "body": "OpenAI's Dec. 31 claim to have proved the Grand Riemann Hypothesis — extending Riemann's prime-number conjecture to a far wider family of functions — passed an independent machine check on Jan. 1, when MIT mathematician Andrew Sutherland ran 11 of the company's theorems through checking programs and all 88 checks succeeded. That verifies the Lean code proves the statement written in it; Sutherland did not assess whether that statement matches the papers, the papers have not been peer reviewed, and OpenAI notes the coded theorem leaves out a finite number of special cases. It is a major AI-in-mathematics milestone awaiting specialist judgment, not yet settled mathematics. Source: Meridian, Jan. 1.",
    "url": "https://meridian-media.online/news/en/grand-riemann-hypothesis-openai-mit-checks-jan1-2027"
   },
   {
    "headline": "Slow-release cancer vaccine multiplied killer T cells in mice",
-   "body": "Northwestern University researchers report in Science Advances on Jan. 1 that a cancer vaccine designed to release its cargo slowly inside immune cells was about 10 times more potent at making CD8+ killer T cells multiply than a conventional fast-release design. The spherical nucleic acid particles were tested in cells and in mouse models of lymphoma, colon cancer and melanoma, without the checkpoint inhibitors usually paired with cancer vaccines; in the lymphoma model, median survival was 42 days against 25 days in untreated mice. The team plans to test the approach in human tissues next \u2014 this is mouse work, not a human treatment. Source: Allatra Media, Jan. 2, reporting the Science Advances study.",
+   "body": "Northwestern University researchers report in Science Advances on Jan. 1 that a cancer vaccine designed to release its cargo slowly inside immune cells was about 10 times more potent at making CD8+ killer T cells multiply than a conventional fast-release design. The spherical nucleic acid particles were tested in cells and in mouse models of lymphoma, colon cancer and melanoma, without the checkpoint inhibitors usually paired with cancer vaccines; in the lymphoma model, median survival was 42 days against 25 days in untreated mice. The team plans to test the approach in human tissues next — this is mouse work, not a human treatment. Source: Allatra Media, Jan. 2, reporting the Science Advances study.",
    "url": "https://allatra.media/news/science-slow-release-cancer-vaccine-t-cells-mice"
   },
   {
@@ -2627,47 +2627,47 @@
    "conditions": "Fog",
    "tempF": 61,
    "icon": "fog",
-   "extra": "Humidity 100% \u00b7 Wind calm",
+   "extra": "Humidity 100% · Wind calm",
    "alerts": "",
-   "today": "Patchy fog before 9 AM, then mostly sunny, high 77\u00b0F falling to around 73\u00b0F in the afternoon",
-   "tonight": "Partly cloudy, low 64\u00b0F, southeast wind around 10 mph with gusts to 25 mph",
-   "tomorrow": "Showers and thunderstorms, partly sunny, high 73\u00b0F falling to around 69\u00b0F"
+   "today": "Patchy fog before 9 AM, then mostly sunny, high 77°F falling to around 73°F in the afternoon",
+   "tonight": "Partly cloudy, low 64°F, southeast wind around 10 mph with gusts to 25 mph",
+   "tomorrow": "Showers and thunderstorms, partly sunny, high 73°F falling to around 69°F"
   },
   {
-   "name": "Seiver Ranch \u2014 Plains, MT",
+   "name": "Seiver Ranch — Plains, MT",
    "detail": "",
    "conditions": "Light Snow",
    "tempF": 28,
    "icon": "snow",
-   "extra": "Humidity 98% \u00b7 Wind calm",
+   "extra": "Humidity 98% · Wind calm",
    "alerts": "Winter Weather Advisory until Sat 5:00 PM MST",
-   "today": "Snow and areas of fog before 3 PM, cloudy, high 34\u00b0F, 80% chance of precipitation",
-   "tonight": "Partly cloudy, then patchy freezing fog after 1 AM, low 17\u00b0F",
-   "tomorrow": "Patchy freezing fog before 9 AM, then a chance of light snow, mostly cloudy, high 30\u00b0F, 40% chance of snow"
+   "today": "Snow and areas of fog before 3 PM, cloudy, high 34°F, 80% chance of precipitation",
+   "tonight": "Partly cloudy, then patchy freezing fog after 1 AM, low 17°F",
+   "tomorrow": "Patchy freezing fog before 9 AM, then a chance of light snow, mostly cloudy, high 30°F, 40% chance of snow"
   },
   {
-   "name": "Seiver Slough \u2014 Rugby, ND",
+   "name": "Seiver Slough — Rugby, ND",
    "detail": "",
    "conditions": "Mist",
    "tempF": 30,
    "icon": "fog",
-   "extra": "Humidity 100% \u00b7 Wind SE 10 mph, gusts 16 mph",
+   "extra": "Humidity 100% · Wind SE 10 mph, gusts 16 mph",
    "alerts": "",
-   "today": "Areas of fog, cloudy, high 38\u00b0F falling to around 35\u00b0F in the afternoon, southeast wind 10\u201322 mph",
-   "tonight": "Patchy fog, cloudy, low 34\u00b0F rising to around 38\u00b0F overnight",
-   "tomorrow": "Light rain, mostly cloudy, high 40\u00b0F, 100% chance of rain"
+   "today": "Areas of fog, cloudy, high 38°F falling to around 35°F in the afternoon, southeast wind 10–22 mph",
+   "tonight": "Patchy fog, cloudy, low 34°F rising to around 38°F overnight",
+   "tomorrow": "Light rain, mostly cloudy, high 40°F, 100% chance of rain"
   },
   {
-   "name": "Seiver Lodge \u2014 L'Anse, MI",
+   "name": "Seiver Lodge — L'Anse, MI",
    "detail": "",
    "conditions": "Cloudy",
    "tempF": 28,
    "icon": "clouds",
-   "extra": "Humidity 86% \u00b7 Wind S 7 mph",
+   "extra": "Humidity 86% · Wind S 7 mph",
    "alerts": "",
-   "today": "Partly sunny, high 36\u00b0F falling to around 33\u00b0F in the afternoon",
-   "tonight": "Mostly cloudy, low 26\u00b0F rising to around 29\u00b0F overnight",
-   "tomorrow": "Partly sunny, high 41\u00b0F falling to around 38\u00b0F in the afternoon"
+   "today": "Partly sunny, high 36°F falling to around 33°F in the afternoon",
+   "tonight": "Mostly cloudy, low 26°F rising to around 29°F overnight",
+   "tomorrow": "Partly sunny, high 41°F falling to around 38°F in the afternoon"
   }
  ],
  "germanDaily": {
@@ -2675,8 +2675,8 @@
   "kind": "word",
   "term": "der Winter",
   "translation": "the winter",
-  "ipa": "/\u02c8v\u026ant\u0250/",
-  "grammar": "masculine noun \u00b7 plural: die Winter",
+  "ipa": "/ˈvɪntɐ/",
+  "grammar": "masculine noun · plural: die Winter",
   "exampleDe": "Im Winter schneit es oft in Montana.",
   "exampleEn": "In winter it often snows in Montana.",
   "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-Winter.ogg",
@@ -2685,7 +2685,7 @@
  "apod": {
   "date": "January 2, 2027",
   "title": "Galaxies in Space",
-  "credit": "NASA, ISS Expedition 72, Don Pettit \u2014 NASA Astronomy Picture of the Day",
+  "credit": "NASA, ISS Expedition 72, Don Pettit — NASA Astronomy Picture of the Day",
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
   "explanation": "The luminous band of starlight along the plane of our Milky Way galaxy extends beyond the limb of planet Earth in this snapshot captured by astronaut Don Pettit, camera pointed out the window of a Dragon crew spacecraft docked with the International Space Station on January 29, 2025, about 400 kilometers above the Pacific Ocean. Motion blurs the Earth below, while the view includes the Milky Way's satellite galaxies, the Large and Small Magellanic Clouds, toward the upper left, and the four brightest stars of Crux, the Southern Cross, near picture center.",
   "pageUrl": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
@@ -2702,14 +2702,14 @@
     "broker": "Schwab",
     "symbol": "PFE",
     "price": "$26.41",
-    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month \u2014 a held higher low well beneath the close and the run of closes above the 10-day average \u2014 still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
+    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month — a held higher low well beneath the close and the run of closes above the 10-day average — still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
     "trigger": "PFE $26.41, -0.5% Thursday, 6.9% under its 50-day average",
     "score": 7.8,
     "prevScore": 7.8,
     "taxable": {
      "symbol": "PFE",
      "price": "$26.41",
-     "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month \u2014 a held higher low well beneath the close and the run of closes above the 10-day average \u2014 still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
+     "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month — a held higher low well beneath the close and the run of closes above the 10-day average — still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
      "trigger": "PFE $26.41, -0.5% Thursday, 6.9% under its 50-day average",
      "score": 7.8,
      "prevScore": 7.8
@@ -2717,7 +2717,7 @@
     "nonTaxable": {
      "symbol": "GOOGL",
      "price": "$281.25",
-     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $281.25 sits 7.1% off its 90-day low with Relative Strength Index 58.8, 2.3% below its 50-day average and 15.7% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
+     "reason": "The Non-Taxable pick takes the riskier bet while the gate is open and conditions are not dire, tilting to growth over dividend income: GOOGL at $281.25 sits 7.1% off its 90-day low with Relative Strength Index 58.8, 2.3% below its 50-day average and 15.7% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction. In dire conditions this pick falls back to the safe bet.",
      "trigger": "GOOGL $281.25, -0.3% Thursday, 2.3% under its 50-day average",
      "score": 3.1,
      "prevScore": 3.1
@@ -2727,14 +2727,14 @@
     "broker": "eTrade",
     "symbol": "PFE",
     "price": "$26.41",
-    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month \u2014 a held higher low well beneath the close and the run of closes above the 10-day average \u2014 still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
+    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month — a held higher low well beneath the close and the run of closes above the 10-day average — still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
     "trigger": "PFE $26.41, -0.5% Thursday, 6.9% under its 50-day average",
     "score": 7.8,
     "prevScore": 7.8,
     "secondary": {
      "symbol": "ET",
      "price": "$19.38",
-     "reason": "ET at $19.38 sits 6.4% off its 90-day low with a Relative Strength Index of 53.9, right at its 50-day average and 2.3% below its 200-day average, carrying a 7.08% dividend yield \u2014 a steadier income setup, less washed out than the primary.",
+     "reason": "ET at $19.38 sits 6.4% off its 90-day low with a Relative Strength Index of 53.9, right at its 50-day average and 2.3% below its 200-day average, carrying a 7.08% dividend yield — a steadier income setup, less washed out than the primary.",
      "trigger": "ET $19.38, -0.7% Thursday, 0.0% above its 50-day average",
      "score": 5.3,
      "prevScore": 5.3
@@ -2744,14 +2744,14 @@
     "broker": "Merrill Lynch",
     "symbol": "PFE",
     "price": "$26.41",
-    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month \u2014 a held higher low well beneath the close and the run of closes above the 10-day average \u2014 still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
+    "reason": "The NASDAQ gate stays open into Friday evening of the New Year's holiday, on Thursday's close: the index ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but both bottom-confirmation signals from earlier this month — a held higher low well beneath the close and the run of closes above the 10-day average — still stand, though the index has now slipped back under that average. PFE at $26.41 is the deepest setup in the pool: just 3.6% off its 90-day low, Relative Strength Index 32.9, 6.9% below its 50-day average, with a 6.51% dividend yield above cash, though still 2.4% below its 200-day average.",
     "trigger": "PFE $26.41, -0.5% Thursday, 6.9% under its 50-day average",
     "score": 7.8,
     "prevScore": 7.8,
     "secondary": {
      "symbol": "GOOGL",
      "price": "$281.25",
-     "reason": "GOOGL at $281.25 sits 7.1% off its 90-day low with a Relative Strength Index of 58.8, 2.3% below its 50-day average and 15.7% below its 200-day average, with a small 0.3% dividend yield \u2014 a quality name still basing after the correction.",
+     "reason": "GOOGL at $281.25 sits 7.1% off its 90-day low with a Relative Strength Index of 58.8, 2.3% below its 50-day average and 15.7% below its 200-day average, with a small 0.3% dividend yield — a quality name still basing after the correction.",
      "trigger": "GOOGL $281.25, -0.3% Thursday, 2.3% under its 50-day average",
      "score": 3.1,
      "prevScore": 3.1
@@ -3208,7 +3208,7 @@
     ]
    }
   ],
-  "changed": "Nothing material changed since the last build: markets stayed closed Friday evening for New Year's Day, so Thursday's closes stand into the weekend \u2014 the NASDAQ ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but the held higher low and both bottom-confirmation signals still stand, so the gate stays open and the picks and secondaries are unchanged."
+  "changed": "Nothing material changed since the last build: markets stayed closed Friday evening for New Year's Day, so Thursday's closes stand into the weekend — the NASDAQ ended 11.3% below its 90-day high and 1.0% below its 50-day average, in correction territory, but the held higher low and both bottom-confirmation signals still stand, so the gate stays open and the picks and secondaries are unchanged."
  },
  "yieldCurve": {
   "asOf": "Wed, Dec 30, 2026",
@@ -3291,12 +3291,12 @@
   ],
   "forwards": [
    {
-    "label": "3\u21925 yr",
+    "label": "3→5 yr",
     "cd": 5.25,
     "treasury": 5.1
    },
    {
-    "label": "5\u219210 yr",
+    "label": "5→10 yr",
     "cd": 5.4,
     "treasury": 5.38
    }
@@ -3316,14 +3316,14 @@
   ]
  },
  "monthlyTrade": {
-  "caption": "One new pick a month, rounds may overlap: monthly checkpoint \u2014 at or above +3% sell unless on a tear (then a trailing stop), negative with thesis intact extend to six months maximum, thesis broken cut. Every round scored against the S&P 500 over the same dates.",
+  "caption": "One new pick a month, rounds may overlap: monthly checkpoint — at or above +3% sell unless on a tear (then a trailing stop), negative with thesis intact extend to six months maximum, thesis broken cut. Every round scored against the S&P 500 over the same dates.",
   "stats": {
-   "record": "0\u20130",
-   "winRate": "\u2014",
-   "cumulative": "\u2014",
-   "vsSp500": "\u2014",
-   "avgWin": "\u2014",
-   "avgLoss": "\u2014",
+   "record": "0–0",
+   "winRate": "—",
+   "cumulative": "—",
+   "vsSp500": "—",
+   "avgWin": "—",
+   "avgLoss": "—",
    "extensions": "0"
   },
   "rounds": [
@@ -3333,19 +3333,19 @@
     "company": "Fifth Third Bancorp",
     "stage": "yellow",
     "buyDate": "Mon Jan 4, 2027",
-    "entry": "\u2014",
+    "entry": "—",
     "current": "$45.76 (Dec 31)",
-    "returnPct": "\u2014",
-    "sp500Pct": "\u2014",
-    "status": "Most likely pick \u00b7 buy Jan 4 \u00b7 checkpoint Feb 1 \u00b7 +3% sell line",
-    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92\u2013$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever \u2014 a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30\u201335bp, or 2027 guidance walked back."
+    "returnPct": "—",
+    "sp500Pct": "—",
+    "status": "Most likely pick · buy Jan 4 · checkpoint Feb 1 · +3% sell line",
+    "thesis": "Fifth Third only has to repeat itself on Jan 19: Dec 8 guidance raised 2027 EPS to $5.00 or more while consensus still sits at $4.92–$4.95, Q4 guidance was reaffirmed in detail, and a buyback restart is a second lever — a confirmation event, where Truist must reveal an unshown plan against a consensus that already assumes its target. Invalidation: close below $44.40, charge-offs above the guided 30–35bp, or 2027 guidance walked back."
    }
   ],
   "chart": {
    "ticker": "FITB",
    "company": "Fifth Third Bancorp",
    "status": "tentative",
-   "label": "Tentative pick \u2014 buy Mon Jan 4, 2027 \u00b7 checkpoint Mon Feb 1, 2027",
+   "label": "Tentative pick — buy Mon Jan 4, 2027 · checkpoint Mon Feb 1, 2027",
    "asOf": "Dec 31, 2026",
    "dates": [
     "2026-07-06",
@@ -4003,7 +4003,7 @@
   {
    "tag": "Houston",
    "headline": "Houston Zoo opens free on Tuesday, Jan. 5, reservations now open",
-   "body": "The Houston Zoo's first Free Zoo Day of 2027 falls on Tuesday, Jan. 5, with free admission from opening to closing in Hermann Park. Online reservations are required for non-members and tickets are not available at the gate, so reserving early is wise \u2014 the zoo notes free-day tickets are not guaranteed. Free days then continue on the first Tuesday of every month through 2027.",
+   "body": "The Houston Zoo's first Free Zoo Day of 2027 falls on Tuesday, Jan. 5, with free admission from opening to closing in Hermann Park. Online reservations are required for non-members and tickets are not available at the gate, so reserving early is wise — the zoo notes free-day tickets are not guaranteed. Free days then continue on the first Tuesday of every month through 2027.",
    "source": "Happy City News",
    "url": "https://happycitynews.com/houston/blog/2026/12/26/free-day-at-the-zoo-houston-zoo-opens-free-on-tuesday-january-5-and-reservations-open-december-30-at-7-p-m/"
   },
@@ -4045,7 +4045,7 @@
   {
    "tag": "Animals",
    "headline": "Ohio neighbors foster about 170 shelter pets within hours",
-   "body": "When a small fire cut power at the Humane Association of Warren County shelter in Lebanon, Ohio, on Dec. 30, staff appealed for foster homes the next morning \u2014 and neighbors lined up. Within two hours every dog had a foster home, and the kennels were nearly empty within 12 hours, with about 170 dogs and cats placed. The shelter hopes some holiday stays turn into adoptions.",
+   "body": "When a small fire cut power at the Humane Association of Warren County shelter in Lebanon, Ohio, on Dec. 30, staff appealed for foster homes the next morning — and neighbors lined up. Within two hours every dog had a foster home, and the kennels were nearly empty within 12 hours, with about 170 dogs and cats placed. The shelter hopes some holiday stays turn into adoptions.",
    "source": "B Happy News",
    "url": "https://bhappynews.com/story/ohio-lebanon-warren-county-humane-association-foster-170-pets-2027"
   },
@@ -4062,7 +4062,7 @@
   "image": "https://imgs.xkcd.com/comics/full_control.png",
   "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
   "url": "https://xkcd.com/3344/",
-  "credit": "xkcd by Randall Munroe \u2014 licensed CC BY-NC 2.5; xkcd.com",
+  "credit": "xkcd by Randall Munroe — licensed CC BY-NC 2.5; xkcd.com",
   "note": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all."
  },
  "aiModels": [
@@ -4076,23 +4076,23 @@
    "license": "OpenMDW-1.1",
    "hw": "NVIDIA GPU (Spark-class)",
    "run": "llama.cpp (GGUF) / vLLM",
-   "notes": "The pick to beat \u2014 purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
+   "notes": "The pick to beat — purpose-built for Spark-class boxes: ~24GB footprint, ~84 tok/s reported, hits the 256K context target.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-   "size": "74B (9B active) \u00b7 ~24GB",
+   "size": "74B (9B active) · ~24GB",
    "speed": "~84"
   },
   {
    "model": "Muse Glimmer 1.5",
    "maker": "Meta",
-   "size": "29.6B dense \u00b7 ~22GB (INT4/NVFP4)",
+   "size": "29.6B dense · ~22GB (INT4/NVFP4)",
    "score": 8.2,
-   "speed": "\u2014",
+   "speed": "—",
    "context": "Up to 1M (4-bit KV)",
    "release": "2026-12-18",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "llama.cpp / vLLM / SGLang / muse-inference",
-   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model \u2014 Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
+   "notes": "This week's real brain move: Apache 2.0, multimodal, 1M context in 32GB with 4-bit KV and a bundled draft model — Terminal-Bench 4.1 34.9 at xhigh (maker-reported, unverified; still well under the 61.1 benchmark bar), and dense-model speed on Spark-class bandwidth is unproven.",
    "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
   },
   {
@@ -4104,20 +4104,20 @@
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 32GB+ class",
    "run": "vLLM / SGLang / llama.cpp (GGUF); Ollama on Apple silicon only at launch",
-   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40\u201376 tok/s, and vLLM added Inkling 2 support Dec. 8 \u2014 but most tokens burn on hidden reasoning.",
+   "notes": "Frontier-class agent scores on vendor benchmarks (SWE-bench Verified 79.2%, unverified); early Spark hands-ons show 40–76 tok/s, and vLLM added Inkling 2 support Dec. 8 — but most tokens burn on hidden reasoning.",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "size": "26.4B (3.4B active) \u00b7 ~20GB",
-   "speed": "~40\u201376"
+   "size": "26.4B (3.4B active) · ~20GB",
+   "speed": "~40–76"
   },
   {
    "model": "Nemotron 3 Super 120B",
    "maker": "NVIDIA",
-   "size": "120B (12B active) \u00b7 ~80GB NVFP4",
+   "size": "120B (12B active) · ~80GB NVFP4",
    "score": 7.8,
    "context": "Up to 1M (256K default)",
    "release": "2026-03-11",
    "license": "NVIDIA Nemotron Open Model License",
-   "hw": "NVIDIA GPU \u2014 DGX Spark documented",
+   "hw": "NVIDIA GPU — DGX Spark documented",
    "run": "vLLM / SGLang (WSL2 on Windows); community GGUF",
    "notes": "The deep-think option from the project's Nov 20 checkpoint: strongest US-open agentic benchmarks and up-to-1M context, but ~80GB and a Linux/WSL2 serving path.",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
@@ -4126,14 +4126,14 @@
   {
    "model": "gpt-oss-120b",
    "maker": "OpenAI",
-   "size": "117B (5.1B active) \u00b7 ~65GB",
+   "size": "117B (5.1B active) · ~65GB",
    "score": 7.4,
    "context": "128K",
    "release": "2025-08-05",
    "license": "Apache 2.0",
    "hw": "GPU / unified memory, 80GB class",
    "run": "Ollama / LM Studio / vLLM",
-   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) \u2014 but 128K context sits exactly at the project floor, and it is text-only.",
+   "notes": "The turnkey option: maker-documented Ollama path, Apache 2.0, fast on mini hardware (~60 tok/s class) — but 128K context sits exactly at the project floor, and it is text-only.",
    "url": "https://huggingface.co/openai/gpt-oss-120b",
    "speed": "~60"
   }
@@ -4150,7 +4150,7 @@
    "storage": "2TB Gen5 NVMe",
    "os": "Windows 11 Pro",
    "price": "$5,999",
-   "notes": "The frontrunner \u2014 the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found \u2014 storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
+   "notes": "The frontrunner — the only box ticking every project criterion today: CUDA, Windows-native, Microsoft support, now in stock at the Microsoft Store at the same $5,999. Bolt-class models run ~84 tok/s on this silicon. The included removable 2TB Gen5 NVMe supports SSD-mapped lookup tables; single-drive box, no second internal slot found — storage rechecked on the actual Dec 1, 2027 box. Ceiling: 128GB is learning-class; it cannot touch Spark Open itself."
   },
   {
    "box": "Framework Desktop 192GB",
@@ -4162,7 +4162,7 @@
    "storage": "Configurable",
    "os": "Windows 11 (DIY install)",
    "price": "$6,799 DIY",
-   "notes": "Most memory in a mini \u2014 room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
+   "notes": "Most memory in a mini — room for the 120B deep-think brain plus a fat 256K KV cache. No CUDA (ROCm/Vulkan serving), you assemble it yourself, and batches sell out."
   },
   {
    "box": "Creator Edition Desktop",
@@ -4174,7 +4174,7 @@
    "storage": "2TB",
    "os": "Windows 11 Pro",
    "price": "$7,590",
-   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box \u2014 a support hedge, not a capability gain.",
+   "notes": "First US price landed: the frontrunner's silicon with Dell support and 10GbE, for about $1,591 more than the Surface box — a support hedge, not a capability gain.",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/sr/desktops"
   },
   {
@@ -4187,16 +4187,16 @@
    "storage": "1TB",
    "os": "Windows 11 Home",
    "price": "$3,999.99",
-   "notes": "Cheapest US-company route to a 128GB Windows box \u2014 the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
+   "notes": "Cheapest US-company route to a 128GB Windows box — the $3,999.99 sale price is still holding as of Dec. 26 against a $4,799.99 list. Launched at $1,999 in Jul 2025; Windows caps its GPU memory at 96GB."
   }
  ],
  "readiness": {
   "score": 77,
-  "headline": "Day 1 is set \u2014 Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A holiday week of giant open base models, none yet an agent brain \u2014 projected to be at 100% around Q4-2028",
-  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) \u00b7 the benchmark bar still stands well above every US candidate at runnable effort \u00b7 memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points \u00b7 Windows serving paths for the favorite models are proven on paper, not yet hands-on",
-  "today": "Trigger is Dec 1, 2027 \u2014 buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 \u2014 about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
+  "headline": "Day 1 is set — Jan 1, 2028 she starts work; Q4 2028 is the 100% readiness target. A holiday week of giant open base models, none yet an agent brain — projected to be at 100% around Q4-2028",
+  "lacking": "A local model at hosted-Muse tier (today's best stack is a strong supervised junior) · the benchmark bar still stands well above every US candidate at runnable effort · memory-shortage prices are still rising, so the wait to Dec 2027 keeps earning points · Windows serving paths for the favorite models are proven on paper, not yet hands-on",
+  "today": "Trigger is Dec 1, 2027 — buy the best Windows mini-class box then, its included fast storage carrying the SSD-mapped tables. Buying today's stack instead (~$6,399: Dev Box $5,999 + Wolfram 15 Personal Plus ~$400 + Bolt 74B always-on ~84 tok/s + Super 120B for deep think) would already run a working local agent at 77/100 — about half the capability of hosted Muse, chat at full speed, deep thinking at about half pace. A strong junior on the desk, not a replica.",
   "mission": {
-   "phase": "Phase 1 \u2014 Watch & benchmark",
+   "phase": "Phase 1 — Watch & benchmark",
    "triggerDate": "2027-12-01",
    "day1Date": "2028-01-01",
    "fullReady": "Q4 2028",
@@ -4236,7 +4236,7 @@
     {
      "label": "Brain",
      "score": 65,
-     "status": "Narrowing \u2014 Glimmer 1.5 landed Dec 18"
+     "status": "Narrowing — Glimmer 1.5 landed Dec 18"
     },
     {
      "label": "Box",
@@ -4255,19 +4255,19 @@
     }
    ],
    "moved": [
-    "llama.cpp v1.3.0 (Dec 31) added Muse Glimmer 1.5 image/video support plus disk-backed MoE expert cache and persistent disk prompt cache \u2014 serving maturity for the bench models, though the new cache tier is untested on Windows",
-    "US labs shipped giant open base models over the holidays (Arcee Neo 426B/206B, River-1 2.66T) \u2014 pretraining scale is arriving, but with no instruction/tool tuning and footprints far beyond a mini box, the agent brain gap is unchanged",
+    "llama.cpp v1.3.0 (Dec 31) added Muse Glimmer 1.5 image/video support plus disk-backed MoE expert cache and persistent disk prompt cache — serving maturity for the bench models, though the new cache tier is untested on Windows",
+    "US labs shipped giant open base models over the holidays (Arcee Neo 426B/206B, River-1 2.66T) — pretraining scale is arriving, but with no instruction/tool tuning and footprints far beyond a mini box, the agent brain gap is unchanged",
     "All four hardware-watch prices verified unchanged; no new qualifying US Windows box and still no DGX Station-for-Windows price or date"
    ],
    "next": [
-    "A post-trained, agent-capable US open model closing the benchmark gap at runnable effort (CES Jan 5\u20139 is the next checkpoint)",
+    "A post-trained, agent-capable US open model closing the benchmark gap at runnable effort (CES Jan 5–9 is the next checkpoint)",
     "A >128GB or cheaper Windows mini-class box",
     "Hands-on Windows serving proof for the favorite stack"
    ],
    "benchmark": {
-    "label": "Bar to clear \u2014 DeepSeek-V4.1-Flash-1214",
+    "label": "Bar to clear — DeepSeek-V4.1-Flash-1214",
     "score": "61.1 Max / ~51 High",
-    "note": "Terminal-Bench 4.1. Bar only \u2014 never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
+    "note": "Terminal-Bench 4.1. Bar only — never a model row. US candidates judged at runnable effort, tested 128K+ context with KV beside weights, quant agreement, bundled draft, SSD-mappable tables, parallel tool calls."
    }
   }
  },
@@ -4276,13 +4276,13 @@
    {
     "piece": "Hardware",
     "pick": "Surface RTX Spark Dev Box (Microsoft)",
-    "status": "\u2605 Frontrunner \u2014 watching price",
+    "status": "★ Frontrunner — watching price",
     "cost": "$5,999"
    },
    {
     "piece": "Fast storage",
     "pick": "2TB PCIe Gen5 NVMe included with frontrunner",
-    "status": "SSD-mapped tables \u00b7 recheck Dec 2027 box",
+    "status": "SSD-mapped tables · recheck Dec 2027 box",
     "cost": "$0 extra"
    },
    {
@@ -4311,7 +4311,7 @@
    },
    {
     "piece": "Math engine",
-    "pick": "Wolfram 15 \u2014 Personal Plus perpetual, via official MCP",
+    "pick": "Wolfram 15 — Personal Plus perpetual, via official MCP",
     "status": "Confirmed Nov 24, 2026",
     "cost": "~$400 once"
    },
@@ -4339,240 +4339,240 @@
  "crossword": {
   "theme": "Birds",
   "grid": [
-   " MUTE OWL",
-   "BASED UTC",
-   "AGING ROD",
-   "DINNER   ",
-   " CGI EDT ",
-   "   SCARED",
-   "AUK ASIAN",
-   "PRE POEMS",
-   "TIN ENDS "
+   "IBIS LORI",
+   "NICE EMIT",
+   "TREE SIDE",
+   "ODDS STEM",
+   "         ",
+   "SWAN BEAK",
+   "HARE AXLE",
+   "IDEA RISE",
+   "PEAR STOP"
   ],
   "entries": [
    {
-    "word": "MUTE",
+    "word": "IBIS",
     "row": 0,
-    "col": 1,
+    "col": 0,
     "dir": "A",
-    "clue": "Swan with an orange bill and a black knob \u2014 the ___ swan"
+    "clue": "Long-legged wading bird with a downcurved bill"
    },
    {
-    "word": "OWL",
+    "word": "LORI",
     "row": 0,
-    "col": 6,
+    "col": 5,
     "dir": "A",
-    "clue": "Nocturnal raptor with a facial disk"
+    "clue": "Small brush-tongued parrot"
    },
    {
-    "word": "BASED",
+    "word": "NICE",
     "row": 1,
     "col": 0,
     "dir": "A",
-    "clue": "Resting on, as a conclusion"
+    "clue": "Pleasant, as a morning for birding"
    },
    {
-    "word": "UTC",
+    "word": "EMIT",
     "row": 1,
-    "col": 6,
+    "col": 5,
     "dir": "A",
-    "clue": "Greenwich time, for short"
+    "clue": "Send out, as a dawn call"
    },
    {
-    "word": "AGING",
+    "word": "TREE",
     "row": 2,
     "col": 0,
     "dir": "A",
-    "clue": "Growing older"
+    "clue": "Perch provider for many songbirds"
    },
    {
-    "word": "ROD",
+    "word": "SIDE",
     "row": 2,
-    "col": 6,
+    "col": 5,
     "dir": "A",
-    "clue": "Fishing pole"
+    "clue": "Profile view that helps ID a bird"
    },
    {
-    "word": "DINNER",
+    "word": "ODDS",
     "row": 3,
     "col": 0,
     "dir": "A",
-    "clue": "Evening meal"
+    "clue": "Chances of spotting a rarity"
    },
    {
-    "word": "CGI",
-    "row": 4,
-    "col": 1,
-    "dir": "A",
-    "clue": "Computer-generated imagery, briefly"
-   },
-   {
-    "word": "EDT",
-    "row": 4,
-    "col": 5,
-    "dir": "A",
-    "clue": "Summer clock setting in the East"
-   },
-   {
-    "word": "SCARED",
-    "row": 5,
-    "col": 3,
-    "dir": "A",
-    "clue": "Frightened"
-   },
-   {
-    "word": "AUK",
-    "row": 6,
-    "col": 0,
-    "dir": "A",
-    "clue": "Flightless North Atlantic seabird, cousin of the puffin"
-   },
-   {
-    "word": "ASIAN",
-    "row": 6,
-    "col": 4,
-    "dir": "A",
-    "clue": "From the largest continent"
-   },
-   {
-    "word": "PRE",
-    "row": 7,
-    "col": 0,
-    "dir": "A",
-    "clue": "Before, in word-building"
-   },
-   {
-    "word": "POEMS",
-    "row": 7,
-    "col": 4,
-    "dir": "A",
-    "clue": "Verses"
-   },
-   {
-    "word": "TIN",
-    "row": 8,
-    "col": 0,
-    "dir": "A",
-    "clue": "Can material"
-   },
-   {
-    "word": "ENDS",
-    "row": 8,
-    "col": 4,
-    "dir": "A",
-    "clue": "Finishes"
-   },
-   {
-    "word": "BAD",
-    "row": 1,
-    "col": 0,
-    "dir": "D",
-    "clue": "Not good"
-   },
-   {
-    "word": "APT",
-    "row": 6,
-    "col": 0,
-    "dir": "D",
-    "clue": "Fitting; likely"
-   },
-   {
-    "word": "MAGIC",
-    "row": 0,
-    "col": 1,
-    "dir": "D",
-    "clue": "Stage illusion"
-   },
-   {
-    "word": "URI",
-    "row": 6,
-    "col": 1,
-    "dir": "D",
-    "clue": "Web address, briefly"
-   },
-   {
-    "word": "USING",
-    "row": 0,
-    "col": 2,
-    "dir": "D",
-    "clue": "Making use of"
-   },
-   {
-    "word": "KEN",
-    "row": 6,
-    "col": 2,
-    "dir": "D",
-    "clue": "Doll's partner, in toy aisles"
-   },
-   {
-    "word": "TENNIS",
-    "row": 0,
-    "col": 3,
-    "dir": "D",
-    "clue": "Racket sport"
-   },
-   {
-    "word": "EDGE",
-    "row": 0,
-    "col": 4,
-    "dir": "D",
-    "clue": "Border"
-   },
-   {
-    "word": "CAPE",
-    "row": 5,
-    "col": 4,
-    "dir": "D",
-    "clue": "Headland into the sea"
-   },
-   {
-    "word": "REASON",
+    "word": "STEM",
     "row": 3,
     "col": 5,
-    "dir": "D",
-    "clue": "Grounds for a decision"
+    "dir": "A",
+    "clue": "Plant stalk a warbler may cling to"
    },
    {
-    "word": "OUR",
+    "word": "SWAN",
+    "row": 5,
+    "col": 0,
+    "dir": "A",
+    "clue": "Large waterbird with a long neck"
+   },
+   {
+    "word": "BEAK",
+    "row": 5,
+    "col": 5,
+    "dir": "A",
+    "clue": "Bill used for probing, cracking or tearing"
+   },
+   {
+    "word": "HARE",
+    "row": 6,
+    "col": 0,
+    "dir": "A",
+    "clue": "Long-eared mammal sometimes flushed by birders"
+   },
+   {
+    "word": "AXLE",
+    "row": 6,
+    "col": 5,
+    "dir": "A",
+    "clue": "Wheel shaft"
+   },
+   {
+    "word": "IDEA",
+    "row": 7,
+    "col": 0,
+    "dir": "A",
+    "clue": "Thought that sends you out with binoculars"
+   },
+   {
+    "word": "RISE",
+    "row": 7,
+    "col": 5,
+    "dir": "A",
+    "clue": "Go up, as thermals raptors ride"
+   },
+   {
+    "word": "PEAR",
+    "row": 8,
+    "col": 0,
+    "dir": "A",
+    "clue": "Orchard fruit orioles may peck"
+   },
+   {
+    "word": "STOP",
+    "row": 8,
+    "col": 5,
+    "dir": "A",
+    "clue": "Pause and listen for a call"
+   },
+   {
+    "word": "INTO",
+    "row": 0,
+    "col": 0,
+    "dir": "D",
+    "clue": "Toward the thicket"
+   },
+   {
+    "word": "BIRD",
+    "row": 0,
+    "col": 1,
+    "dir": "D",
+    "clue": "Feathered subject of this puzzle"
+   },
+   {
+    "word": "ICED",
+    "row": 0,
+    "col": 2,
+    "dir": "D",
+    "clue": "Chilled, as a winter pond edge"
+   },
+   {
+    "word": "SEES",
+    "row": 0,
+    "col": 3,
+    "dir": "D",
+    "clue": "Spots through binoculars"
+   },
+   {
+    "word": "LESS",
+    "row": 0,
+    "col": 5,
+    "dir": "D",
+    "clue": "Fewer, as in ___ common"
+   },
+   {
+    "word": "OMIT",
     "row": 0,
     "col": 6,
     "dir": "D",
-    "clue": "Belonging to us"
+    "clue": "Leave off a life list"
    },
    {
-    "word": "DRIED",
-    "row": 4,
-    "col": 6,
-    "dir": "D",
-    "clue": "Sun-___ tomatoes"
-   },
-   {
-    "word": "WTO",
+    "word": "RIDE",
     "row": 0,
     "col": 7,
     "dir": "D",
-    "clue": "World trade body, briefly"
+    "clue": "Soar on, as a thermal"
    },
    {
-    "word": "TEAMS",
-    "row": 4,
-    "col": 7,
-    "dir": "D",
-    "clue": "Squads"
-   },
-   {
-    "word": "LCD",
+    "word": "ITEM",
     "row": 0,
     "col": 8,
     "dir": "D",
-    "clue": "Flat-screen tech, briefly"
+    "clue": "Entry on a birding checklist"
    },
    {
-    "word": "DNS",
+    "word": "SHIP",
+    "row": 5,
+    "col": 0,
+    "dir": "D",
+    "clue": "Vessel gulls may follow"
+   },
+   {
+    "word": "WADE",
+    "row": 5,
+    "col": 1,
+    "dir": "D",
+    "clue": "Walk through shallow marsh water"
+   },
+   {
+    "word": "AREA",
+    "row": 5,
+    "col": 2,
+    "dir": "D",
+    "clue": "Range where a species is found"
+   },
+   {
+    "word": "NEAR",
+    "row": 5,
+    "col": 3,
+    "dir": "D",
+    "clue": "Close enough for a good look"
+   },
+   {
+    "word": "BARS",
+    "row": 5,
+    "col": 5,
+    "dir": "D",
+    "clue": "Wing markings that help with ID"
+   },
+   {
+    "word": "EXIT",
+    "row": 5,
+    "col": 6,
+    "dir": "D",
+    "clue": "Leave a nest cavity"
+   },
+   {
+    "word": "ALSO",
+    "row": 5,
+    "col": 7,
+    "dir": "D",
+    "clue": "In addition"
+   },
+   {
+    "word": "KEEP",
     "row": 5,
     "col": 8,
     "dir": "D",
-    "clue": "Internet address system, briefly"
+    "clue": "Retain on a life list"
    }
   ]
  }
