@@ -1328,12 +1328,19 @@
   "name": "Sean's Podcast",
   "tagline": "Sean's catch-up audio podcast for his walk, with a new edition every day: the news in brief on Sundays, breaking news in the other editions, oil and the Strait of Hormuz in the Sunday and Wednesday editions, weather, the Garden Minute, Birds In Focus on Saturdays, the Science & Technology Deep Dive in the Wednesday, Saturday and Sunday editions, Markets, Equities of Interest, CD rates, and a quick AI update in the Sunday edition. Fact based, no ads, no conjecture, no non-sense. Like and Subscribe if interested. Feedback welcomed.",
   "rss": "https://tv.seiver.me/seans-podcast.xml",
-  "latestTitle": "Sean's Podcast 2027-01-01 09:05",
-  "latestDate": "Friday, January 1, 2027",
-  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2027-01-01.mp3",
-  "duration": "11 minutes",
+  "latestTitle": "Sean's Podcast 2027-01-02 09:05",
+  "latestDate": "Saturday, January 2, 2027",
+  "latestUrl": "https://tv.seiver.me/podcast/seans-podcast-2027-01-02.mp3",
+  "duration": "25 minutes",
   "cover": "https://tv.seiver.me/podcast/cover.jpg",
   "recent": [
+   {
+    "title": "Sean's Podcast 2027-01-01 09:05",
+    "date": "Friday, January 1, 2027",
+    "url": "https://tv.seiver.me/podcast/seans-podcast-2027-01-01.mp3",
+    "art": "https://tv.seiver.me/podcast/ep-art-2027-01-01.jpg",
+    "duration": "11 minutes"
+   },
    {
     "title": "Sean's Podcast 2026-12-31 09:05",
     "date": "Thursday, December 31, 2026",
@@ -1354,16 +1361,9 @@
     "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-29.mp3",
     "art": "https://tv.seiver.me/podcast/ep-art-2026-12-29.jpg",
     "duration": "10 minutes"
-   },
-   {
-    "title": "Sean's Podcast 2026-12-28 09:04",
-    "date": "Monday, December 28, 2026",
-    "url": "https://tv.seiver.me/podcast/seans-podcast-2026-12-28.mp3",
-    "art": "https://tv.seiver.me/podcast/ep-art-2026-12-28.jpg",
-    "duration": "11 minutes"
    }
   ],
-  "latestHighlight": "Ukraine says Russia killed six civilians during the New Year truce"
+  "latestHighlight": "Today's Deep Dive is on the latest updates in fusion power"
  },
  "portfolio": {
   "mode": "7d",
